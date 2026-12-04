@@ -43,7 +43,7 @@
       ? '**CONTRATANTE:** ' + nome + ', CNPJ nº ' + doc + ', com sede em ' + clean(d.endereco) + ', e-mail ' + clean(d.email) + ', telefone ' + fone + ', neste ato representada por ' + clean(d.rep_nome) + ', ' + clean(d.rep_cargo) + ', CPF nº ' + fmtDoc(d.rep_cpf) + '.'
       : '**CONTRATANTE:** ' + nome + ', ' + clean(d.nacionalidade) + ', ' + clean(d.estado_civil) + ', ' + clean(d.profissao) + ', CPF nº ' + doc + ', residente e domiciliado(a) em ' + clean(d.endereco) + ', e-mail ' + clean(d.email) + ', telefone ' + fone + '.';
   }
-  var CONTRATADA = '**CONTRATADA:** RODRIGO MOURA SILVA SOCIEDADE INDIVIDUAL DE ADVOCACIA (nome fantasia Rumos Advocacia), CNPJ nº 68.258.534/0001-56, registrada na OAB/SP em 24/04/2026, representada por seu sócio único e administrador, o advogado RODRIGO MOURA SILVA, OAB/SP nº 188.004, com endereço profissional no Condomínio Alphapark Tower, Campinas/SP, e-mail rodrigo@rumosadv.com.br.';
+  var CONTRATADA = '**CONTRATADA:** RODRIGO MOURA SILVA SOCIEDADE INDIVIDUAL DE ADVOCACIA, CNPJ nº 68.258.534/0001-56, registrada na OAB/SP em 24/04/2026, representada por seu sócio único e administrador, o advogado RODRIGO MOURA SILVA, OAB/SP nº 188.004, com endereço profissional no Condomínio Alphapark Tower, Campinas/SP, e-mail rodrigo@rumosadv.com.br.';
 
   // Contrato da medida judicial por saldo retido, repasse bloqueado ou conta suspensa em plataforma. Texto-base: 16/11/2026.
   function blocosDinheiroRetido(d) {
@@ -230,7 +230,7 @@
     return [
       { k: 'title', t: 'CONTRATO DE PRESTAÇÃO DE SERVIÇOS ADVOCATÍCIOS' }, { k: 'sub', t: 'Etapa administrativa — Recuperação de conta de WhatsApp' },
       H('Qualificação das partes'), P(qual),
-      P('**CONTRATADA:** RODRIGO MOURA SILVA SOCIEDADE INDIVIDUAL DE ADVOCACIA (nome fantasia Rumos Advocacia), CNPJ nº 68.258.534/0001-56, registrada na OAB/SP em 24/04/2026, representada por seu sócio único e administrador, o advogado RODRIGO MOURA SILVA, OAB/SP nº 188.004, com endereço profissional no Condomínio Alphapark Tower, Campinas/SP, e-mail rodrigo@rumosadv.com.br.'),
+      P('**CONTRATADA:** RODRIGO MOURA SILVA SOCIEDADE INDIVIDUAL DE ADVOCACIA, CNPJ nº 68.258.534/0001-56, registrada na OAB/SP em 24/04/2026, representada por seu sócio único e administrador, o advogado RODRIGO MOURA SILVA, OAB/SP nº 188.004, com endereço profissional no Condomínio Alphapark Tower, Campinas/SP, e-mail rodrigo@rumosadv.com.br.'),
       P('As partes ajustam o presente contrato, regido pela Lei nº 8.906/1994 e pelo Código de Ética e Disciplina da OAB, conforme a Proposta nº ' + clean(d.proposta_numero) + ', que o integra.'),
       H('Cláusula 1ª — Objeto'),
       P('A CONTRATADA prestará serviços advocatícios na via administrativa, visando ao restabelecimento da conta do(a) CONTRATANTE no ' + plat + ', vinculada ao número ' + fmtFone(d.conta_numero) + ', em razão de ' + clean(d.ocorrencia) + ' percebido(a) em ' + dataBR(d.data_fato) + '.'),
