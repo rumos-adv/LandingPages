@@ -6,6 +6,7 @@ Cada área abaixo tem uma página própria que explica o problema, o caminho jur
 
 ## Empresas e negócios
 
+- [Contratos de prestação de serviços para empresas](https://rumosadv.com.br/contratos-prestacao-servicos-empresas/): Organize entregas, aceite, pagamento e saída do contrato antes de fechar o negócio. Atendimento jurídico da Rumos Advocacia em Campinas e online.
 - [Execução fiscal, dívida ativa da União e transação com a PGFN](https://rumosadv.com.br/divida-ativa/): Empresa com dívida ativa da União ou citada em execução fiscal? Transação com a PGFN (edital aberto até 29/01/2027), defesa e prescrição. Análise das inscrições e plano por escrito.
 - [Execução bancária contra a empresa](https://rumosadv.com.br/execucao/): Empresa citada em execução ou com conta bloqueada pelo SISBAJUD? Com os bancos integrados, o bloqueio pode cair no mesmo dia da ordem. Análise do processo, prazos e defesa ou negociação.
 - [Conta da empresa bloqueada pela Justiça (SISBAJUD)](https://rumosadv.com.br/bloqueio-judicial/): Conta da empresa bloqueada judicialmente? Análise do processo, dos valores e dos documentos. Atendimento online em SP pela Rumos Advocacia.
@@ -19,6 +20,7 @@ Cada área abaixo tem uma página própria que explica o problema, o caminho jur
 
 ## Pessoas e famílias
 
+- [Isenção de IR por doença grave e restituição](https://rumosadv.com.br/isencao-ir-doenca-grave/): Atendimento para aposentados e pensionistas com doença prevista em lei. Confira o laudo, a data de início e o imposto que pode ser recuperado.
 - [WhatsApp pessoal banido](https://rumosadv.com.br/whatsapp-banido/): Seu número foi banido do WhatsApp? Um advogado analisa o caso e indica o caminho, da revisão à via judicial.
 - [Conta pessoal bloqueada pela Justiça](https://rumosadv.com.br/bloqueio-conta-pessoal/): Sua conta pessoal foi bloqueada? Análise do processo, dos prazos e da origem dos valores.
 - [Inventário](https://rumosadv.com.br/inventario/): Inventário em cartório em Campinas: documentos, custos, ITCMD e requisitos, inclusive com menor nos casos admitidos.
@@ -34,6 +36,10 @@ Cada área abaixo tem uma página própria que explica o problema, o caminho jur
 
 ## Artigos recentes
 
+- [Arrematei um imóvel ocupado. Quando começam os 60 dias para desocupar?](https://rumosadv.com.br/artigos/imovel-arrematado-leilao-ocupado-prazo-desocupacao/): Veja como identificar o tipo de leilão, o que a matrícula precisa mostrar e como calcular a taxa de ocupação na alienação fiduciária.
+- [Dívida pequena na PGFN: quem pode negociar até 29 de janeiro de 2027?](https://rumosadv.com.br/artigos/transacao-pequeno-valor-pgfn-edital-6-2026/): Confira a data de inscrição, as condições por inscrição e o caminho para simular o Edital PGDAU 6/2026 no Regularize.
+- [Deixei de ser MEI. Onde pago as guias que ficaram em aberto?](https://rumosadv.com.br/artigos/dividas-do-mei-depois-do-desenquadramento/): Aprenda a separar os meses do MEI, conferir a data de saída e localizar débitos na Receita, na PGFN, no estado ou no município.
+- [Quero doar minha casa e continuar morando nela. Quando pago o ITCMD em São Paulo?](https://rumosadv.com.br/artigos/doacao-imovel-reserva-usufruto-itcmd-sp/): Veja o que muda na propriedade, as duas opções de pagamento do ITCMD paulista e como calcular o imposto que fica para depois.
 - [Desistir do imóvel na planta: quanto a construtora pode reter e quando devolve](https://rumosadv.com.br/artigos/distrato-imovel-na-planta-quanto-construtora-pode-reter/): Pela Lei do Distrato, a construtora pode reter até 25% do que você pagou, ou até 50% se o empreendimento tem patrimônio de afetação, além da corretagem. Veja os prazos de devolução, o arrependimento em 7 dias e quando a devolução é integral.
 - [Divórcio em cartório com filho menor de idade: quando pode e como fazer](https://rumosadv.com.br/artigos/divorcio-cartorio-com-filho-menor-resolucao-cnj-571/): Desde agosto de 2024, casais com filhos menores podem se divorciar em cartório, desde que guarda, convivência e pensão já tenham sido resolvidas na Justiça. Veja o passo a passo e o que levar ao tabelião.
 - [Conta bloqueada pela Justiça: quando até 40 salários mínimos (R$ 64.840) ficam protegidos](https://rumosadv.com.br/artigos/conta-bloqueada-40-salarios-minimos-impenhoravel-tema-1285/): Em outubro de 2026, o STJ fixou o Tema 1285: até 40 salários mínimos em poupança, conta corrente ou investimento de reserva são impenhoráveis, com exceções. Veja o que entra, o que fica de fora e o prazo de 5 dias para pedir o desbloqueio.
