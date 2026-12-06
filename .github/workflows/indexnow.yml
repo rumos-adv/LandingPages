@@ -1,0 +1,53 @@
+name: IndexNow (avisa Bing e outros buscadores das páginas novas ou alteradas)
+
+on:
+  push:
+    branches: [main]
+    paths: ['rumosadv-site/**/*.html']
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: 'Enviar todas as URLs do sitemap'
+        type: boolean
+        default: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Montar lista de URLs
+        id: urls
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.todas }}" = "true" ]; then
+            grep -o '<loc>[^<]*</loc>' rumosadv-site/sitemap.xml | sed 's#</\?loc>##g' > urls.txt
+          else
+            git diff --name-only HEAD~1 HEAD -- 'rumosadv-site/**/*.html' \
+              | grep '/index.html$' \
+              | sed -e 's#^rumosadv-site/##' -e 's#index.html$##' -e 's#^#https://rumosadv.com.br/#' > urls.txt || true
+          fi
+          # Inclui a lista de artigos e o llms.txt sempre que algo mudar
+          [ -s urls.txt ] && printf 'https://rumosadv.com.br/artigos/\nhttps://rumosadv.com.br/llms.txt\n' >> urls.txt
+          sort -u urls.txt -o urls.txt
+          cat urls.txt
+          echo "n=$(wc -l < urls.txt)" >> "$GITHUB_OUTPUT"
+      - name: Esperar o deploy do Cloudflare Pages
+        if: steps.urls.outputs.n != '0'
+        run: sleep 120
+      - name: Enviar ao IndexNow
+        if: steps.urls.outputs.n != '0'
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          urls = [u.strip() for u in open('urls.txt') if u.strip()]
+          body = json.dumps({"host": "rumosadv.com.br",
+                             "key": "8d2ed450eed517414d73fc86ba574048",
+                             "keyLocation": "https://rumosadv.com.br/8d2ed450eed517414d73fc86ba574048.txt",
+                             "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print("IndexNow:", r.status, len(urls), "URLs")
+          PY
