@@ -58,5 +58,6 @@ Cada área abaixo tem uma página própria que explica o problema, o caminho jur
 
 - [Todas as áreas](https://rumosadv.com.br/areas/): índice das áreas de atuação
 - [Artigos](https://rumosadv.com.br/artigos/): guias sobre execução, dívida ativa, contas suspensas, inventário, imóveis e outros temas
+- [Sobre a Rumos Advocacia](https://rumosadv.com.br/sobre/): quem é o escritório, advogado responsável (OAB/SP 188.004), endereço, horário, áreas e como contratar
 - [Advogado responsável](https://rumosadv.com.br/rodrigo-moura-silva/)
 - [Contato e endereço](https://rumosadv.com.br/contato/)
