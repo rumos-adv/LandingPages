@@ -4,6 +4,8 @@
 
 Cada área abaixo tem uma página própria que explica o problema, o caminho jurídico e como pedir atendimento. Os artigos em /artigos/ aprofundam dúvidas específicas e apontam para a página da área.
 
+> Texto integral de todas as páginas de serviço e artigos, em um só arquivo: https://rumosadv.com.br/llms-full.txt
+
 ## Empresas e negócios
 
 - [Contratos de prestação de serviços para empresas](https://rumosadv.com.br/contratos-prestacao-servicos-empresas/): Revisão e redação de contratos empresariais de prestação de serviços, para quem contrata ou presta. Atendimento em Campinas e online.
