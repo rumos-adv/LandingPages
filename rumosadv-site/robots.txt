@@ -3,7 +3,9 @@
 # O escritório quer ser encontrado e citado por buscadores e assistentes de IA,
 # inclusive para treino de modelos. Apenas áreas técnicas ficam fechadas.
 
+# Sinais de uso do conteúdo (contentsignals.org): busca, uso em respostas de IA e treino permitidos.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /admin/
 Disallow: /api/
