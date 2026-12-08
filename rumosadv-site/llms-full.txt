@@ -52,7 +52,7 @@ Caso 2 · A renda que cresceu, mas a pensão não
 
 Quando se separaram, Júlia e o ex-marido tinham um filho de dois anos e uma renda familiar modesta. A pensão foi fixada em 20% do salário, que então era de R$ 2.000. Sete anos depois, o filho está com nove, faz natação, tem aulas particulares, usa medicação contínua. O pai foi promovido três vezes e hoje ganha quatro vezes mais. Continua repassando 20% do valor declarado no holerite — que, por estratégia de remuneração variável, mascara grande parte do ganho real.
 
-Lição: pensão tem natureza dinâmica. O CC art. 1.699 prevê expressamente a revisão quando muda o binômio necessidade-possibilidade. Aguardar a "boa vontade" do alimentante geralmente custa anos de subsídio insuficiente para o filho.
+Lição: pensão tem natureza dinâmica. O CC art. 1.699 prevê expressamente a revisão quando muda o binômio necessidade-possibilidade. Enquanto a revisão não é pedida, vale o valor antigo: o novo valor só retroage até a citação (Lei 5.478/1968, art. 13, § 2º).
 
 Caso 3 · O pedido que nunca foi feito
 
@@ -86,7 +86,7 @@ Apresento o plano completo: etapas, prazos reais, custas processuais, honorário
 
 ### Execução do que foi planejado
 
-Conduzo o procedimento até o resultado: bloqueio judicial (BACEN-JUD), penhora, desconto em folha, prisão civil quando cabível, ou a fixação/revisão da pensão no valor adequado. Acompanho cada etapa, com atualização sobre cada movimento do processo.
+Conduzo o procedimento até o resultado: bloqueio judicial pelo SISBAJUD, penhora, desconto em folha, prisão civil quando cabível, ou a fixação/revisão da pensão no valor adequado. Acompanho cada etapa, com atualização sobre cada movimento do processo.
 
 Quem conduz seu caso
 
@@ -110,19 +110,19 @@ Sim, mas com regras específicas. A prisão civil é cabível para os últimos t
 
 **Quanto tempo leva uma execução de pensão alimentícia?**
 
-Casos com alimentante CLT e bens localizáveis: medidas como bloqueio BACEN-JUD podem render resultado em poucas semanas. Decretação de prisão civil costuma ocorrer em 30-90 dias após o ajuizamento. Casos com alimentante informal ou que se ocultam: mais demorado, exigindo investigação patrimonial. O plano por escrito traz o prazo realista do seu caso.
+Depende de quem deve. Se a pessoa tem emprego registrado ou dinheiro em banco, o juiz pode mandar descontar a pensão do salário ou bloquear valores pelo SISBAJUD, o sistema de ordens judiciais aos bancos. Se trabalha na informalidade ou esconde bens, é preciso investigar o patrimônio, e o processo demora mais. O plano por escrito traz o prazo estimado do seu caso.
 
 **Posso pedir pensão mesmo sem decisão judicial anterior?**
 
-Sim — e na maioria dos casos com filho menor, é a primeira coisa a fazer. A ação de alimentos (Lei 5.478/68) tem rito próprio, e desde a citação já são devidos os alimentos provisórios, normalmente fixados na primeira decisão. Importante: os alimentos não retroagem antes da citação. Se você está sem pensão há tempos por acordo informal, formalizar agora é o que protege daqui pra frente.
+Sim. Quando o filho é menor e ainda não há pensão fixada, a ação de alimentos é o primeiro passo. A ação de alimentos (Lei 5.478/68) tem rito próprio, e desde a citação já são devidos os alimentos provisórios, que o juiz fixa ao despachar o pedido (Lei 5.478/1968, art. 4º). Importante: os alimentos não retroagem antes da citação. Se você está sem pensão há tempos por acordo informal, formalizar agora é o que protege daqui pra frente.
 
 **Quanto custa o serviço advocatício em alimentos?**
 
-Depende do tipo de caso e da estrutura escolhida. Em ação inicial: honorário fixo na contratação, geralmente entre R$ 1.500 e R$ 3.500 conforme complexidade, ou percentual de 10-12% sobre o valor da pensão obtida em 12 meses quando há renda CLT identificável. Em execução de pensão atrasada: percentual de 20-30% sobre os valores efetivamente recuperados, sem custo inicial em casos viáveis. Em revisão: honorário fixo conforme complexidade. Todo orçamento vem por escrito antes da contratação.
+Depende do tipo de caso: ação para pedir a pensão, cobrança de pensão atrasada ou revisão do valor. Os honorários e a forma de pagamento vêm na proposta por escrito, antes da contratação.
 
 **E se o outro genitor não tem emprego registrado?**
 
-Casos com alimentante autônomo, informal ou empresário exigem outra estratégia: a pensão pode ser fixada em valor fixo (não percentual) e a execução utiliza outras medidas — penhora de bens, BACEN-JUD em contas, RENAJUD em veículos, registros patrimoniais. A análise inicial define se há viabilidade. Existe risco real de baixa recuperação quando o alimentante oculta sistematicamente patrimônio — e a análise inicial vai ser franca sobre isso.
+Casos com alimentante autônomo, informal ou empresário exigem outra estratégia: a pensão pode ser fixada em valor fixo (não percentual) e a execução utiliza outras medidas — penhora de bens, SISBAJUD em contas, RENAJUD em veículos, registros patrimoniais. A análise inicial define se há viabilidade. Existe risco real de baixa recuperação quando o alimentante oculta sistematicamente patrimônio — e a análise inicial vai ser franca sobre isso.
 
 **Posso pedir revisão para diminuir a pensão que pago?**
 
@@ -130,11 +130,11 @@ Sim. A revisão funciona nos dois sentidos: quando muda o cenário do alimentant
 
 **Pensão alimentícia para ex-cônjuge é possível?**
 
-Sim, em hipóteses específicas — cônjuge que comprovadamente abriu mão da carreira pela família e não tem como se manter, doença, idade avançada. Não é regra automática como pensão para filho. Geralmente fixada com prazo determinado para reinserção no mercado.
+Sim, em hipóteses específicas — cônjuge que comprovadamente abriu mão da carreira pela família e não tem como se manter, doença, idade avançada. Não é regra automática como pensão para filho. Pode ser fixada com prazo determinado, para permitir a volta ao mercado de trabalho.
 
 **O pagamento pode ser direto para o filho ou só na conta da mãe?**
 
-Depende da situação. Em geral, pensão de menor é depositada na conta de quem detém a guarda (no Brasil ainda majoritariamente a mãe). Filho maior estudante recebe direto. Em casos específicos — guarda compartilhada com divisão de despesas — é possível estruturar pagamento diferenciado. Sempre formalizado em decisão ou acordo homologado.
+Depende da situação. Quando o filho é menor, a pensão é paga a quem tem a guarda, que o representa. Filho maior estudante recebe direto. Em casos específicos — guarda compartilhada com divisão de despesas — é possível estruturar pagamento diferenciado. Sempre formalizado em decisão ou acordo homologado.
 
 ## A pensão do seu filho está sendo paga corretamente?
 
@@ -345,7 +345,7 @@ Perguntas frequentes
 
 **A conta da empresa tem a mesma proteção de uma conta pessoal?**
 
-Em geral, não. A proteção de até 40 salários mínimos foi pensada para pessoas físicas, e a jurisprudência tem resistido a estendê-la ao caixa de empresas. A defesa da empresa costuma passar por outros caminhos: bloqueio acima do valor cobrado, erro no cálculo, vícios no título, ou a troca do dinheiro bloqueado por seguro garantia ou fiança bancária, que a lei admite em valor não inferior ao débito acrescido de 30% (CPC, arts. 835, §2º, e 848, parágrafo único).
+Em geral, não. A proteção de até 40 salários mínimos foi pensada para pessoas físicas, e a jurisprudência tem resistido a estendê-la ao caixa de empresas. Para a empresa, os caminhos de defesa são outros: bloqueio acima do valor cobrado, erro no cálculo, vícios no título, ou a troca do dinheiro bloqueado por seguro garantia ou fiança bancária, que a lei admite em valor não inferior ao débito acrescido de 30% (CPC, arts. 835, §2º, e 848, parágrafo único).
 
 **Qual é o prazo para reagir depois do bloqueio?**
 
@@ -357,7 +357,7 @@ Perder esse prazo não fecha todas as portas. O acesso à Justiça é uma garant
 
 **Não recebi citação. Como descubro de onde veio o bloqueio?**
 
-É comum: o primeiro sinal é o saldo travado no aplicativo do banco. O banco costuma informar o juízo e o número do processo da ordem, e com o CPF ou o CNPJ também é possível localizar o processo nos tribunais. Mande o print do aviso do banco: ele já ajuda a começar.
+O primeiro sinal pode ser o saldo travado no aplicativo do banco. Peça ao banco o juízo e o número do processo da ordem, e com o CPF ou o CNPJ também é possível localizar o processo nos tribunais. Mande o print do aviso do banco: ele já ajuda a começar.
 
 **O bloqueio pode se repetir?**
 
@@ -685,7 +685,7 @@ Prefiro deixar meu contato
 ---
 
 URL: https://rumosadv.com.br/distrato-de-imovel/
-Atualizado em: 2026-11-01
+Atualizado em: 2026-12-07
 Resumo: Entenda o distrato de imóvel: desistência, culpa da incorporadora, retenção, corretagem e devolução em apartamentos e lotes.
 
 Imóveis (https://rumosadv.com.br/imoveis/)
@@ -696,7 +696,7 @@ O valor a devolver depende de quem provocou o encerramento, da data e do tipo de
 
 ## Distrato e rescisão são a mesma coisa?
 
-Distrato é o acordo entre as partes para encerrar o contrato. Resolução é o desfazimento por descumprimento de uma obrigação. Na linguagem cotidiana, ambos costumam ser chamados de rescisão, mas a causa jurídica muda as consequências.
+Distrato é o acordo entre as partes para encerrar o contrato. Resolução é o desfazimento por descumprimento de uma obrigação. Na linguagem cotidiana, os dois são chamados de rescisão, mas a causa jurídica muda as consequências.
 
 O primeiro passo é registrar o motivo da saída. Perda de renda, recusa de financiamento, atraso da obra e irregularidade documental são situações diferentes. A simples assinatura de um formulário chamado distrato não esclarece, sozinha, quem deu causa ao problema.
 
@@ -890,7 +890,7 @@ Como a gente resolve
 
 ## Três etapas, com plano por escrito antes de qualquer compromisso
 
-Você sabe desde o início o que será feito, em quanto tempo e quanto custa. Em geral, a análise sai em até 48h úteis após o envio dos documentos.
+Você sabe desde o início o que será feito, em quanto tempo e quanto custa. A análise sai em até 48h úteis após o envio dos documentos.
 
 1
 
@@ -983,9 +983,9 @@ Regra geral: divórcio com filhos menores ainda é judicial.
 
 Exceção: é possível em cartório se as questões dos filhos já foram resolvidas antes pelo juiz (guarda, alimentos e regime de convivência).
 
-- Com documentação organizada, é plenamente possível resolver em uma única ida ao cartório
+- Com documentação completa e minuta alinhada antes, a escritura pode ser assinada em um único comparecimento ao cartório
 
-- Custo inteligente, a melhor estratégia para o mesmo resultado
+- Custos explicados antes: emolumentos do cartório e honorários na proposta por escrito
 
 - Presença de advogado é indispensável — atendimento direto com o responsável pelo seu caso
 
@@ -1048,7 +1048,7 @@ Duas diferenças relevantes: o ato registral — dissolução de união estável
 
 ### E se a união estável nunca foi formalizada?
 
-É comum: o casal viveu junto, formou patrimônio, mas nunca lavrou escritura nem celebrou contrato. Nesse caso, há dois caminhos antes da dissolução:
+Acontece quando o casal viveu junto, formou patrimônio, mas nunca lavrou escritura nem celebrou contrato. Nesse caso, há dois caminhos antes da dissolução:
 
 - Reconhecimento e dissolução simultâneos em cartório, quando ambos concordam com a existência da união, suas datas e efeitos. Tudo num único ato.
 
@@ -1060,7 +1060,7 @@ Na análise inicial em 48h, definimos qual caminho se aplica ao seu caso.
 
 **Preciso de escritura de união estável para dissolver?**
 
-Idealmente sim — a escritura prévia (ou contrato registrado) torna a dissolução mais simples e rápida. Sem ela, normalmente o reconhecimento e a dissolução são feitos no mesmo ato, mas exige mais documentação probatória (declarações, comprovantes de residência conjunta, fotos, eventualmente testemunhos).
+Idealmente sim — a escritura prévia (ou contrato registrado) torna a dissolução mais simples e rápida. Sem ela, o reconhecimento e a dissolução podem ser feitos no mesmo ato, mas isso exige mais documentação probatória (declarações, comprovantes de residência conjunta, fotos, eventualmente testemunhos).
 
 **Como fica a partilha de bens sem casamento civil?**
 
@@ -1076,7 +1076,7 @@ Não, desde a Resolução CNJ 571/2024. Se guarda, alimentos e direito de conviv
 
 **Quanto tempo demora?**
 
-Igual ao divórcio extrajudicial: com documentação organizada e minuta previamente alinhada, é plenamente possível concluir em uma única ida ao cartório. Casos com bens complexos ou reconhecimento pendente demandam mais tempo na etapa preparatória — sempre com plano por escrito antes.
+Igual ao divórcio extrajudicial: com documentação completa e minuta alinhada antes, a escritura pode ser assinada em um único comparecimento ao cartório. Casos com bens complexos ou reconhecimento pendente demandam mais tempo na etapa preparatória — sempre com plano por escrito antes.
 
 Quem conduz seu caso
 
@@ -1096,7 +1096,7 @@ Perguntas frequentes
 
 **Quanto tempo leva o divórcio extrajudicial?**
 
-Com nossa atuação estratégica, é plenamente possível concluir tudo em uma única ida ao cartório. O valor do nosso trabalho é percebido na etapa preparatória: orientação clara sobre as consequências de cada rumo a ser tomado.
+Com a documentação completa e a minuta alinhada antes, a escritura pode ser assinada em um único comparecimento ao cartório. O tempo até lá depende de reunir os documentos e acertar a partilha. O valor do nosso trabalho é percebido na etapa preparatória: orientação clara sobre as consequências de cada rumo a ser tomado.
 
 **Posso me divorciar em cartório se tenho filhos menores?**
 
@@ -1192,7 +1192,7 @@ Como a gente resolve
 
 ## Três etapas, com plano por escrito antes de qualquer compromisso
 
-Você sabe desde o início o que será feito, em quanto tempo e quanto custa. Em geral, o diagnóstico sai em até 48h úteis após o envio do número do processo.
+Você sabe desde o início o que será feito, em quanto tempo e quanto custa. O diagnóstico sai em até 48h úteis após o envio do número do processo.
 
 1
 
@@ -1234,7 +1234,7 @@ Na execução de título extrajudicial (contrato bancário, cédula de crédito,
 
 **O banco pode bloquear a conta da empresa?**
 
-Pode. O bloqueio é feito por ordem judicial, pelo sistema SISBAJUD, e pode ser programado para se repetir enquanto houver saldo a cobrar (a chamada "teimosinha"). A proteção de até 40 salários mínimos depositados foi pensada, em regra, para pessoas físicas, e a jurisprudência tem resistido a estendê-la ao caixa de empresas. A defesa da empresa costuma depender de outros fundamentos, que só aparecem na análise do caso: excesso na cobrança, vícios no título, erro no cálculo ou bloqueio acima do valor executado.
+Pode. O bloqueio é feito por ordem judicial, pelo sistema SISBAJUD, e pode ser programado para se repetir enquanto houver saldo a cobrar (a chamada "teimosinha"). A proteção de até 40 salários mínimos depositados foi pensada, em regra, para pessoas físicas, e a jurisprudência tem resistido a estendê-la ao caixa de empresas. A defesa da empresa depende de outros fundamentos, que só aparecem na análise do caso: excesso na cobrança, vícios no título, erro no cálculo ou bloqueio acima do valor executado.
 
 **É verdade que o bloqueio pelo SISBAJUD agora pode acontecer no mesmo dia?**
 
@@ -1254,7 +1254,7 @@ Depende de como a dívida foi garantida. Quem assinou como avalista ou fiador re
 
 **Vale a pena negociar direto com o gerente do banco?**
 
-Negociar é legítimo e muitas vezes é a melhor saída. O risco é negociar sem acompanhar o processo: os prazos de defesa continuam correndo durante a conversa, e uma promessa verbal de acordo não suspende a execução. O ideal é negociar com os prazos sob controle e com os números da dívida conferidos.
+Negociar é legítimo e pode ser a melhor saída. O risco é negociar sem acompanhar o processo: os prazos de defesa continuam correndo durante a conversa, e uma promessa verbal de acordo não suspende a execução. O ideal é negociar com os prazos sob controle e com os números da dívida conferidos.
 
 **Vocês atendem empresas fora de Campinas?**
 
@@ -1474,7 +1474,7 @@ OAB/SP 188.004Campinas/SPOnline, todo o Brasil
 Não. Nenhum advogado pode garantir isso, porque a decisão final é da Meta ou do juiz. O que fazemos é mostrar, por escrito e antes de você decidir, se há caminho, quais os riscos e quanto custa.
 
 **Meu perfil está num portfólio empresarial restrito. Vocês atendem?**
-Sim. É uma situação comum: o perfil continua existindo, mas fica travado porque o portfólio do Gerenciador de Negócios a que ele está ligado foi restrito. Quando o suporte da Meta já encerrou o chamado, o caminho costuma ser judicial.
+Sim. É uma situação comum: o perfil continua existindo, mas fica travado porque o portfólio do Gerenciador de Negócios a que ele está ligado foi restrito. Quando o suporte da Meta já encerrou o chamado, o próximo passo é avaliar a via judicial.
 
 **Conversar pelo WhatsApp me obriga a contratar?**
 Não. A primeira conversa serve para entendermos o caso. Os honorários, quando houver contratação, são informados por escrito antes de qualquer compromisso.
@@ -1483,7 +1483,7 @@ Não. A primeira conversa serve para entendermos o caso. Os honorários, quando 
 O nome do perfil, o que aconteceu e quando. Se tiver, mande o print do aviso e os e-mails da Meta. O resto a gente vê na conversa.
 
 **Quanto tempo leva?**
-Depende do caso. Alguns se resolvem com a revisão na própria Meta; quando é preciso ir à Justiça, o Juizado Especial costuma ser o caminho para pessoa física e pequenos negócios. Você saberá a estimativa antes de contratar.
+Depende do caso. Alguns se resolvem com a revisão na própria Meta; quando é preciso ir à Justiça, o Juizado Especial Cível pode ser usado por pessoas físicas, microempresas e empresas de pequeno porte (Lei 9.099/1995, art. 8º). Você saberá a estimativa antes de contratar.
 
 **Preciso provar o prejuízo?**
 Ajuda muito. Guarde prints do perfil, número de seguidores, vendas e anúncios que pararam e mensagens de clientes. São essas provas que mostram o impacto da suspensão.
@@ -1523,7 +1523,7 @@ Prefiro enviar pelo formulário
 Inventário em cartório · Campinas e região
 ## Inventário em cartório: quanto custa, quando é possível e o que reunir
 
-- Quanto custa: o maior gasto costuma ser o ITCMD, o imposto estadual sobre a herança, de 4% em SP. Exemplo: bens de R$ 500 mil geram cerca de R$ 20 mil de imposto e R$ 5,5 mil de escritura, além de registros e honorários. Simule com o valor do seu caso.
+- Quanto custa: o primeiro custo a calcular é o ITCMD, o imposto estadual sobre a herança, de 4% em SP. Exemplo: bens de R$ 500 mil geram cerca de R$ 20 mil de imposto e R$ 5,5 mil de escritura, além de registros e honorários. Simule com o valor do seu caso.
 - Quando dá para fazer em cartório: quando todos os herdeiros concordam com a divisão. Testamento ou herdeiro menor têm regras próprias.
 - Prazo: passados 60 dias do falecimento, pode haver multa sobre o imposto. O atraso não impede o inventário.
 - O que reunir: certidão de óbito, documentos da família e dos bens. Veja a lista completa.
@@ -2184,7 +2184,7 @@ Não. A busca reduz risco, não elimina — ela mostra o que já está depositad
 
 **Preciso registrar apenas o nome ou também o logotipo?**
 
-Depende de como a marca é usada e do que se quer proteger. O registro nominativo protege o nome em si, independentemente de fonte ou cor — é o mais flexível. O figurativo protege o desenho. O misto protege o conjunto do nome com o elemento gráfico, mas limita a proteção àquela composição. Empresas que preveem redesenho de identidade costumam se beneficiar de proteger o nominativo primeiro. A decisão faz parte do plano por escrito.
+Depende de como a marca é usada e do que se quer proteger. O registro nominativo protege o nome em si, independentemente de fonte ou cor — é o mais flexível. O figurativo protege o desenho. O misto protege o conjunto do nome com o elemento gráfico, mas limita a proteção àquela composição. Para empresas que preveem redesenhar a identidade visual, proteger primeiro o nome (marca nominativa) pode fazer mais sentido. A decisão faz parte do plano por escrito.
 
 **Por quanto tempo vale um registro de marca?**
 
@@ -2192,7 +2192,7 @@ Dez anos contados da data da concessão, prorrogáveis por períodos iguais e su
 
 **Quanto tempo leva o processo no INPI?**
 
-O prazo é da autarquia e varia conforme a fila de exame e as intercorrências do processo. Pedidos sem oposição costumam ser mais rápidos que os que enfrentam impugnação, exigência ou recurso. Não trabalho com número fechado: o plano por escrito traz a estimativa aplicável ao seu caso e as etapas que podem alongá-lo.
+O prazo é da autarquia e varia conforme a fila de exame e as intercorrências do processo. Oposição, exigência ou recurso acrescentam etapas ao processo e, por isso, aumentam o prazo. Não trabalho com número fechado: o plano por escrito traz a estimativa aplicável ao seu caso e as etapas que podem alongá-lo.
 
 **O que acontece se alguém apresentar oposição ao meu pedido?**
 
@@ -2284,7 +2284,7 @@ Como a gente resolve
 
 ## Três etapas, com plano por escrito antes de qualquer compromisso
 
-Você sabe desde o início o que será feito, em quanto tempo e quanto custa. Em geral, a análise sai em até 48h úteis após o envio dos documentos.
+Você sabe desde o início o que será feito, em quanto tempo e quanto custa. A análise sai em até 48h úteis após o envio dos documentos.
 
 1
 
@@ -2330,7 +2330,7 @@ Os termos de uso das plataformas preveem hipóteses de suspensão, e o vendedor 
 
 **E o dinheiro das vendas que ficou retido?**
 
-As plataformas costumam reter valores para cobrir reclamações, devoluções e contestações de pagamento, por prazos previstos nos próprios termos. Quando a retenção passa desses prazos ou alcança vendas já entregues sem reclamação, a liberação pode ser pedida — primeiro à plataforma e, se necessário, em juízo. A análise do extrato e das regras de retenção mostra qual é o caminho.
+Os termos de uso das plataformas preveem a retenção de valores para cobrir reclamações, devoluções e contestações de pagamento, por prazos previstos nos próprios termos. Quando a retenção passa desses prazos ou alcança vendas já entregues sem reclamação, a liberação pode ser pedida — primeiro à plataforma e, se necessário, em juízo. A análise do extrato e das regras de retenção mostra qual é o caminho.
 
 **Meu Instagram ou WhatsApp Business foi suspenso. Isso também tem saída jurídica?**
 
@@ -2338,7 +2338,7 @@ Pode ter. Quando o perfil ou o número é ferramenta de trabalho — é por ali 
 
 **Vale a pena pagar alguém que promete recuperar a conta?**
 
-Cuidado. Serviços que cobram para "desbloquear" perfis por fora dos canais oficiais costumam ser golpe ou pedem acesso à sua conta, o que piora a situação. Os caminhos legítimos são o recurso na própria plataforma, a notificação extrajudicial e, se for o caso, a ação judicial — todos com registro e responsabilidade de quem conduz.
+Cuidado. Serviços que cobram para "desbloquear" perfis por fora dos canais oficiais podem ser golpe ou pedir acesso à sua conta, o que piora a situação. Os caminhos legítimos são o recurso na própria plataforma, a notificação extrajudicial e, se for o caso, a ação judicial — todos com registro e responsabilidade de quem conduz.
 
 **Que documentos devo guardar agora?**
 
@@ -2566,13 +2566,13 @@ Não. A primeira conversa serve para entendermos o caso. Os honorários, quando 
 Só o básico: qual rede, o que aconteceu e quando. Se tiver, mande o print do aviso e os e-mails da plataforma. O resto a gente vê na conversa.
 
 **Quanto tempo leva para resolver?**
-Depende do caso. Casos simples podem se resolver em dias ou semanas pela via administrativa; se for preciso ir à Justiça, costuma levar mais. Você saberá a estimativa antes de contratar.
+Depende do caso. Casos simples podem se resolver em dias ou semanas pela via administrativa; se for preciso ir à Justiça, o prazo é maior, porque depende do andamento do processo. Você saberá a estimativa antes de contratar.
 
 **Meu banimento é temporário. Preciso de advogado?**
-Em geral, não: o aviso temporário costuma trazer um prazo, e a conta volta sozinha. Se o prazo passar, ou se o banimento virar definitivo, fale com a gente.
+Se o aviso mostra um prazo, a restrição é temporária e a conta volta quando ele termina. Se o prazo passar, ou se o banimento virar definitivo, fale com a gente.
 
 **Uso o WhatsApp para trabalhar. Muda alguma coisa?**
-Muda. Quem perde clientes e vendas tem urgência e, em geral, mais a provar. Veja a página para quem usa o WhatsApp no trabalho (https://rumosadv.com.br/whatsapp-business-banido/) ou conte direto na conversa.
+Muda. Quem perde clientes e vendas tem urgência e mais a provar. Veja a página para quem usa o WhatsApp no trabalho (https://rumosadv.com.br/whatsapp-business-banido/) ou conte direto na conversa.
 
 ## Seu WhatsApp foi banido em segundos?
 Nossa resposta começa com um atendimento jurídico ágil e objetivo.
@@ -2643,7 +2643,7 @@ Não. A primeira conversa serve para entendermos o caso. Os honorários, quando 
 Só o básico: qual rede, o que aconteceu e quando. Se tiver, mande o print do aviso e os e-mails da plataforma. O resto a gente vê na conversa.
 
 **Quanto tempo leva para resolver?**
-Depende do caso. Casos simples podem se resolver em dias ou semanas pela via administrativa; se for preciso ir à Justiça, costuma levar mais. Você saberá a estimativa antes de contratar.
+Depende do caso. Casos simples podem se resolver em dias ou semanas pela via administrativa; se for preciso ir à Justiça, o prazo é maior, porque depende do andamento do processo. Você saberá a estimativa antes de contratar.
 
 **Atende quem usa a API oficial ou um provedor?**
 Sim. A conta no aplicativo WhatsApp Business e a conta na plataforma da Meta (API, por um provedor) são situações diferentes, com caminhos diferentes. Verificamos qual é a sua na primeira conversa.
@@ -3261,7 +3261,7 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 ---
 
 URL: https://rumosadv.com.br/artigos/citacao-execucao-banco-prazos/
-Atualizado em: 2026-10-17
+Atualizado em: 2026-12-07
 Resumo: A empresa foi citada pelo banco? Veja como saber se é execução, monitória ou cobrança, quando correm os prazos de 3 e 15 dias e o que pode ser alegado na defesa.
 
 Defesa em execução (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -3288,7 +3288,7 @@ A seguir: o que fazer hoje, como identificar o processo, como contar cada prazo 
 
 ## Como descobrir que tipo de processo chegou
 
-A citação traz o número do processo e, quase sempre, a "classe": é o nome do tipo de processo. Procure uma destas expressões:
+A citação traz o número do processo e pode trazer a "classe": é o nome do tipo de processo. Procure uma destas expressões:
 
 - "Execução de Título Extrajudicial": o banco tem um documento que a lei trata como título executivo, como a cédula de crédito bancário (Lei 10.931/2004, art. 28). O processo já começa cobrando.
 
@@ -3360,7 +3360,7 @@ Questões que o juiz pode reconhecer sozinho e que não dependem de produzir pro
 
 ## Negociar com o banco não suspende os prazos
 
-Conversar com o gerente é legítimo e muitas vezes é o melhor caminho. Mas uma promessa de acordo não para o processo: os prazos continuam correndo. Havendo acordo, a suspensão pelo prazo combinado deve ser formalizada no processo e declarada pelo juiz (CPC, art. 922). Existem outras hipóteses legais de suspensão, mas a negociação informal, por si só, não suspende os prazos.
+Conversar com o gerente é legítimo e pode ser o melhor caminho. Mas uma promessa de acordo não para o processo: os prazos continuam correndo. Havendo acordo, a suspensão pelo prazo combinado deve ser formalizada no processo e declarada pelo juiz (CPC, art. 922). Existem outras hipóteses legais de suspensão, mas a negociação informal, por si só, não suspende os prazos.
 
 O mais seguro é negociar com os prazos sob controle e com os números da dívida conferidos.
 
@@ -3486,7 +3486,7 @@ Regularização de imóveis (https://rumosadv.com.br/imoveis/) · Artigos (https
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 Publicado em 17 de outubro de 2026 Atualizado em 7 de dezembro de 2026
 
-Em resumo: se a casa, ou uma ampliação, não aparece na matrícula, ela ainda não foi averbada. Averbar é anotar a construção na matrícula, no Cartório de Registro de Imóveis. Entre os documentos normalmente examinados para isso estão o Habite-se da prefeitura e a certidão da obra emitida pela Receita Federal, que a lei dispensa em alguns casos, como a casa residencial urbana de um pavimento que preenche os requisitos legais. Dá para negociar o imóvel antes, mas a venda tende a ficar mais difícil, principalmente se o comprador for financiar.
+Em resumo: se a casa, ou uma ampliação, não aparece na matrícula, ela ainda não foi averbada. Averbar é anotar a construção na matrícula, no Cartório de Registro de Imóveis. Entre os documentos examinados para isso estão o Habite-se da prefeitura e a certidão da obra emitida pela Receita Federal, que a lei dispensa em alguns casos, como a casa residencial urbana de um pavimento que preenche os requisitos legais. Dá para negociar o imóvel antes, mas a venda tende a ficar mais difícil, principalmente se o comprador for financiar.
 
 ## Um exemplo comum
 
@@ -3500,7 +3500,7 @@ Pagar IPTU não resolve. O IPTU é um cadastro para cobrança de imposto. Ele n�
 
 Dá para negociar, mas com cuidado. A falta de averbação não proíbe, por si só, a venda. Na prática, porém:
 
-- Se o comprador for financiar, o banco costuma exigir a construção averbada na matrícula para avaliar e aceitar o imóvel como garantia. Sem isso, o financiamento pode travar.
+- Se o comprador for financiar, o banco pode exigir a construção averbada na matrícula para avaliar e aceitar o imóvel como garantia. Sem isso, o financiamento pode travar.
 - Se o comprador for pagar à vista, a negociação é possível, mas ele tende a pedir desconto ou a exigir que a regularização fique por conta do vendedor.
 
 Se já houver interessado, combine por escrito, antes de assinar, quem vai providenciar a regularização, em que prazo e quem paga cada despesa. Evite prometer uma data sem antes levantar o que falta.
@@ -3550,7 +3550,7 @@ Não é preciso ter tudo para começar. Dizer o que falta já ajuda a organizar 
 
 ## Quanto custa e quanto tempo leva
 
-Depende do que falta, mas os custos costumam se dividir assim:
+Depende do que falta, mas os custos se dividem assim:
 
 - Engenheiro ou arquiteto: levantamento, projeto e acompanhamento na prefeitura.
 - Prefeitura: taxas do processo de regularização e do Habite-se.
@@ -3661,7 +3661,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/
-Atualizado em: 2026-11-02
+Atualizado em: 2026-12-07
 Resumo: Bloqueio judicial na conta da empresa? Entenda o acordo do CNJ com os bancos, o prazo de 5 dias para reagir, a "teimosinha" e as alternativas ao dinheiro travado.
 
 Defesa em execução (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -3670,7 +3670,7 @@ Defesa em execução (https://rumosadv.com.br/execucao/) · Artigos (https://rum
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 16 de outubro de 2026 · Atualizado em 2 de novembro de 2026
+Publicado em 16 de outubro de 2026 · Atualizado em 7 de dezembro de 2026
 
 Na execução cível regida pelo CPC, a empresa intimada do bloqueio tem, em regra, 5 dias úteis para demonstrar excesso ou impenhorabilidade. O prazo é contado a partir da intimação, observados sua modalidade, a exclusão do dia inicial e o calendário do tribunal. Não espere a devolução espontânea pelo banco para conferir o processo.
 
@@ -3727,7 +3727,7 @@ Se R$ 20 mil do banco B já tiverem sido efetivamente liberados à empresa, o to
 
 ## A empresa pode alegar que o dinheiro é impenhorável
 
-O art. 833 do Código de Processo Civil protege, por exemplo, salários e a quantia de até 40 salários mínimos depositada em poupança. Essas proteções foram pensadas, em regra, para pessoas físicas. No caso de empresas, a defesa costuma se apoiar em outros fundamentos: excesso no valor cobrado, erro no cálculo, vícios do título ou bloqueio que inviabiliza a atividade.
+O art. 833 do Código de Processo Civil protege, por exemplo, salários e a quantia de até 40 salários mínimos depositada em poupança. Essas proteções foram pensadas, em regra, para pessoas físicas. No caso de empresas, a defesa se apoia em outros fundamentos: excesso no valor cobrado, erro no cálculo, vícios do título ou bloqueio que inviabiliza a atividade.
 
 Quando o bloqueio atinge valores destinados à folha de pagamento, essa circunstância precisa ser demonstrada com documentos e levada ao juiz imediatamente. A destinação à folha, por si só, não torna o saldo empresarial automaticamente impenhorável.
 
@@ -4046,7 +4046,7 @@ Conteúdo informativo. A definição do procedimento depende dos documentos e da
 ---
 
 URL: https://rumosadv.com.br/artigos/custos-inventario-sao-paulo/
-Atualizado em: 2026-10-30
+Atualizado em: 2026-12-07
 Resumo: Entenda os custos do inventário em São Paulo: ITCMD, escritura, registro, certidões e honorários, com exemplo e perguntas para conferir o orçamento.
 
 Inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -4057,7 +4057,7 @@ Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-mour
 
 Publicado em 30 de outubro de 2026
 
-Em resumo: o imposto (ITCMD) costuma ser a maior parcela. Em São Paulo, ele é de 4% sobre a parte transmitida como herança. A ele se somam a escritura (ou as custas do processo), o registro do imóvel, as certidões e os honorários do advogado. Abaixo você encontra um exemplo com números e o que perguntar antes de contratar.
+Em resumo: o imposto (ITCMD) é o primeiro custo a calcular. Em São Paulo, ele é de 4% sobre a parte transmitida como herança. A ele se somam a escritura (ou as custas do processo), o registro do imóvel, as certidões e os honorários do advogado. Abaixo você encontra um exemplo com números e o que perguntar antes de contratar.
 
 ## Quais despesas entram na conta
 
@@ -4132,7 +4132,7 @@ Atraso. O atraso pode acrescentar multa e juros ao ITCMD. A lei paulista disting
 
 Isenção. Existem hipóteses de isenção do ITCMD, com requisitos próprios. Nesses casos, a Sefaz-SP orienta informar a isenção na declaração. Isenção do imposto não elimina as demais despesas. A gratuidade dos atos de cartório e a assistência jurídica gratuita são avaliadas separadamente. Orientações da Sefaz-SP sobre isenção (https://portal.fazenda.sp.gov.br/servicos/itcmd/Paginas/Isen%C3%A7%C3%A3o.aspx).
 
-Quando pagar. Desde a Resolução CNJ nº 695/2026 (https://atos.cnj.jus.br/atos/detalhar/7010), o cartório pode lavrar a escritura de inventário antes do pagamento do ITCMD. Na prática, a escritura pode sair antes, mas o imposto continua devido, e o registro do imóvel em São Paulo ainda costuma exigir a comprovação do pagamento.
+Quando pagar. Desde a Resolução CNJ nº 695/2026 (https://atos.cnj.jus.br/atos/detalhar/7010), o cartório pode lavrar a escritura de inventário antes do pagamento do ITCMD. Na prática, a escritura pode sair antes, mas o imposto continua devido, e o registro do imóvel em São Paulo exige a comprovação do pagamento do imposto (Lei 6.015/1973, art. 289).
 
 Sem dinheiro imediato. Se a família tem patrimônio, mas não tem o dinheiro agora, diga isso na primeira conversa. Peça um planejamento que mostre cada pagamento, seu vencimento e as alternativas a analisar. Parcelar honorários não muda a forma de pagar o imposto nem as taxas de cartório.
 
@@ -5166,7 +5166,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/execucao-fiscal-prazos-garantia-prescricao/
-Atualizado em: 2026-10-17
+Atualizado em: 2026-12-07
 Resumo: Citado em execução fiscal? Entenda os 5 dias para pagar ou garantir, quando começam os 30 dias dos embargos em cada garantia, a defesa sem garantia e a prescrição.
 
 Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -5193,7 +5193,7 @@ Perder os 5 dias não encerra a defesa, e dívida antiga não é o mesmo que dí
 
 ## Se a empresa não pagar nem garantir em 5 dias
 
-A defesa continua possível, mas a Fazenda pode pedir a penhora de bens, a começar por dinheiro — o que costuma significar bloqueio de contas. Veja como funciona em Conta da empresa bloqueada pelo SISBAJUD (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/). Feita a penhora e intimada a empresa, começam os 30 dias para os embargos.
+A defesa continua possível, mas a Fazenda pode pedir a penhora de bens, a começar por dinheiro — o que significa bloqueio de contas. Veja como funciona em Conta da empresa bloqueada pelo SISBAJUD (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/). Feita a penhora e intimada a empresa, começam os 30 dias para os embargos.
 
 Sem dinheiro ou bens para garantir, há três caminhos possíveis: a exceção de pré-executividade, a negociação (como a transação com a PGFN para débitos federais) e, em situação excepcional, o pedido para apresentar embargos sem garantia. Os três estão explicados abaixo.
 
@@ -5340,7 +5340,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/execucao-imovel-oferecido-garantia/
-Atualizado em: 2026-11-02
+Atualizado em: 2026-12-07
 Resumo: Imóvel em garantia de dívida: entenda a diferença entre hipoteca e alienação fiduciária e quais documentos conferir na cobrança.
 
 Garantias imobiliárias (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -5373,7 +5373,7 @@ Se houve comunicação recebida por familiar, funcionário ou portaria, preserve
 
 ## Qual é a diferença entre hipoteca e alienação fiduciária?
 
-Na hipoteca, você continua proprietário e o imóvel fica vinculado à dívida. Na alienação fiduciária, transfere ao credor uma propriedade em garantia, sujeita à quitação, e normalmente permanece na posse direta. São estruturas diferentes, com procedimentos próprios.
+Na hipoteca, você continua proprietário e o imóvel fica vinculado à dívida. Na alienação fiduciária, transfere ao credor uma propriedade em garantia, sujeita à quitação, e permanece na posse direta (Lei 9.514/1997, art. 23, parágrafo único). São estruturas diferentes, com procedimentos próprios.
 
 Procure na matrícula o registro com a descrição da garantia; a palavra usada no contrato precisa corresponder à formalização registral. Havendo garantias sucessivas ou registros cancelados, leia também a sequência dos atos.
 
@@ -5757,7 +5757,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/imovel-familia-hipoteca-divida-empresa/
-Atualizado em: 2026-11-04
+Atualizado em: 2026-12-07
 Resumo: Casa hipotecada para garantir dívida da empresa? Entenda a proteção do bem de família, as regras de prova do STJ e os documentos para análise em Campinas.
 
 Empresas e garantias imobiliárias · Campinas e região
@@ -5814,7 +5814,7 @@ Também há diferença entre sócio que assinou garantia pessoal e sócio que n�
 
 Depende. Embargos à execução, impugnação, embargos de terceiro ou outras providências podem se aplicar em situações diferentes. Não existe prazo único que possa ser informado apenas com base na frase “meu imóvel foi penhorado”. O número do processo e a data da intimação são essenciais.
 
-Para uma análise documental, normalmente são úteis a matrícula atualizada, o instrumento de hipoteca, o contrato do empréstimo e seus aditivos, os documentos societários da época da garantia, os comprovantes de residência e os elementos sobre o destino do crédito. A redação “capital de giro” no contrato, isoladamente, não resolve a prova. É importante distinguir o objetivo declarado do empréstimo, o uso efetivo dos recursos e a situação dos proprietários e dos sócios.
+Para uma análise documental, são úteis a matrícula atualizada, o instrumento de hipoteca, o contrato do empréstimo e seus aditivos, os documentos societários da época da garantia, os comprovantes de residência e os elementos sobre o destino do crédito. A redação “capital de giro” no contrato, isoladamente, não resolve a prova. É importante distinguir o objetivo declarado do empréstimo, o uso efetivo dos recursos e a situação dos proprietários e dos sócios.
 
 ## Perguntas frequentes
 
@@ -6138,7 +6138,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/instagram-whatsapp-business-suspenso-empresa/
-Atualizado em: 2026-10-16
+Atualizado em: 2026-12-07
 Resumo: Perfil comercial desativado ou número banido? Veja como preservar provas (inclusive por ata notarial), recorrer pelos canais oficiais, evitar golpes e quando cabe medida judicial.
 
 Conta suspensa (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -6175,7 +6175,7 @@ O recurso dentro da própria plataforma é o primeiro passo e cria registro de q
 
 ## Cuidado com quem promete recuperar a conta
 
-Serviços que cobram para "desbloquear" perfis por fora dos canais oficiais costumam ser golpe ou pedem senha e acesso à conta — o que pode agravar o problema e expor dados de clientes. Os caminhos legítimos são o recurso na plataforma, a notificação extrajudicial e a ação judicial, todos com registro e responsabilidade de quem conduz.
+Serviços que cobram para "desbloquear" perfis por fora dos canais oficiais podem ser golpe ou pedir senha e acesso à conta — o que pode agravar o problema e expor dados de clientes. Os caminhos legítimos são o recurso na plataforma, a notificação extrajudicial e a ação judicial, todos com registro e responsabilidade de quem conduz.
 
 ## Quando cabe medida judicial
 
@@ -6187,7 +6187,7 @@ Uma indenização pelo período parado também pode ser discutida, desde que haj
 
 ## E se a conta suspensa for de vendedor em marketplace
 
-A lógica é parecida, com um ponto a mais: o saldo de vendas retido. As plataformas costumam reter valores por prazos previstos nos termos; quando a retenção passa desses prazos ou alcança vendas já entregues sem reclamação, a liberação pode ser pedida. Veja a página de conta suspensa em marketplace e redes sociais (https://rumosadv.com.br/marketplace/). Se o problema é o perfil do Instagram suspenso ou preso num portfólio da Meta, veja a página Instagram suspenso (https://rumosadv.com.br/instagram-suspenso/). Se é o número de WhatsApp Business banido, veja a página WhatsApp Business banido (https://rumosadv.com.br/whatsapp-business-banido/).
+A lógica é parecida, com um ponto a mais: o saldo de vendas retido. Os termos das plataformas preveem a retenção de valores por prazos definidos; quando a retenção passa desses prazos ou alcança vendas já entregues sem reclamação, a liberação pode ser pedida. Veja a página de conta suspensa em marketplace e redes sociais (https://rumosadv.com.br/marketplace/). Se o problema é o perfil do Instagram suspenso ou preso num portfólio da Meta, veja a página Instagram suspenso (https://rumosadv.com.br/instagram-suspenso/). Se é o número de WhatsApp Business banido, veja a página WhatsApp Business banido (https://rumosadv.com.br/whatsapp-business-banido/).
 
 ## Por onde começar
 
@@ -6211,7 +6211,7 @@ Com prints do perfil e das conversas com clientes, relatórios de faturamento, n
 
 ### Vale pagar um serviço que promete recuperar a conta?
 
-Não é recomendável. Esses serviços costumam ser golpe ou pedem acesso à conta. Os caminhos legítimos são o recurso oficial, a notificação extrajudicial e a ação judicial.
+Não é recomendável. Esses serviços podem ser golpe ou pedir acesso à conta. Os caminhos legítimos são o recurso oficial, a notificação extrajudicial e a ação judicial.
 
 ### A Justiça pode mandar reativar o perfil com urgência?
 
@@ -6230,7 +6230,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/inventario-atrasado-sao-paulo/
-Atualizado em: 2026-10-13
+Atualizado em: 2026-12-07
 Resumo: Veja por onde começar um inventário atrasado em São Paulo, quais documentos reunir e como avaliar prazos, ITCMD e a possibilidade de fazer em cartório.
 
 Inventário (https://rumosadv.com.br/inventario/) · Artigos
@@ -6241,7 +6241,7 @@ Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-mour
 
 Publicado em 13 de outubro de 2026
 
-A perda de alguém da família costuma vir acompanhada de decisões difíceis. Entre documentos, despesas e conversas com os herdeiros, o inventário pode acabar ficando para depois. Quando a família retoma o assunto, surgem dúvidas sobre multa, custos e a possibilidade de regularizar os bens.
+A perda de alguém da família traz decisões difíceis. Entre documentos, despesas e conversas com os herdeiros, o inventário pode acabar ficando para depois. Quando a família retoma o assunto, surgem dúvidas sobre multa, custos e a possibilidade de regularizar os bens.
 
 O atraso, por si só, não impede a realização do inventário. O primeiro passo é conferir a data do falecimento, identificar o que já foi providenciado e organizar as informações da família e do patrimônio. A Resolução CNJ 35/2007, art. 31 (https://atos.cnj.jus.br/atos/detalhar/179) admite a escritura de inventário e partilha a qualquer tempo, observada a eventual multa (após 60 dias) prevista na legislação tributária.
 
@@ -6326,7 +6326,7 @@ Conteúdo informativo. A aplicação das regras depende da análise dos document
 ---
 
 URL: https://rumosadv.com.br/artigos/inventario-cartorio-herdeiro-menor-campinas/
-Atualizado em: 2026-10-14
+Atualizado em: 2026-12-07
 Resumo: É possível fazer inventário em cartório com filho ou herdeiro menor? Veja os requisitos do CNJ, a atuação do Ministério Público e os documentos em Campinas.
 
 Inventário extrajudicial · Campinas e região
@@ -6337,7 +6337,7 @@ Publicado e atualizado em 14 de outubro de 2026.
 
 Sim, o inventário em cartório pode ser possível mesmo quando há um herdeiro menor de 18 anos ou incapaz. Essa possibilidade foi expressamente regulamentada pelo Conselho Nacional de Justiça (CNJ) em 2024. Contudo, não basta a família estar de acordo: é preciso proteger a participação patrimonial do menor ou incapaz, observar regras específicas de partilha e obter manifestação favorável do Ministério Público.
 
-Para famílias de Campinas e região, a mudança é relevante porque uma circunstância que antes costumava impedir a escritura extrajudicial pode, em determinadas condições, ser tratada no tabelionato de notas.
+Para famílias de Campinas e região, a mudança é relevante porque uma circunstância que antes impedia a escritura extrajudicial pode, em determinadas condições, ser tratada no tabelionato de notas.
 
 ## O que mudou na regra do inventário?
 A Resolução CNJ nº 571/2024 (https://atos.cnj.jus.br/atos/detalhar/5705) alterou a Resolução nº 35/2007 e incluiu o art. 12-A. O dispositivo admite inventário por escritura pública com interessado menor ou incapaz, desde que seu quinhão hereditário ou sua meação seja atribuído em parte ideal de cada um dos bens inventariados e haja manifestação favorável do Ministério Público.
@@ -6365,7 +6365,7 @@ A regra nacional permite a livre escolha do tabelião de notas para a escritura 
 Por essa razão, escolher um tabelionato para a escritura não significa que todas as providências posteriores ocorrerão na mesma serventia.
 
 ## Quais documentos são necessários?
-A documentação varia conforme a composição familiar e o patrimônio. Para organizar a primeira análise, normalmente é útil reunir:
+A documentação varia conforme a composição familiar e o patrimônio. Para organizar a primeira análise, vale reunir:
 
 - Certidão de óbito e documentos do falecido;
 - Documentos e certidões dos herdeiros e do cônjuge ou companheiro sobrevivente;
@@ -6416,7 +6416,7 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 ---
 
 URL: https://rumosadv.com.br/artigos/isencao-imposto-renda-doenca-grave/
-Atualizado em: 2026-11-18
+Atualizado em: 2026-12-07
 Resumo: Aposentados e pensionistas com uma das doenças da lista legal não pagam IR sobre o benefício e podem recuperar o imposto descontado nos últimos 5 anos. Veja quem tem direito, o laudo exigido e como pedir.
 
 Imposto de renda · Artigos (https://rumosadv.com.br/artigos/)
@@ -6494,7 +6494,7 @@ Exemplo hipotético: uma aposentada do INSS recebeu o diagnóstico de câncer de
 
 ## E se a pessoa já faleceu?
 A família ainda pode recuperar o imposto. Em 2026, o STJ decidiu que o espólio e os herdeiros podem pedir a devolução do imposto descontado de uma aposentada que tinha câncer e morreu sem ter pedido a isenção. Para o tribunal, esse dinheiro faz parte da herança.
-Vale o mesmo prazo de 5 anos para trás. Os documentos mais importantes são a certidão de óbito, os relatórios médicos e exames da época e os informes de rendimentos. Se houver inventário em andamento, o pedido costuma ser feito por meio dele.
+Vale o mesmo prazo de 5 anos para trás. Os documentos mais importantes são a certidão de óbito, os relatórios médicos e exames da época e os informes de rendimentos. Se houver inventário em andamento, o pedido pode ser feito por meio dele.
 
 ## E se o pedido for negado?
 Cabe recurso no próprio órgão. Também é possível pedir a isenção e a devolução na Justiça. Para aposentado do INSS ou de previdência privada, a ação é contra a União, na Justiça Federal. Para servidor estadual ou municipal, a ação é contra o próprio estado ou município. Na Justiça, o relatório de médico particular pode bastar (Súmula 598).
@@ -7418,7 +7418,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/
-Atualizado em: 2026-10-17
+Atualizado em: 2026-12-07
 Resumo: Dinheiro de vendas retido na plataforma? Veja os quatro motivos mais comuns, como saber qual é o seu caso, o que reunir e o que fazer se o prazo passou.
 
 Conta suspensa (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -7433,9 +7433,9 @@ Nem toda retenção de saldo é irregular. A disponibilidade dos valores depende
 
 A seguir: como saber em qual situação o seu dinheiro está, o que reunir e o que fazer, em ordem, se o prazo passou e a plataforma não resolve.
 
-## Os quatro motivos mais comuns de retenção
+## Quatro motivos de retenção
 
-Motivos de retenção de saldo em marketplaces e primeiro passo em cada casoSituaçãoComo costuma aparecerPrimeiro passo
+Motivos de retenção de saldo em marketplaces e primeiro passo em cada casoSituaçãoComo aparecePrimeiro passo
 
 1. Prazo normal de liberaçãoVenda entregue, valor ainda "a liberar" ou "em garantia", com data previstaConferir a data e aguardar
 
@@ -7445,7 +7445,7 @@ Motivos de retenção de saldo em marketplaces e primeiro passo em cada casoSitu
 
 4. Retenção sem motivo ou além do prazoData prevista vencida, nenhum aviso claro, respostas automáticasReunir provas e seguir os passos do fim deste artigo
 
-Nas três primeiras, a retenção costuma estar prevista nos termos de uso: o caminho é responder, enviar o que foi pedido ou aguardar. Mesmo antes da data prevista, a retenção pode exigir análise quando houver falta de transparência, abrangência excessiva ou desproporção entre o risco informado e os valores retidos. As quatro situações podem se sobrepor e não esgotam todas as hipóteses.
+Nas três primeiras, a retenção decorre das regras da própria plataforma: o caminho é responder, enviar o que foi pedido ou aguardar. Mesmo antes da data prevista, a retenção pode exigir análise quando houver falta de transparência, abrangência excessiva ou desproporção entre o risco informado e os valores retidos. As quatro situações podem se sobrepor e não esgotam todas as hipóteses.
 
 ## Como saber em qual situação você está
 
@@ -7509,7 +7509,7 @@ Na relação entre vendedor profissional e plataforma, o Código de Defesa do Co
 
 ## Cuidados enquanto o valor está retido
 
-- Não abra outra conta para contornar a retenção: isso costuma violar os termos e pode agravar a situação.
+- Não abra outra conta para contornar a retenção: isso pode violar os termos e agravar a situação.
 
 - Desconfie de quem cobra para "liberar saldo" por fora dos canais oficiais.
 
@@ -7809,7 +7809,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/trocar-nome-logotipo-conferir-marca/
-Atualizado em: 2026-11-02
+Atualizado em: 2026-12-07
 Resumo: Antes de trocar nome ou logotipo, confira marcas anteriores, titularidade, atividade protegida e contratos com quem criou a identidade.
 
 Nome e identidade visual (https://rumosadv.com.br/marcas/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -7871,7 +7871,7 @@ Confira fontes, imagens e elementos licenciados de terceiros. O designer não po
 
 É possível iniciar uso sem registro concedido em diversas situações, mas isso não elimina risco de conflito nem assegura exclusividade. Pesquisar depois amplia o investimento exposto a uma eventual mudança.
 
-Um plano cuidadoso separa pesquisa, definição do titular, avaliação do pedido e atualização dos materiais. A busca reduz incertezas, mas não garante deferimento nem ausência de oposição. Se a opção inicial apresentar risco, avaliar alternativas antes do lançamento costuma permitir uma decisão mais informada.
+Um plano cuidadoso separa pesquisa, definição do titular, avaliação do pedido e atualização dos materiais. A busca reduz incertezas, mas não garante deferimento nem ausência de oposição. Se a opção inicial apresentar risco, avaliar alternativas antes do lançamento permite uma decisão mais informada.
 
 ## Perguntas frequentes
 
