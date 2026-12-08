@@ -4204,7 +4204,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-08
 Resumo: Quando cobrar cliente PJ inadimplente por notificação extrajudicial, protesto de duplicata, ação monitória (CPC art. 700) ou execução direta (CPC art. 784). Guia prático para PMEs.
 
 Cobrança B2B (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -4265,6 +4265,10 @@ Cobrança B2B e notificações (https://rumosadv.com.br/cobranca-empresarial/)
 
 A nota fiscal sozinha não é título executivo extrajudicial. Para execução direta, é preciso ter um título previsto no art. 784 do CPC — como contrato assinado (com duas testemunhas ou assinatura eletrônica válida), confissão de dívida ou duplicata acompanhada de protesto e comprovante de entrega. Sem título executivo, a via rápida é a ação monitória (CPC, art. 700).
 
+### É possível protestar duplicata ou nota fiscal sem aceite do cliente PJ?
+
+Sim, desde que acompanhada da prova de entrega da mercadoria ou da efetiva prestação do serviço e sem recusa motivada do comprador. A Lei das Duplicatas (Lei nº 5.474/1968, art. 15, II) e a Lei nº 13.775/2018 (duplicata escritural) admitem o protesto por falta de pagamento e a execução da duplicata não aceita quando reunidos protesto, comprovante de entrega e ausência de motivo legal de recusa. Sem esses requisitos, prefira notificação extrajudicial ou ação monitória (CPC, art. 700).
+
 ### Protestar o boleto ou a duplicata sem conferir a entrega gera risco?
 
 Sim. Protesto de título sem lastro comprovado, com valor incorreto ou já pago pode gerar cancelamento judicial e condenação em danos morais contra quem protestou. Antes do protesto, confira nota fiscal, comprovante de entrega/aceite e eventual reclamação formal do cliente.
@@ -4283,7 +4287,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A estrat
 
 - Código de Processo Civil (Lei nº 13.105/2015) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm), arts. 700 a 702, 784 (com redação da Lei nº 14.620/2023) e 829.
 
-- Lei nº 9.492/1997 (https://www.planalto.gov.br/ccivil_03/leis/l9492.htm) (protesto de títulos) e Lei nº 5.474/1968 (https://www.planalto.gov.br/ccivil_03/leis/l5474.htm) (duplicatas).
+- Lei nº 9.492/1997 (https://www.planalto.gov.br/ccivil_03/leis/l9492.htm) (protesto de títulos), Lei nº 5.474/1968 (https://www.planalto.gov.br/ccivil_03/leis/l5474.htm) (duplicatas) e Lei nº 13.775/2018 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13775.htm) (duplicata escritural).
 
 - Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), art. 206, § 5º, I.
 
@@ -4981,7 +4985,7 @@ Conteúdo informativo. A definição do procedimento depende dos documentos e da
 ---
 
 URL: https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-08
 Resumo: O que revisar antes de assinar contratos de software, SaaS, desenvolvimento ou inteligência artificial: propriedade intelectual, dados/LGPD, SLA, saída e responsabilidade.
 
 Tecnologia e LGPD (https://rumosadv.com.br/lgpd-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -5016,7 +5020,7 @@ CláusulaO que conferir antes da assinatura
 
 Para empresas de tecnologia, agências de automação e fornecedores de SaaS, o contrato precisa proteger o negócio na direção oposta: deixar claro que a ferramenta é licença de uso (sem cessão do código-base), delimitar escopo de implantação e suporte, definir responsabilidade do cliente pelos dados inseridos e pelos prompts/aprovações humanas em fluxos de IA, e prever teto de indenização compatível com o valor anual do contrato.
 
-A Rumos Advocacia atua na revisão e elaboração de contratos de tecnologia e LGPD em Campinas e em todo o Brasil — conheça contratos para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/), LGPD para empresas (https://rumosadv.com.br/lgpd-empresas/) e a assessoria jurídica mensal (https://rumosadv.com.br/assessoria-empresarial/).
+A Rumos Advocacia atua em Direito Digital, LGPD e revisão ou elaboração de contratos de software, SaaS e inteligência artificial em Campinas/SP e online em todo o Brasil — conheça contratos para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/), LGPD para empresas (https://rumosadv.com.br/lgpd-empresas/) e a assessoria jurídica mensal (https://rumosadv.com.br/assessoria-empresarial/).
 
 Vai assinar um contrato de ERP, SaaS ou solução com IA — ou precisa padronizar o contrato da sua empresa de tecnologia?
 Envie o contexto da contratação para avaliarmos os riscos antes da assinatura.
@@ -5027,6 +5031,10 @@ LGPD e tecnologia para empresas (https://rumosadv.com.br/lgpd-empresas/)
 ### O fornecedor de IA ou SaaS pode usar os dados da minha empresa para treinar modelos?
 
 Se o contrato ou os termos de uso forem omissos ou contiverem licença ampla de aprimoramento do serviço, há risco real de uso dos dados inseridos na plataforma. Em contratos empresariais, recomenda-se cláusula expressa proibindo o uso de dados confidenciais e pessoais do cliente para treinamento de modelos compartilhados com terceiros.
+
+### O que observar sobre LGPD, ANPD e inteligência artificial em contratos empresariais em 2026?
+
+Mesmo diante do avanço regulatório da ANPD e das discussões sobre marco legal da IA no Brasil, a LGPD (Lei nº 13.709/2018) já se aplica integralmente a qualquer ferramenta de inteligência artificial que trate dados pessoais. O contrato precisa especificar base legal, transparência sobre decisões automatizadas (LGPD, art. 20), proibição de treino de modelos com dados do cliente, medidas de segurança e divisão clara de responsabilidades entre controlador e operador.
 
 ### Quem fica com a propriedade do código quando contrato desenvolvimento sob medida?
 
@@ -6160,7 +6168,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/execucao-capital-de-giro-bloqueio-recebiveis-empresa/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-08
 Resumo: Empréstimo PJ de capital de giro executado, trava bancária de recebíveis de cartão ou cobrança contra avalistas: prazos no CPC, o que conferir no contrato e como defender o caixa.
 
 Execução bancária (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -6214,6 +6222,10 @@ A cessão fiduciária de recebíveis (trava bancária) depende do que está expr
 ### Qual é o prazo para apresentar defesa na execução de capital de giro?
 
 Na execução de título extrajudicial (como a CCB de capital de giro — Lei 10.931/2004), o prazo para pagar é de 3 dias da citação e o prazo para embargos à execução é de 15 dias (CPC, arts. 829 e 915). Se houver bloqueio judicial de valores pelo SISBAJUD, há prazo de 5 dias da intimação para impugnar excesso ou impenhorabilidade (CPC, art. 854, § 3º).
+
+### Como pedir o desbloqueio de conta da empresa bloqueada pelo SISBAJUD no prazo de 5 dias?
+
+A impugnação ao bloqueio via SISBAJUD deve ser protocolada em até 5 dias da intimação (CPC, art. 854, § 3º), demonstrando com extratos e documentos contábeis eventual excesso de penhora (bloqueio simultâneo em mais de uma conta acima do débito), erro de cálculo na CCB, impenhorabilidade ou risco concreto à continuidade operacional da empresa (princípio da menor onerosidade — CPC, art. 805).
 
 ### O banco cobrou a empresa e os sócios avalistas juntos: a defesa é igual para todos?
 
@@ -8520,7 +8532,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/pgfn-aderir-edital-ou-contestar-prescricao/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-08
 Resumo: Antes de aderir ao Edital PGDAU 6/2026 (aberto até 29/01/2027), confira prescrição, prescrição intercorrente, CAPAG e risco ao sócio. A adesão implica confissão irretratável.
 
 Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -8602,6 +8614,10 @@ Antes de clicar em aderir no Regularize, envie o relatório de situação fiscal
 Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/)
 
 ## Perguntas rápidas
+
+### Aderir ao Edital PGDAU 6/2026 obriga a desistir de embargos à execução fiscal ou exceção de pré-executividade?
+
+Sim. Pela Lei nº 13.988/2020 (art. 3º, § 1º) e pelas regras dos editais da PGFN, o contribuinte precisa desistir de impugnações, recursos administrativos, embargos à execução fiscal e exceções de pré-executividade relativos às inscrições incluídas na transação, renunciando às alegações de direito sobre elas. Por isso, qualquer tese de prescrição ou nulidade deve ser avaliada antes da adesão até 29 de janeiro de 2027.
 
 ### Se eu aderir ao edital da PGFN, ainda posso alegar prescrição depois?
 
