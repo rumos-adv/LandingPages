@@ -2794,6 +2794,9 @@ O escritório atua em problemas de empresas e de pessoas físicas. Cada área te
 
 ### Empresas e negócios
 
+- Assessoria jurídica empresarial mensal (partido jurídico) para PMEs (https://rumosadv.com.br/assessoria-empresarial/)
+- Direito societário, acordo de sócios e retirada de sócio (https://rumosadv.com.br/societario/)
+- Cobrança B2B, inadimplência e notificações extrajudiciais (https://rumosadv.com.br/cobranca-empresarial/)
 - Execução fiscal, dívida ativa da União e transação com a PGFN (https://rumosadv.com.br/divida-ativa/)
 - Execução bancária contra a empresa (https://rumosadv.com.br/execucao/)
 - Conta da empresa bloqueada pela Justiça (SISBAJUD) (https://rumosadv.com.br/bloqueio-judicial/)
@@ -3189,6 +3192,78 @@ Atendendo agora
 
 
 # Parte 2 — Artigos
+
+URL: https://rumosadv.com.br/artigos/acordo-de-socios-clausulas-essenciais-pme/
+Atualizado em: 2026-12-07
+Resumo: Quais cláusulas são essenciais em um acordo de sócios de PME? Divisão de funções, pró-labore, voto de desempate, saída e apuração de haveres, não concorrência e sucessão.
+
+Direito societário (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
+
+# Acordo de sócios para PME: 7 cláusulas essenciais antes de surgir conflito
+
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 7 de dezembro de 2026
+
+Um acordo de sócios bem redigido para pequenas e médias empresas precisa resolver sete pontos que o contrato social padrão quase sempre omite: divisão real de funções, regra de pró-labore e lucros, alçadas e desempate, entrada e saída de sócios, fórmula e parcelamento da apuração de haveres, não concorrência e sucessão em caso de falecimento ou divórcio. Fazer esse documento enquanto os sócios estão alinhados custa uma fração do desgaste financeiro e operacional de discutir cada item na Justiça.
+
+## As 7 cláusulas essenciais do acordo de sócios
+
+Sete cláusulas essenciais de um acordo de sócios para PMEs
+
+CláusulaProblema que evita na prática
+
+1. Papéis, dedicação e metasEvita o atrito clássico do sócio que para de trabalhar no dia a dia, mas exige continuar retirando o mesmo valor de quem toca a operação.
+
+2. Pró-labore, reserva de caixa e lucrosSepara remuneração pelo trabalho (pró-labore) de distribuição de lucros, definindo política de reinvestimento antes de distribuir dividendos.
+
+3. Alçadas financeiras e voto de desempateEstabelece quais decisões exigem assinatura conjunta (ex.: empréstimos, garantias, contratos acima de certo valor) e resolve impasses em sociedades 50/50.
+
+4. Direito de preferência e entrada de terceirosImpede que um sócio venda sua participação a um estranho ou concorrente sem antes oferecer aos demais nas mesmas condições.
+
+5. Avaliação e parcelamento na saídaDefine fórmula clara de apuração de haveres e parcelamento compatível com o caixa, evitando a regra legal de pagamento à vista em 90 dias (CC, art. 1.031, § 2º). Veja Retirada de sócio e apuração de haveres (https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/).
+
+6. Não concorrência, sigilo e carteiraDelimita prazo razoável, território e segmento para impedir que o sócio retirante abra operação concorrente levando clientes e equipe.
+
+7. Sucessão (falecimento, incapacidade e divórcio)Define se herdeiros ou ex-cônjuges ingressam na sociedade ou recebem o valor das quotas de forma organizada e parcelada.
+
+## Por que alinhar o acordo ao contrato social
+
+O acordo de sócios é confidencial e não precisa ser arquivado na Junta Comercial, mas não pode contradizer o contrato social. Ao estruturar o acordo, revisamos em paralelo o contrato social para incluir dois gatilhos fundamentais: a regência supletiva da Lei das S.A. (Código Civil, art. 1.053, parágrafo único — que reforça a força vinculante do acordo de sócios nos termos do art. 118 da Lei 6.404/1976) e a previsão expressa de exclusão extrajudicial por justa causa (Código Civil, art. 1.085).
+
+A Rumos Advocacia, em Campinas/SP, elabora acordos de sócios e revisões societárias para PMEs em todo o Brasil, em sintonia com a contabilidade da empresa — conheça a página de direito societário e acordo de sócios (https://rumosadv.com.br/societario/).
+
+Sua empresa ainda opera só com o contrato social padrão da Junta Comercial?
+Conte quantos sócios compõem o quadro e qual é o momento da empresa. Estruturamos um acordo de sócios objetivo e compatível com a realidade do negócio.
+Societário e acordo de sócios (https://rumosadv.com.br/societario/)
+
+## Perguntas rápidas
+
+### Acordo de sócios precisa ser registrado na Junta Comercial para valer?
+
+Não precisa ser registrado na Junta Comercial para valer entre os sócios signatários — justamente por isso ele preserva a confidencialidade das regras estratégicas. Para vincular a própria sociedade e facilitar a execução específica, costuma-se arquivá-lo na sede da empresa e prever no contrato social a regência supletiva da Lei das S.A. (Código Civil, art. 1.053, parágrafo único).
+
+### Sociedade 50% / 50% precisa de cláusula de desempate?
+
+Sim, é uma das cláusulas mais críticas. Em sociedades 50/50 sem regra de desempate, qualquer divergência sobre empréstimo, contratação ou distribuição de lucros trava a empresa. O acordo pode prever mediação prévia, terceiro técnico ou mecanismos estruturados de compra e venda de quotas.
+
+### O acordo de sócios pode definir parcelamento para pagar quem sai da empresa?
+
+Sim. Se o contrato social e o acordo forem omissos, a regra legal é o pagamento em dinheiro em até 90 dias após a liquidação (Código Civil, art. 1.031, § 2º). Estabelecer antes um critério objetivo de avaliação e um parcelamento compatível com o fluxo de caixa protege a sobrevivência do negócio.
+
+### O que acontece com as quotas se um sócio falecer ou se divorciar?
+
+Sem previsão expressa, herdeiros ou ex-cônjuges podem ingressar na sociedade ou exigir apuração imediata de haveres. O contrato social e o acordo de sócios podem estabelecer que os herdeiros recebem o valor apurado das quotas de forma parcelada, sem ingresso automático na administração da empresa.
+
+Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
+
+## Fontes
+
+- Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 1.031, 1.053 e 1.085.
+
+- Lei das Sociedades por Ações (Lei nº 6.404/1976) (https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm), art. 118 (aplicação supletiva).
+
+---
 
 URL: https://rumosadv.com.br/artigos/acordo-tributario-risco-rescisao/
 Atualizado em: 2026-11-02
@@ -4062,6 +4137,72 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/clausula-lgpd-contrato-fornecedor-pme-o-que-ter/
+Atualizado em: 2026-12-07
+Resumo: Um contratante maior exigiu cláusula de LGPD ou aditivo DPA da sua PME? Veja o que é obrigatório (inclusive sob a Resolução CD/ANPD nº 2/2022) e quais cláusulas negociar.
+
+LGPD para empresas (https://rumosadv.com.br/lgpd-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+
+# Cliente grande exigiu cláusula de LGPD no contrato: o que uma PME realmente precisa ter?
+
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 7 de dezembro de 2026
+
+Quando um contratante maior exige cláusula de LGPD ou um aditivo de proteção de dados (DPA), uma PME não precisa montar uma estrutura de multinacional para fechar o contrato — mas também não deve assinar "no escuro" prometendo controles que não executa. O essencial é organizar um núcleo mínimo e verificável de privacidade compatível com o seu porte (inclusive considerando a Resolução CD/ANPD nº 2/2022) e ajustar três pontos críticos do texto antes da assinatura.
+
+## O núcleo mínimo que uma PME precisa ter
+
+- Mapa objetivo dos dados do contrato: quais dados pessoais realmente transitam na prestação do serviço (ex.: nomes e e-mails de contato corporativo, cadastros de clientes ou colaboradores), onde ficam armazenados e quem tem acesso.
+
+- Canal de privacidade e política coerente: um canal claro (ex.: e-mail dedicado) para solicitações de titulares e uma política de privacidade que reflita a operação real — lembrando que a Resolução CD/ANPD nº 2/2022 flexibiliza obrigações para agentes de pequeno porte sem tratamento de alto risco.
+
+- Sigilo com equipe e subcontratados: aditivo simples de confidencialidade e proteção de dados com colaboradores e fornecedores de nuvem/software que tocam nos dados do cliente.
+
+- Rotina básica de segurança e incidentes: controle de senhas, autenticação em dois fatores, backup e definição de quem avisa o cliente caso ocorra algum incidente. Veja também Cliente grande enviou questionário LGPD: como preparar as respostas (https://rumosadv.com.br/artigos/questionario-lgpd-cliente-fornecedor/).
+
+## 3 pontos para negociar no aditivo de LGPD antes de assinar
+
+Pontos críticos para ajustar em aditivos de LGPD enviados por clientes grandes
+
+Cláusula do DPAArmadilha comumAjuste equilibrado
+
+Prazo de aviso de incidenteExigir notificação em 2h ou 12h da ocorrência (mesmo antes de a PME saber que houve falha).Contar o prazo (ex.: 48h ou 72h úteis) a partir da ciência confirmada de incidente relevante que afete dados do contratante.
+
+Auditorias presenciais ilimitadasPermitir auditoria a qualquer momento por conta da PME.Limitar a 1 auditoria anual mediante aviso prévio, preferencialmente por questionário documental, sem expor dados de outros clientes.
+
+Multa e indenização ilimitadaRepassar à PME toda multa da ANPD mesmo quando a falha foi do próprio contratante.Responsabilidade proporcional à culpa comprovada de cada parte, vinculada ao limite de responsabilidade do contrato principal.
+
+A Rumos Advocacia atende pequenas e médias empresas em Campinas e em todo o Brasil na análise de cláusulas e questionários de privacidade — veja LGPD para empresas (https://rumosadv.com.br/lgpd-empresas/) ou assessoria jurídica mensal (https://rumosadv.com.br/assessoria-empresarial/).
+
+Um cliente condicionou o contrato ou o cadastro de fornecedor à cláusula de LGPD?
+Envie o aditivo ou questionário recebido. Avaliamos o que pode ser assinado, o que precisa de ajuste e quais evidências mínimas organizar rapidamente.
+LGPD para empresas (https://rumosadv.com.br/lgpd-empresas/)
+
+## Perguntas rápidas
+
+### Pequena empresa precisa ter DPO (Encarregado) para cumprir a LGPD?
+
+Pela Resolução CD/ANPD nº 2/2022, agentes de tratamento de pequeno porte que não realizem tratamento de alto risco são dispensados de indicar Encarregado formal, desde que disponibilizem canal de comunicação com os titulares. Ainda assim, clientes corporativos grandes podem exigir um ponto focal de privacidade no contrato.
+
+### Qual o maior risco ao assinar um aditivo de LGPD (DPA) sem revisar?
+
+Assumir prazos inexequíveis (como notificar qualquer incidente em 2 horas), declarar certificações de segurança que a empresa não possui ou aceitar responsabilidade ilimitada por falhas do próprio cliente.
+
+### Quais documentos básicos uma PME precisa ter para responder a clientes maiores?
+
+Em geral: mapeamento simplificado dos dados tratados no serviço, política de privacidade coerente com a operação, canal de atendimento a titulares, termos de confidencialidade com equipe/subcontratados e procedimento básico de resposta a incidentes.
+
+Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
+
+## Fontes
+
+- Lei Geral de Proteção de Dados (Lei nº 13.709/2018) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm).
+
+- Resolução CD/ANPD nº 2/2022 (https://www.gov.br/anpd/pt-br) (Regulamento de aplicação da LGPD para agentes de tratamento de pequeno porte).
+
+---
+
 URL: https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/
 Atualizado em: 2026-12-07
 Resumo: Quando cobrar cliente PJ inadimplente por notificação extrajudicial, protesto de duplicata, ação monitória (CPC art. 700) ou execução direta (CPC art. 784). Guia prático para PMEs.
@@ -4145,6 +4286,66 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A estrat
 - Lei nº 9.492/1997 (https://www.planalto.gov.br/ccivil_03/leis/l9492.htm) (protesto de títulos) e Lei nº 5.474/1968 (https://www.planalto.gov.br/ccivil_03/leis/l5474.htm) (duplicatas).
 
 - Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), art. 206, § 5º, I.
+
+---
+
+URL: https://rumosadv.com.br/artigos/confissao-de-divida-b2b-garantias-parcelamento-cliente/
+Atualizado em: 2026-12-07
+Resumo: Cliente PJ pediu para parcelar dívida vencida? Veja como redigir um instrumento de confissão de dívida com força executiva (CPC art. 784), vencimento antecipado e garantias.
+
+Cobrança B2B (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+
+# Cliente PJ pediu para parcelar dívida vencida: como fazer uma confissão de dívida segura
+
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 7 de dezembro de 2026
+
+Quando um cliente inadimplente pede parcelamento, fechar o acordo apenas por WhatsApp ou e-mail deixa o credor sem força executiva se o atraso se repetir. A forma segura de conceder prazo é formalizar um Instrumento Particular de Confissão de Dívida que preencha os requisitos do art. 784 do Código de Processo Civil — convertendo notas fiscais ou contratos antigos em um título líquido, certo e exigível.
+
+## 5 cláusulas que tornam a confissão de dívida executável
+
+- Origem e valor líquido discriminado: identificar notas fiscais, faturas ou contrato original, consolidando o principal e eventuais encargos já reconhecidos sem margem para contestação futura.
+
+- Desconto condicionado à pontualidade: deixar expresso que qualquer abatimento concedido só vale se todas as parcelas forem pagas em dia — em caso de atraso, recompõe-se o saldo integral.
+
+- Vencimento antecipado: prever que o inadimplemento de uma parcela (após curto prazo de tolerância, ex.: 5 dias) antecipa automaticamente todas as demais, permitindo executar o saldo de uma só vez.
+
+- Cláusula penal, juros e honorários: definir objetivamente multa moratória, correção monetária e juros em caso de descumprimento.
+
+- Ausência de novação ou quitação condicionada: esclarecer que a quitação da dívida original só ocorre com a efetiva liquidação integral do parcelamento.
+
+## Assinatura eletrônica e garantia de sócio
+
+Com a redação atual do art. 784, § 4º, do CPC (Lei nº 14.620/2023), a assinatura eletrônica em plataforma certificada dispensa testemunhas para conferir força executiva ao documento. Sempre que o valor justificar, vale negociar a inclusão de um sócio administrador como devedor solidário ou fiador — conferindo o estado civil para observar a outorga conjugal (Código Civil, art. 1.647, III). Veja também Cliente PJ não pagou nota fiscal ou contrato: notificação, protesto ou execução? (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/).
+
+A Rumos Advocacia elabora termos de confissão de dívida e conduz cobranças B2B em Campinas e online para todo o Brasil — acesse cobrança B2B e notificações extrajudiciais (https://rumosadv.com.br/cobranca-empresarial/).
+
+Um cliente propôs parcelar uma dívida relevante?
+Antes de aceitar por mensagem, formalizamos a confissão de dívida com vencimento antecipado e garantias para proteger o recebimento da sua empresa.
+Cobrança B2B (https://rumosadv.com.br/cobranca-empresarial/)
+
+## Perguntas rápidas
+
+### Confissão de dívida assinada eletronicamente precisa de duas testemunhas?
+
+Pelo § 4º do art. 784 do Código de Processo Civil (incluído pela Lei nº 14.620/2023), títulos executivos constituídos ou atestados por meio eletrônico dispensam testemunhas quando a integridade da assinatura for conferida por provedor de assinatura.
+
+### O sócio da empresa devedora pode assinar como devedor solidário ou avalista?
+
+Sim, desde que conste expressamente no instrumento a assunção pessoal como devedor solidário ou fiador (com observância da outorga conjugal quando aplicável — Código Civil, art. 1.647, III). Isso amplia a segurança do recebimento caso o CNPJ encerre atividades.
+
+### Se eu der desconto para o cliente parcelar e ele atrasar de novo, perco o valor original?
+
+Não, desde que a confissão de dívida deixe claro que o desconto é condicionado ao pagamento pontual de todas as parcelas e preveja vencimento antecipado do saldo integral em caso de inadimplência.
+
+Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
+
+## Fontes
+
+- Código de Processo Civil (Lei nº 13.105/2015) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm), art. 784, III e § 4º (redação da Lei nº 14.620/2023).
+
+- Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 360, 818 e 1.647, III.
 
 ---
 
@@ -4776,6 +4977,78 @@ Conteúdo informativo. A definição do procedimento depende dos documentos e da
 - STJ sobre quitação integral e adjudicação compulsória (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/16072025-Teoria-do-adimplemento-substancial-nao-respalda-adjudicacao-compulsoria--decide-Terceira-Turma.aspx), REsp 2.207.433/SP.
 
 - STJ sobre compromisso não registrado e justo título (https://www.stj.jus.br/websecstj/cgi/revista/REJ.cgi/ITA?dt=20210312&formato=HTML&nreg=201402799534&salvar=false&seq=2030013&tipo=0), REsp 1.584.447/MS.
+
+---
+
+URL: https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/
+Atualizado em: 2026-12-07
+Resumo: O que revisar antes de assinar contratos de software, SaaS, desenvolvimento ou inteligência artificial: propriedade intelectual, dados/LGPD, SLA, saída e responsabilidade.
+
+Tecnologia e LGPD (https://rumosadv.com.br/lgpd-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+
+# Contratos de software, SaaS e IA para empresas: quais cláusulas revisar antes de assinar
+
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 7 de dezembro de 2026
+
+Antes de assinar um contrato de software, ERP, SaaS ou automação com inteligência artificial, a empresa precisa revisar seis pontos críticos: uso de dados para treino de IA, papéis na LGPD (controlador x operador), propriedade intelectual do que for customizado, níveis de disponibilidade (SLA), teto de responsabilidade e exportação integral dos dados em caso de cancelamento. Contratos de tecnologia costumam vir em minutas padronizadas que transferem quase todo o risco operacional para o cliente — ou deixam o fornecedor exposto a indenizações ilimitadas.
+
+## Os 6 pontos críticos em contratos de software, SaaS e IA
+
+Seis cláusulas essenciais em contratos de software, SaaS e inteligência artificial
+
+CláusulaO que conferir antes da assinatura
+
+1. Uso de dados e treino de IAConfirmar por escrito que documentos, prompts, listas de clientes e dados operacionais não serão usados para treinar modelos compartilhados nem expostos a terceiros.
+
+2. LGPD e aditivo de dados (DPA)Definir quem é controlador e quem é operador (Lei 13.709/2018), suboperadores em nuvem, prazo de notificação de incidentes e medidas mínimas de segurança.
+
+3. Propriedade intelectualEm SaaS, a licença é de uso; em desenvolvimento sob encomenda ou integrações proprietárias, definir expressamente a cessão de direitos patrimoniais (Lei nº 9.609/1998, art. 4º).
+
+4. SLA e suporteExigir métricas claras de disponibilidade, tempo de resposta em falhas críticas e consequência prática (desconto ou rescisão sem multa) em caso de indisponibilidade recorrente.
+
+5. Limitação de responsabilidadeAvaliar se o teto de indenização é proporcional e se exclui dolo, vazamento por negligência grave e infração de propriedade intelectual. Veja Limitação de responsabilidade em contratos (https://rumosadv.com.br/artigos/limitacao-responsabilidade-indenizacao-contrato/).
+
+6. Portabilidade e saída (offboarding)Garantir entrega da base de dados em formato aberto sem taxa abusiva, prazo de transição e eliminação segura dos dados após o encerramento (LGPD, art. 16).
+
+## E se sua empresa é quem desenvolve ou vende o SaaS/IA?
+
+Para empresas de tecnologia, agências de automação e fornecedores de SaaS, o contrato precisa proteger o negócio na direção oposta: deixar claro que a ferramenta é licença de uso (sem cessão do código-base), delimitar escopo de implantação e suporte, definir responsabilidade do cliente pelos dados inseridos e pelos prompts/aprovações humanas em fluxos de IA, e prever teto de indenização compatível com o valor anual do contrato.
+
+A Rumos Advocacia atua na revisão e elaboração de contratos de tecnologia e LGPD em Campinas e em todo o Brasil — conheça contratos para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/), LGPD para empresas (https://rumosadv.com.br/lgpd-empresas/) e a assessoria jurídica mensal (https://rumosadv.com.br/assessoria-empresarial/).
+
+Vai assinar um contrato de ERP, SaaS ou solução com IA — ou precisa padronizar o contrato da sua empresa de tecnologia?
+Envie o contexto da contratação para avaliarmos os riscos antes da assinatura.
+LGPD e tecnologia para empresas (https://rumosadv.com.br/lgpd-empresas/)
+
+## Perguntas rápidas
+
+### O fornecedor de IA ou SaaS pode usar os dados da minha empresa para treinar modelos?
+
+Se o contrato ou os termos de uso forem omissos ou contiverem licença ampla de aprimoramento do serviço, há risco real de uso dos dados inseridos na plataforma. Em contratos empresariais, recomenda-se cláusula expressa proibindo o uso de dados confidenciais e pessoais do cliente para treinamento de modelos compartilhados com terceiros.
+
+### Quem fica com a propriedade do código quando contrato desenvolvimento sob medida?
+
+Pela Lei do Software (Lei nº 9.609/1998, art. 4º), em contratos de desenvolvimento ou prestação de serviços, a titularidade depende do que foi estipulado em contrato. Sem cláusula expressa de cessão dos direitos patrimoniais sobre as customizações encomendadas, a contratante pode pagar pelo projeto e não deter o código-fonte.
+
+### O que verificar na cláusula de saída (offboarding) de um contrato de SaaS ou ERP?
+
+Confira o prazo e o formato de exportação integral da base de dados (CSV, SQL ou API), eventual taxa de migração, a obrigação de eliminação segura dos dados após a devolução (LGPD, art. 16) e as regras de renovação automática.
+
+### Cláusula de limitação de responsabilidade em contratos de tecnologia é válida no Brasil?
+
+Em contratos empresariais paritários B2B, a limitação de responsabilidade é em regra admitida (Código Civil, art. 421-A), salvo dolo, culpa grave ou violação de ordem pública. O ponto é negociar exceções proporcionais para vazamento de dados (LGPD), quebra de confidencialidade e violação de propriedade intelectual.
+
+Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
+
+## Fontes
+
+- Lei Geral de Proteção de Dados (Lei nº 13.709/2018) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), arts. 16, 39 e 42.
+
+- Lei do Software (Lei nº 9.609/1998) (https://www.planalto.gov.br/ccivil_03/leis/l9609.htm), art. 4º.
+
+- Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 421-A e 422.
 
 ---
 
@@ -5823,6 +6096,66 @@ Até 31 de dezembro de 2026. A exclusão vale a partir de 1º de janeiro de 2027
 - Transação com a PGFN em 2026: descontos e parcelas (https://rumosadv.com.br/artigos/transacao-pgfn-2026-descontos-parcelas/)
 - Empresa sem certidão negativa: o que impede e como resolver (https://rumosadv.com.br/artigos/empresa-certidao-negativa-impedimento/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/exclusao-socio-justa-causa-sociedade-limitada/
+Atualizado em: 2026-12-07
+Resumo: Quando é possível excluir um sócio que deixou de atuar ou prejudica a empresa? Requisitos da exclusão extrajudicial (Código Civil, art. 1.085) e da via judicial (art. 1.030).
+
+Direito societário (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
+
+# Como excluir um sócio por justa causa na sociedade limitada (Código Civil, art. 1.085)
+
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 7 de dezembro de 2026
+
+A exclusão de sócio por justa causa fora da Justiça só é válida quando cumpre quatro requisitos simultâneos previstos no art. 1.085 do Código Civil: previsão expressa no contrato social, maioria dos demais sócios representando mais da metade do capital social, prática comprovada de atos de inegável gravidade que ponham em risco a continuidade da empresa e garantia de direito de defesa. Quando falta qualquer um desses requisitos — ou quando o sócio é majoritário ou a divisão é 50/50 — o caminho passa pela exclusão judicial (Código Civil, art. 1.030).
+
+## Exclusão extrajudicial x exclusão judicial
+
+Comparação entre exclusão extrajudicial e exclusão judicial de sócio
+
+CritérioExclusão extrajudicial (CC, art. 1.085)Exclusão judicial (CC, art. 1.030)
+
+Cláusula no contrato socialObrigatória (previsão expressa de exclusão por justa causa).Não exigida.
+
+Quem pode ser excluídoApenas sócio minoritário (deliberação da maioria representativa de mais da metade do capital).Qualquer sócio (inclusive majoritário ou em sociedade 50/50).
+
+ProcedimentoReunião/assembleia especialmente convocada com direito de defesa (dispensada a reunião se houver só 2 sócios, mas recomenda-se notificação prévia) e alteração na Junta Comercial.Ação judicial de dissolução parcial/exclusão com prova de falta grave ou incapacidade superveniente (CPC, arts. 599 a 609).
+
+## O que caracteriza falta grave e como documentar
+
+Desentendimento pessoal simples raramente sustenta uma exclusão por justa causa se questionada em juízo. A jurisprudência analisa provas objetivas de condutas que colocam a empresa em risco: desvio de recursos ou clientela, concorrência desleal, uso do caixa para despesas pessoais sem autorização, descumprimento grave do dever de administrar ou abandono das obrigações essenciais combinadas no acordo de sócios (https://rumosadv.com.br/artigos/acordo-de-socios-clausulas-essenciais-pme/).
+
+Antes de adotar uma medida drástica, avalia-se sempre se uma saída negociada com apuração de haveres parcelada (https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/) resolve o impasse com menos risco de bloqueios judiciais. Conheça nossa atuação em direito societário e acordo de sócios (https://rumosadv.com.br/societario/).
+
+Está enfrentando um conflito societário grave na sua empresa?
+Envie o contrato social e um breve resumo dos fatos. Analisamos se cabe exclusão extrajudicial, ação judicial ou saída negociada preservando a continuidade da operação.
+Direito societário (https://rumosadv.com.br/societario/)
+
+## Perguntas rápidas
+
+### Posso excluir um sócio minoritário fora da Justiça se o contrato social não prevê essa cláusula?
+
+Não. A exclusão extrajudicial exige previsão expressa no contrato social (Código Civil, art. 1.085). Sem essa cláusula, ou quando se trata de excluir sócio majoritário ou em sociedade 50/50, o caminho legal é a ação judicial de exclusão por falta grave (Código Civil, art. 1.030).
+
+### Na sociedade de apenas dois sócios, precisa convocar reunião para excluir o minoritário?
+
+O parágrafo único do art. 1.085 do Código Civil dispensa a reunião ou assembleia formal quando há apenas dois sócios na sociedade, mas a doutrina e a jurisprudência recomendam notificar previamente o sócio com descrição clara da falta grave e prazo de defesa para reduzir o risco de anulação judicial.
+
+### O sócio excluído por justa causa perde o direito de receber pelos seus haveres?
+
+Não. A exclusão encerra a participação do sócio na sociedade, mas ele continua tendo direito à apuração de haveres das suas quotas (Código Civil, art. 1.031), ressalvada eventual compensação ou cobrança judicial pelos prejuízos comprovadamente causados à empresa.
+
+Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
+
+## Fontes
+
+- Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 1.030, 1.031 e 1.085.
+
+- Código de Processo Civil (Lei nº 13.105/2015) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm), arts. 599 a 609.
 
 ---
 
