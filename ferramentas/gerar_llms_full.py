@@ -57,5 +57,11 @@ partes.append('\n# Parte 2 — Artigos\n')
 arts = sorted((SITE / 'artigos').iterdir(), key=lambda p: (p / 'index.html').read_text(encoding='utf-8') if (p / 'index.html').exists() else '', reverse=False)
 for d in sorted(p for p in (SITE / 'artigos').iterdir() if (p / 'index.html').exists()):
     partes.append(bloco(d / 'index.html', f'{BASE}artigos/{d.name}/') + '\n\n---\n')
+partes.append('\n# Parte 3 — Páginas Internacionais (EN / ES)\n')
+for lang in ('en', 'es'):
+    lang_dir = SITE / lang
+    if lang_dir.is_dir():
+        for d in sorted(p for p in lang_dir.iterdir() if p.is_dir() and (p / 'index.html').exists()):
+            partes.append(bloco(d / 'index.html', f'{BASE}{lang}/{d.name}/') + '\n\n---\n')
 (SITE / 'llms-full.txt').write_text('\n'.join(partes), encoding='utf-8')
 print('llms-full.txt:', len('\n'.join(partes)) // 1000, 'mil caracteres')
