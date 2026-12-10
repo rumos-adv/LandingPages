@@ -8298,18 +8298,18 @@ Conteúdo informativo. A aplicação das regras depende da análise dos document
 ---
 
 URL: https://rumosadv.com.br/artigos/inventario-cartorio-herdeiro-menor-campinas/
-Atualizado em: 2026-12-07
-Resumo: É possível fazer inventário em cartório com filho ou herdeiro menor? Veja os requisitos do CNJ, a atuação do Ministério Público e os documentos em Campinas.
+Atualizado em: 2026-12-10
+Resumo: Inventário em cartório pode ser feito com herdeiro menor ou testamento? Veja os requisitos da Resolução CNJ 571/2024 (arts. 12-A e 12-B), o papel do MP e os documentos.
 
 Inventário extrajudicial · Campinas e região
 
-# Inventário em cartório com herdeiro menor: quando é possível em Campinas?
-Por Dr. Rodrigo Moura Silva — OAB/SP 188.004
-Publicado e atualizado em 14 de outubro de 2026.
+# Inventário em cartório com herdeiro menor ou testamento: quando é possível?
+Por Dr. Rodrigo Moura Silva, OAB/SP 188.004
+Publicado em 14 de outubro de 2026 · Atualizado em 10 de dezembro de 2026.
 
-Sim, o inventário em cartório pode ser possível mesmo quando há um herdeiro menor de 18 anos ou incapaz. Essa possibilidade foi expressamente regulamentada pelo Conselho Nacional de Justiça (CNJ) em 2024. Contudo, não basta a família estar de acordo: é preciso proteger a participação patrimonial do menor ou incapaz, observar regras específicas de partilha e obter manifestação favorável do Ministério Público.
+Sim, o inventário em cartório pode ser feito mesmo quando há herdeiro menor, incapaz ou testamento, desde que cumpridos os requisitos do Conselho Nacional de Justiça (CNJ). No caso de menor ou incapaz, o art. 12-A da Resolução CNJ nº 35/2007 (incluído pela Resolução nº 571/2024) exige partilha em parte ideal de cada bem e manifestação favorável do Ministério Público. Quando existe testamento, o art. 12-B exige prévia autorização do juízo sucessório na ação de abertura e cumprimento de testamento, com sentença transitada em julgado e consenso entre os interessados.
 
-Para famílias de Campinas e região, a mudança é relevante porque uma circunstância que antes impedia a escritura extrajudicial pode, em determinadas condições, ser tratada no tabelionato de notas.
+Para famílias de Campinas e região, essas regras evitam que um inventário consensual fique preso por anos na via judicial quando é possível lavrar a escritura no tabelionato de notas.
 
 ## O que mudou na regra do inventário?
 A Resolução CNJ nº 571/2024 (https://atos.cnj.jus.br/atos/detalhar/5705) alterou a Resolução nº 35/2007 e incluiu o art. 12-A. O dispositivo admite inventário por escritura pública com interessado menor ou incapaz, desde que seu quinhão hereditário ou sua meação seja atribuído em parte ideal de cada um dos bens inventariados e haja manifestação favorável do Ministério Público.
@@ -8327,6 +8327,14 @@ Essas condições constam do art. 12-A da Resolução nº 35/2007 do CNJ, em sua
 ## Um exemplo para entender a parte ideal
 Imagine um falecimento em que a herança inclua uma casa e um veículo, com um herdeiro menor entre os interessados. Não é suficiente dizer que o menor receberá um bem e os adultos ficarão com o outro: a norma exige, nessa hipótese, que a sua participação seja preservada em fração ideal de cada bem inventariado. Os percentuais concretos dependem de quem são os herdeiros, do regime de bens, da existência de meação e de outras particularidades.
 O exemplo serve para explicar a regra, não para substituir o cálculo sucessório.
+
+## E quando existe testamento: dá para fazer o inventário em cartório?
+Sim, desde que cumprido o rito prévio no Judiciário. Embora o art. 610 do Código de Processo Civil trate originalmente da ausência de testamento, o art. 12-B da Resolução CNJ nº 35/2007 (incluído pela Resolução CNJ nº 571/2024) consolida a possibilidade de lavrar o inventário por escritura pública mesmo havendo testamento, desde que todos os interessados estejam assistidos por advogado e sejam observadas as seguintes condições:
+
+- Ação prévia de abertura e cumprimento de testamento: o testamento precisa ser apresentado ao juízo sucessório competente para registro, abertura e cumprimento.
+- Autorização expressa e trânsito em julgado: a escritura no tabelionato só pode ser lavrada após autorização expressa do juiz, com sentença transitada em julgado.
+- Consenso entre os interessados: havendo impugnação quanto à validade do testamento ou conflito na partilha, o inventário segue pela via judicial.
+E se houver testamento e herdeiro menor ou incapaz ao mesmo tempo? Nesse cenário, as exigências dos arts. 12-A e 12-B se somam: além da autorização judicial na ação de abertura e cumprimento do testamento, a partilha precisa respeitar a fração ideal de cada bem para o menor ou incapaz e contar com manifestação favorável do Ministério Público.
 
 ## Preciso de autorização do juiz para iniciar o inventário em cartório?
 A existência de herdeiro menor não exige, por si só, que todo o inventário seja judicial. O procedimento extrajudicial segue as condições regulamentadas pelo CNJ, com controle do Ministério Público. Porém, uma impugnação ou outra particularidade jurídica pode levar a questão ao Judiciário.
@@ -8353,6 +8361,12 @@ Não. Embora a Resolução nº 571/2024 tenha tratado de ambos, as exigências s
 Confundir as duas situações pode levar a uma orientação incorreta à família.
 
 ## Perguntas frequentes
+
+### Inventário em cartório pode ser feito quando há testamento?
+Sim, desde que haja prévia autorização expressa do juízo sucessório na ação de abertura e cumprimento de testamento, com sentença transitada em julgado, assistência de advogado para todos e consenso entre os interessados, conforme o art. 12-B da Resolução CNJ nº 35/2007.
+
+### E se houver testamento e herdeiro menor ao mesmo tempo?
+As exigências se somam: além da autorização judicial na ação de abertura e cumprimento de testamento (art. 12-B), a partilha deve respeitar a fração ideal de cada bem para o menor ou incapaz e contar com manifestação favorável do Ministério Público (art. 12-A).
 
 ### O Ministério Público participa de todos os inventários em cartório?
 A manifestação favorável do Ministério Público é uma exigência específica prevista para o inventário extrajudicial com interessado menor ou incapaz, nos termos do art. 12-A. Nesse caso, ela é obrigatória para a eficácia da escritura.
