@@ -13,5 +13,8 @@
 # QR do cartão de visita (contadores). Destino pode mudar sem reimprimir o cartão.
 /c  /divida-ativa/?utm_source=cartao&utm_medium=impresso&utm_campaign=contadores  302
 
-# Garantir canonical sem www (Cloudflare Pages cuida do HTTPS automaticamente)
+# Garantir canonical sem www, HTTPS e redirect do subdomínio pages.dev
+http://rumosadv.com.br/*  https://rumosadv.com.br/:splat  301!
+http://www.rumosadv.com.br/*  https://rumosadv.com.br/:splat  301!
 https://www.rumosadv.com.br/*  https://rumosadv.com.br/:splat  301!
+https://rumosadv.pages.dev/*  https://rumosadv.com.br/:splat  301!

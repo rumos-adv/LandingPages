@@ -3,7 +3,7 @@ name: llms-full.txt (texto integral do site para agentes de IA)
 on:
   push:
     branches: [main]
-    paths: ['rumosadv-site/**/*.html', 'ferramentas/gerar_llms_full.py']
+    paths: ['rumosadv-site/**/*.html', 'rumosadv-site/sitemap.xml', 'ferramentas/gerar_llms_full.py']
   workflow_dispatch:
 
 permissions:
@@ -14,14 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Gerar llms-full.txt
+      - name: Gerar llms.txt e llms-full.txt
         run: python3 ferramentas/gerar_llms_full.py
       - name: Publicar se mudou
         run: |
-          if git diff --quiet -- rumosadv-site/llms-full.txt; then echo "sem mudanças"; exit 0; fi
+          if git diff --quiet -- rumosadv-site/llms-full.txt rumosadv-site/llms.txt; then echo "sem mudanças"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rumosadv-site/llms-full.txt
-          git commit -m "Atualiza llms-full.txt"
+          git add rumosadv-site/llms-full.txt rumosadv-site/llms.txt
+          git commit -m "Atualiza llms.txt e llms-full.txt"
           git pull --rebase origin main
           git push origin HEAD:main
