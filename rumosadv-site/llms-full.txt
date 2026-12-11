@@ -10475,6 +10475,84 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
+URL: https://rumosadv.com.br/artigos/vender-imovel-heranca-antes-terminar-inventario/
+Atualizado em: 2026-12-10
+Resumo: Posso vender imóvel da herança antes de terminar o inventário? Entenda a regra do art. 11-A da Resolução CNJ 571/2024, o alvará judicial e a cessão de direitos hereditários.
+
+Inventário extrajudicial · Campinas e região
+
+# Posso vender o imóvel da herança antes de terminar o inventário?
+Por Dr. Rodrigo Moura Silva, OAB/SP 188.004
+Publicado em 10 de dezembro de 2026.
+
+Sim, é possível vender um imóvel do espólio antes de concluir o inventário, mas o caminho jurídico muda conforme a finalidade da venda e a concordância da família. Desde a Resolução CNJ nº 571/2024 (art. 11-A da Resolução nº 35/2007), o inventariante nomeado em cartório pode ser autorizado por escritura pública a vender bens do espólio sem alvará judicial para pagar as despesas do próprio inventário. Quando a venda não tem essa finalidade, ou quando há menor ou desacordo, os caminhos são o alvará judicial ou a cessão de direitos hereditários.
+
+Uma das travas mais comuns nas famílias é ter um imóvel de valor elevado na herança, mas não ter dinheiro em caixa para pagar o ITCMD e as custas de cartório. Antes, a única saída era pedir um alvará ao juiz.
+
+## Venda em cartório para pagar despesas do inventário (art. 11-A)
+A Resolução CNJ nº 571/2024 (https://atos.cnj.jus.br/atos/detalhar/5705) incluiu o art. 11-A na Resolução CNJ nº 35/2007. A regra permite que o inventariante, nomeado previamente por escritura pública, aliene bens móveis ou imóveis do espólio para quitar as despesas do próprio inventário e da partilha, sem precisar de autorização judicial prévia.
+Na prática notarial, essa opção costuma observar condições objetivas:
+
+- Consenso e capacidade dos herdeiros: todos os herdeiros e o cônjuge ou companheiro sobrevivente precisam estar de acordo e assistidos por advogado.
+- Vinculação às despesas do inventário: o produto da venda deve cobrir os custos necessários ao encerramento do inventário, como o imposto de transmissão (ITCMD), emolumentos de escritura e taxas de registro.
+- Transparência e garantia de pagamento: a escritura registra a finalidade da alienação e os mecanismos de pagamento e prestação de contas previstos na norma.
+
+## Quando não é possível vender apenas pelo cartório
+Nem toda venda antecipada cabe no art. 11-A. Três situações exigem atenção imediata antes de assinar qualquer compromisso com comprador:
+
+- Herdeiro menor ou incapaz: o art. 12-A, § 1º, da Resolução nº 35/2007 veda atos de disposição de bens do interessado menor ou incapaz na via extrajudicial simplificada. Nesse caso, a venda exige análise e autorização judicial.
+- Divergência entre herdeiros: se um dos herdeiros não concorda com a venda ou com o preço, o tabelião não pode lavrar a escritura consensual.
+- Venda sem relação com despesas do inventário: quando os herdeiros querem vender apenas para repartir dinheiro antes da partilha, sem vinculação com a quitação do procedimento, o tabelionato pode recusar a aplicação direta do art. 11-A.
+
+## Cessão de direitos hereditários e o risco do contrato particular
+Quando não se aplica a venda direta pelo inventariante, muitos compradores e herdeiros recorrem à cessão de direitos hereditários. Pelo art. 1.793 do Código Civil, essa cessão exige escritura pública em tabelionato de notas. Um contrato particular simples não transfere direitos hereditários de forma válida.
+Além disso, o art. 1.794 do Código Civil assegura o direito de preferência aos demais coerdeiros: um herdeiro não pode ceder sua cota a pessoa estranha à sucessão se outro coerdeiro quiser adquiri-la pelo mesmo preço.
+Também é importante lembrar que o comprador que assina apenas um contrato particular de compra e venda de imóvel herdado assume risco elevado: o bem ainda está em nome do falecido na matrícula, não pode ser transferido diretamente no Registro de Imóveis e continua sujeito ao andamento do inventário e a eventuais dívidas do espólio.
+
+## Alvará judicial no curso do inventário
+Se o inventário já tramita na Justiça, ou se há herdeiro incapaz ou conflito que impeça a via extrajudicial, o pedido de venda antecipada é feito ao juiz por meio de alvará judicial (art. 619, inciso I, do Código de Processo Civil). O juiz avalia a justificativa, o valor de mercado do bem (muitas vezes com avaliação prévia) e determina onde o valor ficará depositado até a partilha.
+
+## O que conferir antes de aceitar sinal de comprador
+Antes de firmar promessa de compra e venda ou receber sinal, vale organizar quatro pontos com o advogado e o cartório:
+
+- Matrícula atualizada do imóvel para confirmar a titularidade do falecido e checar ônus ou penhoras;
+- Certidão de óbito e identificação completa de todos os herdeiros, cônjuges e regimes de bens;
+- Levantamento das dívidas conhecidas do falecido, já que o patrimônio responde pelas obrigações do espólio antes da partilha;
+- Estimativa do ITCMD e das despesas de escritura e registro para verificar o enquadramento no art. 11-A.
+
+## Perguntas frequentes
+
+### Dá para vender imóvel do espólio em cartório sem autorização do juiz?
+Sim, quando o inventário é consensual e extrajudicial e a venda tem como finalidade pagar as despesas do próprio inventário (como tributos de transmissão e emolumentos), nos termos do art. 11-A da Resolução CNJ nº 35/2007, incluído pela Resolução CNJ nº 571/2024.
+
+### Posso usar essa regra do art. 11-A se houver herdeiro menor ou incapaz?
+Não pela via direta do art. 12-A, § 1º, que veda atos de disposição relativos aos bens ou direitos do interessado menor ou incapaz no procedimento extrajudicial disciplinado na resolução. Nessa hipótese, a alienação depende de autorização judicial.
+
+### Qual é a diferença entre vender pelo art. 11-A e fazer cessão de direitos hereditários?
+Na venda autorizada pelo art. 11-A, o espólio transfere o imóvel diretamente para pagar as despesas do inventário, mediante escritura pública. Na cessão de direitos hereditários (CC art. 1.793), o herdeiro transfere sua posição ou cota na herança, respeitado o direito de preferência dos coerdeiros (CC art. 1.794), e a transferência definitiva do imóvel ainda depende da conclusão da partilha.
+
+### E se um dos herdeiros não concordar com a venda antes do fim do inventário?
+Sem consenso entre os herdeiros, não é possível realizar a venda extrajudicial. O pedido de venda antecipada deve ser levado ao juiz do inventário por meio de alvará judicial (CPC art. 619, inciso I), com manifestação dos demais interessados.
+
+## Organize a venda dentro do inventário antes de assinar
+Receber sinal de comprador sem definir a via jurídica correta pode gerar multa contratual e travar o registro do imóvel. Na Rumos Advocacia, em Campinas/SP e com atendimento online, analisamos a matrícula, os herdeiros e o enquadramento do caso antes da negociação.
+Inventário em cartório em Campinas (https://rumosadv.com.br/inventario/)
+Conteúdo informativo, sem substituição de orientação jurídica individual. A viabilidade da venda depende da análise documental do espólio e do imóvel.
+
+## Fontes oficiais
+
+- CNJ — Resolução nº 571/2024 (inclui o art. 11-A) (https://atos.cnj.jus.br/atos/detalhar/5705).
+- CNJ — Resolução nº 35/2007 consolidada (https://atos.cnj.jus.br/atos/detalhar/179).
+- Código Civil (Lei nº 10.406/2002), arts. 1.793 e 1.794 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm).
+- Código de Processo Civil (Lei nº 13.105/2015), art. 619, I (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm).
+
+## Leitura relacionada
+Inventário em cartório com herdeiro menor ou testamento: quando é possível? (https://rumosadv.com.br/artigos/inventario-cartorio-herdeiro-menor-campinas/)
+Herdei um imóvel sem escritura: ele pode entrar no inventário? (https://rumosadv.com.br/artigos/herdei-imovel-sem-escritura-inventario/)
+Ver todos os artigos (https://rumosadv.com.br/artigos/)
+
+---
+
 URL: https://rumosadv.com.br/artigos/whatsapp-banido-restricao-temporaria-ou-banimento/
 Atualizado em: 2026-12-05
 Resumo: A mensagem na tela diz se o WhatsApp só restringiu sua conta por um tempo ou se baniu o número. Veja a diferença, como pedir análise e quando a Justiça manda reativar.
