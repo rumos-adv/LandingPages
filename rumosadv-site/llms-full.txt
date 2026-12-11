@@ -11225,9 +11225,9 @@ We guide non-resident heirs through CPF issuance, Hague Apostille + sworn transl
 
 3
 
-### ITCMD Tax, Deed & Transfer
+### ITCMD Tax, Transfer & Repatriation
 
-We handle the state inheritance tax (ITCMD) filing, draft the public probate deed (Escritura de Inventário), and register real estate titles in the heirs' names.
+We handle the state inheritance tax (ITCMD) filing, draft the public probate deed (Escritura de Inventário), register real estate titles in the heirs' names, and guide the Central Bank FX documentation required to legally repatriate inherited funds abroad.
 
 Quick Triage
 
@@ -11328,7 +11328,7 @@ Step-by-Step Legal Checklist
 
 ## How buying property in Brazil works
 
-Unlike common-law countries, Brazil does not use title insurance or escrow agents by default. Protection comes from pre-closing legal verification and formal registration.
+Unlike common-law countries — and unlike European notaries — a Brazilian notary (tabelião) does not act as your attorney or investigate seller lawsuits, and Brazil has no default title insurance. Protection comes from independent due diligence, bilingual contract review, and formal registration.
 
 1
 
@@ -11338,15 +11338,15 @@ Every foreign buyer needs a Brazilian CPF. Before signing any binding agreement,
 
 2
 
-### Seller Debt & Contract Due Diligence
+### Seller Debt & Bilingual Contract Review
 
-We audit federal, state, municipal, civil, and labor court certificates for the seller (and previous owners when required), plus condominium and IPTU tax clearances, and rewrite one-sided broker drafts to protect your deposit.
+We audit federal, state, municipal, civil, and labor court certificates for the seller (and previous owners when required), plus condominium and IPTU clearances, and deliver a bilingual review of the purchase agreement before you sign.
 
 3
 
-### FX Transfer, Deed & Registration
+### FX Transfer, Repatriation & Registration
 
-Funds enter via a regulated FX bank, municipal ITBI tax is paid, the Public Deed (Escritura Pública) is signed (in person or via Power of Attorney), and ownership is registered on the matrícula.
+Funds enter via a regulated FX bank (properly registered with Brazil's Central Bank so you can legally repatriate proceeds upon a future sale), ITBI tax is paid, the Public Deed is signed, and ownership is registered on the matrícula.
 
 Key Rules for Foreigners
 
@@ -11468,7 +11468,7 @@ Paso a Paso Legal
 
 ## Cómo comprar un inmueble en Brasil con seguridad
 
-En Brasil la inmobiliaria intermedia la venta, pero no garantiza la situación jurídica del vendedor. La seguridad depende de tres etapas antes de escriturar.
+A diferencia de Europa, el escribano brasileño (tabelião) no investiga juicios laborales o fiscales del vendedor ni actúa como tu abogado. La seguridad depende de una auditoría independiente, revisión bilingüe del contrato y registro formal.
 
 1
 
@@ -11478,15 +11478,15 @@ El primer paso es obtener el CPF (registro fiscal brasileño). Antes de firmar c
 
 2
 
-### Due Diligence del Vendedor
+### Due Diligence y Contrato Bilingüe
 
-Verificamos certificados federales, estatales, municipales, juicios civiles y laborales del vendedor (y de sus empresas cuando corresponde), además de deudas de expensas e impuesto municipal (IPTU).
+Verificamos certificados federales, estatales, municipales, juicios civiles y laborales del vendedor, deudas de expensas e IPTU, y realizamos la revisión bilingüe del boleto antes de que firmes en portugués.
 
 3
 
-### Cambio, Escritura e Inscripción
+### Cambio, Repatriación e Inscripción
 
-Los fondos ingresan por entidad financiera autorizada, se paga el impuesto de transmisión (ITBI), se firma la Escritura Pública (presencial o por poder) y se registra en la matrícula definitiva.
+Los fondos ingresan por entidad financiera autorizada (con registro cambiario regular ante el Banco Central para permitir la futura repatriación al vender), se paga el ITBI, se firma la Escritura Pública y se registra en la matrícula.
 
 Reglas Clave
 
@@ -11601,9 +11601,9 @@ Orientamos la emisión del CPF para herederos en el exterior, el apostillado y t
 
 3
 
-### ITCMD, Escritura y Registro
+### ITCMD, Registro y Repatriación
 
-Gestionamos el impuesto estatal ITCMD, la escritura pública de inventario y la inscripción definitiva de los inmuebles a nombre de los herederos.
+Gestionamos el impuesto estatal ITCMD, la escritura pública de inventario, la inscripción definitiva de los inmuebles y la documentación cambiaria ante el Banco Central para repatriar legalmente los fondos heredados al exterior.
 
 Contacto Rápido
 
@@ -11676,13 +11676,13 @@ Prepara il messaggio in 2 clic
 Leggi la guida legale
 
 Risposta Diretta
-Sì, i cittadini italiani e svizzeri possono comprare casa o appartamento in Brasile anche senza residenza, tramite passaporto valido, codice fiscale brasiliano (CPF) e bonifico bancario regolamentato. Poiché in Brasile non esiste l'assicurazione sul titolo e i debiti fiscali o giudiziari del venditore possono colpire l'immobile venduto, è indispensabile eseguire una due diligence indipendente sulla matrícula e sui certificati del venditore prima di versare la caparra.
+Sì, i cittadini italiani e svizzeri possono comprare casa o appartamento in Brasile anche senza residenza, tramite passaporto valido, codice fiscale brasiliano (CPF) e bonifico bancario regolamentato. A differenza del notaio italiano, il notaio brasiliano (tabelião) non verifica i debiti fiscali o le cause giudiziarie del venditore: per questo una due diligence indipendente, la revisione bilingue del contratto e la corretta registrazione valutaria presso il Banco Central (per il futuro rimpatrio del capitale) sono indispensabili prima della caparra.
 
 1
 
-### Controllo Matrícula e Debiti
+### Matrícula, Debiti e Contratto Bilingue
 
-Richiediamo la matrícula aggiornata al Registro Immobiliare e auditiamo cause civili, fiscali e del lavoro a carico del venditore prima della firma del preliminare.
+Richiediamo la matrícula aggiornata, auditiamo cause civili, fiscali e del lavoro del venditore, e forniamo la revisione bilingue del preliminare prima della firma e del bonifico valutario.
 
 2
 
@@ -11787,13 +11787,13 @@ Préparer mon message en 2 clics
 Consulter le guide juridique
 
 Réponse Directe
-Oui, un ressortissant étranger non résident peut acheter librement un bien immobilier urbain au Brésil avec un passeport valide, un CPF brésilien et un transfert de fonds via une banque de change agréée. Comme le notaire brésilien ne joue pas le même rôle d'audit complet qu'un notaire européen et que les dettes fiscales ou sociales du vendeur peuvent atteindre le bien, une due diligence juridique indépendante avant le compromis est essentielle.
+Oui, un ressortissant étranger non résident peut acheter librement un bien immobilier urbain au Brésil avec un passeport valide, un CPF brésilien et un transfert de fonds via une banque de change agréée. Contrairement au notaire français, le notaire brésilien (tabelião) n'audite pas les dettes fiscales ou prud'homales du vendeur: une due diligence indépendante, une révision bilingue du compromis et un enregistrement de change conforme à la Banque Centrale (pour sécuriser le rapatriement futur du capital lors de la revente) sont essentiels.
 
 1
 
-### Audit de Matrícula et Vendeur
+### Audit, Contrat Bilingue et Change
 
-Vérification de la matrícula à jour au Registre Foncier, hypothèques, saisies et certificats judiciaires, fiscaux et prud'homaux du vendeur avant tout acompte.
+Vérification de la matrícula et des certificats judiciaires/fiscaux du vendeur, révision bilingue du compromis et encadrement du transfert bancaire pour faciliter tout rapatriement futur.
 
 2
 
