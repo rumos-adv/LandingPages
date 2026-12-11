@@ -5240,6 +5240,74 @@ Atualizado em 7 de dezembro de 2026. Conteúdo informativo. A solução depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/conta-anuncios-restrita-vs-instagram-desativado-meta/
+Atualizado em: 2026-12-11
+Resumo: Entenda a diferença entre conta de anúncios restrita no Meta Ads, portfólio empresarial bloqueado e perfil do Instagram desativado, quais provas guardar e quando cabe medida judicial.
+
+Contas e plataformas digitais · Meta Ads e Instagram
+
+# Conta de anúncios restrita ou Instagram desativado na Meta: qual a diferença e o que fazer
+Por Dr. Rodrigo Moura Silva, OAB/SP 188.004
+Publicado em 11 de dezembro de 2026.
+
+Nem todo bloqueio na Meta tem o mesmo alcance: restringir a conta de anúncios, bloquear o Portfólio Empresarial (BM) e desativar o perfil do Instagram são medidas distintas, com caminhos diferentes de solução. Identificar exatamente qual ativo foi atingido na tela de "Qualidade da Conta" evita erros que ampliam a punição, como criar contas paralelas no mesmo CPF ou CNPJ, e define quais provas devem ser preservadas antes de qualquer medida administrativa ou judicial.
+
+Muitas empresas procuram orientação dizendo que "o Instagram caiu", quando na verdade o perfil continua no ar e o bloqueio está no Gerenciador de Negócios ou na conta de anúncios. Separar os três níveis poupa tempo e evita agravamento.
+
+## Os 3 níveis de bloqueio dentro do ecossistema Meta
+
+- Conta de anúncios restrita ou desativada: o perfil do Instagram continua acessível para postagens e mensagens, mas não é possível impulsionar nem rodar campanhas pagas. Costuma ocorrer por suposta violação de políticas de publicidade, divergência de pagamento ou erro de revisão automática.
+- Portfólio Empresarial (Business Manager) restrito: o bloqueio atinge o "guarda-chuva" da empresa. Mesmo que o perfil do Instagram esteja intacto, ele fica preso ao portfólio restrito, impedindo desvincular ativos, gerenciar páginas ou conectar o WhatsApp Business API.
+- Perfil do Instagram suspenso ou desativado: o próprio @ sai do ar (ou fica bloqueado no login) por alegada violação dos Termos de Uso ou Diretrizes da Comunidade, interrompendo inclusive o atendimento orgânico.
+
+## O que nunca fazer logo depois do aviso
+
+- Não crie contas de anúncios ou BMs paralelos às pressas: o algoritmo identifica o mesmo cartão, domínio, pixel ou administrador e costuma aplicar bloqueio definitivo por tentativa de contornar sistemas.
+- Não apague anúncios nem altere administradores antes de registrar provas: primeiro salve prints da tela de "Qualidade da Conta" (Business Support Home), dos IDs da conta de anúncios e do portfólio, e dos anúncios supostamente reprovados.
+
+## Quais provas guardar para a análise jurídica
+Antes de acionar o suporte ou avaliar medida judicial, reúna em uma pasta:
+
+- Prints completos da Central de Suporte para Empresas (Qualidade da Conta) mostrando o ID da conta de anúncios, o ID do Portfólio Empresarial e a mensagem exata de restrição;
+- Protocolos dos pedidos de análise enviados à Meta e as respostas recebidas (especialmente quando a plataforma responde de forma genérica sem apontar qual anúncio ou conduta violou a política);
+- Comprovantes de faturamento, recibos de pagamento e eventual saldo pré-pago retido na conta de anúncios;
+- Cartão CNPJ e demonstração do histórico regular de operação da empresa no canal.
+
+## Quando a via judicial costuma ser avaliada
+Quando o bloqueio ocorre de forma abrupta sem indicação clara do motivo, a revisão administrativa retorna apenas mensagem padronizada e há prejuízo operacional comprovado (ou saldo pré-pago retido), o caso pode ser examinado à luz do dever de informação e da boa-fé contratual (Código Civil, Marco Civil da Internet e, quando aplicável, Código de Defesa do Consumidor). A viabilidade de tutela de urgência depende sempre da prova documental de cada caso.
+
+## Perguntas frequentes
+
+### Se minha conta de anúncios for restrita, eu perco o perfil do Instagram?
+Não necessariamente. Na restrição apenas de anúncios, o perfil do Instagram costuma permanecer ativo organicamente, mas perde a capacidade de impulsionar publicações ou rodar campanhas no Meta Ads até a regularização.
+
+### Criar outra conta de anúncios no mesmo CPF ou CNPJ resolve o bloqueio?
+Em regra, não. A Meta costuma interpretar a criação de ativos paralelos após uma restrição como tentativa de burlar sistemas (circumventing systems), o que pode ampliar o bloqueio para todo o portfólio empresarial e para os perfis vinculados.
+
+### O que fazer se a Meta retiver saldo pré-pago em uma conta de anúncios desativada?
+É importante salvar os extratos de faturamento, recibos de pagamento e prints da tela de bloqueio para solicitar formalmente a revisão e o reembolso administrativo ou, em caso de recusa injustificada, avaliar a restituição judicial.
+
+### Quando cabe ação judicial contra bloqueio na Meta?
+Quando há bloqueio abrupto sem indicação objetiva da violação cometida, recusa genérica após pedido administrativo e comprovação de impacto real à atividade comercial da empresa ou profissional.
+
+## Está com perfil ou portfólio empresarial travado na Meta?
+A Rumos Advocacia analisa o tipo de bloqueio, os protocolos administrativos e os documentos da conta com atendimento online em todo o Brasil.
+Ver página sobre Instagram e Meta (https://rumosadv.com.br/instagram-suspenso/)
+Conteúdo informativo, sem substituição de orientação jurídica individual. Cada bloqueio exige diagnóstico prévio dos ativos e das políticas aplicáveis.
+
+## Fontes oficiais
+
+- Marco Civil da Internet (Lei nº 12.965/2014) (https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm).
+- Código de Defesa do Consumidor (Lei nº 8.078/1990) (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm).
+- Código Civil (Lei nº 10.406/2002), arts. 421 e 422 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm).
+
+## Leitura relacionada
+Instagram preso em portfólio empresarial restrito da Meta: o que fazer (https://rumosadv.com.br/artigos/instagram-preso-portfolio-empresarial-restrito-meta/)
+Instagram travado na verificação em duas etapas ou selfie: o que fazer (https://rumosadv.com.br/artigos/instagram-travado-verificacao-duas-etapas-selfie/)
+Ver todos os artigos (https://rumosadv.com.br/artigos/)
+
+---
+
 URL: https://rumosadv.com.br/artigos/conta-bloqueada-40-salarios-minimos-impenhoravel-tema-1285/
 Atualizado em: 2026-12-05
 Resumo: Em outubro de 2026, o STJ fixou o Tema 1285: até 40 salários mínimos em poupança, conta corrente ou investimento de reserva são impenhoráveis, com exceções. Veja o que entra, o que fica de fora e o prazo de 5 dias para pedir o desbloqueio.
@@ -6434,6 +6502,73 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/divorcio-videoconferencia-e-notariado-exterior/
+Atualizado em: 2026-12-11
+Resumo: Dá para fazer divórcio consensual em cartório por videoconferência pelo e-Notariado morando em outra cidade ou no exterior? Veja requisitos, certificado notarizado e procuração pública.
+
+Divórcio extrajudicial · Brasil e exterior
+
+# Divórcio por videoconferência pelo e-Notariado: dá para fazer morando no exterior?
+Por Dr. Rodrigo Moura Silva, OAB/SP 188.004
+Publicado em 11 de dezembro de 2026.
+
+Sim, brasileiros que moram em cidades diferentes ou no exterior podem fazer o divórcio consensual em cartório sem viajar ao Brasil. A escritura pública pode ser assinada por videoconferência na plataforma nacional e-Notariado, utilizando certificado digital notarizado (ou ICP-Brasil), com assistência obrigatória de advogado (art. 733 do CPC). Quando não for possível emitir o certificado digital, a alternativa é a procuração pública lavrada em consulado brasileiro ou apostilada, observada a validade de 30 dias prevista no art. 36 da Resolução CNJ nº 35/2007.
+
+Para casais que se mudaram para os Estados Unidos, Europa ou outras regiões do Brasil e precisam encerrar o vínculo conjugal de forma rápida e documentada, o procedimento notarial eletrônico elimina deslocamentos e custos de passagem.
+
+## Requisitos básicos para o divórcio consensual em cartório
+O divórcio extrajudicial online segue os mesmos requisitos legais do presencial (art. 733 do Código de Processo Civil e Resolução CNJ nº 35/2007):
+
+- Consenso total entre os cônjuges quanto ao divórcio, eventual alteração de nome, pensão entre cônjuges e partilha de bens (ou opção por deixar a partilha para momento posterior);
+- Assistência obrigatória de advogado (pode ser o mesmo profissional para ambos ou um para cada parte);
+- Filhos menores ou incapazes: pela Resolução CNJ nº 571/2024 (art. 34, § 2º), o cartório pode lavrar a escritura mesmo com filhos menores, desde que guarda, convivência e alimentos já tenham sido resolvidos previamente na Justiça.
+
+## Como funciona a assinatura por videoconferência pelo e-Notariado
+A plataforma e-Notariado, regulamentada pelo CNJ, permite lavrar escrituras públicas 100% eletrônicas. O passo a passo envolve:
+
+- Emissão do Certificado Digital Notarizado: cada parte que ainda não possui certificado ICP-Brasil solicita a emissão do certificado notarizado junto a um tabelionato credenciado (inclusive por videoconferência, conforme as normas do CNJ);
+- Aprovação da minuta da escritura: o advogado envia os documentos, confere o regime de bens, eventual partilha e os termos do acordo com o tabelião;
+- Videoconferência gravada e assinatura digital: em dia e horário agendados, os cônjuges e o advogado entram na sala virtual do tabelionato, confirmam livremente a vontade de se divorciar e assinam a escritura pelo aplicativo do e-Notariado.
+
+## Alternativa: procuração pública (atenção ao prazo de 30 dias)
+Se um dos cônjuges morando no exterior preferir ser representado por procurador no Brasil, o art. 36 da Resolução CNJ nº 35/2007 exige procuração pública com poderes especiais e expressos, contendo as cláusulas essenciais do divórcio (nome, partilha e eventuais alimentos) e prazo de validade de 30 dias.
+A procuração pode ser lavrada no Consulado do Brasil no país de residência ou perante notário local, com Apostila de La Haye, tradução juramentada e registro em Cartório de Títulos e Documentos no Brasil.
+
+## Depois da escritura: averbação do divórcio
+A escritura pública eletrônica tem o mesmo valor jurídico da escritura física. Após a assinatura, ela deve ser apresentada ao Cartório de Registro Civil onde o casamento está registrado para a averbação do divórcio na certidão de casamento e, havendo imóveis partilhados, ao Cartório de Registro de Imóveis competente.
+
+## Perguntas frequentes
+
+### Preciso viajar ao Brasil para assinar a escritura de divórcio?
+Não, quando o divórcio é consensual. A escritura pública pode ser assinada remotamente por videoconferência na plataforma e-Notariado (com certificado digital notarizado ou ICP-Brasil) ou por meio de procuração pública específica.
+
+### Qual é o prazo de validade da procuração pública para divórcio em cartório?
+Pelo art. 36 da Resolução CNJ nº 35/2007, a procuração pública outorgada para representar cônjuge na escritura de divórcio deve conter poderes especiais e expressos, descrição das cláusulas essenciais e prazo de validade de 30 dias.
+
+### Dá para fazer divórcio online pelo e-Notariado tendo filhos menores?
+Sim, desde que as questões de guarda, convivência e pensão alimentícia já tenham sido previamente decididas na Justiça e constem da escritura, conforme o art. 34, § 2º, da Resolução CNJ nº 35/2007 (alterada pela Resolução CNJ nº 571/2024).
+
+### Os dois cônjuges precisam estar no mesmo país para a videoconferência?
+Não. Cada cônjuge e o advogado podem participar da videoconferência de cidades ou países diferentes, desde que possuam certificado digital válido aceito pelo e-Notariado.
+
+## Precisa organizar um divórcio em cartório à distância?
+A Rumos Advocacia, em Campinas/SP e com atendimento online para o Brasil e o exterior, analisa os documentos, orienta a emissão do certificado no e-Notariado e conduz a escritura de divórcio consensual.
+Ver página sobre Divórcio em Cartório (https://rumosadv.com.br/divorcio/)
+Conteúdo informativo, sem substituição de orientação jurídica individual. A viabilidade do ato eletrônico depende da conferência documental e das regras do tabelionato competente.
+
+## Fontes oficiais
+
+- Código de Processo Civil (Lei nº 13.105/2015), art. 733 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm).
+- CNJ — Resolução nº 35/2007 consolidada (arts. 33 a 36) (https://atos.cnj.jus.br/atos/detalhar/179).
+- CNJ — Resolução nº 571/2024 (https://atos.cnj.jus.br/atos/detalhar/5705).
+
+## Leitura relacionada
+Divórcio em cartório com filho menor de idade: quando pode e como fazer (https://rumosadv.com.br/artigos/divorcio-cartorio-com-filho-menor-resolucao-cnj-571/)
+Herdeiros em cidades diferentes ou no exterior: como organizar o inventário? (https://rumosadv.com.br/artigos/herdeiros-cidades-diferentes-inventario/)
+Ver todos os artigos (https://rumosadv.com.br/artigos/)
+
+---
+
 URL: https://rumosadv.com.br/artigos/doacao-imovel-reserva-usufruto-itcmd-sp/
 Atualizado em: 2026-12-06
 Resumo: Veja o que muda na propriedade, as duas opções de pagamento do ITCMD paulista e como calcular o imposto que fica para depois.
@@ -7545,16 +7680,16 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/herdeiros-cidades-diferentes-inventario/
-Atualizado em: 2026-10-24
-Resumo: Veja como organizar documentos, participação remota e procurações no inventário com herdeiros em cidades diferentes, com orientação jurídica.
+Atualizado em: 2026-12-11
+Resumo: Herdeiros em outras cidades ou no exterior podem fazer inventário em cartório sem viajar? Veja como funciona a assinatura pelo e-Notariado e a procuração consular ou apostilada.
 
 Inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
 
-# Herdeiros em cidades diferentes: como organizar o inventário?
+# Herdeiros em cidades diferentes ou no exterior: como organizar o inventário?
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 24 de outubro de 2026
+Publicado em 24 de outubro de 2026 · Atualizado em 11 de dezembro de 2026
 
 Herdeiros que moram em cidades diferentes podem organizar o mesmo inventário sem começar pela compra de passagens. O primeiro passo é identificar os participantes, reunir os documentos e avaliar com o advogado como cada pessoa poderá participar. Conforme o caso, a assinatura pode ocorrer presencialmente, por ato eletrônico no e-Notariado ou por representação com procuração adequada.
 
@@ -7596,6 +7731,16 @@ O art. 12 da Resolução CNJ nº 35/2007 (https://atos.cnj.jus.br/atos/detalhar/
 Peça ao advogado que confira os poderes necessários e a minuta antes da emissão. A procuração deve ser compatível com o inventário e com as decisões que o representante poderá tomar. Ser a pessoa que organiza os documentos ou o advogado que assiste o caso não dispensa essa definição quando houver representação.
 
 Se a própria procuração for eletrônica, o Código Nacional de Normas também disciplina a competência para sua lavratura. O fato de o procurador estar em outra cidade não permite escolher qualquer tabelionato para emitir o instrumento remotamente.
+
+## E quando há herdeiros morando no exterior?
+
+Herdeiros brasileiros ou estrangeiros que residem fora do Brasil também podem participar do inventário em cartório sem precisar viajar. Existem dois caminhos práticos, conforme a documentação de cada herdeiro:
+
+- Assinatura digital por videoconferência no e-Notariado: quem possui CPF ativo e documento brasileiro válido pode emitir o certificado digital notarizado (ou usar certificado ICP-Brasil) e assinar a escritura pública diretamente na videoconferência com o tabelião, de qualquer país;
+
+- Procuração pública no exterior: quando não é possível usar o e-Notariado (ou para herdeiro estrangeiro), a procuração pública com poderes especiais pode ser lavrada no Consulado do Brasil no país de residência ou perante notário local, acompanhada de Apostila de La Haye, tradução juramentada e registro em Cartório de Títulos e Documentos no Brasil.
+
+Certidões de casamento ou nascimento emitidas no exterior também precisam de apostilamento e tradução juramentada antes da lavratura da escritura.
 
 ## A distância não resolve divergências entre os herdeiros
 
@@ -10273,6 +10418,74 @@ Não. O possível dever de indenizar depende das circunstâncias e não decorre 
 - Divórcio com imóvel financiado: partilha (https://rumosadv.com.br/artigos/divorcio-imovel-financiado-partilha/)
 Informações sobre a atuação da Rumos nesta frente (https://rumosadv.com.br/divorcio/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/terreno-de-marinha-foro-laudemio-compra-imovel/
+Atualizado em: 2026-12-11
+Resumo: Vai comprar imóvel no litoral ou no Nordeste? Entenda o que é terreno de marinha, a diferença entre ocupação e aforamento, quanto custa o laudêmio e o que conferir na matrícula e na SPU.
+
+Imóveis e due diligence · Litoral e todo o Brasil
+
+# Terreno de marinha, foro e laudêmio na compra de imóvel no litoral
+Por Dr. Rodrigo Moura Silva, OAB/SP 188.004
+Publicado em 11 de dezembro de 2026.
+
+Terreno de marinha é a faixa de 33 metros medida a partir da linha do preamar médio de 1831 ao longo da costa, rios e lagoas com influência de maré, pertencente à União (Decreto-Lei nº 9.760/1946). Quem compra casa ou apartamento nessa faixa não adquire a propriedade plena do solo, mas o domínio útil (aforamento) ou a inscrição de ocupação. Antes de pagar sinal, é indispensável conferir a matrícula, o cadastro RIP na SPU, eventuais débitos anuais e o custo do laudêmio de 5%.
+
+Em compras no litoral paulista, catarinense, carioca e especialmente no Nordeste (Fortaleza, Natal, Recife, Salvador e praias vizinhas), o comprador muitas vezes só descobre que o imóvel está em terreno de marinha na hora de lavrar a escritura, quando surge uma guia inesperada da SPU.
+
+## Aforamento ou ocupação: qual é a diferença?
+Os imóveis situados em terreno de marinha (ou acrescidos de marinha) costumam estar vinculados à Secretaria do Patrimônio da União (SPU) sob dois regimes principais:
+
+- Aforamento (enfiteuse): a União mantém o domínio direto (17%) e o particular detém o domínio útil (83%), com maior estabilidade jurídica e pagamento de foro anual (em regra 0,6% sobre o valor do domínio pleno do terreno).
+- Ocupação: o particular tem apenas a inscrição de ocupante regular reconhecido pela União, pagando taxa de ocupação anual (2% ou 5%, conforme a data de inscrição na SPU).
+Há também imóveis no litoral que possuem apenas fração ideal em terreno de marinha (parte alodial e parte de marinha), o que precisa constar de forma clara na matrícula e no cálculo do imposto.
+
+## Foro, taxa de ocupação e o laudêmio de 5%
+Além do ITBI municipal, da escritura e do registro, a transferência onerosa de imóvel em terreno de marinha exige o recolhimento do laudêmio. Pelo art. 3º do Decreto-Lei nº 2.398/1987 (com a redação dada pela Lei nº 13.465/2017), o laudêmio corresponde a 5% sobre o valor atualizado do domínio pleno do terreno, excluídas as benfeitorias (ou seja, incide sobre o valor da terra, não sobre a construção averbada).
+Pela regra legal, o responsável pelo pagamento do laudêmio é o vendedor, mas é comum contratos padrão de imobiliária tentarem transferir esse custo ao comprador. Por isso, a cláusula de custos precisa ser revisada antes da assinatura.
+
+## Sem CAT da SPU, não sai escritura definitiva
+Para transferir o domínio útil ou a ocupação no Tabelionato de Notas, é obrigatória a emissão prévia da Certidão de Autorização para Transferência (CAT) pela SPU. A CAT só é liberada após a quitação do laudêmio e de eventuais parcelas vencidas de foro ou taxa de ocupação vinculadas ao número de RIP (Registro Imobiliário Patrimonial) do imóvel.
+Após o registro da escritura no Cartório de Registro de Imóveis, o comprador também precisa atualizar a titularidade diretamente na SPU (transferência de titularidade do RIP) dentro do prazo legal para evitar multas cadastrais.
+
+## O que conferir na due diligence antes de pagar o sinal
+
+- Matrícula atualizada: verificar se consta averbação de terreno de marinha, regime de aforamento ou ocupação e se a construção está regularmente averbada (o que impacta o cálculo do laudêmio).
+- Número do RIP e certidão negativa na SPU: checar se há débitos de foro ou taxa de ocupação em aberto ou inscritos em dívida ativa da União.
+- Cláusula expressa sobre quem paga o laudêmio: deixar claro no contrato preliminar que o laudêmio e eventuais atrasados da SPU são de responsabilidade do vendedor, condicionando o pagamento final à emissão da CAT.
+- Cuidado com áreas sem matrícula: no litoral, é comum oferecerem lotes de praia apenas por "cessão de posse" sem registro nem cadastro na SPU, cenário de alto risco patrimonial.
+
+## Perguntas frequentes
+
+### Comprar imóvel em terreno de marinha é ilegal ou inseguro?
+Não é ilegal, mas exige cuidados específicos. O imóvel pode ser negociado regularmente desde que esteja cadastrado na Secretaria do Patrimônio da União (SPU), sem débitos de foro ou taxa de ocupação, e com emissão da Certidão de Autorização para Transferência (CAT) antes da escritura.
+
+### Qual é a diferença entre aforamento (foro) e ocupação na SPU?
+No aforamento, o particular detém o domínio útil do imóvel e paga o foro anual (em regra 0,6% sobre o valor do terreno). Na ocupação, há reconhecimento precário de posse sobre bem da União, com pagamento de taxa de ocupação anual (2% ou 5%, conforme a data de inscrição).
+
+### Quem paga o laudêmio na compra e venda de imóvel em terreno de marinha?
+Em regra, a lei atribui o pagamento do laudêmio (5% sobre o valor atualizado do domínio pleno do terreno, excluídas as benfeitorias, conforme Decreto-Lei nº 2.398/1987) ao vendedor, salvo estipulação contratual diversa entre as partes.
+
+### Dá para transferir o imóvel no cartório sem quitar débitos da SPU?
+Não. O tabelião não pode lavrar a escritura definitiva de transferência de imóvel da União sem a Certidão de Autorização para Transferência (CAT) expedida pela SPU, que exige a quitação do laudêmio e dos débitos patrimoniais anteriores.
+
+## Vai comprar imóvel no litoral ou no Nordeste?
+Antes de pagar o sinal, a Rumos Advocacia realiza a due diligence completa da matrícula, da situação na SPU e das certidões dos vendedores com atendimento 100% digital em todo o Brasil.
+Ver página de Due Diligence Imobiliária (https://rumosadv.com.br/due-diligence-imobiliaria/)
+Conteúdo informativo, sem substituição de orientação jurídica individual. Os cálculos de foro, taxa de ocupação e laudêmio dependem do cadastro oficial na SPU.
+
+## Fontes oficiais
+
+- Decreto-Lei nº 9.760/1946 (bens imóveis da União) (https://www.planalto.gov.br/ccivil_03/decreto-lei/del9760.htm).
+- Decreto-Lei nº 2.398/1987, art. 3º (laudêmio e transferência) (https://www.planalto.gov.br/ccivil_03/decreto-lei/del2398.htm).
+- Lei nº 13.465/2017 (alterações no cálculo do laudêmio) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm).
+
+## Leitura relacionada
+Como não cair em golpe na compra de um imóvel: checklist antes do sinal (https://rumosadv.com.br/artigos/como-nao-cair-em-golpe-compra-imovel/)
+Penhora ou indisponibilidade na matrícula: é possível comprar ou vender? (https://rumosadv.com.br/artigos/imovel-penhora-indisponibilidade-campinas/)
+Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
