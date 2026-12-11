@@ -7748,7 +7748,7 @@ Conteúdo informativo; precedentes dependem de aplicação ao caso concreto e n�
 ---
 
 URL: https://rumosadv.com.br/artigos/imovel-penhora-indisponibilidade-campinas/
-Atualizado em: 2026-11-04
+Atualizado em: 2026-12-10
 Resumo: A matrícula do imóvel mostra penhora ou indisponibilidade? Veja a diferença, riscos de uma compra e documentos a conferir em Campinas.
 
 Imóveis e patrimônio · Campinas e região
@@ -7804,6 +7804,14 @@ O inventário, a copropriedade, o usufruto ou a utilização do imóvel como mor
 ## Documentos úteis para avaliar o caso
 
 Reúna a matrícula atualizada, o instrumento de compra e venda ou de aquisição, o número do processo e, quando disponíveis, a decisão que originou a restrição, os comprovantes de pagamento, o recibo da prenotação e a nota de exigências do cartório. Em Campinas, é importante identificar o Registro de Imóveis competente para a localização do bem; não é qualquer cartório da cidade que mantém sua matrícula. No primeiro contato, relate o problema sem enviar senhas ou dados pessoais desnecessários.
+
+## Due diligence antes do sinal: o que conferir para não cair em golpe
+
+Mesmo quando a matrícula ainda não mostra uma penhora formal, vale realizar uma auditoria prévia (due diligence imobiliária) antes de entregar qualquer sinal. Três verificações reduzem drasticamente o risco de perder dinheiro:
+
+- Averbação premonitória (art. 828 do CPC): o credor pode averbar na matrícula a simples distribuição de uma ação de execução antes mesmo da penhora. Se houver averbação premonitória, a venda posterior pode ser presumida em fraude à execução.
+- Certidões do vendedor e de suas empresas: conferir ações cíveis, trabalhistas, execuções fiscais e protestos do vendedor (e, conforme o caso, de proprietários anteriores) ajuda a identificar dívidas que ainda não chegaram à matrícula, observada a regra de concentração dos atos na matrícula (Lei nº 13.097/2015).
+- Pagamento direto ao titular registral e registro imediato: nunca transferir sinal para conta de terceiro sem justificativa documental clara e nunca deixar a aquisição apenas em contrato particular sem levar a escritura pública a registro no Cartório de Imóveis.
 
 ## Perguntas frequentes
 
@@ -8106,6 +8114,80 @@ Até 20 salários mínimos, a parte pode ir sozinha. Acima disso, até o teto de
 - Instagram ou WhatsApp Business do negócio suspenso: o que fazer (https://rumosadv.com.br/artigos/instagram-whatsapp-business-suspenso-empresa/)
 - Conta suspensa em marketplace e redes sociais (https://rumosadv.com.br/marketplace/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/instagram-travado-verificacao-duas-etapas-selfie/
+Atualizado em: 2026-12-10
+Resumo: Ficou preso na verificação em duas etapas (2FA) ou na selfie em vídeo do Instagram sem resposta do suporte? Veja como tentar a via oficial, quais provas guardar e quando cabe medida judicial.
+
+Contas e plataformas digitais · Atendimento online
+
+# Instagram travado na verificação em duas etapas ou selfie: o que fazer
+Por Dr. Rodrigo Moura Silva, OAB/SP 188.004
+Publicado em 10 de dezembro de 2026.
+
+Ficar preso na verificação em duas etapas (2FA) ou em loop de selfie em vídeo não significa, por si só, que a conta foi banida por violação de regras. Na maioria dos casos, o bloqueio ocorre após troca ou perda de celular, invasão com alteração do autenticador ou falha do sistema automatizado em reconhecer contas comerciais sem fotos do titular. Quando os canais oficiais da Meta não resolvem em prazo razoável, a preservação de provas permite avaliar medida judicial para restabelecimento do acesso.
+
+Diferente da suspensão por suposta violação de diretrizes, quem fica preso no 2FA ainda tem o perfil no ar, mas não consegue entrar nem gerenciar mensagens, anúncios ou clientes.
+
+## Por que a conta trava na verificação em duas etapas ou na selfie
+Três situações concentram quase todos os bloqueios de acesso sem punição formal:
+
+- Troca ou perda de celular sem códigos reserva: o usuário desinstala o aplicativo autenticador ou perde o chip, e o SMS de confirmação não chega.
+- Invasão silenciosa: um terceiro entra na conta, ativa a própria verificação em duas etapas e o titular legítimo fica barrado mesmo sabendo a senha anterior.
+- Selfie em vídeo em conta comercial: o fluxo automático compara o vídeo enviado com fotos publicadas no perfil. Em contas de loja, clínica ou escritório, onde há apenas logotipos e produtos, a validação costuma ser recusada em sequência.
+
+## O que tentar pelos canais oficiais antes de partir para outra medida
+Antes de qualquer medida externa, é importante registrar tentativas reais pelos caminhos da plataforma:
+
+- Códigos de recuperação: verificar se os códigos de 8 dígitos salvos na ativação do 2FA ainda funcionam em outro dispositivo ou navegador já conectado.
+- Fluxo oficial de conta invadida ou sem acesso: utilizar a página oficial instagram.com/hacked e, quando disponível, a Central de Contas ligada ao Facebook ou ao Meta Business Suite.
+- Suporte de anúncios (quando há conta comercial ativa): se o perfil está vinculado a um Gerenciador de Negócios com histórico de anúncios, abrir chamado formal pelo chat de suporte da Meta e anotar o número do protocolo.
+O que não se deve fazer é contratar terceiros na internet que prometem "desbloquear 2FA" mediante pagamento ou envio de senha, pois isso agrava o risco de golpe e de perda definitiva da conta.
+
+## Quais provas guardar hoje
+O erro mais comum é tentar dezenas de vezes sem registrar nada. Caso precise demonstrar a falha de atendimento ou a titularidade em juízo, guarde em uma pasta organizada:
+
+- Prints ou gravação de tela mostrando o erro do código, a tela de 2FA ou os e-mails automáticos recusando a selfie, sempre com data e hora visíveis;
+- E-mails antigos da Meta comprovando que aquele endereço era o cadastrado na conta (inclusive alertas de alteração de senha ou e-mail que você não reconheceu);
+- Números de protocolo de atendimento no Meta Business Suite ou comprovantes de pagamento de anúncios vinculados ao perfil;
+- Boletim de ocorrência eletrônico, sempre que houver indício de invasão por terceiros;
+- No caso de contas profissionais, registros objetivos do impacto comercial (mensagens de clientes perdidas, campanhas ativas travadas ou dependência do canal de atendimento).
+
+## Quando cabe pedido judicial para restabelecer o acesso
+Quando o titular comprova que tentou os meios oficiais disponíveis sem resposta útil, o Judiciário tem analisado a situação à luz do dever de informação e da falha na prestação do serviço (Código de Defesa do Consumidor e Marco Civil da Internet, Lei nº 12.965/2014). Em cenários de urgência comprovada, especialmente para contas usadas como ferramenta de trabalho, é possível requerer tutela de urgência (art. 300 do Código de Processo Civil) para que a plataforma viabilize meio alternativo seguro de verificação e devolva o acesso ao titular legítimo.
+Cada caso exige análise prévia das provas disponíveis e do histórico da conta, sem garantia automática de resultado.
+
+## Perguntas frequentes
+
+### Por que o Instagram recusa a selfie em vídeo mesmo com a conta sendo minha?
+A análise automatizada costuma falhar quando o perfil é comercial (sem fotos do rosto do titular no feed), quando houve mudança recente de aparelho ou IP, ou quando um invasor alterou os dados de recuperação antes da verificação.
+
+### Vale a pena pagar serviços de terceiros que prometem destravar o 2FA do Instagram?
+Não é recomendável. Além de violar os termos da plataforma e expor dados bancários e pessoais a golpes, terceiros não possuem acesso legítimo ao sistema interno da Meta.
+
+### Quando é possível pedir o desbloqueio na Justiça?
+Quando o titular demonstra que tentou pelos canais oficiais da Meta sem solução efetiva e comprova a titularidade da conta (e, nos perfis profissionais, o prejuízo operacional da paralisação), é possível avaliar ação judicial com pedido de tutela de urgência.
+
+### Posso usar o mesmo raciocínio se o WhatsApp Business também tiver sido bloqueado?
+Sim. Embora os canais internos da Meta sejam distintos, a lógica de preservar provas do pedido administrativo, comprovar a titularidade da linha ou conta e demonstrar o impacto na atividade é semelhante.
+
+## Precisa analisar um bloqueio de Instagram ou WhatsApp Business?
+Se você já tentou a recuperação oficial e continua travado na verificação em duas etapas ou na análise da Meta, a Rumos Advocacia realiza avaliação documental do caso com atendimento online em todo o Brasil.
+Ver página sobre Instagram suspenso (https://rumosadv.com.br/instagram-suspenso/)
+Conteúdo informativo, sem substituição de orientação jurídica individual. A viabilidade de medida judicial depende das provas de titularidade e das tentativas prévias.
+
+## Fontes oficiais
+
+- Marco Civil da Internet (Lei nº 12.965/2014) (https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm).
+- Código de Defesa do Consumidor (Lei nº 8.078/1990) (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm).
+- Código de Processo Civil (Lei nº 13.105/2015), art. 300 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm).
+
+## Leitura relacionada
+Instagram invadido e a Meta não responde: o que fazer (https://rumosadv.com.br/artigos/instagram-invadido-meta-nao-responde/)
+WhatsApp banido: é restrição temporária ou banimento? (https://rumosadv.com.br/artigos/whatsapp-banido-restricao-temporaria-ou-banimento/)
+Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
