@@ -6,7 +6,7 @@ import re, html, os, json
 from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent / 'rumosadv-site'
 BASE = 'https://rumosadv.com.br/'
-IGNORAR = {'artigos', 'areas', 'contato', 'politica-de-privacidade', 'assets', 'functions', 'migrations', 'tests', 'contas', 'en', 'es'}
+IGNORAR = {'artigos', 'areas', 'contato', 'politica-de-privacidade', 'assets', 'functions', 'migrations', 'tests', 'contas', 'en', 'es', 'it', 'fr'}
 
 def md(fragment):
     f = re.sub(r'<(script|style|svg|nav|form|noscript)\b[\s\S]*?</\1>', '', fragment)
@@ -56,8 +56,8 @@ for d in sorted(p for p in SITE.iterdir() if p.is_dir() and p.name not in IGNORA
 partes.append('\n# Parte 2 — Artigos\n')
 for d in sorted(p for p in (SITE / 'artigos').iterdir() if (p / 'index.html').exists()):
     partes.append(bloco(d / 'index.html', f'{BASE}artigos/{d.name}/') + '\n\n---\n')
-partes.append('\n# Parte 3 — Páginas Internacionais (EN / ES)\n')
-for lang in ('en', 'es'):
+partes.append('\n# Parte 3 — Páginas Internacionais (EN / ES / IT / FR)\n')
+for lang in ('en', 'es', 'it', 'fr'):
     lang_dir = SITE / lang
     if lang_dir.is_dir():
         for d in sorted(p for p in lang_dir.iterdir() if p.is_dir() and (p / 'index.html').exists()):
@@ -101,7 +101,7 @@ for u in sitemap_urls:
     linha = f'- [{titulo}]({u})' + (f': {desc}' if desc else '')
     if '/artigos/' in u and u != f'{BASE}artigos/':
         grupos['artigos'].append(linha)
-    elif '/en/' in u or '/es/' in u:
+    elif any(f'/{l}/' in u for l in ('en', 'es', 'it', 'fr')):
         grupos['internacional'].append(linha)
     elif u in INST_URLS:
         grupos['institucional'].append(linha)
@@ -119,7 +119,7 @@ llms_linhas = [
     '',
     *grupos['servicos'],
     '',
-    '## Páginas internacionais (EN / ES)',
+    '## Páginas internacionais (EN / ES / IT / FR)',
     '',
     *grupos['internacional'],
     '',
