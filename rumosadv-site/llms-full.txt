@@ -11005,6 +11005,21 @@ How We Help
 
 Click the card closest to your situation to open WhatsApp with a pre-filled message, or email rodrigo@rumosadv.com.br.
 
+1. What stage are you in?
+
+I already found a property
+Reviewing a purchase contract
+Exploring the Brazilian market
+
+2. Where are you currently located?
+
+United States
+Europe
+Already in Brazil
+Other country
+
+Message: Hello, I am looking for a real estate lawyer in Brazil for due diligence. Stage: I already found a property. Location: United States.
+
 Step-by-Step Legal Checklist
 
 ## How buying property in Brazil works
@@ -11110,6 +11125,10 @@ Beyond the purchase price, buyers typically pay municipal transfer tax (ITBI, us
 **What happens if I only sign a private contract without registering the deed?**
 
 In Brazil, ownership is only transferred when the public deed is registered on the property's matrícula at the Cartório de Registro de Imóveis. Signing only a private contract (contrato de gaveta) leaves the property exposed to the seller's creditors, double sales, or estate disputes.
+
+**Can a foreigner buy rural land or beachfront property in Brazil?**
+
+Urban beachfront apartments and houses can generally be bought by foreigners, but coastal properties (especially in Northeast Brazil) may involve federal maritime land (terreno de marinha) subject to annual fees (foro) and transfer charges (laudêmio) with the SPU. Rural land and border-zone properties face strict statutory area and authorization limits under Law 5.709/1971.
 
 ## Planning to buy property in Brazil?
 
