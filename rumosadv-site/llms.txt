@@ -4,25 +4,6 @@
 
 > Texto integral de todas as páginas de serviço e artigos, em um só arquivo: https://rumosadv.com.br/llms-full.txt
 
-## Contas, software e patrimônio digital
-
-- [Quando procurar um advogado para recuperar uma conta empresarial?](https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/): Como separar falha técnica, disputa de controle e suspensão pela plataforma antes de contratar ajuda.
-- [O suporte da Meta encerrou o chamado. O que ainda falta demonstrar?](https://rumosadv.com.br/artigos/meta-recurso-negado-suporte-encerrou-chamado/): Um roteiro para comparar o pedido, a resposta e o acesso que continua indisponível após um recurso.
-- [A decisão mandou reativar o Instagram, mas a conta continua bloqueada. E agora?](https://rumosadv.com.br/artigos/instagram-decisao-judicial-conta-ainda-bloqueada/): O que registrar quando a plataforma informa cumprimento e o usuário recupera apenas parte das funções.
-- [Paguei para recuperar o Instagram e agora pedem outra taxa. Como agir?](https://rumosadv.com.br/artigos/golpe-recuperacao-conta-instagram-pagamento/): Como preservar o pagamento, verificar a identidade de quem ofereceu ajuda e evitar uma segunda exposição.
-- [O administrador do Microsoft 365 ou Google Workspace saiu. Como recuperar a gestão?](https://rumosadv.com.br/artigos/microsoft-365-google-workspace-sem-administrador/): O e-mail ainda funciona, mas ninguém consegue criar usuários, alterar permissões ou gerenciar a assinatura.
-- [A Página da empresa no LinkedIn ficou sem superadministrador. Quem pode pedir acesso?](https://rumosadv.com.br/artigos/linkedin-pagina-empresa-sem-superadministrador/): Como distinguir o perfil pessoal do ex-funcionário da administração da Página institucional.
-- [Meu sócio retirou meu acesso ao GitHub da startup. Quem controla o código?](https://rumosadv.com.br/artigos/github-socio-bloqueou-repositorio-startup/): Como separar a permissão no repositório, os direitos sobre o software e a continuidade de um SaaS.
-- [O domínio está no CNPJ da empresa, mas a agência controla a Cloudflare. E agora?](https://rumosadv.com.br/artigos/cloudflare-registro-br-dns-acesso-agencia/): Como pedir a transição de DNS sem confundir contato administrativo, titularidade e hospedagem.
-- [A Shopify tirou a loja do ar com pedidos pendentes. O que conferir primeiro?](https://rumosadv.com.br/artigos/shopify-loja-indisponivel-pedidos-pendentes/): Como separar análise da loja, acesso ao painel e pagamentos quando há clientes esperando entregas.
-- [Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva?](https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/): Um modelo de conciliação para identificar valores contestados, reembolsos e repasses que ficaram sem explicação.
-- [O responsável pela API da OpenAI saiu da empresa. Quem administra a organização?](https://rumosadv.com.br/artigos/openai-api-organizacao-sem-proprietario/): Como localizar a responsabilidade por projetos, faturamento e continuidade da aplicação após a saída do desenvolvedor.
-- [Encontrei indícios de Bitcoin de um familiar falecido. O que levar ao inventário?](https://rumosadv.com.br/artigos/heranca-bitcoin-corretora-carteira-autocustodia/): Como organizar indícios de criptoativos e distinguir uma conta em corretora de uma carteira em autocustódia.
-- [How can a Brazilian company regain control of a Meta business portfolio?](https://rumosadv.com.br/en/brazil-lawyer-meta-business-portfolio/): A guide for overseas founders working with a Brazilian subsidiary or marketing agency.
-- [¿Cómo recuperar el control de un portafolio comercial de Meta en Brasil?](https://rumosadv.com.br/es/abogado-brasil-portafolio-comercial-meta/): Guía para empresas que trabajan con una filial brasileña o una agencia de publicidad en Brasil.
-- [A Brazilian marketplace suspended our seller account. What should we document?](https://rumosadv.com.br/en/brazil-marketplace-seller-suspension/): How foreign teams can prepare a local review of a suspended Brazilian store and outstanding payouts.
-- [A Brazilian developer delivered the app but kept the repository. What did we buy?](https://rumosadv.com.br/en/brazil-software-source-code-handover/): A practical review of software rights, source delivery and operating access for companies hiring a Brazilian development team.
-
 ## Serviços e áreas de atuação
 
 - [Divórcio e Dissolução de União Estável em Cartório · Campinas](https://rumosadv.com.br/divorcio/): Divórcio e dissolução de união estável em cartório · Campinas/SP. Lei 11.441/2007 e Resolução CNJ 571/2024. Atendimento direto com advogado, sigilo e plano por escrito em 48h. Dr. Rodrigo Moura — OAB/SP 188.004.
@@ -62,6 +43,10 @@
 - [Investir dans l'Immobilier au Brésil | Avocat & Due Diligence](https://rumosadv.com.br/fr/investir-immobilier-bresil-avocat/): Avocat immobilier indépendant au Brésil pour acheteurs francophones (France, Suisse, Belgique, Canada): due diligence de matrícula, Nord-Est, terreno de marinha, CPF, procuration et visa investisseur.
 - [Brazil Probate & Inheritance Lawyer for Foreigners](https://rumosadv.com.br/en/brazil-probate-inheritance-lawyer/): Handling a parent's inheritance or probate (inventário) in Brazil from the US or abroad? Learn how remote notary probate, Power of Attorney, Apostille, and ITCMD work. Dr. Rodrigo Moura Silva, OAB/SP 188.004.
 - [Herencia en Brasil desde el Exterior sin Viajar | Abogado Sucesorio](https://rumosadv.com.br/es/herencia-en-brasil-desde-el-exterior/): Cómo tramitar una herencia o inventario en Brasil desde España, Argentina, EE. UU. o el exterior sin viajar: escritura notarial, e-Notariado, poder consular, Apostilla de La Haya e ITCMD.
+- [How can a Brazilian company regain control of a Meta business portfolio?](https://rumosadv.com.br/en/brazil-lawyer-meta-business-portfolio/): A guide for overseas founders working with a Brazilian subsidiary or marketing agency.
+- [¿Cómo recuperar el control de un portafolio comercial de Meta en Brasil?](https://rumosadv.com.br/es/abogado-brasil-portafolio-comercial-meta/): Guía para empresas que trabajan con una filial brasileña o una agencia de publicidad en Brasil.
+- [A Brazilian marketplace suspended our seller account. What should we document?](https://rumosadv.com.br/en/brazil-marketplace-seller-suspension/): How foreign teams can prepare a local review of a suspended Brazilian store and outstanding payouts.
+- [A Brazilian developer delivered the app but kept the repository. What did we buy?](https://rumosadv.com.br/en/brazil-software-source-code-handover/): A practical review of software rights, source delivery and operating access for companies hiring a Brazilian development team.
 
 ## Artigos e guias jurídicos
 
@@ -183,6 +168,18 @@
 - [Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer?](https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/): Como reconstruir o histórico das operações, identificar relações antigas e organizar documentos sobre contas relacionadas no Seller Central.
 - [A conta AWS ficou com o antigo responsável de TI. Como retomar a gestão?](https://rumosadv.com.br/artigos/aws-conta-raiz-ex-funcionario-prestador-acesso/): Como diferenciar perda de acesso à conta raiz, falta de permissão e impasse contratual sem interromper a operação da empresa.
 - [Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável?](https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/): Como verificar um arquivo de saída do sistema, registrar o que falta e pedir ao fornecedor uma nova entrega com proteção dos dados pessoais.
+- [Quando procurar um advogado para recuperar uma conta empresarial?](https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/): Como separar falha técnica, disputa de controle e suspensão pela plataforma antes de contratar ajuda.
+- [O suporte da Meta encerrou o chamado. O que ainda falta demonstrar?](https://rumosadv.com.br/artigos/meta-recurso-negado-suporte-encerrou-chamado/): Um roteiro para comparar o pedido, a resposta e o acesso que continua indisponível após um recurso.
+- [A decisão mandou reativar o Instagram, mas a conta continua bloqueada. E agora?](https://rumosadv.com.br/artigos/instagram-decisao-judicial-conta-ainda-bloqueada/): O que registrar quando a plataforma informa cumprimento e o usuário recupera apenas parte das funções.
+- [Paguei para recuperar o Instagram e agora pedem outra taxa. Como agir?](https://rumosadv.com.br/artigos/golpe-recuperacao-conta-instagram-pagamento/): Como preservar o pagamento, verificar a identidade de quem ofereceu ajuda e evitar uma segunda exposição.
+- [O administrador do Microsoft 365 ou Google Workspace saiu. Como recuperar a gestão?](https://rumosadv.com.br/artigos/microsoft-365-google-workspace-sem-administrador/): O e-mail ainda funciona, mas ninguém consegue criar usuários, alterar permissões ou gerenciar a assinatura.
+- [A Página da empresa no LinkedIn ficou sem superadministrador. Quem pode pedir acesso?](https://rumosadv.com.br/artigos/linkedin-pagina-empresa-sem-superadministrador/): Como distinguir o perfil pessoal do ex-funcionário da administração da Página institucional.
+- [Meu sócio retirou meu acesso ao GitHub da startup. Quem controla o código?](https://rumosadv.com.br/artigos/github-socio-bloqueou-repositorio-startup/): Como separar a permissão no repositório, os direitos sobre o software e a continuidade de um SaaS.
+- [O domínio está no CNPJ da empresa, mas a agência controla a Cloudflare. E agora?](https://rumosadv.com.br/artigos/cloudflare-registro-br-dns-acesso-agencia/): Como pedir a transição de DNS sem confundir contato administrativo, titularidade e hospedagem.
+- [A Shopify tirou a loja do ar com pedidos pendentes. O que conferir primeiro?](https://rumosadv.com.br/artigos/shopify-loja-indisponivel-pedidos-pendentes/): Como separar análise da loja, acesso ao painel e pagamentos quando há clientes esperando entregas.
+- [Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva?](https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/): Um modelo de conciliação para identificar valores contestados, reembolsos e repasses que ficaram sem explicação.
+- [O responsável pela API da OpenAI saiu da empresa. Quem administra a organização?](https://rumosadv.com.br/artigos/openai-api-organizacao-sem-proprietario/): Como localizar a responsabilidade por projetos, faturamento e continuidade da aplicação após a saída do desenvolvedor.
+- [Encontrei indícios de Bitcoin de um familiar falecido. O que levar ao inventário?](https://rumosadv.com.br/artigos/heranca-bitcoin-corretora-carteira-autocustodia/): Como organizar indícios de criptoativos e distinguir uma conta em corretora de uma carteira em autocustódia.
 
 ## Mais informações
 
