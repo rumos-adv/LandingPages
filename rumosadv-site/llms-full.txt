@@ -4033,6 +4033,94 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/
+Atualizado em: 2026-12-13
+Resumo: Como reconstruir o histórico das operações, identificar relações antigas e organizar documentos sobre contas relacionadas no Seller Central.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se o comunicado menciona outra operação, separe três possibilidades. A empresa controla as duas lojas, teve uma relação que terminou ou desconhece a conta indicada. Cada hipótese pede uma explicação diferente. Não atribua a decisão a um prestador ou a um dado cadastral sem evidência.
+
+## O que procurar no histórico empresarial?
+Consulte os registros de abertura da loja, os responsáveis anteriores e eventuais compras ou vendas de operações. Verifique se a equipe já prestou serviços para outro vendedor. Uma relação de prestação de serviços pode explicar parte da cronologia, mas não revela o critério interno que motivou a decisão.
+
+## Organize a resposta conforme o vínculo
+
+- As duas operações pertencem à empresa — identifique a conta que recebeu o aviso inicial e consulte a situação de cada uma. Verifique as orientações da Amazon sobre regularização de contas relacionadas.
+- O vínculo terminou — registre a data da saída, o instrumento de encerramento e as providências adotadas para concluir a transição. Confira se ainda existem permissões antigas.
+- A empresa não identifica a outra operação — relate quais registros verificou e peça esclarecimentos suficientes para responder. Preserve os documentos de constituição e gestão da própria loja.
+
+## Um exemplo de cronologia útil
+“A empresa contratou a prestadora em fevereiro para administrar o catálogo. O contrato terminou em agosto e a revogação das permissões foi confirmada em setembro. O aviso chegou em novembro.” O intervalo de um mês merece explicação. Registre o que ocorreu nele e evite declarar que todos os acessos terminaram antes da data comprovada.
+
+## A existência de mais de uma conta sempre é proibida?
+A Amazon prevê situações de necessidade comercial legítima e condições para a operação de várias contas. Uma restrição em uma delas pode afetar outras. Confira a regra aplicável à região e a orientação da notificação antes de recorrer.
+Atendimento jurídico da Rumos Advocacia
+Em operações compartilhadas, a revisão jurídica pode delimitar os poderes concedidos ao gestor, os efeitos do encerramento contratual e as informações que podem ser apresentadas sem expor clientes de terceiros.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Fórum Seller Central Brasil · diretrizes para múltiplas contas (https://sellercentral.amazon.com.br/seller-forums/discussions/t/c76913a9-4d77-47dd-be31-21cd836cb539)
+- Fórum Seller Central Brasil · violações da política de várias contas (https://sellercentral.amazon.com.br/seller-forums/discussions/t/3029904f-8bba-4dd1-bc79-032bcc1e248a?mons_sel_locale=en_US)
+
+## Guias relacionados
+
+- Amazon recusou a nota fiscal na análise de autenticidade. Como conferir o ASIN? (https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/)
+- Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/
+Atualizado em: 2026-12-13
+Resumo: Como ligar o produto anunciado na Amazon à nota de aquisição, explicar diferenças de descrição e revisar quantidades por variante.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Amazon recusou a nota fiscal na análise de autenticidade. Como conferir o ASIN?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Antes de reenviar uma nota recusada, tente responder à pergunta que o documento precisa esclarecer. Uma pessoa que nunca viu seu estoque conseguiria identificar, na nota de compra, o produto específico indicado pela Amazon? O ASIN é o identificador do item no catálogo da plataforma.
+
+## Quando o nome do distribuidor é diferente do anúncio
+Um fornecedor pode usar um código abreviado na nota e o vendedor anunciar o produto pelo nome comercial. Compare fabricante, modelo, tamanho, cor e identificador de barras. Se houver diferença, um catálogo verificável ou uma confirmação do fornecedor pode ajudar a explicar a correspondência, sem modificar o documento fiscal.
+
+## Monte uma conferência por item questionado
+
+- Aviso — copie o ASIN, a variante e o intervalo de datas solicitado. Confira se a restrição atinge uma oferta ou a conta do vendedor.
+- Aquisição — localize a nota da compra efetiva, a linha correspondente, a quantidade e os dados de contato do fornecedor. Uma cotação não documenta uma compra concluída.
+- Conciliação — compare as unidades adquiridas com as vendas abrangidas. Registre separadamente estoque anterior, devoluções e kits. Preserve as notas originais e siga as instruções de envio da notificação.
+
+## Exemplo de divergência entre unidades e kits
+Se o anúncio oferece um kit com três frascos, 40 kits vendidos correspondem a 120 frascos. Uma nota de 100 unidades deixa 20 sem explicação naquele conjunto de documentos. Verifique se há outra compra ou estoque anterior comprovado antes de afirmar que a nota cobre todo o período.
+
+## E se o portal não aceitar o arquivo?
+Guarde a tela do erro, o horário, o protocolo e a indicação de formato e tamanho. Diferencie uma tentativa de envio que falhou de uma decisão que analisou e recusou o conteúdo. Use o suporte oficial para registrar a falha.
+Atendimento jurídico da Rumos Advocacia
+A avaliação pode separar a prova de aquisição, as obrigações do distribuidor e a justificativa apresentada para restringir as vendas. As exigências concretas devem ser conferidas no aviso recebido.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Fórum Seller Central Brasil · requisitos de notas fiscais (https://sellercentral.amazon.com.br/seller-forums/discussions/t/1d2d6f50-9464-4ba1-852a-270c8a6230be)
+- Fórum Seller Central Brasil · suporte sobre autenticidade (https://sellercentral.amazon.com.br/seller-forums/discussions/t/02872f38181e051e9b2909cf31ed8053)
+
+## Guias relacionados
+
+- Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer? (https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/)
+- Mercadoria apontada como falsificada: como organizar a prova de origem (https://rumosadv.com.br/artigos/mercadoria-falsificada-notas-origem-marketplace/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/analise-juridica-cof-contrato-franquia-antes-assinar/
 Atualizado em: 2026-12-08
 Resumo: Recebeu a Circular de Oferta de Franquia (COF)? Veja o prazo legal de 10 dias (Lei 13.966/2019), os 7 pontos críticos para revisar na COF e no contrato antes de pagar a taxa de franquia.
@@ -4156,6 +4244,11 @@ Não. São procedimentos diferentes. Uma restrição de anúncio não equivale a
 **Posso usar o mesmo procedimento em todas as plataformas?**
 Não. Os canais, documentos e prazos precisam ser conferidos nas regras e na comunicação de cada plataforma.
 
+## Leituras sobre plataformas e contratos digitais
+
+- TikTok Shop sinalizou produto original por violação de marca. Que provas reunir? (https://rumosadv.com.br/artigos/tiktok-shop-violacao-marca-produto-original/)
+- Amazon recusou a nota fiscal na análise de autenticidade. Como conferir o ASIN? (https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/)
+
 ## Fontes
 
 - Mercado Livre — documentação oficial: publicações denunciadas (https://developers.mercadolivre.com.br/pt_br/publicacoes-denunciadas)
@@ -4201,6 +4294,11 @@ Com a proposta, os critérios de aceite e o relatório técnico, é possível av
 Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
 · Outros canais de contato (https://rumosadv.com.br/contato/)
 
+## Leituras sobre plataformas e contratos digitais
+
+- O Account Holder saiu da empresa e a assinatura Apple Developer venceu. O que fazer? (https://rumosadv.com.br/artigos/apple-developer-account-holder-saiu-empresa/)
+- O aplicativo está na conta da agência. Como transferir para a empresa na App Store? (https://rumosadv.com.br/artigos/transferir-app-store-connect-agencia-empresa/)
+
 ## Fontes para consulta
 
 - Lei do Software · Lei 9.609/1998, art. 4º (https://www.planalto.gov.br/ccivil_03/leis/l9609.htm)
@@ -4212,6 +4310,51 @@ Para o primeiro contato, descreva a situação sem enviar senhas, códigos de ac
 - Contratos de software, SaaS e IA para empresas: quais cláusulas revisar antes de assinar (https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/)
 - Google Play Console encerrado por associação a outra conta. Como contestar? (https://rumosadv.com.br/artigos/google-play-console-conta-encerrada-por-associacao/)
 - Paguei pelo site e o domínio ficou no CPF do prestador. Como regularizar? (https://rumosadv.com.br/artigos/dominio-registrado-cpf-agencia-prestador/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/apple-developer-account-holder-saiu-empresa/
+Atualizado em: 2026-12-13
+Resumo: Como identificar o titular da equipe, separar renovação e troca de representante e preparar a solicitação ao Apple Developer Support.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# O Account Holder saiu da empresa e a assinatura Apple Developer venceu. O que fazer?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Confira primeiro se a inscrição no Apple Developer Program é da organização ou de uma pessoa física. Se a empresa é a inscrita e o titular da equipe saiu, a questão é quem poderá representá-la perante a Apple. Se o aplicativo pertence à equipe de um fornecedor, pode ser necessária a transferência do próprio app.
+
+## Quem ainda consegue entrar na equipe?
+Um administrador pode visualizar informações no App Store Connect sem exercer a função de Account Holder. Registre o nome da organização, o Team ID se estiver disponível, a função de quem ainda tem acesso e o estado da assinatura. Confira também qual conta foi usada para a inscrição original.
+
+## Escolha o caminho conforme a situação
+
+- Titular disponível e assinatura ativa — a Apple prevê que o titular de uma organização transfira a função a integrante da equipe com autoridade legal para vincular a empresa a contratos. Confirme quem pode assumir essa responsabilidade.
+- Titular indisponível — procure o suporte do Apple Developer em nome da organização. Explique a mudança e peça os requisitos para validar quem representa a empresa. Não solicite acesso à conta pessoal do antigo titular.
+- Assinatura vencida — descreva o vencimento no mesmo pedido e confirme a ordem entre renovação e alteração do titular. O fluxo de transferência pode depender de assistência do suporte.
+
+## Exemplo de mensagem em inglês para o suporte
+“Our organization’s Account Holder has left the company. Our membership expired on [date]. We still have access through a team administrator. Could you confirm the steps to verify our authorized representative and renew the membership?” Ajuste o relato à situação real e encaminhe documentos somente pelo canal indicado.
+
+## A empresa precisa transferir todos os aplicativos?
+Se a mesma organização continuará com sua própria equipe, examine primeiro a substituição da pessoa que representa essa equipe. A transferência de aplicativos entre contas é outra operação, com requisitos e efeitos distintos.
+Atendimento jurídico da Rumos Advocacia
+A análise pode confrontar os poderes de representação, a titularidade da inscrição e os contratos que exigem disponibilidade ou atualização dos aplicativos.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Apple Developer · transferência da função de titular (https://developer.apple.com/br/help/account/access/transfer-the-account-holder-role)
+- Apple Developer · renovação da assinatura (em inglês) (https://developer.apple.com/help/account/membership/renewal)
+- Fórum Apple Developer · transferência com assinatura vencida (em inglês) (https://developer.apple.com/forums/thread/693586)
+
+## Guias relacionados
+
+- O aplicativo está na conta da agência. Como transferir para a empresa na App Store? (https://rumosadv.com.br/artigos/transferir-app-store-connect-agencia-empresa/)
+- O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora? (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -4338,6 +4481,51 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. O escopo
 - Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 421 e 422.
 
 - Lei Geral de Proteção de Dados (Lei nº 13.709/2018) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm).
+
+---
+
+URL: https://rumosadv.com.br/artigos/aws-conta-raiz-ex-funcionario-prestador-acesso/
+Atualizado em: 2026-12-13
+Resumo: Como diferenciar perda de acesso à conta raiz, falta de permissão e impasse contratual sem interromper a operação da empresa.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# A conta AWS ficou com o antigo responsável de TI. Como retomar a gestão?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se o sistema ainda funciona, mas ninguém consegue consultar a cobrança ou administrar a conta AWS, identifique a função indisponível. Uma dificuldade de acesso de um colaborador não significa que toda a organização perdeu o controle. Evite mudanças em produção antes de entender quem ainda tem permissão para operar.
+
+## De quem é a conta usada pela empresa?
+Uma empresa pode contratar infraestrutura em sua própria conta e delegar a operação a terceiros. Também pode contratar um serviço hospedado em ambiente administrado pelo fornecedor para vários clientes. Nesse segundo caso, a entrega pode envolver a migração da aplicação e dos dados, sem acesso à conta que abriga outras empresas.
+
+## Faça uma conferência com a equipe autorizada
+
+- Cadastro e cobrança — identifique a conta nas faturas disponíveis, a entidade contratante e o responsável pelo pagamento. Registre se o endereço de contato ainda pertence à empresa.
+- Operação — descreva o que continua disponível e quais tarefas estão impedidas, como faturamento ou abertura de chamados. Identifique contratos de manutenção e serviços críticos.
+- Suporte — siga o procedimento oficial da AWS aplicável ao tipo de acesso perdido. Se a empresa não controla mais o e-mail ou o telefone cadastrado, explique isso no chamado e confirme a documentação necessária.
+
+## Como pedir a transição ao antigo fornecedor
+Um pedido objetivo pode indicar “Precisamos confirmar a conta responsável pelo ambiente contratado, os serviços incluídos, o próximo vencimento e o procedimento para que a equipe sucessora assuma a operação. Se a infraestrutura for compartilhada, solicitamos o plano de migração previsto no contrato.” Não peça a senha pessoal do prestador.
+
+## Posso cancelar o cartão para encerrar as cobranças?
+Antes de interromper pagamentos, identifique quais sistemas dependem daquela conta e o que prevê o contrato. A troca do meio de pagamento não transfere a administração nem encerra, por si, os serviços utilizados.
+Atendimento jurídico da Rumos Advocacia
+O exame das faturas, da proposta técnica e das cláusulas de saída ajuda a definir se cabe pedir regularização de acesso, cooperação na migração ou esclarecimento de despesas.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- AWS · solução de problemas com o usuário-raiz (https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/troubleshooting_root-user.html)
+- AWS · dificuldades de acesso à conta (https://docs.aws.amazon.com/pt_br/signin/latest/userguide/troubleshooting-sign-in-issues.html)
+- Código Civil · art. 422, boa-fé na execução contratual (https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+
+## Guias relacionados
+
+- Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável? (https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/)
+- Contratos de software, SaaS e IA para empresas: quais cláusulas revisar antes de assinar (https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -4607,6 +4795,51 @@ A análise jurídica começa pelo documento recebido e pela cronologia. O trabal
 - Defesa em execução (https://rumosadv.com.br/execucao/)
 - Matrícula, escritura e IPTU (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
 Conteúdo informativo. A análise depende dos documentos e das circunstâncias do caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/
+Atualizado em: 2026-12-13
+Resumo: Como verificar um arquivo de saída do sistema, registrar o que falta e pedir ao fornecedor uma nova entrega com proteção dos dados pessoais.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Quando o fornecedor envia um arquivo e a nova equipe não consegue recuperar os cadastros, confirme primeiro se o arquivo veio vazio, se exige uma ferramenta específica ou se inclui apenas parte dos módulos. O nome “backup completo” não permite saber o que pode ser restaurado.
+
+## O que a empresa precisava receber?
+Leia a proposta, as condições válidas na contratação e a confirmação de cancelamento. Procure cláusulas sobre acesso após a rescisão, prazo para solicitar cópia, formatos disponíveis, anexos e custos de migração. Uma cópia destinada a restaurar o sistema original pode ser diferente de uma exportação para outro programa.
+
+## Teste a entrega com uma amostra conhecida
+
+- Guarde o arquivo original, o comprovante da entrega e as instruções recebidas. Se houver aviso de expiração do link ou exclusão da base, registre a data e solicite a preservação necessária enquanto a falha é apurada.
+- Peça à equipe autorizada que confira em ambiente protegido o período coberto, a quantidade de registros e os vínculos entre tabelas. Compare com relatórios anteriores.
+- Escolha exemplos de períodos distintos e verifique se cada cadastro mantém os documentos e anexos previstos. No relatório de falhas, use identificadores internos sem expor dados pessoais desnecessários.
+
+## Exemplo de solicitação de correção
+“Recebemos o arquivo de saída em 12 de maio. A planilha de clientes contém apenas os cabeçalhos, embora o relatório de abril registre 842 cadastros ativos. A pasta de anexos não foi localizada. Pedimos a confirmação do período exportado, as instruções de leitura e a verificação desses dois itens.” Os números são ilustrativos.
+
+## A LGPD obriga a entregar todo o sistema?
+A LGPD disciplina o tratamento de dados pessoais. O alcance da entrega empresarial depende também do contrato e das funções de cada parte. Onde o fornecedor atua como operador, importam as instruções legítimas do controlador, a segurança da transferência e as regras de conservação ou eliminação após o tratamento.
+Atendimento jurídico da Rumos Advocacia
+A revisão jurídica pode especificar a entrega pendente, avaliar a necessidade de preservação temporária e distinguir falha de exportação, incompatibilidade de formato e recusa de cooperação.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Lei Geral de Proteção de Dados Pessoais · arts. 16, 39 e 46 (https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm)
+- Código Civil · art. 422, boa-fé na execução contratual (https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- ANPD · guia de agentes de tratamento (https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_agentes_de_tratamento_e_encarregado___defeso_eleitoral.pdf#page=25)
+
+## Guias relacionados
+
+- A conta AWS ficou com o antigo responsável de TI. Como retomar a gestão? (https://rumosadv.com.br/artigos/aws-conta-raiz-ex-funcionario-prestador-acesso/)
+- Contratos de software, SaaS e IA para empresas: quais cláusulas revisar antes de assinar (https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -6024,6 +6257,11 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 
 - O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora? (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
 - Google Play Console encerrado por associação a outra conta. Como contestar? (https://rumosadv.com.br/artigos/google-play-console-conta-encerrada-por-associacao/)
+
+## Leituras sobre plataformas e contratos digitais
+
+- A conta AWS ficou com o antigo responsável de TI. Como retomar a gestão? (https://rumosadv.com.br/artigos/aws-conta-raiz-ex-funcionario-prestador-acesso/)
+- Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável? (https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/)
 
 ## Fontes
 
@@ -9803,6 +10041,11 @@ Não. As páginas oficiais do próprio Mercado Livre apresentam diferenças na c
 **Mercadoria original permite usar qualquer foto da marca?**
 Não. Uma mercadoria original não dá autorização automática para reproduzir fotografias de terceiros. Use imagens próprias ou confira a licença e as condições de uso; a identificação da marca e a apresentação do anúncio têm análise separada.
 
+## Leituras sobre plataformas e contratos digitais
+
+- Amazon recusou a nota fiscal na análise de autenticidade. Como conferir o ASIN? (https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/)
+- Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer? (https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/)
+
 ## Fontes
 
 - Lei 9.279/1996, arts. 129 a 132 e 189 a 190 (https://www.planalto.gov.br/ccivil_03/leis/l9279.htm)
@@ -10567,6 +10810,11 @@ Guarde o arquivo original e uma cópia para compartilhamento com dados de tercei
 ## O registro da marca resolve a disputa pela conta?
 Ele pode ajudar a vincular o sinal à empresa. Ainda será preciso explicar a origem do perfil, os acordos sobre sua gestão e qual permissão ou entrega está sendo discutida.
 
+## Leituras sobre plataformas e contratos digitais
+
+- YouTube desmonetizado por conteúdo reutilizado, mesmo com licença. Como contestar? (https://rumosadv.com.br/artigos/youtube-desmonetizado-conteudo-reutilizado-licenca/)
+- Meu canal do YouTube foi invadido e encerrado após uma live de criptomoedas. E agora? (https://rumosadv.com.br/artigos/youtube-canal-invadido-encerrado-live-criptomoedas/)
+
 ## Fontes para consulta
 
 - Código de Processo Civil, art. 384 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art384)
@@ -10703,6 +10951,33 @@ Informe o canal afetado, a data aproximada, a função indisponível e se existe
 
 - Google Ads não verifica a empresa. Como explicar a relação com a agência? (https://rumosadv.com.br/artigos/google-ads-verificacao-operacoes-comerciais-agencia/)
 - O antigo dono perdeu o acesso ao Perfil da Empresa no Google. E agora? (https://rumosadv.com.br/artigos/perfil-empresa-google-antigo-dono-sem-acesso/)
+
+## Canais, lojas de aplicativos e serviços de tecnologia
+
+### YouTube
+
+- YouTube desmonetizado por conteúdo reutilizado, mesmo com licença. Como contestar? (https://rumosadv.com.br/artigos/youtube-desmonetizado-conteudo-reutilizado-licenca/)
+- Meu canal do YouTube foi invadido e encerrado após uma live de criptomoedas. E agora? (https://rumosadv.com.br/artigos/youtube-canal-invadido-encerrado-live-criptomoedas/)
+
+### TikTok Shop
+
+- Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse? (https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/)
+- TikTok Shop sinalizou produto original por violação de marca. Que provas reunir? (https://rumosadv.com.br/artigos/tiktok-shop-violacao-marca-produto-original/)
+
+### Apple Developer e App Store
+
+- O Account Holder saiu da empresa e a assinatura Apple Developer venceu. O que fazer? (https://rumosadv.com.br/artigos/apple-developer-account-holder-saiu-empresa/)
+- O aplicativo está na conta da agência. Como transferir para a empresa na App Store? (https://rumosadv.com.br/artigos/transferir-app-store-connect-agencia-empresa/)
+
+### Amazon Seller
+
+- Amazon recusou a nota fiscal na análise de autenticidade. Como conferir o ASIN? (https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/)
+- Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer? (https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/)
+
+### Serviços de nuvem e sistemas de gestão
+
+- A conta AWS ficou com o antigo responsável de TI. Como retomar a gestão? (https://rumosadv.com.br/artigos/aws-conta-raiz-ex-funcionario-prestador-acesso/)
+- Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável? (https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/)
 
 ## Fontes para consulta
 
@@ -11112,6 +11387,11 @@ Conferir a data prevista de liberação de cada venda, reunir notas, rastreios e
 
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
 
+## Leituras sobre plataformas e contratos digitais
+
+- Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse? (https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/)
+- Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer? (https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/)
+
 ## Fontes
 
 - Shopee: Termos de Serviço (https://help.shopee.com.br/portal/4/article/77113-Termos-de-Servi%C3%A7o-da-Shopee), Termos e Condições de Serviços de Pagamento para Vendedores (https://help.shopee.com.br/portal/4/article/76318-TERMOS-E-CONDI%C3%87%C3%95ES-DE-ABERTURA-DE-CONTA-DE-PAGAMENTO-SHPP) e O que é a Garantia Shopee (https://shopee.com.br/blog/o-que-e-a-garantia-shopee/) (atualizado em 24/09/2024).
@@ -11291,6 +11571,97 @@ Conteúdo informativo, sem substituição de orientação jurídica individual. 
 Como não cair em golpe na compra de um imóvel: checklist antes do sinal (https://rumosadv.com.br/artigos/como-nao-cair-em-golpe-compra-imovel/)
 Penhora ou indisponibilidade na matrícula: é possível comprar ou vender? (https://rumosadv.com.br/artigos/imovel-penhora-indisponibilidade-campinas/)
 Ver todos os artigos (https://rumosadv.com.br/artigos/)
+
+---
+
+URL: https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/
+Atualizado em: 2026-12-13
+Resumo: Como conferir liquidação, descontos, reembolsos e saques e documentar diferenças mesmo quando a loja já voltou a vender.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Para localizar uma diferença no TikTok Shop, siga o dinheiro de cada pedido até o extrato bancário. O total de vendas do painel pode incluir operações em etapas distintas. O valor que falta explicar aparece quando você separa pedidos entregues, deduções e transferências efetivas.
+
+## O pedido foi entregue, liquidado ou pago?
+A liquidação é o período entre a entrega e a liberação dos fundos do pedido concluído. A disponibilidade para saque e a entrada no banco também precisam ser conferidas. Use o prazo exibido para a sua loja e verifique se há uma notificação específica de restrição.
+
+## Prepare uma linha por pedido
+
+- Registre o número, a entrega confirmada, o valor da venda e a data indicada para liberação. Separe cancelamentos e devoluções.
+- Abra o detalhamento financeiro. Copie as rubricas efetivamente lançadas, como comissões, ajustes e reembolsos. Não desconte duas vezes um estorno que já reduziu o valor líquido.
+- Associe o pedido ao lote de pagamento. Confira se houve saque, falha bancária ou saldo ainda indisponível e guarde o respectivo protocolo.
+
+## Exemplo de diferença que merece explicação
+Em um lote hipotético de R$ 5.000, há R$ 600 em reembolsos, R$ 400 em deduções identificadas e R$ 3.200 depositados. Restam R$ 800 a conciliar. Se R$ 500 ainda estão dentro do prazo indicado no painel, o pedido de esclarecimento pode se concentrar nos R$ 300 restantes. Isso não prova, por si só, uma retenção indevida.
+
+## A loja voltou a vender. O repasse também deveria ter voltado?
+Confirme o alcance da decisão recebida. Uma resposta sobre o direito de anunciar pode deixar pendente a revisão financeira. Peça o motivo, os pedidos abrangidos e a previsão aplicável a cada valor indisponível.
+Atendimento jurídico da Rumos Advocacia
+Com o extrato por pedido e os termos vigentes no período, a análise pode separar a discussão sobre a penalidade da cobrança de diferenças documentadas.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- TikTok Shop Brasil · período de liquidação (https://seller-br.tiktok.com/university/essay?knowledge_id=24428155995905&lang=pt-BR)
+- TikTok Shop Brasil · restrições temporárias (https://seller-br.tiktok.com/university/essay?default_language=pt-BR&knowledge_id=8997715028117264)
+- TikTok Shop Brasil · política de pagamentos aos vendedores (https://seller-br.tiktok.com/university/essay?default_language=pt-BR&knowledge_id=1442971112769281)
+
+## Guias relacionados
+
+- TikTok Shop sinalizou produto original por violação de marca. Que provas reunir? (https://rumosadv.com.br/artigos/tiktok-shop-violacao-marca-produto-original/)
+- Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/tiktok-shop-violacao-marca-produto-original/
+Atualizado em: 2026-12-13
+Resumo: Como distinguir suspeita de falsificação, autorização da marca e uso de fotos no anúncio antes de recorrer de uma penalidade.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# TikTok Shop sinalizou produto original por violação de marca. Que provas reunir?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Comece pela descrição da ocorrência na Central do Vendedor. A procedência do produto, a autorização para representar uma marca e a permissão para usar fotografias são questões diferentes. Identificar qual delas está em discussão evita repetir uma defesa que a plataforma já considerou insuficiente.
+
+## Por que uma nota fiscal pode não resolver?
+Uma loja pode comprar um perfume original e ilustrar a oferta com uma foto retirada da campanha oficial. A nota ajuda a explicar a compra do perfume. Se a queixa trata da fotografia, interessa também demonstrar quem produziu a imagem e quais usos foram autorizados.
+
+## Relacione o aviso ao documento correspondente
+
+- Suspeita de produto falsificado — confira variante, embalagem, origem e descrição na nota. Explique como o item adquirido corresponde ao produto anunciado.
+- Exigência de autorização — veja se o documento identifica as partes, a marca, o território, a vigência e os usos abrangidos. Confira a cadeia de autorização quando houver distribuidor intermediário.
+- Imagem ou vídeo — preserve a versão publicada, o arquivo original ou a licença e a data de veiculação. Identifique se o aviso trata da ficha, de uma live ou de vídeo de divulgação.
+
+## Como tratar várias ocorrências de uma vez
+Faça um índice com o número de cada violação, o produto, o trecho questionado e o documento correspondente. Por exemplo, se um aviso envolve a caixa de 50 ml e outro a de 100 ml, indique a linha da nota de cada variante. Confira no painel se cada ocorrência exige resposta própria e qual é o prazo mostrado.
+
+## Uma exigência da plataforma decide se a revenda é lícita?
+A decisão interna sobre o anúncio não resolve, por si, todas as questões jurídicas da revenda. É preciso comparar a exigência comercial, o uso efetivo da marca e os direitos sobre o material de divulgação.
+Atendimento jurídico da Rumos Advocacia
+A revisão jurídica pode identificar se a controvérsia está na procedência, na apresentação da loja como representante oficial ou nos direitos sobre o conteúdo usado para vender.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- TikTok Shop Brasil · recurso em matéria de propriedade intelectual (https://seller-br.tiktok.com/university/essay?default_language=en&knowledge_id=5398633115076353)
+- TikTok Shop Brasil · contestação de medidas de fiscalização (https://seller-br.tiktok.com/university/essay?knowledge_id=6066460146157332)
+- TikTok Shop Brasil · autorização da marca (https://seller-br.tiktok.com/university/essay?knowledge_id=5407942887311105)
+- TikTok Shop Brasil · política de propriedade intelectual (https://seller-br.tiktok.com/university/essay?knowledge_id=5385814784837393)
+
+## Guias relacionados
+
+- Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse? (https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/)
+- Anúncio removido por denúncia de marca: quais provas guardar (https://rumosadv.com.br/artigos/anuncio-removido-denuncia-marca-marketplace/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -11478,6 +11849,51 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 - Portal Regularize — PGFN (https://www.regularize.pgfn.gov.br/).
 
 - Código Tributário Nacional (https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm), art. 174; Lei 6.830/1980 (https://www.planalto.gov.br/ccivil_03/leis/l6830.htm), art. 40.
+
+---
+
+URL: https://rumosadv.com.br/artigos/transferir-app-store-connect-agencia-empresa/
+Atualizado em: 2026-12-13
+Resumo: O que conferir no App Store Connect, no contrato e na entrega técnica quando o aplicativo do cliente foi publicado pelo fornecedor.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# O aplicativo está na conta da agência. Como transferir para a empresa na App Store?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se o aplicativo foi publicado na equipe da agência, receber o código-fonte não muda a conta responsável pela distribuição. Para planejar a saída, identifique a equipe atual, a organização de destino e a situação do app no App Store Connect.
+
+## Quem inicia e quem aceita a transferência?
+No procedimento da Apple, o Account Holder da equipe de origem inicia a transferência e o da equipe destinatária a aceita. Antes de definir uma data de entrega, consultem os critérios vigentes. Uma pendência de contrato da plataforma ou um estado incompatível do aplicativo pode impedir a operação mesmo quando as partes concordam.
+
+## Divida a entrega em três verificações
+
+- Publicação — identifique o app pelo nome, pelo identificador numérico e pelo Bundle ID. Confira se as equipes de origem e de destino estão corretas e registre a etapa em que surge eventual impedimento.
+- Serviços associados — verifique com a equipe técnica recursos como início de sessão com a Apple, compras, assinaturas e notificações. Defina quem ficará responsável pela migração e pelos testes de cada recurso utilizado.
+- Manutenção — confirme se a empresa recebeu repositório, documentação, acesso ao ambiente contratado e condições de publicar uma atualização. Faça uma verificação em ambiente de teste.
+
+## Como distinguir recusa da agência e impedimento da plataforma
+Se a agência informa que já iniciou a operação, peça a data, o destinatário e o estado da transferência. Se o destinatário não consegue aceitar, registre a mensagem exibida antes de concluir que o fornecedor descumpriu a entrega. Um protocolo por etapa ajuda a localizar onde a transição parou.
+
+## As avaliações do aplicativo são perdidas?
+Segundo a Apple, uma transferência concluída pelo procedimento próprio mantém as notas, as avaliações e o Bundle ID. Retirar o aplicativo e criar uma nova publicação é uma operação diferente. Avalie antes os efeitos sobre os usuários.
+Atendimento jurídico da Rumos Advocacia
+Na revisão da entrega, compare a obrigação de publicar, a obrigação de transferir e o suporte previsto após a saída da agência. Cada uma pode ter responsáveis e critérios de aceite diferentes.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Apple · visão geral da transferência de aplicativos (em inglês) (https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer)
+- Apple · critérios de transferência (em inglês) (https://developer.apple.com/help/app-store-connect/transfer-an-app/app-transfer-criteria)
+- Apple · aceite da transferência (em inglês) (https://developer.apple.com/help/app-store-connect/transfer-an-app/accept-an-app-transfer)
+
+## Guias relacionados
+
+- O Account Holder saiu da empresa e a assinatura Apple Developer venceu. O que fazer? (https://rumosadv.com.br/artigos/apple-developer-account-holder-saiu-empresa/)
+- O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora? (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -11993,6 +12409,96 @@ Conteúdo informativo, sem substituição de orientação jurídica individual. 
 WhatsApp banido: é restrição temporária ou banimento? (https://rumosadv.com.br/artigos/whatsapp-banido-restricao-temporaria-ou-banimento/)
 Instagram travado na verificação em duas etapas ou selfie: o que fazer (https://rumosadv.com.br/artigos/instagram-travado-verificacao-duas-etapas-selfie/)
 Ver todos os artigos (https://rumosadv.com.br/artigos/)
+
+---
+
+URL: https://rumosadv.com.br/artigos/youtube-canal-invadido-encerrado-live-criptomoedas/
+Atualizado em: 2026-12-13
+Resumo: Como separar a recuperação da Conta do Google da contestação do encerramento do canal e documentar o impacto em patrocínios.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Meu canal do YouTube foi invadido e encerrado após uma live de criptomoedas. E agora?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se terceiros transmitiram uma live no seu canal e o YouTube o encerrou, acompanhe dois fatos diferentes. Primeiro, recupere e proteja a Conta do Google vinculada. Depois, siga a orientação do YouTube para contestar o encerramento ocorrido durante a invasão.
+
+## Qual foi a última ação reconhecida pela equipe?
+Uma redação pode ter publicado um boletim às 18h, recebido um alerta de mudança de acesso às 20h e descoberto uma transmissão desconhecida às 21h. Para cada evento, anote a data, o fuso, quem o percebeu e qual registro sustenta o horário. A hora em que alguém viu a live pode ser posterior ao início da transmissão.
+
+## Organize o incidente em três grupos
+
+- Identidade do canal — endereço, identificador, nome anterior e links de vídeos publicados antes do incidente. Se o nome foi alterado, preserve referências antigas no site da empresa.
+- Mudanças não reconhecidas — alertas originais, mensagens de remoção de gestores e registros da live. Proteja primeiro as contas afetadas, sem atrasar a contenção para fazer capturas.
+- Decisão da plataforma — guarde o aviso de encerramento e diferencie o protocolo de recuperação do login daquele referente ao canal.
+
+## Como explicar a sequência ao suporte
+Um exemplo seria “A equipe recuperou a conta vinculada em [data]. A transmissão identificada no aviso ocorreu entre a perda do acesso e a recuperação. Pedimos que essa sequência seja considerada na revisão do encerramento do canal [ID].” Indique apenas os horários que puder demonstrar e use o formulário oficial.
+
+## E se o canal tinha uma publicidade contratada?
+Confira a data combinada, o formato, as regras de reagendamento e o dever de avisar o patrocinador. Registre eventual substituição da entrega. Diferencie despesa comprovada, pagamento cancelado e previsão de receita.
+Atendimento jurídico da Rumos Advocacia
+A análise jurídica pode abranger a resposta da plataforma, os contratos de patrocínio e os registros de indisponibilidade. A recuperação do login, isoladamente, não significa que o canal voltou ao ar.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- YouTube · recuperação de um canal invadido (https://support.google.com/youtube/answer/76187?hl=pt-BR-15)
+- YouTube · revisão das alterações após invasão (https://support.google.com/youtube/answer/14849770?hl=pt-br)
+- YouTube · encerramento de canal (https://support.google.com/youtube/answer/2802168?hl=pt-BR)
+
+## Guias relacionados
+
+- YouTube desmonetizado por conteúdo reutilizado, mesmo com licença. Como contestar? (https://rumosadv.com.br/artigos/youtube-desmonetizado-conteudo-reutilizado-licenca/)
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/youtube-desmonetizado-conteudo-reutilizado-licenca/
+Atualizado em: 2026-12-13
+Resumo: Como mostrar a contribuição original da equipe e separar licença de uso, direitos autorais e regras do Programa de Parcerias do YouTube.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# YouTube desmonetizado por conteúdo reutilizado, mesmo com licença. Como contestar?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Ter permissão para usar imagens de terceiros responde a uma pergunta sobre direitos de uso. Na análise de monetização, o YouTube também avalia o que o canal acrescentou ao material. Por isso, uma contestação baseada apenas em recibos de bancos de vídeo pode deixar sem resposta o motivo indicado no aviso.
+
+## Onde aparece o trabalho do canal?
+Imagine um canal de economia que usa imagens licenciadas de portos e fábricas. A contribuição pode estar na análise de indicadores, nos gráficos produzidos pela equipe e na explicação narrada. Escolha trechos representativos em que o espectador consiga perceber esse trabalho. Se o canal reúne formatos distintos, inclua exemplos de mais de uma série.
+
+## Como organizar uma demonstração verificável
+
+- No YouTube Studio, registre a política mencionada, a data da notificação e a opção de contestação oferecida. Confira se é suspensão de canal já monetizado ou recusa da inscrição inicial.
+- Para cada exemplo, associe o minuto do vídeo publicado ao roteiro, à fonte dos dados e à linha do tempo da edição. Mostre como as escolhas mudaram o sentido ou a explicação do material.
+- Se o Studio oferecer contestação por vídeo, confira os requisitos atuais. O YouTube orienta enviar pelo próprio canal um vídeo não listado, com menos de cinco minutos. Mostre como você grava ou edita o conteúdo.
+
+## Antes de apagar vídeos
+O YouTube orienta que o canal seja apresentado em seu estado atual na contestação. Excluir vídeos antes dessa etapa pode prejudicar a análise. Se a opção for corrigir o canal para uma futura inscrição, confira as condições específicas desse procedimento.
+
+## O mesmo recurso resolve uma reivindicação do Content ID?
+Não. Uma reivindicação sobre determinada música ou trecho segue uma via própria. Identifique o vídeo, quem reivindicou o conteúdo e a licença aplicável. O programa de monetização pode avaliar o conjunto do canal mesmo sem reivindicações autorais.
+Atendimento jurídico da Rumos Advocacia
+A revisão pode separar as obrigações da produtora, os direitos licenciados e a decisão sobre receita. Guarde o aviso, os contratos de produção e os demonstrativos anteriores à suspensão.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- YouTube · políticas de monetização de canais (https://support.google.com/youtubecreatorstudio/answer/1311392?hl=pt-br)
+- YouTube · contestação no Programa de Parcerias (https://support.google.com/youtube/answer/9564590?hl=pt-BR)
+- YouTube · contestação de reivindicação autoral (https://support.google.com/youtube/answer/12104471?co=GENIE.Platform%3DDesktop&hl=pt-BR)
+
+## Guias relacionados
+
+- Meu canal do YouTube foi invadido e encerrado após uma live de criptomoedas. E agora? (https://rumosadv.com.br/artigos/youtube-canal-invadido-encerrado-live-criptomoedas/)
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
