@@ -1296,6 +1296,8 @@ Por que a análise vem antes da adesão
 
 Caso composto a partir de padrões recorrentes em negociações de pequenas empresas com a Fazenda Nacional.
 
+Antes de discutir a estimativa da PGFN, confira a documentação da CAPAG com o contador (https://rumosadv.com.br/ferramentas/revisao-capag-pgfn/).
+
 Caso 1 · Adesão sem olhar a capacidade de pagamento
 
 ### A metalúrgica aderiu ao parcelamento sem desconto porque ninguém conferiu a classificação da empresa
@@ -1809,13 +1811,28 @@ Envie o número do processo. Em até 48h úteis você recebe o diagnóstico e o 
 ---
 
 URL: https://rumosadv.com.br/ferramentas/
-Resumo: A loja parou de vender? A agência saiu e ninguém sabe quem controla a Página? Escolha por onde começar.
+Resumo: Organize a revisão da CAPAG, compare orçamentos de inventário, confira a metragem da casa ou resolva uma pendência de acesso digital.
 
-Português · English (https://rumosadv.com.br/en/tools/) · Español (https://rumosadv.com.br/es/herramientas/)
-Ativos digitais · Rumos Advocacia
+Guias práticos · Rumos Advocacia
 
-# Ferramentas para quem trabalha pela internet
-A loja parou de vender? A agência saiu e ninguém sabe quem controla a Página? Escolha por onde começar.
+# Ferramentas para empresas e famílias
+Organize a revisão da CAPAG, compare orçamentos de inventário, confira a metragem da casa ou resolva uma pendência de acesso digital.
+Dívida ativa · Pessoa jurídica
+
+## A CAPAG ficou acima do que a empresa consegue pagar?
+Monte uma lista para a reunião com o contador. Veja o que falta para explicar à PGFN de onde vem a diferença.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/revisao-capag-pgfn/)Inventário · São Paulo
+
+## Qual orçamento de inventário inclui o registro da casa?
+Compare duas propostas, item por item. Se uma delas só vai até a escritura, a diferença pode aparecer justamente no registro do imóvel.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/comparar-orcamentos-inventario-sp/)Imóveis · Venda e financiamento
+
+## A casa tem uma metragem no IPTU e outra na matrícula?
+Compare as áreas construídas e veja o que perguntar ao banco, ao cartório e à prefeitura antes de combinar a data da venda.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/area-construida-iptu-matricula/)
+
+## Ativos digitais
+Ferramentas digitais em Português · English (https://rumosadv.com.br/en/tools/) · Español (https://rumosadv.com.br/es/herramientas/)
 01   /   Calculadora
 
 ## Quanto a loja deixou de ganhar com o bloqueio?
@@ -1853,6 +1870,8 @@ O vendedor faleceu? Leia o que verificar antes de definir o caminho para a escri
 Documentos para começar
 ## O que reunir antes da análise do imóvel
 Não é necessário ter uma pasta completa para explicar a situação. Informe o que você já tem e o que ainda falta.
+
+Se o comprador vai financiar a casa, compare a área construída no IPTU e na matrícula (https://rumosadv.com.br/ferramentas/area-construida-iptu-matricula/).
 
 - Matrícula ou transcrição: a certidão disponível, mesmo que antiga, e a indicação do cartório, quando conhecida. Uma certidão atualizada pode ser necessária para a análise.
 - Origem do direito: contrato, escritura, cessões, documentos de herança ou informações sobre como a posse começou.
@@ -2185,6 +2204,8 @@ Inventário atrasado em São Paulo: entenda por onde começar. (https://rumosadv
 Quanto custa um inventário extrajudicial
 ## Entenda os custos antes de interpretar a calculadora
 O total pode incluir ITCMD, emolumentos do tabelionato, registros, certidões, outros atos necessários e honorários advocatícios. A calculadora não representa o custo completo nem substitui a análise individual.
+
+Já recebeu duas propostas? Compare os orçamentos de inventário item por item (https://rumosadv.com.br/ferramentas/comparar-orcamentos-inventario-sp/).
 
 Hipótese simplificada: considera todo o valor informado como transmitido e tributável, sem meação, isenções, multas ou juros. A base do ITCMD e a base dos emolumentos podem ser diferentes no caso real.
 Valor de referência dos bensR$ 500.000R$ 100 milR$ 5 milhões
@@ -5081,6 +5102,8 @@ Publicado em 2 de novembro de 2026
 
 CAPAG significa capacidade de pagamento. Se a estimativa da PGFN não representa a empresa, é possível pedir revisão com documentação técnica; falta de caixa hoje não prova, sozinha, erro no cálculo. Salve a consulta e sua data antes de preparar o requerimento.
 
+Vai conversar com o contador? Monte a lista de documentos que faltam para revisar a CAPAG da empresa (https://rumosadv.com.br/ferramentas/revisao-capag-pgfn/).
+
 ## O que fazer hoje
 
 - No REGULARIZE, salve o resultado da capacidade de pagamento e a ciência.
@@ -5823,6 +5846,8 @@ Em resumo: se a casa, ou uma ampliação, não aparece na matrícula, ela ainda 
 
 A matrícula descreve uma casa de 70 m². Depois de uma ampliação, a casa passou a ter cerca de 110 m². O IPTU já cobra pelos 110 m², mas a matrícula continua dizendo 70 m².
 
+Tem os documentos da sua casa em mãos? Compare as metragens e prepare as perguntas para o banco (https://rumosadv.com.br/ferramentas/area-construida-iptu-matricula/).
+
 Nesse caso, os 40 m² a mais existem e são tributados pela prefeitura, mas, para o cartório e para um banco, ainda não constam da descrição oficial do imóvel. O mesmo vale quando a matrícula descreve só o terreno e a casa inteira nunca foi averbada.
 
 Pagar IPTU não resolve. O IPTU é um cadastro para cobrança de imposto. Ele não substitui a aprovação da obra pela prefeitura nem a averbação na matrícula. Para entender essa diferença, veja Matrícula, escritura e IPTU: o que cada documento esclarece? (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/).
@@ -6553,6 +6578,8 @@ Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-mour
 Publicado em 30 de outubro de 2026
 
 Em resumo: o imposto (ITCMD) é o primeiro custo a calcular. Em São Paulo, ele é de 4% sobre a parte transmitida como herança. A ele se somam a escritura (ou as custas do processo), o registro do imóvel, as certidões e os honorários do advogado. Abaixo você encontra um exemplo com números e o que perguntar antes de contratar.
+
+Já tem duas propostas? Compare os orçamentos de inventário e veja se ambos incluem o registro (https://rumosadv.com.br/ferramentas/comparar-orcamentos-inventario-sp/).
 
 ## Quais despesas entram na conta
 
@@ -8740,6 +8767,8 @@ A distância, sozinha, não define se o inventário será feito em cartório ou 
 
 Monte uma relação com nome, cidade, contato e vínculo de cada possível herdeiro, além dos dados do cônjuge ou companheiro sobrevivente. Informe se alguém é menor, precisa de representação, não foi localizado ou discorda de algum ponto. Registre também eventual testamento ou processo já iniciado.
 
+Receberam propostas diferentes? Antes de dividir as despesas entre os herdeiros, confiram o que cada orçamento inclui (https://rumosadv.com.br/ferramentas/comparar-orcamentos-inventario-sp/).
+
 Escolham uma pessoa para centralizar arquivos e acompanhar pendências. Essa função de organização não autoriza alguém a assinar pelos demais nem substitui a nomeação de inventariante.
 
 Em uma pasta compartilhada com acesso restrito, separe os documentos da pessoa falecida, dos familiares e de cada bem ou direito. Identifique o que falta e quem poderá obter o documento. O checklist de documentos para abrir o inventário (https://rumosadv.com.br/artigos/documentos-para-abrir-inventario/) ajuda a preparar essa primeira conversa.
@@ -10290,6 +10319,8 @@ Cadastro e carnê de IPTUOs dados usados pelo Município para cobrar o imposto e
 ## Um exemplo de divergência entre os documentos
 
 Imagine que uma família queira vender uma casa e apresente uma escritura antiga e os carnês de IPTU em nome de quem a comprou. Ao consultar o registro, descobre que aquela aquisição ainda não foi lançada.
+
+Se a dúvida está no tamanho da construção, compare as áreas do IPTU, da matrícula e do Habite-se (https://rumosadv.com.br/ferramentas/area-construida-iptu-matricula/).
 
 Nesse exemplo hipotético, o cadastro municipal atualizado não resolveu a etapa registral pendente. Antes de assumir compromissos com um novo comprador, é necessário examinar o título existente, a sequência das aquisições e as providências cabíveis.
 
@@ -12586,6 +12617,8 @@ No parcelamento, a entrada de 6% incide sobre o valor consolidado antes do desco
 ## Por que a CAPAG decide o desconto
 
 A capacidade de pagamento é uma classificação calculada pela PGFN com base em informações de faturamento, patrimônio e endividamento, conforme a Portaria PGFN nº 6.757/2022. Nas classificações A e B, em regra não há desconto e o prazo máximo é de 60 meses. Nas classificações C e D, descontos e prazos maiores tornam-se possíveis.
+
+A estimativa parece alta para a sua empresa? Confira o que separar antes de discutir a revisão da CAPAG (https://rumosadv.com.br/ferramentas/revisao-capag-pgfn/).
 
 Como descobrir a situação da sua empresa: ao simular a negociação no Regularize, o sistema mostra quais modalidades e descontos estão disponíveis para cada inscrição — se aparece só parcelamento sem desconto, a nota atribuída provavelmente é A ou B.
 
