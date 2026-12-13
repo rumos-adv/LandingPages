@@ -50,8 +50,6 @@
 
 ## Artigos e guias jurídicos
 
-- [Como recuperar o acesso de administrador da Página da empresa no Facebook?](https://rumosadv.com.br/artigos/recuperar-acesso-administrador-pagina-facebook/): Descubra quem pode conceder acesso, como documentar a perda de controle e quando procurar a agência, o suporte da Meta ou um advogado.
-
 - [Conta da empresa bloqueada pelo SISBAJUD: o que fazer](https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/): Bloqueio judicial na conta da empresa? Entenda o acordo do CNJ com os bancos, o prazo de 5 dias para reagir, a "teimosinha" e as alternativas ao dinheiro travado.
 - [Transação com a PGFN em 2026: descontos e parcelas](https://rumosadv.com.br/artigos/transacao-pgfn-2026-descontos-parcelas/): Edital PGDAU 6/2026, reaberto até 29/01/2027: quem pode aderir, descontos de até 65% ou 70%, até 133 parcelas para ME e EPP, o papel da CAPAG e os cuidados antes de aderir.
 - [Instagram ou WhatsApp Business da empresa suspenso](https://rumosadv.com.br/artigos/instagram-whatsapp-business-suspenso-empresa/): Perfil comercial desativado ou número banido? Veja como preservar provas (inclusive por ata notarial), recorrer pelos canais oficiais, evitar golpes e quando cabe medida judicial.
@@ -182,6 +180,7 @@
 - [Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva?](https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/): Um modelo de conciliação para identificar valores contestados, reembolsos e repasses que ficaram sem explicação.
 - [O responsável pela API da OpenAI saiu da empresa. Quem administra a organização?](https://rumosadv.com.br/artigos/openai-api-organizacao-sem-proprietario/): Como localizar a responsabilidade por projetos, faturamento e continuidade da aplicação após a saída do desenvolvedor.
 - [Encontrei indícios de Bitcoin de um familiar falecido. O que levar ao inventário?](https://rumosadv.com.br/artigos/heranca-bitcoin-corretora-carteira-autocustodia/): Como organizar indícios de criptoativos e distinguir uma conta em corretora de uma carteira em autocustódia.
+- [Como recuperar o acesso de administrador da Página da empresa no Facebook?](https://rumosadv.com.br/artigos/recuperar-acesso-administrador-pagina-facebook/): Descubra quem pode conceder acesso, como documentar a perda de controle e quando procurar a agência, o suporte da Meta ou um advogado.
 
 ## Mais informações
 
