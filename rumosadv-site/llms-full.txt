@@ -3856,6 +3856,50 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/administrador-facebook-faleceu-pagina-empresa/
+Atualizado em: 2026-12-13
+Resumo: Veja como separar o perfil pessoal do falecido da administração da Página, verificar a representação da empresa e documentar o pedido à Meta.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# O administrador da Página da empresa faleceu. Como recuperar a gestão?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Comece pela Página da empresa e pelas permissões dos gestores que ficaram. Uma providência relativa ao perfil pessoal do falecido, como a transformação em memorial, tem finalidade diferente da regularização dos ativos comerciais.
+
+## Quem pode agir em nome do negócio?
+Em uma empresa com outros administradores, confira o contrato social e as alterações mais recentes. Se a pessoa falecida era a única autorizada a representar a sociedade, identifique quem pode praticar o ato agora. Ser familiar, por si só, não esclarece quem representa a empresa. Se o negócio era explorado em nome próprio, pode ser preciso examinar a documentação da sucessão.
+
+## Organize o pedido sem acessar a conta pessoal
+
+- Registre a URL da Página, o identificador do portfólio e a função perdida. Exemplo — a equipe atende mensagens, mas não consegue trocar o responsável pelos anúncios.
+- Verifique se outra pessoa autorizada ainda pode conceder o acesso necessário. Faça o teste por convite oficial e com a identidade de quem assumirá a função.
+- Se não houver gestor, peça à Meta a lista de documentos aplicável à Página comercial. Compartilhe certidões e documentos de representação somente quando pertinentes e no canal indicado.
+
+## O que fazer com as campanhas ativas?
+Se houver cobranças em andamento, registre os anúncios, os valores e os meios de pagamento que a empresa consegue identificar. Encaminhe o problema de cobrança pelo canal próprio em paralelo à regularização de acesso. Uma campanha paga pode continuar exigindo atenção enquanto a gestão está sendo discutida.
+
+## O contato herdeiro do Facebook assume a Página?
+A designação diz respeito ao perfil em memorial. Ela não basta para demonstrar poderes de representação da empresa nem substitui a checagem das permissões comerciais.
+Atendimento jurídico da Rumos Advocacia
+Quando há dúvida sobre quem pode formular o pedido, é possível examinar os atos societários, a documentação sucessória e a resposta da plataforma antes de encaminhar novos documentos.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Meta · perfil em memorial e contato herdeiro (https://about.fb.com/br/news/2019/04/novos-recursos-para-homenagear-uma-pessoa-amada-no-facebook-apos-o-seu-falecimento/)
+- Meta · níveis de acesso à Página (https://pt-br.facebook.com/business/learn/lessons/facebook-creator-page-roles)
+
+## Guias relacionados
+
+- Portfólio da Meta sem administrador. Quem aprova o pedido de acesso? (https://rumosadv.com.br/artigos/portfolio-meta-sem-administrador-quem-aprova-acesso/)
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/
 Atualizado em: 2026-12-13
 Resumo: Como identificar o que ficou com a agência, organizar o contrato e pedir a transição sem perder campanhas ou histórico.
@@ -3878,6 +3922,11 @@ Faça uma conferência com quem vai assumir. É possível consultar as faturas, 
 
 ## Pagar os anúncios prova que a conta é da empresa?
 A fatura ajuda a demonstrar quem custeou a campanha. Compare-a com o contrato e os registros de criação e de acesso para identificar o que pode ser exigido.
+
+## Outras situações de acesso e gestão digital
+
+- Portfólio da Meta sem administrador. Quem aprova o pedido de acesso? (https://rumosadv.com.br/artigos/portfolio-meta-sem-administrador-quem-aprova-acesso/)
+- Paguei pelo site e o domínio ficou no CPF do prestador. Como regularizar? (https://rumosadv.com.br/artigos/dominio-registrado-cpf-agencia-prestador/)
 
 ## Fontes para consulta
 
@@ -4119,6 +4168,52 @@ Não. Os canais, documentos e prazos precisam ser conferidos nas regras e na com
 - Saldo retido em marketplaces: problema distinto (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 Informações sobre a atuação da Rumos nesta frente (https://rumosadv.com.br/marketplace/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/
+Atualizado em: 2026-12-13
+Resumo: Como conferir o contrato de desenvolvimento, separar licença e titularidade e testar se outra equipe consegue manter o aplicativo.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Ter o aplicativo instalado ou disponível na loja prova que uma versão foi distribuída. Para saber se a empresa recebeu o necessário para mantê-lo, compare o objeto contratado com o que uma nova equipe consegue efetivamente abrir, compilar e atualizar.
+
+## O que diz o contrato sobre o software?
+O art. 4º da Lei 9.609/1998 prevê, salvo estipulação em contrário, direitos do empregador, contratante ou órgão público nas hipóteses de desenvolvimento previstas no dispositivo. Importam a finalidade da contratação, as atribuições e o trabalho efetivamente realizado. Uma licença de uso de plataforma preexistente exige análise diferente de um desenvolvimento sob encomenda.
+
+## Como testar a entrega sem alterar o aplicativo em produção
+
+- Peça a identificação da versão publicada e do ponto correspondente no histórico do repositório. Registre quais módulos foram desenvolvidos sob encomenda e quais pertencem a terceiros.
+- Em ambiente de teste autorizado, verifique se uma equipe independente consegue gerar essa versão seguindo a documentação. Registre a etapa exata em que o processo para.
+- Confira as permissões da empresa sobre o repositório, a hospedagem e as contas de publicação. Use os recursos de gestão de acesso de cada serviço, sem circular senhas ou segredos em relatórios.
+
+## Um pedido de entrega que pode ser conferido
+“Recebemos a versão 2.4 do aplicativo. Na tentativa de reproduzir a compilação, a equipe encontrou uma dependência privada sem acesso. Solicitamos a indicação do módulo, da licença aplicável e do procedimento de acesso ou substituição previsto no contrato.” Esse registro diferencia uma entrega incompleta de uma divergência sobre o que foi contratado.
+
+## Um arquivo ZIP com o código é suficiente?
+Depende do escopo. Um ZIP pode conter o código de uma versão sem incluir histórico, documentação, dependências privadas ou instruções de implantação. A falta de algum desses itens deve ser examinada conforme o contrato e a finalidade acordada.
+Atendimento jurídico da Rumos Advocacia
+Com a proposta, os critérios de aceite e o relatório técnico, é possível avaliar quais entregas exigir e quais direitos de uso, modificação ou manutenção precisam ser esclarecidos.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Lei do Software · Lei 9.609/1998, art. 4º (https://www.planalto.gov.br/ccivil_03/leis/l9609.htm)
+- GitHub · transferência de repositório (https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository)
+- GitHub · cópia de segurança do repositório (https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository)
+
+## Guias relacionados
+
+- Contratos de software, SaaS e IA para empresas: quais cláusulas revisar antes de assinar (https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/)
+- Google Play Console encerrado por associação a outra conta. Como contestar? (https://rumosadv.com.br/artigos/google-play-console-conta-encerrada-por-associacao/)
+- Paguei pelo site e o domínio ficou no CPF do prestador. Como regularizar? (https://rumosadv.com.br/artigos/dominio-registrado-cpf-agencia-prestador/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -5071,6 +5166,11 @@ Exemplo de anotação — “Loja Centro, Perfil da Empresa. O comprador consegu
 ## Posso receber a caixa de mensagens inteira da loja?
 Antes de copiar conversas, separe o que é necessário para o atendimento e verifique a finalidade e a base legal do tratamento dos dados. Uma caixa pode misturar assuntos pessoais, pedidos de clientes e informações de terceiros.
 
+## Outras situações de acesso e gestão digital
+
+- O antigo dono perdeu o acesso ao Perfil da Empresa no Google. E agora? (https://rumosadv.com.br/artigos/perfil-empresa-google-antigo-dono-sem-acesso/)
+- Paguei pelo site e o domínio ficou no CPF do prestador. Como regularizar? (https://rumosadv.com.br/artigos/dominio-registrado-cpf-agencia-prestador/)
+
 ## Fontes para consulta
 
 - Google · solicitar a propriedade de um Perfil da Empresa (https://support.google.com/business/answer/4566671?hl=pt-br)
@@ -5371,6 +5471,10 @@ A Rumos Advocacia analisa o tipo de bloqueio, os protocolos administrativos e os
 Ver página sobre Instagram e Meta (https://rumosadv.com.br/instagram-suspenso/)
 Conteúdo informativo, sem substituição de orientação jurídica individual. Cada bloqueio exige diagnóstico prévio dos ativos e das políticas aplicáveis.
 
+## Outras situações de acesso e gestão digital
+
+- Google Ads não verifica a empresa. Como explicar a relação com a agência? (https://rumosadv.com.br/artigos/google-ads-verificacao-operacoes-comerciais-agencia/)
+
 ## Fontes oficiais
 
 - Marco Civil da Internet (Lei nº 12.965/2014) (https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm).
@@ -5659,6 +5763,11 @@ Adianta. O histórico de vendas da própria plataforma e os extratos do Mercado 
 **Posso pedir indenização pelas vendas perdidas?**
 Pode, mas precisa provar com histórico de vendas, notas e extratos. O valor considerado é o lucro, não o faturamento.
 
+## Outras situações de acesso e gestão digital
+
+- Mercado Livre suspenso após integrar o Bling. O que verificar? (https://rumosadv.com.br/artigos/mercado-livre-suspensao-integracao-bling/)
+- Mercado Livre apontou contas vinculadas após uma migração. Como responder? (https://rumosadv.com.br/artigos/mercado-livre-contas-vinculadas-migracao-erp/)
+
 ## Fontes
 
 - TJSP, Recurso Inominado 4007928-72.2026.8.26.0405, 3ª Turma Recursal Cível, j. 10/11/2026 (inabilitação por denúncias do Brand Protection Program sem individualização) (https://eproc1g.tjsp.jus.br/eproc/externo_controlador.php?acao=jurisprudencia@jurisprudencia/download_inteiro_teor&id_jurisprudencia=611794396162395743097761261914)
@@ -5910,6 +6019,11 @@ Confira o prazo e o formato de exportação integral da base de dados (CSV, SQL 
 Em contratos empresariais paritários B2B, a limitação de responsabilidade é em regra admitida (Código Civil, art. 421-A), salvo dolo, culpa grave ou violação de ordem pública. O ponto é negociar exceções proporcionais para vazamento de dados (LGPD), quebra de confidencialidade e violação de propriedade intelectual.
 
 Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
+
+## Outras situações de acesso e gestão digital
+
+- O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora? (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
+- Google Play Console encerrado por associação a outra conta. Como contestar? (https://rumosadv.com.br/artigos/google-play-console-conta-encerrada-por-associacao/)
 
 ## Fontes
 
@@ -6808,6 +6922,52 @@ Fontes conferidas em 20 de outubro de 2026.
 
 ---
 
+URL: https://rumosadv.com.br/artigos/dominio-registrado-cpf-agencia-prestador/
+Atualizado em: 2026-12-13
+Resumo: Como diferenciar troca de contato e transferência de titularidade de domínio .br, organizar o pedido à agência e preservar site e e-mail.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Paguei pelo site e o domínio ficou no CPF do prestador. Como regularizar?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O primeiro passo é conferir se o CPF do prestador identifica o titular do domínio ou apenas a pessoa que cuida do cadastro. No Registro.br, trocar o contato e mudar o titular são procedimentos distintos. A fatura do site, sozinha, não explica qual deles se aplica.
+
+## Quem consta no Registro.br?
+Consulte os dados disponíveis pelos canais oficiais e os comprovantes de registro da empresa. O Registro.br distingue o contato do titular, o administrativo do domínio, o técnico e o de cobrança. Receber o boleto ou administrar o site não significa necessariamente ser titular do endereço.
+
+## Escolha o pedido conforme o cadastro
+
+- O CNPJ da empresa já consta como titular — identifique qual contato perdeu acesso. Se o responsável pelo cadastro do titular não estiver disponível, confira o procedimento de transferência de contato do titular.
+- O prestador consta como titular e concorda com a mudança — consultem os requisitos de transferência de titularidade e a documentação de quem entrega e de quem recebe.
+- O prestador recusa a transferência — preserve proposta, mensagens sobre a escolha do nome, comprovantes de pagamento e a resposta à solicitação. Confira se o contrato previa registro em nome da empresa.
+
+## Como evitar que a troca interrompa o e-mail
+Antes da transição, identifique quem renova o domínio, quem mantém a hospedagem e quem gerencia os registros de DNS que direcionam o site e o correio eletrônico. Combine o que permanecerá ativo e teste o envio e o recebimento de mensagens depois da entrega. A transferência do domínio não entrega, por si, arquivos do site ou caixas de e-mail.
+
+## Ter marca registrada basta para obter o domínio?
+Não automaticamente. O regulamento do SACI‑Adm exige fundamentos específicos, incluindo demonstração de má-fé no registro ou uso prejudicial e enquadramento em uma das hipóteses previstas. Um desacordo sobre a entrega contratada pode exigir outra via.
+Atendimento jurídico da Rumos Advocacia
+A análise do contrato e dos dados do registro ajuda a distinguir recuperação de contato, obrigação de transferência e disputa sobre o próprio nome do domínio.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Registro.br · gestão de contatos (https://registro.br/ajuda/gerenciamento-de-conta/)
+- Registro.br · transferência de contato (https://registro.br/ajuda/procedimentos-administrativos/transferencia-de-contato/)
+- Registro.br · documentação para transferência de titularidade (https://registro.br/ajuda/procedimentos-administrativos/adicional-tranferencia-titularidade/)
+- Registro.br · regulamento do SACI‑Adm (https://registro.br/dominio/saci-adm/regulamento/)
+
+## Guias relacionados
+
+- A agência não devolve o acesso ao portfólio da Meta. O que pedir? (https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/)
+- O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora? (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/empresa-certidao-negativa-impedimento/
 Atualizado em: 2026-10-18
 Resumo: Não conseguiu emitir a certidão da empresa? Identifique a certidão exigida, consulte as pendências e diferencie CND de positiva com efeitos de negativa.
@@ -7050,6 +7210,11 @@ Monte um pedido com a URL da Página, o nome empresarial, o documento de represe
 
 ## E se o antigo administrador faleceu?
 Separe a regularização da Página empresarial de qualquer questão relativa ao perfil pessoal. Identifique o representante atual da empresa e confirme com a plataforma qual documentação aceita para o ativo comercial específico.
+
+## Outras situações de acesso e gestão digital
+
+- Portfólio da Meta sem administrador. Quem aprova o pedido de acesso? (https://rumosadv.com.br/artigos/portfolio-meta-sem-administrador-quem-aprova-acesso/)
+- O administrador da Página da empresa faleceu. Como recuperar a gestão? (https://rumosadv.com.br/artigos/administrador-facebook-faleceu-pagina-empresa/)
 
 ## Fontes para consulta
 
@@ -7621,6 +7786,140 @@ A análise jurídica começa pelo documento recebido e pela cronologia. O trabal
 - Defesa em execução (https://rumosadv.com.br/execucao/)
 - Leilão de imóvel (https://rumosadv.com.br/leilao-de-imovel/)
 Conteúdo informativo. A análise depende dos documentos e das circunstâncias do caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/google-ads-verificacao-operacoes-comerciais-agencia/
+Atualizado em: 2026-12-13
+Resumo: Como organizar documentos quando o anunciante, o pagador e a empresa que entrega o serviço são diferentes na verificação do Google Ads.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Google Ads não verifica a empresa. Como explicar a relação com a agência?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se a tarefa de verificação de operações comerciais voltou com uma pendência, procure a justificativa no e-mail ou na própria conta. Quando a dúvida é sobre a relação entre empresas, reenviar apenas o cartão do CNPJ pode deixar a pergunta principal sem resposta.
+
+## Quem faz o quê no anúncio?
+Uma agência administra as campanhas de uma clínica. O anúncio exibe a marca da clínica, o site pertence ao grupo empresarial e a fatura está em nome da agência. Para entender essa cadeia, identifique quem presta o serviço ao consumidor, quem administra o domínio e quem contrata e paga a publicidade.
+
+## Como relacionar cada informação à sua prova
+
+- Anunciante — confira a entidade indicada no perfil de pagamentos, os dados solicitados na tarefa e a relação entre a razão social e a marca exibida.
+- Agência — localize o instrumento que autoriza a gestão das campanhas e, se aplicável, o pagamento de mídia. Identifique quais contas o documento abrange.
+- Fornecedor final — se outra empresa atende o cliente ou entrega o produto, explique o vínculo e indique onde essa informação aparece no site e nos documentos comerciais.
+
+## Exemplo de explicação para revisar com a equipe
+“A empresa A presta o serviço oferecido no endereço indicado. A empresa B administra os anúncios e paga a mídia por conta de A, conforme cláusula específica do contrato. A página de destino é mantida pela empresa C, que integra o grupo.” Use apenas fatos comprováveis e envie os documentos pertinentes pelo formulário oficial.
+
+## Verificação pendente é o mesmo que suspensão?
+Não necessariamente. Confira se a tarefa pede complementação, se a veiculação está pausada ou se existe uma decisão de suspensão por política específica. Nesse último caso, identifique também o procedimento de contestação indicado pelo Google.
+Atendimento jurídico da Rumos Advocacia
+Quando a documentação da agência contradiz a oferta publicada, a análise jurídica pode identificar o que precisa ser esclarecido no contrato, na autorização de marca e nas informações dirigidas ao consumidor.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Google Ads · problemas na verificação das operações comerciais (https://support.google.com/adspolicy/answer/11938893?hl=pt-BR)
+- Google Ads · verificação do anunciante (https://support.google.com/adspolicy/answer/9703665?hl=pt-br)
+- Google Ads · suspensão da conta (https://support.google.com/adspolicy/answer/9841640?hl=pt-BR)
+
+## Guias relacionados
+
+- Conta de anúncios restrita ou Instagram desativado na Meta: qual a diferença e o que fazer (https://rumosadv.com.br/artigos/conta-anuncios-restrita-vs-instagram-desativado-meta/)
+- O antigo dono perdeu o acesso ao Perfil da Empresa no Google. E agora? (https://rumosadv.com.br/artigos/perfil-empresa-google-antigo-dono-sem-acesso/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/google-play-console-conta-encerrada-por-associacao/
+Atualizado em: 2026-12-13
+Resumo: Como organizar a relação entre estúdio, cliente e prestador, verificar a data da decisão e documentar uma contestação ao Google Play.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Google Play Console encerrado por associação a outra conta. Como contestar?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se o comunicado menciona uma conta relacionada anteriormente encerrada, identifique o alcance da decisão. A remoção de um aplicativo e o encerramento da conta de desenvolvedor têm consequências diferentes. Guarde o comunicado completo e confira a data antes de começar a reunir documentos.
+
+## Qual é o prazo de contestação?
+Segundo a regra do Google Play consultada em 13 de dezembro de 2026, para encerramentos decididos a partir de 28 de janeiro de 2026, o prazo de contestação é de 180 dias contados da decisão. Encerramentos anteriores tiveram regra de transição. Confira a página oficial e a notificação do caso. Esse prazo é do procedimento da plataforma e não deve ser aplicado indistintamente a outras medidas.
+
+## Como demonstrar a relação real entre os envolvidos
+
+- Faça uma linha do tempo das empresas, dos aplicativos e dos contratos. Separe a data de desenvolvimento, a primeira publicação e eventuais mudanças de responsável.
+- Identifique o papel de cada participante. Um estúdio pode ter desenvolvido o app para um cliente que decidiu publicá-lo na própria conta. Confira o que o contrato e os convites registram.
+- Associe cada afirmação a um documento, como a autorização do cliente, o termo de entrega ou a confirmação de transferência. Indique também o que a equipe não conseguiu verificar.
+
+## Exemplo de resposta objetiva
+“Nossa empresa desenvolveu o aplicativo indicado para a contratante entre março e julho. A contratante ficou responsável pela publicação. Anexamos o escopo, os registros de entrega e a data de término da prestação. Pedimos a revisão da decisão à luz dessas funções.” Use esse modelo apenas se ele corresponder ao histórico real. A existência de um prestador comum, isoladamente, não revela o motivo técnico da decisão.
+
+## Posso simplesmente abrir outra conta?
+O Google informa que, após o encerramento por infração, contas relacionadas podem ser atingidas e novas contas abertas pelo desenvolvedor encerrado também ficam sujeitas a encerramento. Use o canal oficial de contestação.
+Atendimento jurídico da Rumos Advocacia
+Em operações com vários clientes, a revisão jurídica pode delimitar responsabilidades de publicação, deveres de comunicação e efeitos da indisponibilidade nos contratos de manutenção.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Google Play · prazo para contestar o encerramento (https://support.google.com/googleplay/android-developer/answer/16659089?hl=pt-br)
+- Google Play · contas relacionadas e encerramento (https://support.google.com/googleplay/android-developer/answer/9023898?hl=pt-br)
+- Google Play · canal para contestação (https://support.google.com/googleplay/android-developer/troubleshooter/2993242?hl=pt-BR)
+
+## Guias relacionados
+
+- Os apps sumiram do Google Play após a verificação da empresa. O que conferir? (https://rumosadv.com.br/artigos/google-play-verificacao-empresa-aplicativos-removidos/)
+- O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora? (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/google-play-verificacao-empresa-aplicativos-removidos/
+Atualizado em: 2026-12-13
+Resumo: Como comparar nome, endereço, perfil de pagamentos e D‑U‑N‑S e distinguir um problema cadastral de encerramento da conta.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Os apps sumiram do Google Play após a verificação da empresa. O que conferir?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se vários aplicativos saíram do ar ao mesmo tempo e o aviso menciona nome ou endereço da organização, comece pelo cadastro empresarial do Play Console. Alterar o código de cada aplicativo dificilmente esclarecerá uma divergência entre os registros da empresa.
+
+## Qual informação deixou de ser verificada?
+Leia o aviso na conta e no e-mail. Copie o campo questionado e a data indicada para regularização. Confirme se o problema se refere à organização, ao representante, ao telefone ou ao perfil de pagamentos. Uma exigência de documento pendente e uma decisão de encerramento exigem respostas diferentes.
+
+## Compare os registros lado a lado
+
+- No documento da empresa, localize a razão social e o endereço atual. Verifique se houve mudança recente de sede ou transformação societária.
+- No perfil para pagamentos associado à conta de desenvolvedor, confira qual entidade aparece e qual endereço consta. A empresa pode ter mais de um perfil.
+- Quando aplicável, compare esses dados com o cadastro da Dun & Bradstreet vinculado ao número D‑U‑N‑S. Registre onde foi solicitada a atualização e em que data.
+
+## Exemplo de divergência após uma mudança
+A empresa mudou de Campinas para Valinhos e atualizou o CNPJ. O perfil de pagamentos já mostra Valinhos, mas a base empresarial usada na verificação ainda registra Campinas. Nesse cenário hipotético, o pedido de revisão ganha clareza com o comprovante da alteração, o protocolo de atualização da base divergente e a nova tentativa de verificação.
+
+## O que registrar se a verificação entra em um ciclo?
+Guarde as datas, o tipo de documento solicitado, a confirmação de envio e a mensagem que aparece depois. Se o mesmo formulário retorna sem apontar o campo incorreto, descreva essa sequência no atendimento oficial. Evite expor documentos pessoais em fóruns.
+Atendimento jurídico da Rumos Advocacia
+Se a indisponibilidade atingir clientes, a análise pode relacionar os aplicativos afetados aos compromissos de distribuição e suporte, distinguindo custos comprovados de projeções de receita.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Play Console · atualização de dados da organização (https://support.google.com/googleplay/android-developer/answer/13634888?hl=pt-BR)
+- Play Console · verificação de identidade (https://support.google.com/googleplay/android-developer/answer/10841920?hl=pt-br)
+
+## Guias relacionados
+
+- Google Play Console encerrado por associação a outra conta. Como contestar? (https://rumosadv.com.br/artigos/google-play-console-conta-encerrada-por-associacao/)
+- O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora? (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -9368,6 +9667,94 @@ Conteúdo informativo. Os documentos e o procedimento adequado dependem das circ
 
 ---
 
+URL: https://rumosadv.com.br/artigos/mercado-livre-contas-vinculadas-migracao-erp/
+Atualizado em: 2026-12-13
+Resumo: Como explicar a relação entre vendedores, mudança de CNPJ e migração de catálogo sem confundir operação compartilhada com erro de cadastro.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Mercado Livre apontou contas vinculadas após uma migração. Como responder?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se o aviso de suspensão menciona vínculo com outra conta, organize primeiro a história comercial das lojas. A pergunta central é quem operava cada cadastro e em qual período. O registro da migração ajuda a explicar o contexto, mas não permite concluir como a plataforma chegou à decisão.
+
+## Uma empresa com duas lojas ou duas empresas diferentes?
+Uma loja pode ter mudado de titular, ter sido vendida ou compartilhar uma prestadora de serviços com outra operação. Em cada caso, descreva a relação existente. Se uma pessoa de fato administrou os dois negócios, indique em que função e por quanto tempo. Não negue um vínculo documentado só porque as empresas têm CNPJs distintos.
+
+## Monte uma ficha para cada vendedor
+
+- Identificação — nome empresarial, período de operação, conta de vendedor e responsável pela administração. Mantenha os documentos completos em local reservado.
+- Transição — motivo da mudança, data de início e encerramento da migração, sistemas utilizados e autorização dada à equipe que executou o trabalho.
+- Operação — amostra de pedidos, documentos fiscais e expedições de cada loja. Se o catálogo apareceu na conta errada, identifique exemplos e as correções registradas.
+
+## Como transformar a ficha em uma contestação
+Um exemplo hipotético é “A empresa B passou a operar a loja em maio. A empresa A manteve a expedição dos pedidos antigos até junho, conforme o acordo anexado. Identificamos os pedidos de cada período e pedimos a revisão do vínculo atribuído à operação atual.” Se o aviso não identificar a outra conta, diga isso expressamente e peça esclarecimento sem tentar obter dados privados de terceiros.
+
+## E se também houver dinheiro indisponível?
+Separe os pedidos concluídos, devolvidos e pendentes. Guarde o extrato e as datas previstas para repasse. A resposta sobre o vínculo cadastral pode não esclarecer o destino de cada pagamento.
+Atendimento jurídico da Rumos Advocacia
+Em venda de operação ou troca de CNPJ, a revisão pode confrontar o contrato de transição, a responsabilidade pelos pedidos anteriores e os motivos informados para a restrição.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Mercado Livre · validação dos dados dos vendedores (https://developers.mercadolivre.com.br/pt_br/autenticacao-e-autorizacao/validar-dados-de-vendedores)
+- Mercado Livre · controle de acesso e autorização (https://developers.mercadolivre.com.br/pt_br/autenticacao-e-autorizacao/controle-de-acesso-e-autorizacao)
+
+## Guias relacionados
+
+- Mercado Livre suspenso após integrar o Bling. O que verificar? (https://rumosadv.com.br/artigos/mercado-livre-suspensao-integracao-bling/)
+- Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/mercado-livre-suspensao-integracao-bling/
+Atualizado em: 2026-12-13
+Resumo: Como cruzar a loja selecionada no Bling, os anúncios e o aviso do Mercado Livre para apurar uma suspensão próxima à integração.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Mercado Livre suspenso após integrar o Bling. O que verificar?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A proximidade entre a integração e a suspensão é uma pista de tempo. Para investigar uma possível relação, escolha um anúncio concreto e reconstrua o caminho dele, desde o cadastro no sistema de gestão até a conta de vendedor em que apareceu.
+
+## O que foi enviado e o que foi importado?
+Considere uma operação com duas lojas. A equipe pode importar anúncios que já existiam no Mercado Livre para associá-los a produtos no Bling ou executar uma operação que publica ou atualiza anúncios. A simples presença de um produto no sistema de gestão não demonstra que ele tenha sido publicado por aquela integração.
+
+## Confira uma venda ou um anúncio de ponta a ponta
+
+- Identifique a loja autorizada, o vendedor esperado e o vendedor que aparece no registro da operação. Guarde o nome da integração e os identificadores disponíveis.
+- Anote o código interno do produto (SKU), o identificador do anúncio e o horário da ação. Se possível, localize o registro que diferencia importação, publicação e atualização de estoque.
+- Compare o evento com o aviso da plataforma. Se o comunicado apontar outra questão, como documentação de origem da mercadoria, trate também a exigência expressa.
+
+## Exemplo de pedido ao suporte técnico
+“Em 10 de dezembro, entre 9h e 10h, o produto ABC‑12 apareceu associado à loja B. A equipe esperava operar a loja A. É possível confirmar qual loja estava selecionada e se houve envio, importação ou apenas vínculo do produto?” Ajuste os dados, informe o fuso e peça um protocolo. Nunca anexe senhas ou chaves de integração.
+
+## Devo apagar a integração e instalar de novo?
+Antes de mudar uma configuração, registre o estado encontrado e verifique se há pedidos pendentes. Se houver envio incorreto em andamento, priorize interrompê-lo com apoio técnico. Reinstalar, por si só, não esclarece o motivo da suspensão.
+Atendimento jurídico da Rumos Advocacia
+Se houver divergência entre os registros e a resposta da plataforma, a análise jurídica pode delimitar qual esclarecimento pedir ao integrador e qual decisão contestar perante o marketplace.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Bling · vínculo entre produtos e anúncios no Mercado Livre (https://ajuda.bling.com.br/hc/pt-br/articles/360040356713-An%C3%BAncios-do-Mercado-Livre-Informa%C3%A7%C3%B5es-Gerais)
+- Mercado Livre · administração de permissões de aplicativos (https://developers.mercadolivre.com.br/devcenter/gerencie-seu-aplicativo)
+
+## Guias relacionados
+
+- Mercado Livre apontou contas vinculadas após uma migração. Como responder? (https://rumosadv.com.br/artigos/mercado-livre-contas-vinculadas-migracao-erp/)
+- Conta do Mercado Livre suspensa ou inabilitada sem explicação: o que fazer (https://rumosadv.com.br/artigos/conta-mercado-livre-suspensa-inabilitada-o-que-fazer/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/mercadoria-falsificada-notas-origem-marketplace/
 Atualizado em: 2026-10-28
 Resumo: Recebeu uma denúncia de falsificação no marketplace? Saiba reunir nota fiscal, dados do fornecedor e identificação do produto para analisar a contestação.
@@ -9907,6 +10294,50 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/perfil-empresa-google-antigo-dono-sem-acesso/
+Atualizado em: 2026-12-13
+Resumo: Como pedir a propriedade do perfil existente no Google Maps após a compra de uma loja e distinguir perda de acesso, recusa e duplicidade.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# O antigo dono perdeu o acesso ao Perfil da Empresa no Google. E agora?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se a loja continua funcionando e o antigo dono não consegue entrar na conta usada no Google, localize primeiro o perfil verificado que já aparece na Pesquisa ou no Maps. Para um estabelecimento físico ou híbrido, o Google prevê um pedido de propriedade por outra conta autorizada.
+
+## Antes do pedido, identifique o estabelecimento
+Salve o link da ficha, o nome, o endereço e o telefone exibidos. Compare esses dados com o contrato de aquisição. A compra do ponto para abrir um negócio diferente não equivale necessariamente à continuidade da mesma empresa. Se o local mudou de atividade ou marca, examine as diretrizes aplicáveis antes de reivindicar uma ficha antiga.
+
+## Como acompanhar a solicitação
+
+- Use uma conta que o responsável atual possa administrar. Localize o negócio existente pelo procedimento oficial de solicitação de propriedade e confira se escolheu a unidade correta.
+- Guarde o e-mail de confirmação. Segundo o Google, o proprietário atual tem três dias para responder. Para empresas que atendem no local do cliente sem loja física, consulte a rota específica indicada na ajuda.
+- Se não houver resposta, consulte o status no e-mail ou no perfil. A opção de reivindicar ou verificar a ficha pode aparecer, mas não é oferecida em todos os casos. Se houver recusa, guarde o motivo e verifique as opções disponíveis.
+
+## Quando a entrega do negócio ficou incompleta
+Se o vendedor colaborar, peça confirmação escrita de que perdeu acesso ao e-mail anterior e de que reconhece a transição. Se ele recusar a entrega, separe o contrato e os compromissos sobre o perfil. Registre as informações comerciais que continuam erradas e exemplos concretos de chamadas ou pedidos enviados ao contato antigo.
+
+## Vale criar outra ficha para manter as avaliações?
+A criação de outra ficha não garante a transferência de avaliações e pode gerar duplicidade. Confira se a unidade e a atividade são as mesmas e consulte as regras do Google para perfis duplicados antes de solicitar alterações.
+Atendimento jurídico da Rumos Advocacia
+A análise jurídica pode esclarecer quem assumiu a obrigação de cooperar com a transferência e quais pendências cabem ao vendedor ou à plataforma.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Google · solicitar propriedade do perfil (https://support.google.com/business/answer/4566671?hl=pt-br)
+- Google · duplicidade de perfis e conflitos de propriedade (https://support.google.com/business/answer/12756178?hl=pt-br)
+
+## Guias relacionados
+
+- Comprou uma empresa e ficou sem acesso às contas digitais? (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
+- Google Ads não verifica a empresa. Como explicar a relação com a agência? (https://rumosadv.com.br/artigos/google-ads-verificacao-operacoes-comerciais-agencia/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/pgfn-aderir-edital-ou-contestar-prescricao/
 Atualizado em: 2026-12-08
 Resumo: Antes de aderir ao Edital PGDAU 6/2026 (aberto até 29/01/2027), confira prescrição, prescrição intercorrente, CAPAG e risco ao sócio. A adesão implica confissão irretratável.
@@ -10068,6 +10499,51 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/portfolio-meta-sem-administrador-quem-aprova-acesso/
+Atualizado em: 2026-12-13
+Resumo: Como distinguir permissão de Página, acesso ao portfólio e pedido sem destinatário quando a agência e o gestor anterior já saíram.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Portfólio da Meta sem administrador. Quem aprova o pedido de acesso?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se o pedido aparece como pendente e ninguém o recebe, descubra primeiro em qual ambiente o convite precisa ser aprovado. Alguém pode publicar na Página do Facebook e, ainda assim, não ter como autorizar a entrada de uma pessoa no portfólio empresarial que reúne os ativos.
+
+## Onde o pedido parou?
+Imagine que a loja trocou de agência. A nova equipe vê o Instagram, mas não consegue vincular a Página. A antiga agência diz que também perdeu acesso. Em vez de repetir o convite, peça a cada responsável que confirme, com a própria conta, quais configurações consegue abrir.
+
+## Faça um mapa de três linhas
+
+- Página do Facebook — registre o endereço público e quem consegue administrar o acesso de outras pessoas à Página.
+- Portfólio empresarial — anote o nome e o número que aparecem na tela, se disponíveis. Confira se o negócio selecionado é o da loja, o da agência ou outro com nome parecido.
+- Pedido pendente — registre quem o iniciou, o ativo solicitado, a data e a mensagem exibida. Um pedido para compartilhar um ativo com um parceiro pode ser diferente de um convite pessoal.
+
+## Se ninguém puder aprovar
+Peça ao suporte oficial orientação para regularizar a administração daquele portfólio específico. Um relato possível é “A empresa continua publicando na Página, mas não localizou pessoa com permissão para aprovar o pedido de acesso ao portfólio identificado no anexo. A antiga agência confirmou por escrito que também perdeu essa permissão.” Adapte a descrição aos fatos e guarde o protocolo.
+
+## Criar outro portfólio resolve?
+Não há transferência automática dos ativos antigos pelo simples cadastro de outro portfólio. Antes de desfazer vínculos, confira se campanhas, catálogos ou integrações dependem da configuração atual.
+Atendimento jurídico da Rumos Advocacia
+Se agência e empresa divergem sobre quem deve entregar o acesso, a análise pode comparar a proposta inicial, os convites e o contrato de encerramento para definir o pedido dirigido a cada parte.
+Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
+· Outros canais de contato (https://rumosadv.com.br/contato/)
+
+## Fontes para consulta
+
+- Meta · níveis de acesso à Página (https://pt-br.facebook.com/business/learn/lessons/facebook-creator-page-roles)
+- Meta · proteção da conta e da Página comercial (https://pt-br.facebook.com/business/news/tips-to-keep-your-facebook-account-and-business-page-secure)
+
+## Guias relacionados
+
+- O administrador da Página da empresa faleceu. Como recuperar a gestão? (https://rumosadv.com.br/artigos/administrador-facebook-faleceu-pagina-empresa/)
+- O único administrador da Página do Facebook saiu da empresa. E agora? (https://rumosadv.com.br/artigos/ex-funcionario-unico-administrador-pagina-facebook/)
+- A agência não devolve o acesso ao portfólio da Meta. O que pedir? (https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/
 Atualizado em: 2026-12-13
 Resumo: Monte um conjunto de provas sobre a origem da conta, o uso da marca e quem podia administrar o perfil.
@@ -10200,6 +10676,33 @@ Reúna os documentos da operação e compare o que deveria ter sido entregue com
 
 ## O que incluir no primeiro relato sobre o problema?
 Informe o canal afetado, a data aproximada, a função indisponível e se existe alguma cobrança desconhecida. Guarde documentos para o canal adequado. Não envie senhas, códigos ou conversas de clientes no primeiro contato.
+
+## Guias por plataforma e tipo de problema
+
+### Facebook e Meta
+
+- Portfólio da Meta sem administrador. Quem aprova o pedido de acesso? (https://rumosadv.com.br/artigos/portfolio-meta-sem-administrador-quem-aprova-acesso/)
+- O administrador da Página da empresa faleceu. Como recuperar a gestão? (https://rumosadv.com.br/artigos/administrador-facebook-faleceu-pagina-empresa/)
+
+### Google Play Console
+
+- Google Play Console encerrado por associação a outra conta. Como contestar? (https://rumosadv.com.br/artigos/google-play-console-conta-encerrada-por-associacao/)
+- Os apps sumiram do Google Play após a verificação da empresa. O que conferir? (https://rumosadv.com.br/artigos/google-play-verificacao-empresa-aplicativos-removidos/)
+
+### Mercado Livre e integrações
+
+- Mercado Livre suspenso após integrar o Bling. O que verificar? (https://rumosadv.com.br/artigos/mercado-livre-suspensao-integracao-bling/)
+- Mercado Livre apontou contas vinculadas após uma migração. Como responder? (https://rumosadv.com.br/artigos/mercado-livre-contas-vinculadas-migracao-erp/)
+
+### Domínio e código-fonte
+
+- Paguei pelo site e o domínio ficou no CPF do prestador. Como regularizar? (https://rumosadv.com.br/artigos/dominio-registrado-cpf-agencia-prestador/)
+- O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora? (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
+
+### Google Ads e Perfil da Empresa
+
+- Google Ads não verifica a empresa. Como explicar a relação com a agência? (https://rumosadv.com.br/artigos/google-ads-verificacao-operacoes-comerciais-agencia/)
+- O antigo dono perdeu o acesso ao Perfil da Empresa no Google. E agora? (https://rumosadv.com.br/artigos/perfil-empresa-google-antigo-dono-sem-acesso/)
 
 ## Fontes para consulta
 
