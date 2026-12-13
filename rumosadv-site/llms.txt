@@ -182,6 +182,9 @@
 - [Encontrei indícios de Bitcoin de um familiar falecido. O que levar ao inventário?](https://rumosadv.com.br/artigos/heranca-bitcoin-corretora-carteira-autocustodia/): Como organizar indícios de criptoativos e distinguir uma conta em corretora de uma carteira em autocustódia.
 - [Como recuperar o acesso de administrador da Página da empresa no Facebook?](https://rumosadv.com.br/artigos/recuperar-acesso-administrador-pagina-facebook/): Descubra quem pode conceder acesso, como documentar a perda de controle e quando procurar a agência, o suporte da Meta ou um advogado.
 
+- [Biblioteca de documentos para gestão de ativos digitais](https://rumosadv.com.br/biblioteca/): Sete modelos para organizar a troca de agência, as permissões de acesso, a saída de gestores e a documentação de incidentes.
+- [Observatório Rumos de Ativos Digitais](https://rumosadv.com.br/observatorio/): Oito acórdãos do TJSP sobre Facebook, Instagram, WhatsApp Business e Mercado Livre. Compare a prova considerada e a questão decidida em cada recurso.
+
 ## Mais informações
 
 - [Rumos Advocacia · Campinas/SP · Execução fiscal e dívida ativa da União](https://rumosadv.com.br/): Advocacia em Campinas/SP para empresas: defesa em execução fiscal, dívida ativa da União e transação com a PGFN, além de execução bancária contra a empresa. Dr. Rodrigo Moura Silva — OAB/SP 188.004.
