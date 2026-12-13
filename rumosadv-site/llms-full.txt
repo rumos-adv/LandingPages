@@ -442,7 +442,7 @@ Baixar Word ↓ (https://rumosadv.com.br/biblioteca/Registro-de-incidente.docx)
 
 ## Como conferir a entrega
 Combine um teste com a equipe que assumirá a gestão. Se a empresa ainda consegue publicar, mas não consegue autorizar uma nova pessoa, registre as funções separadamente.
-Guia de acesso administrativo à Página do Facebook (https://rumosadv.com.br/artigos/recuperar-acesso-administrador-pagina-facebook/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
+Guia de acesso administrativo à Página do Facebook (https://rumosadv.com.br/artigos/recuperar-acesso-administrador-pagina-facebook/) · Abrir as quatro ferramentas interativas (https://rumosadv.com.br/ferramentas/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 Guias por plataforma e tipo de problema (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 
 ---
@@ -1805,6 +1805,34 @@ Leia também: Conta da empresa bloqueada pelo SISBAJUD: o que fazer nos primeiro
 ## A execução já chegou à sua empresa?
 
 Envie o número do processo. Em até 48h úteis você recebe o diagnóstico e o plano por escrito, com os prazos sob controle.
+
+---
+
+URL: https://rumosadv.com.br/ferramentas/
+Resumo: A loja parou de vender? A agência saiu e ninguém sabe quem controla a Página? Escolha por onde começar.
+
+Ativos digitais · Rumos Advocacia
+
+# Ferramentas para quem trabalha pela internet
+A loja parou de vender? A agência saiu e ninguém sabe quem controla a Página? Escolha por onde começar.
+01   /   Calculadora
+
+## Quanto a loja deixou de ganhar com o bloqueio?
+Se parte dos pedidos migrou para o WhatsApp, vale descontar essas vendas antes de estimar a perda. Compare períodos de duração semelhante.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/prejuizo-conta-bloqueada/)02   /   Acesso à Meta
+
+## Quem ainda tem acesso aos ativos da Meta?
+Você consegue postar, mas não consegue convidar a nova agência? Identifique onde o acesso parou e o que conferir primeiro.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/recuperar-acesso-meta/)03   /   Provas digitais
+
+## Como organizar as provas de um bloqueio?
+O aviso chegou de manhã e a loja corrigiu o anúncio à tarde. Qual versão ficou guardada? Monte uma linha do tempo com os documentos que explicam cada passo.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/organizar-provas/)04   /   Troca de agência
+
+## A nova agência já consegue trabalhar?
+O convite chegou. A equipe conseguiu entrar na conta certa? Faça os testes com os dois times e saia da reunião com uma lista de pendências.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/troca-de-agencia/)
+Sem cadastro. Os dados preenchidos ficam nesta página, sem envio à Rumos. Salve uma cópia antes de sair. Evite nomes de clientes, senhas e códigos de segurança.
 
 ---
 
@@ -3185,7 +3213,7 @@ TJSP · Apelação 1039380-23.2018.8.26.0506 ↗ (https://esaj.tjsp.jus.br/cjsg/
 Em 13/12/2026, pesquisamos documentos públicos do TJSP por combinações de termos como “administrador”, “página”, “bloqueio”, “WhatsApp Business”, “lucros cessantes” e “Mercado Livre”. Partimos de resultados indexados e conferimos os documentos oficiais identificados. Selecionamos acórdãos com recurso, órgão, data e fundamento identificáveis, incluindo desfechos diferentes. Excluímos duplicatas por processo, notícias isoladas e menções incidentais sem relação com o problema analisado.
 A unidade é o acórdão. O resumo descreve o que o colegiado decidiu naquele recurso. A nota prática é interpretação editorial da Rumos. Não verificamos o trânsito em julgado nem eventuais decisões posteriores. A seleção intencional e a diferença entre pedidos impedem calcular uma taxa geral de êxito.
 Se o e-SAJ solicitar uma verificação, use o número do processo na consulta de jurisprudência do TJSP (https://esaj.tjsp.jus.br/cjsg/consultaCompleta.do). Para comunicar correção, indique o número e o ponto da ficha pelo canal institucional (https://rumosadv.com.br/contato/).
-Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/)
+Organizar as provas por data (https://rumosadv.com.br/ferramentas/organizar-provas/) · Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/)
 Guias por plataforma e tipo de problema (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 
 ---
@@ -4103,7 +4131,7 @@ Um exemplo adaptável ao contrato é “Na transição prevista para [data], ped
 ## A conta está ativa e a agência diz que já devolveu tudo. Como conferir?
 Peça uma demonstração com o acesso do representante da empresa. Um relatório enviado em PDF registra o passado. Para confirmar a transição, o representante precisa conseguir exercer as funções combinadas. Se a Página ficou disponível e a conta de anúncios continua fora do alcance, indique o número da conta no pedido complementar.
 Se o suporte encerrou o chamado, compare o ativo citado na resposta com o que continua pendente (https://rumosadv.com.br/artigos/meta-recurso-negado-suporte-encerrou-chamado/). Um protocolo sobre o perfil pessoal pode ter sido resolvido mesmo com a entrega contratual ainda incompleta.
-Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
+Conferir pendências na troca de agência (https://rumosadv.com.br/ferramentas/troca-de-agencia/) · Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Como verificar a entrega
 Faça uma conferência com quem vai assumir. É possível consultar as faturas, ver o histórico, administrar a Página e gerenciar pessoas? Registre cada pendência separadamente. A boa-fé contratual prevista no art. 422 do Código Civil orienta a análise da cooperação entre as partes. O alcance da entrega depende do acordo e das regras de cada ativo.
@@ -6246,7 +6274,7 @@ Pode, mas precisa provar com histórico de vendas, notas e extratos. O valor con
 - TJSP, Apelação 1019926-83.2025.8.26.0224, 14ª Câmara de Direito Privado, j. 18/11/2026 (reativação, liberação do saldo e lucros cessantes) (https://eproc1g.tjsp.jus.br/eproc/externo_controlador.php?acao=jurisprudencia@jurisprudencia/download_inteiro_teor&id_jurisprudencia=611795091717322158330812718538)
 - TJSP, Apelação 1005735-05.2025.8.26.0007, 32ª Câmara de Direito Privado, j. 19/11/2026 (faturamento não se confunde com lucro) (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=21172249&cdForo=0)
 - Lei 9.099/1995, arts. 3º, 8º e 54 (Juizados Especiais Cíveis) (https://www.planalto.gov.br/ccivil_03/leis/l9099.htm)
-Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
+Estimar a perda de vendas durante o bloqueio (https://rumosadv.com.br/ferramentas/prejuizo-conta-bloqueada/) · Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Leitura relacionada
 
@@ -9405,6 +9433,8 @@ Dá para pedir, mas é preciso provar: notas, extratos, agenda ou mensagens de c
 **Preciso de advogado?**
 No Juizado Especial, até 20 salários mínimos, a pessoa pode entrar sozinha. Para avaliar um pedido de urgência, reúna as provas da invasão e do prejuízo.
 
+Montar a linha do tempo da invasão (https://rumosadv.com.br/ferramentas/organizar-provas/)
+
 ## Fontes
 
 - Canaltech — Instagram hackeado e e-mail trocado: como recuperar (https://canaltech.com.br/redes-sociais/instagram-hackeado-e-email-trocado/)
@@ -11508,7 +11538,7 @@ Imagine uma loja que trocou de agência na segunda-feira. Na terça, a equipe pu
 - Portfólio empresarial da Meta. Qual empresa aparece na área de configurações? Anote o nome e o identificador visível. Confira se o pedido está no ambiente da loja ou no da agência.
 - Conta de anúncios. Confira o número nas faturas e nos relatórios antigos. Se a equipe consegue gerenciar a Página e o problema se limita à publicidade, verifique a permissão da conta e a eventual existência de restrição específica.
 
-Confira também os modelos de entrega e registro de incidentes (https://rumosadv.com.br/biblioteca/).
+Conferir quem ainda tem acesso à Meta (https://rumosadv.com.br/ferramentas/recuperar-acesso-meta/) · Confira também os modelos de entrega e registro de incidentes (https://rumosadv.com.br/biblioteca/).
 
 ## Ficha de conferência para a reunião de transição
 
