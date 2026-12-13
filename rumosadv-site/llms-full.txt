@@ -1811,6 +1811,7 @@ Envie o número do processo. Em até 48h úteis você recebe o diagnóstico e o 
 URL: https://rumosadv.com.br/ferramentas/
 Resumo: A loja parou de vender? A agência saiu e ninguém sabe quem controla a Página? Escolha por onde começar.
 
+Português · English (https://rumosadv.com.br/en/tools/) · Español (https://rumosadv.com.br/es/herramientas/)
 Ativos digitais · Rumos Advocacia
 
 # Ferramentas para quem trabalha pela internet
@@ -1832,7 +1833,7 @@ Abrir ferramenta → (https://rumosadv.com.br/ferramentas/organizar-provas/)04 �
 ## A nova agência já consegue trabalhar?
 O convite chegou. A equipe conseguiu entrar na conta certa? Faça os testes com os dois times e saia da reunião com uma lista de pendências.
 Abrir ferramenta → (https://rumosadv.com.br/ferramentas/troca-de-agencia/)
-Sem cadastro. Os dados preenchidos ficam nesta página, sem envio à Rumos. Salve uma cópia antes de sair. Evite nomes de clientes, senhas e códigos de segurança.
+Sem cadastro. Os dados preenchidos ficam nesta página, sem envio à Rumos. Salve uma cópia antes de sair ou trocar de idioma. Evite nomes de clientes, senhas e códigos de segurança.
 
 ---
 
@@ -13349,6 +13350,7 @@ Brazilian legal consultations are available online. Please omit confidential rec
 - Código de Processo Civil (Brasil) (https://planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm)
 
 ## Related guides
+Check your Meta business access (https://rumosadv.com.br/en/tools/meta-business-access/) · Agency handover checklist (https://rumosadv.com.br/en/tools/agency-handover/)
 
 - A Brazilian marketplace suspended our seller account. What should we document? (https://rumosadv.com.br/en/brazil-marketplace-seller-suspension/)
 - A Brazilian developer delivered the app but kept the repository. What did we buy? (https://rumosadv.com.br/en/brazil-software-source-code-handover/)
@@ -13389,6 +13391,7 @@ Brazilian legal consultations are available online. Please omit confidential rec
 - Código de Processo Civil (Brasil) (https://planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm)
 
 ## Related guides
+Estimate the sales impact in BRL (https://rumosadv.com.br/en/tools/account-suspension-loss-calculator/) · Build your evidence timeline (https://rumosadv.com.br/en/tools/digital-evidence-timeline/)
 
 - How can a Brazilian company regain control of a Meta business portfolio? (https://rumosadv.com.br/en/brazil-lawyer-meta-business-portfolio/)
 - A Brazilian developer delivered the app but kept the repository. What did we buy? (https://rumosadv.com.br/en/brazil-software-source-code-handover/)
@@ -13683,6 +13686,35 @@ Share the city and stage of your purchase. You will receive an initial legal ori
 
 ---
 
+URL: https://rumosadv.com.br/en/tools/
+Resumo: Has your store stopped taking orders? Did your agency leave without handing over the Facebook Page? Pick the task you need help with.
+
+Português (https://rumosadv.com.br/ferramentas/) · English · Español (https://rumosadv.com.br/es/herramientas/)
+Digital assets in Brazil · Rumos Advocacia
+
+# Tools for doing business online in Brazil
+Has your store stopped taking orders? Did your agency leave without handing over the Facebook Page? Pick the task you need help with.
+01   /   Calculator
+
+## How much did the account suspension cost your store?
+Some customers may have ordered through WhatsApp instead. Subtract those sales before estimating the shortfall in Brazilian reais.
+Open tool → (https://rumosadv.com.br/en/tools/account-suspension-loss-calculator/)02   /   Meta access
+
+## Who still has access to your Meta business assets?
+Can you post on Facebook but can’t invite your new agency? Find out which permissions to check first.
+Open tool → (https://rumosadv.com.br/en/tools/meta-business-access/)03   /   Digital evidence
+
+## How do you document an account suspension?
+The notice arrived in the morning. Your team edited the listing that afternoon. Which version did you save? Build a timeline that points to the records behind each event.
+Open tool → (https://rumosadv.com.br/en/tools/digital-evidence-timeline/)04   /   Agency handover
+
+## Can the new agency get to work?
+The invitation arrived. Can your new team access the right account? Run through these checks together and leave the meeting with a list of open tasks.
+Open tool → (https://rumosadv.com.br/en/tools/agency-handover/)
+No sign-up required. What you enter stays in this page and is not sent to Rumos. Save a copy before leaving or switching languages. Leave out customer names, passwords and security codes.
+
+---
+
 URL: https://rumosadv.com.br/es/abogado-brasil-portafolio-comercial-meta/
 Atualizado em: 2026-12-13
 Resumo: Guía para empresas que trabajan con una filial brasileña o una agencia de publicidad en Brasil.
@@ -13714,6 +13746,7 @@ Consultas jurídicas sobre derecho brasileño en línea. No envíe documentos co
 - Código de Processo Civil (Brasil) (https://planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm)
 
 ## Guías relacionadas
+Revisa los accesos de Meta (https://rumosadv.com.br/es/herramientas/acceso-meta/) · Lista para el cambio de agencia (https://rumosadv.com.br/es/herramientas/cambio-de-agencia/)
 
 - How can a Brazilian company regain control of a Meta business portfolio? (https://rumosadv.com.br/en/brazil-lawyer-meta-business-portfolio/)
 Guía de activos digitales en portugués (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
@@ -13939,6 +13972,35 @@ El artículo 611 del Código de Proceso Civil fija un plazo de 2 meses (60 días
 ## ¿Necesitas tramitar una herencia en Brasil desde el exterior?
 
 Cuéntanos en qué estado están los bienes y si los herederos están de acuerdo para recibir una orientación inicial clara.
+
+---
+
+URL: https://rumosadv.com.br/es/herramientas/
+Resumo: ¿Tu tienda dejó de recibir pedidos? ¿Se fue la agencia y nadie sabe quién administra la página de Facebook? Elige por dónde empezar.
+
+Português (https://rumosadv.com.br/ferramentas/) · English (https://rumosadv.com.br/en/tools/) · Español
+Activos digitales en Brasil · Rumos Advocacia
+
+# Herramientas para operar por internet en Brasil
+¿Tu tienda dejó de recibir pedidos? ¿Se fue la agencia y nadie sabe quién administra la página de Facebook? Elige por dónde empezar.
+01   /   Calculadora
+
+## ¿Cuánto dejó de ganar tu tienda durante el bloqueo?
+Quizá algunos clientes terminaron comprando por WhatsApp. Descuenta esas ventas antes de estimar la pérdida en reales brasileños.
+Abrir herramienta → (https://rumosadv.com.br/es/herramientas/calculadora-perdidas-bloqueo/)02   /   Acceso a Meta
+
+## ¿Quién sigue teniendo acceso a los activos de tu negocio en Meta?
+¿Puedes publicar en Facebook, pero no invitar a la nueva agencia? Identifica qué permisos conviene revisar primero.
+Abrir herramienta → (https://rumosadv.com.br/es/herramientas/acceso-meta/)03   /   Pruebas digitales
+
+## ¿Cómo documentar el bloqueo de una cuenta?
+El aviso llegó por la mañana y tu equipo corrigió el anuncio por la tarde. ¿Qué versión guardaste? Crea una cronología con los documentos que respaldan cada hecho.
+Abrir herramienta → (https://rumosadv.com.br/es/herramientas/cronologia-pruebas/)04   /   Cambio de agencia
+
+## ¿Ya puede trabajar la nueva agencia?
+Llegó la invitación. ¿Pudo entrar el nuevo equipo en la cuenta correcta? Reúnanse para comprobarlo y anotar qué falta y quién se encargará.
+Abrir herramienta → (https://rumosadv.com.br/es/herramientas/cambio-de-agencia/)
+Sin registro. Los datos se quedan en esta página y no se envían a Rumos. Guarda una copia antes de salir o cambiar de idioma. Evita incluir nombres de clientes, contraseñas y códigos de seguridad.
 
 ---
 
