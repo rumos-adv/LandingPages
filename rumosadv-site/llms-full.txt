@@ -398,6 +398,55 @@ Conte brevemente o ramo de atividade e as demandas mais frequentes da sua empres
 
 ---
 
+URL: https://rumosadv.com.br/biblioteca/
+Resumo: Sete modelos para organizar a troca de agência, as permissões de acesso, a saída de gestores e a documentação de incidentes.
+
+Ativos digitais · Artigos (https://rumosadv.com.br/artigos/)
+# Biblioteca de documentos para gestão de ativos digitais
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Sete modelos para organizar a troca de agência, as permissões de acesso, a saída de gestores e a documentação de incidentes.
+Use os arquivos localmente. Para trocar de agência, comece pela ficha, identifique o que falta e depois formalize a transição. Se houve uma invasão, priorize a segurança da conta e o registro do incidente.
+Não envie senhas, códigos de autenticação ou dados pessoais de clientes. Os textos são exemplos para adaptação. Antes de usar uma cláusula, confira o contrato, os poderes de representação e as condições da plataforma.
+
+## Escolha o documento
+01 / 07 · PDF preenchível
+### Ficha de passagem de acessos
+Para a reunião entre a empresa, a agência que sai e quem assume. Marque sete testes, registre pendências e salve uma cópia.
+Baixar PDF ↓ (https://rumosadv.com.br/biblioteca/Rumos-Entrega-de-Acessos.pdf)
+02 / 07 · Word editável
+### Inventário de ativos digitais
+Antes de mudar de fornecedor, registre quem controla cada ativo e em qual ambiente ele se encontra.
+Baixar Word ↓ (https://rumosadv.com.br/biblioteca/Inventario-digital.docx)
+03 / 07 · Word editável
+### Pedido de transição para a agência
+Para solicitar a entrega por escrito e definir como testar cada permissão.
+Baixar Word ↓ (https://rumosadv.com.br/biblioteca/Pedido-de-transicao.docx)
+04 / 07 · Word editável
+### Termo de conferência da entrega
+Para distinguir o que foi entregue, testado e deixado em aberto.
+Baixar Word ↓ (https://rumosadv.com.br/biblioteca/Termo-de-entrega.docx)
+05 / 07 · Word editável
+### Cláusula de transição contratual
+Para discutir com o prestador como será a saída antes de assinar o contrato.
+Baixar Word ↓ (https://rumosadv.com.br/biblioteca/Clausula-de-saida.docx)
+06 / 07 · Word editável
+### Saída de um gestor de contas
+Para coordenar a mudança de responsável entre direção, equipe técnica e prestador.
+Baixar Word ↓ (https://rumosadv.com.br/biblioteca/Desligamento-acessos.docx)
+07 / 07 · Word editável
+### Registro de incidente e preservação de provas
+Para reunir fatos, comprovantes de suporte e impacto da interrupção.
+Baixar Word ↓ (https://rumosadv.com.br/biblioteca/Registro-de-incidente.docx)
+
+## Como conferir a entrega
+Combine um teste com a equipe que assumirá a gestão. Se a empresa ainda consegue publicar, mas não consegue autorizar uma nova pessoa, registre as funções separadamente.
+Guia de acesso administrativo à Página do Facebook (https://rumosadv.com.br/artigos/recuperar-acesso-administrador-pagina-facebook/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
+Guias por plataforma e tipo de problema (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+
+---
+
 URL: https://rumosadv.com.br/bloqueio-conta-pessoal/
 Resumo: Sua conta pessoal foi bloqueada? Análise do processo, dos prazos e da origem dos valores. Rumos Advocacia · Dr. Rodrigo Moura · OAB/SP 188.004.
 
@@ -3073,6 +3122,74 @@ Conte o que a plataforma ou a rede social comunicou. Em até 48h úteis você re
 
 ---
 
+URL: https://rumosadv.com.br/observatorio/
+Resumo: Oito acórdãos do TJSP sobre Facebook, Instagram, WhatsApp Business e Mercado Livre. Compare a prova considerada e a questão decidida em cada recurso.
+
+Ativos digitais · Artigos (https://rumosadv.com.br/artigos/)
+# Observatório Rumos de Ativos Digitais
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Oito acórdãos do TJSP sobre Facebook, Instagram, WhatsApp Business e Mercado Livre. Compare a prova considerada e a questão decidida em cada recurso.
+Edição 01 · 13 de dezembro de 2026. Sete apelações e um agravo de instrumento. Os julgamentos selecionados vão de fevereiro de 2022 a outubro de 2025. Este é um recorte temático, sem pretensão de cobrir todos os julgamentos do período.
+
+## O que mudou entre os julgamentos?
+Em dois recursos envolvendo o Mercado Livre, as Câmaras chegaram a conclusões diferentes sobre o bloqueio. Em abril de 2025, a decisão considerou demonstradas a irregularidade do anúncio e a notificação. Em novembro de 2024, a suposta infração ficou sem comprovação.
+No Facebook e no Instagram, compare também os casos em que a invasão foi demonstrada com aqueles em que faltou prova do bloqueio. A recuperação do perfil, o acesso administrativo a uma Página e uma indenização são questões distintas.
+Nenhuma das oito fichas resolve diretamente a hipótese de uma agência que retém o controle de uma Página ativa ao fim do contrato. Para esse cenário, veja o roteiro de transição com a agência (https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/).
+Baixar os oito registros em CSV ↓ (https://rumosadv.com.br/observatorio/acordaos-tjsp.csv)
+## Consulte os julgamentos
+Filtrar por plataforma TodasFacebookInstagramWhatsApp BusinessMercado Livre
+Facebook e Instagram · 16/10/2025 · 11ª Câmara de Direito Privado
+### Invasão e reação após o aviso
+A usuária recorreu da sentença parcialmente favorável. A Câmara reconheceu falha de segurança e demora na regularização após a comunicação, deu provimento ao recurso e fixou indenização por dano moral.
+Para a análise documental. Separe os alertas da invasão das tentativas posteriores de recuperação. Este acórdão não trata da mera saída de uma agência.
+TJSP · Apelação 1011720-80.2024.8.26.0009 ↗ (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=19848010&cdForo=0)
+Mercado Livre · 11/04/2025 · 27ª Câmara de Direito Privado
+### Suspensão mantida com prova da infração
+O vendedor não obteve a reversão da sentença de improcedência. A Câmara considerou a desconformidade do anúncio, a notificação demonstrada pela plataforma e a previsão contratual sobre contas do mesmo titular.
+Para a análise documental. Guarde a versão do anúncio questionado, a notificação e a regra vigente. Não presuma que qualquer relação entre duas contas justifica um bloqueio.
+TJSP · Apelação 1005932-09.2024.8.26.0002 ↗ (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=19106624&cdForo=0)
+Instagram · 17/03/2025 · 35ª Câmara de Direito Privado
+### Bloqueio injustificado e limites da indenização
+O recurso da usuária foi parcialmente acolhido. A Câmara reconheceu o dano moral, mas entendeu que os lucros cessantes e a perda de uma chance não foram comprovados. A discussão recursal estava limitada às indenizações e à sucumbência.
+Para a análise documental. Uma estimativa de vendas não identifica, sozinha, o ganho que deixou de existir. Separe propostas, contratos e custos.
+TJSP · Apelação 1015094-59.2023.8.26.0100 ↗ (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=18999120&cdForo=0)
+WhatsApp Business · 11/03/2025 · 36ª Câmara de Direito Privado
+### Reativação imediata negada em exame preliminar
+A Câmara manteve o indeferimento da tutela de urgência. Os elementos disponíveis naquele momento não bastaram para demonstrar a arbitrariedade do bloqueio. O recurso tratava da medida provisória.
+Para a análise documental. Registre o aviso de bloqueio e o risco concreto da espera. Não se pode extrair desse julgamento o resultado final da ação.
+TJSP · Agravo de instrumento 2047351-61.2025.8.26.0000 ↗ (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=18972657&cdForo=0)
+Facebook e Instagram · 07/03/2025 · 31ª Câmara de Direito Privado
+### O que estava bloqueado na data da ação?
+A plataforma recorreu e conseguiu a reforma da sentença. Faltou comprovar o bloqueio do Facebook na data da ação e a alegada invasão ou desativação indevida do Instagram. Os pedidos foram julgados improcedentes.
+Para a análise documental. Em cada data, identifique qual conta foi testada, qual função estava indisponível e qual mensagem apareceu.
+TJSP · Apelação 1014404-07.2023.8.26.0625 ↗ (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=18965310&cdForo=0)
+Mercado Livre · 21/11/2024 · 30ª Câmara de Direito Privado
+### Infração alegada sem comprovação
+A Câmara considerou abusivo o bloqueio sem comprovação da violação alegada. Negou o recurso da plataforma e acolheu o recurso adesivo do vendedor para elevar a indenização por dano moral.
+Para a análise documental. Confira se o motivo informado corresponde a um anúncio ou fato identificável. Compare com o julgamento de 11/04/2025.
+TJSP · Apelação 1001586-12.2024.8.26.0100 ↗ (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=18602253&cdForo=0)
+Instagram · 05/09/2023 · 29ª Câmara de Direito Privado
+### Perfil comercial e fundamento contratual
+A Câmara afastou a aplicação do Código de Defesa do Consumidor nesse contexto de uso empresarial. Ainda assim, manteve a decisão favorável à usuária porque a plataforma não demonstrou a infração específica que justificaria o cancelamento.
+Para a análise documental. Documente a finalidade da conta e a justificativa recebida. Não generalize o enquadramento jurídico para todos os perfis comerciais.
+TJSP · Apelação 1003136-80.2020.8.26.0650 ↗ (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=17141897&cdForo=0)
+Facebook · 09/02/2022 · 38ª Câmara de Direito Privado
+### Restabelecimento do perfil e de páginas vinculadas
+A Câmara acolheu o recurso do usuário. Não encontrou prova das irregularidades atribuídas ao perfil, determinou o restabelecimento do perfil e das páginas e reconheceu lucros cessantes diante dos elementos de queda de rendimentos.
+Para a análise documental. Separe o histórico financeiro do histórico de acesso. O caso envolvia bloqueio pela plataforma, sem decidir a titularidade de um portfólio em disputa com agência.
+TJSP · Apelação 1039380-23.2018.8.26.0506 ↗ (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=15386048&cdForo=0)
+
+## Como foi feita a seleção
+Em 13/12/2026, pesquisamos documentos públicos do TJSP por combinações de termos como “administrador”, “página”, “bloqueio”, “WhatsApp Business”, “lucros cessantes” e “Mercado Livre”. Partimos de resultados indexados e conferimos os documentos oficiais identificados. Selecionamos acórdãos com recurso, órgão, data e fundamento identificáveis, incluindo desfechos diferentes. Excluímos duplicatas por processo, notícias isoladas e menções incidentais sem relação com o problema analisado.
+A unidade é o acórdão. O resumo descreve o que o colegiado decidiu naquele recurso. A nota prática é interpretação editorial da Rumos. Não verificamos o trânsito em julgado nem eventuais decisões posteriores. A seleção intencional e a diferença entre pedidos impedem calcular uma taxa geral de êxito.
+Se o e-SAJ solicitar uma verificação, use o número do processo na consulta de jurisprudência do TJSP (https://esaj.tjsp.jus.br/cjsg/consultaCompleta.do). Para comunicar correção, indique o número e o ponto da ficha pelo canal institucional (https://rumosadv.com.br/contato/).
+Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/)
+Guias por plataforma e tipo de problema (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+
+---
+
 URL: https://rumosadv.com.br/planejamento-patrimonial/
 Resumo: Planejamento sucessório e patrimonial em Campinas/SP e online: análise técnica de holding imobiliária (Reforma Tributária 2027), doação com reserva de usufruto, ITCMD/ITBI e acordo familiar. Dr. Rodrigo Moura Silva — OAB/SP 188.004.
 
@@ -3171,6 +3288,7 @@ Rodrigo Moura Silva atende empresas, sócios e criadores que perderam o controle
 Quando a operação depende de uma equipe de tecnologia, o trabalho pode incluir a definição do que precisa ser entregue, de quem está autorizado a receber e de como documentar a transição. A execução técnica fica com os profissionais responsáveis pelo sistema.
 Atendimento jurídico em ativos digitais (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/) · Guias por plataforma (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 Como recuperar o acesso de administrador da Página da empresa no Facebook? (https://rumosadv.com.br/artigos/recuperar-acesso-administrador-pagina-facebook/)
+Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Formação e identificação profissional
 Graduado em Direito pela PUC-Campinas, com formação em Direito Penal pela Escola Paulista da Magistratura e especialização em Direito Notarial e Registral pelo Ibmec. A inscrição pode ser consultada no Cadastro Nacional dos Advogados (https://cna.oab.org.br/) pelo nome Rodrigo Moura Silva, seccional SP, número 188004.
@@ -3230,6 +3348,7 @@ Os assuntos mais procurados são contas suspensas (https://rumosadv.com.br/insta
 ## Quem atende disputas sobre contas empresariais?
 Rodrigo Moura Silva analisa contratos, registros de acesso e respostas das plataformas. O atendimento pode envolver a administração de um portfólio da Meta, a entrega de software ou a documentação de repasses pendentes. O escopo é definido para cada situação.
 Atendimento jurídico em ativos digitais (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/) · Guias por plataforma (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Em quais assuntos a Rumos atua?
 
@@ -3951,6 +4070,7 @@ Atendimento online no Brasil. Para a primeira conversa, descreva o que ocorreu e
 
 - OAB · Provimento 205/2021 (https://www.oab.org.br/leisnormas/legislacao/provimentos/205-2021?provimentos=True&search=205)
 - Código de Processo Civil (Brasil) (https://planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm)
+Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Guias relacionados
 
@@ -3983,6 +4103,7 @@ Um exemplo adaptável ao contrato é “Na transição prevista para [data], ped
 ## A conta está ativa e a agência diz que já devolveu tudo. Como conferir?
 Peça uma demonstração com o acesso do representante da empresa. Um relatório enviado em PDF registra o passado. Para confirmar a transição, o representante precisa conseguir exercer as funções combinadas. Se a Página ficou disponível e a conta de anúncios continua fora do alcance, indique o número da conta no pedido complementar.
 Se o suporte encerrou o chamado, compare o ativo citado na resposta com o que continua pendente (https://rumosadv.com.br/artigos/meta-recurso-negado-suporte-encerrou-chamado/). Um protocolo sobre o perfil pessoal pode ter sido resolvido mesmo com a entrega contratual ainda incompleta.
+Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Como verificar a entrega
 Faça uma conferência com quem vai assumir. É possível consultar as faturas, ver o histórico, administrar a Página e gerenciar pessoas? Registre cada pendência separadamente. A boa-fé contratual prevista no art. 422 do Código Civil orienta a análise da cooperação entre as partes. O alcance da entrega depende do acordo e das regras de cada ativo.
@@ -6125,6 +6246,7 @@ Pode, mas precisa provar com histórico de vendas, notas e extratos. O valor con
 - TJSP, Apelação 1019926-83.2025.8.26.0224, 14ª Câmara de Direito Privado, j. 18/11/2026 (reativação, liberação do saldo e lucros cessantes) (https://eproc1g.tjsp.jus.br/eproc/externo_controlador.php?acao=jurisprudencia@jurisprudencia/download_inteiro_teor&id_jurisprudencia=611795091717322158330812718538)
 - TJSP, Apelação 1005735-05.2025.8.26.0007, 32ª Câmara de Direito Privado, j. 19/11/2026 (faturamento não se confunde com lucro) (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=21172249&cdForo=0)
 - Lei 9.099/1995, arts. 3º, 8º e 54 (Juizados Especiais Cíveis) (https://www.planalto.gov.br/ccivil_03/leis/l9099.htm)
+Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Leitura relacionada
 
@@ -10501,6 +10623,7 @@ Atendimento online no Brasil. Para a primeira conversa, descreva o que ocorreu e
 ## Fontes para consulta
 
 - Código de Processo Civil (Brasil) (https://planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm)
+Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Guias relacionados
 
@@ -11385,6 +11508,8 @@ Imagine uma loja que trocou de agência na segunda-feira. Na terça, a equipe pu
 - Portfólio empresarial da Meta. Qual empresa aparece na área de configurações? Anote o nome e o identificador visível. Confira se o pedido está no ambiente da loja ou no da agência.
 - Conta de anúncios. Confira o número nas faturas e nos relatórios antigos. Se a equipe consegue gerenciar a Página e o problema se limita à publicidade, verifique a permissão da conta e a eventual existência de restrição específica.
 
+Confira também os modelos de entrega e registro de incidentes (https://rumosadv.com.br/biblioteca/).
+
 ## Ficha de conferência para a reunião de transição
 
 Marque apenas o que já foi conferido. A lista funciona nesta página, sem solicitar documentos ou credenciais. Imprima se quiser guardar uma cópia antes de sair.
@@ -11467,6 +11592,7 @@ Reúna os documentos da operação e compare o que deveria ter sido entregue com
 Informe o canal afetado, a data aproximada, a função indisponível e se existe alguma cobrança desconhecida. Guarde documentos para o canal adequado. Não envie senhas, códigos ou conversas de clientes no primeiro contato.
 
 ## Guias por plataforma e tipo de problema
+Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ### Facebook e Meta
 
