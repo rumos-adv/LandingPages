@@ -1994,6 +1994,7 @@ Atendendo agora
 
 ## Leia também
 
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 - Instagram ou WhatsApp Business do negócio suspenso: o que fazer (https://rumosadv.com.br/artigos/instagram-whatsapp-business-suspenso-empresa/)
 - Conta suspensa em marketplace e redes sociais (https://rumosadv.com.br/marketplace/)
 - WhatsApp Business banido (https://rumosadv.com.br/whatsapp-business-banido/)
@@ -3855,6 +3856,43 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/
+Atualizado em: 2026-12-13
+Resumo: Como identificar o que ficou com a agência, organizar o contrato e pedir a transição sem perder campanhas ou histórico.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# A agência não devolve o acesso ao portfólio da Meta. O que pedir?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O contrato acabou. A loja continua publicando no Instagram, mas a nova agência não consegue administrar anúncios. Antes de pedir a devolução de “tudo”, descubra qual conta ficou inacessível e em qual portfólio ela está. A resposta muda se a agência era parceira de um ambiente da loja ou usava uma estrutura própria para atender vários clientes.
+
+## Quem criou o ambiente de anúncios?
+Compare o nome e o identificador da conta nas faturas com os que aparecem nas configurações acessíveis. Procure o convite inicial, a proposta e o relatório da primeira campanha. Se a agência recebeu acesso como parceira, confira quem na empresa ainda consegue gerenciar permissões. Se o ambiente era compartilhado entre vários clientes, pedir controle integral pode expor dados de terceiros.
+
+## O que escrever no pedido de transição
+Um exemplo adaptável ao contrato é “Na transição prevista para [data], pedimos a identificação do portfólio e da conta usados nas campanhas de [marca], a indicação das permissões atuais e a habilitação do representante autorizado no que couber. Para itens que não possam ser transferidos, solicitamos a justificativa e a entrega dos relatórios contratados.” Guarde o comprovante do envio.
+
+## Como verificar a entrega
+Faça uma conferência com quem vai assumir. É possível consultar as faturas, ver o histórico, administrar a Página e gerenciar pessoas? Registre cada pendência separadamente. A boa-fé contratual prevista no art. 422 do Código Civil orienta a análise da cooperação entre as partes. O alcance da entrega depende do acordo e das regras de cada ativo.
+
+## Pagar os anúncios prova que a conta é da empresa?
+A fatura ajuda a demonstrar quem custeou a campanha. Compare-a com o contrato e os registros de criação e de acesso para identificar o que pode ser exigido.
+
+## Fontes para consulta
+
+- Meta · gestão de acesso à Página do Facebook (https://pt-br.facebook.com/business/learn/lessons/facebook-creator-page-roles)
+- Código Civil, art. 422 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art422)
+
+## Guias relacionados
+
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+- O sócio saiu e ficou com o Instagram da empresa. Como organizar a entrega? (https://rumosadv.com.br/artigos/socio-saiu-empresa-controle-instagram/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/aluguel-pessoa-fisica-ibs-cbs-reforma-tributaria/
 Atualizado em: 2026-11-19
 Resumo: Quem aluga mais de 3 imóveis e recebe mais de R$ 240 mil por ano em aluguéis passa a pagar IBS e CBS. Veja quem entra, quanto pesa, o que fazer com os contratos e o que muda a partir de 2027.
@@ -5007,6 +5045,44 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 - Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 1.003 e 1.142 a 1.149.
 
 - Código Tributário Nacional (Lei nº 5.172/1966) (https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm), art. 133.
+
+---
+
+URL: https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/
+Atualizado em: 2026-12-13
+Resumo: Checklist para conferir domínio, redes sociais, mapas, anúncios e permissões na compra de um negócio.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Comprou uma empresa e ficou sem acesso às contas digitais?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+As chaves da loja foram entregues, mas o telefone no Google continua sendo o do vendedor. Comece pelo contrato. Identifique se houve aquisição de participação societária ou compra de ativos específicos e confira quais obrigações de transição foram previstas. Depois teste, serviço por serviço, o que o comprador consegue administrar.
+
+## Faça um inventário que possa ser testado
+Para cada ativo, anote identificador, titular cadastrado, administrador atual, responsável pela entrega e pendência. No domínio, confira quem pode renovar o registro. No e-mail empresarial, quem controla a administração. Nas redes, quem pode conceder permissões. Nos anúncios, quem consulta cobranças e responde pelo pagamento.
+
+## Se o Perfil da Empresa no Google ficou com o vendedor
+Para loja física ou empresa híbrida com perfil verificado sob outra gestão, o Google oferece uma solicitação de propriedade. Guarde a confirmação e acompanhe o retorno. Segundo a orientação oficial, o gestor atual tem três dias para responder. Sem resposta, a opção de reivindicar o perfil pode aparecer, mas não está disponível em todos os casos. Empresas que atendem apenas em área de serviço seguem caminho próprio.
+
+## Como registrar uma entrega parcial
+Exemplo de anotação — “Loja Centro, Perfil da Empresa. O comprador consegue responder a avaliações, mas a propriedade principal permanece com o vendedor. Solicitação registrada em [data]. Responsável pelo acompanhamento [nome].” Inclua o comprovante e defina o próximo teste. Se o serviço restringe transferências, examine uma alternativa compatível com o contrato e a plataforma.
+
+## Posso receber a caixa de mensagens inteira da loja?
+Antes de copiar conversas, separe o que é necessário para o atendimento e verifique a finalidade e a base legal do tratamento dos dados. Uma caixa pode misturar assuntos pessoais, pedidos de clientes e informações de terceiros.
+
+## Fontes para consulta
+
+- Google · solicitar a propriedade de um Perfil da Empresa (https://support.google.com/business/answer/4566671?hl=pt-br)
+- Código Civil, art. 422 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art422)
+- LGPD, arts. 6º e 7º (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+
+## Guias relacionados
+
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- O sócio saiu e ficou com o Instagram da empresa. Como organizar a entrega? (https://rumosadv.com.br/artigos/socio-saiu-empresa-controle-instagram/)
+- O único administrador da Página do Facebook saiu da empresa. E agora? (https://rumosadv.com.br/artigos/ex-funcionario-unico-administrador-pagina-facebook/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -6952,6 +7028,42 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/ex-funcionario-unico-administrador-pagina-facebook/
+Atualizado em: 2026-12-13
+Resumo: Descubra se alguém ainda pode conceder acesso e como documentar um pedido de regularização sem usar o perfil pessoal de quem saiu.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# O único administrador da Página do Facebook saiu da empresa. E agora?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A equipe consegue responder mensagens, mas ninguém consegue adicionar um gestor. Isso pode acontecer quando a pessoa que saiu era a única com controle total da Página. A primeira medida é verificar as permissões das pessoas que ficaram e o vínculo da Página com o portfólio empresarial.
+
+## Quem ainda consegue fazer o quê?
+Peça que cada pessoa autorizada confira, com o próprio acesso, se consegue publicar, consultar configurações e gerenciar pessoas. A Meta distingue controle total e permissões para tarefas. Um agendamento que continua funcionando não demonstra que a empresa consegue conceder novos acessos.
+
+## Se ainda houver alguém com controle
+Confirme a identidade de quem assumirá a gestão. Faça o convite pelo recurso oficial e teste a permissão necessária antes de encerrar a transição. Se houver suspeita de uso indevido em curso, priorize proteger as contas e conter o incidente. Não solicite senha, código de verificação ou acesso ao e-mail pessoal do antigo gestor.
+
+## Se ninguém puder conceder acesso
+Monte um pedido com a URL da Página, o nome empresarial, o documento de representação e os registros que ligam a Página à empresa. Indique quando o acesso deixou de funcionar e qual função está indisponível. Se a saída foi amigável, peça a cooperação de quem ainda tem controle para realizar o convite. Se não for possível, documente as tentativas pelos canais oficiais da Meta.
+
+## E se o antigo administrador faleceu?
+Separe a regularização da Página empresarial de qualquer questão relativa ao perfil pessoal. Identifique o representante atual da empresa e confirme com a plataforma qual documentação aceita para o ativo comercial específico.
+
+## Fontes para consulta
+
+- Meta · gestão de acesso à Página do Facebook (https://pt-br.facebook.com/business/learn/lessons/facebook-creator-page-roles)
+
+## Guias relacionados
+
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- Portfólio da Meta invadido e administradores removidos. Por onde começar? (https://rumosadv.com.br/artigos/portfolio-meta-invadido-administradores-removidos/)
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/
 Atualizado em: 2026-12-05
 Resumo: Quem recebeu o Termo de Exclusão em 2026 e não regularizou as dívidas sai do Simples em 1º de janeiro de 2027. Neste ano a opção para 2027 foi antecipada para setembro e outubro. Veja o que ainda dá para fazer, inclusive para o MEI.
@@ -8525,6 +8637,42 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
+URL: https://rumosadv.com.br/artigos/instagram-vinculado-portfolio-desconhecido/
+Atualizado em: 2026-12-13
+Resumo: O Instagram abre normalmente, mas o vínculo com outro negócio impede a nova configuração. Veja como rastrear a origem.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Instagram vinculado a um portfólio desconhecido da Meta. Como investigar?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se a empresa consegue entrar no Instagram e o erro aparece ao conectá-lo a outro negócio, guarde a mensagem exata. A senha pode estar correta e o obstáculo ser um vínculo empresarial anterior. Um nome desconhecido é uma pista que precisa ser conferida.
+
+## Procure o nome antigo antes de atribuir uma invasão
+Compare o nome exibido com a razão social anterior, a agência que abriu a primeira campanha, a franqueadora e empresas do mesmo grupo. Procure nos convites arquivados um número de identificação que coincida. Nomes comerciais mudam e duas empresas podem usar nomes parecidos.
+
+## Três situações que pedem respostas diferentes
+Se o vínculo é reconhecido e o gestor está disponível, combine uma transição documentada. Se há aviso de restrição, identifique o ativo mencionado e a opção de análise oferecida. Se pessoas desconhecidas foram adicionadas e há cobranças novas, trate o caso como possível incidente de segurança.
+
+## Como descrever o bloqueio ao suporte
+Registre a ação tentada, o perfil envolvido, o negócio de destino e o texto da mensagem. Um relato útil seria “Consigo publicar no perfil da loja. Ao conectá-lo ao portfólio da empresa, aparece referência a outro negócio que não reconheço. Preciso identificar o procedimento para regularizar esse vínculo.” Compartilhe informações sensíveis apenas no canal oficial adequado.
+
+## Devo desconectar a Página para testar?
+Antes de desfazer o vínculo, verifique quais campanhas, catálogos e integrações dependem dele e quem poderia refazê-lo. Um teste sem possibilidade de reversão pode interromper outras operações.
+
+## Fontes para consulta
+
+- Meta · gestão de acesso à Página do Facebook (https://pt-br.facebook.com/business/learn/lessons/facebook-creator-page-roles)
+
+## Guias relacionados
+
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- A agência não devolve o acesso ao portfólio da Meta. O que pedir? (https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/)
+- Portfólio da Meta invadido e administradores removidos. Por onde começar? (https://rumosadv.com.br/artigos/portfolio-meta-invadido-administradores-removidos/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/instagram-whatsapp-business-suspenso-empresa/
 Atualizado em: 2026-12-07
 Resumo: Perfil comercial desativado ou número banido? Veja como preservar provas (inclusive por ata notarial), recorrer pelos canais oficiais, evitar golpes e quando cabe medida judicial.
@@ -9883,6 +10031,79 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A estrat
 
 ---
 
+URL: https://rumosadv.com.br/artigos/portfolio-meta-invadido-administradores-removidos/
+Atualizado em: 2026-12-13
+Resumo: Como reagir a cobranças desconhecidas, preservar registros de alterações e avaliar se dados de clientes foram atingidos.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Portfólio da Meta invadido e administradores removidos. Por onde começar?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Um aviso de remoção de administrador e uma cobrança de anúncio desconhecida pedem duas providências em paralelo. Contenha o acesso indevido pelos canais oficiais e registre a sequência dos acontecimentos. Não espere terminar o levantamento de provas para interromper um prejuízo em curso.
+
+## Nos primeiros minutos
+Use um aparelho confiável para proteger o e-mail e os perfis afetados pelos recursos oficiais de recuperação. Se houver cobranças suspeitas, comunique o emissor do meio de pagamento e a plataforma. Registre números de protocolo, moeda e valor. Evite links enviados por quem promete recuperar a conta por mensagem privada.
+
+## Como reconstruir a sequência
+Crie uma linha por evento. Exemplo fictício — 8h12, aviso de novo usuário recebido por e-mail. 8h19, perda de acesso às configurações. 8h42, cobrança identificada no cartão. Preserve os e-mails originais e anote o fuso de cada registro. Diferencie o horário em que o evento ocorreu daquele em que alguém o percebeu.
+
+## O que verificar sobre os dados dos clientes
+Identifique se o invasor poderia consultar mensagens, formulários de leads ou listas com dados pessoais. Registre o que está confirmado e o que continua desconhecido. O controlador deve avaliar se o incidente pode causar risco ou dano relevante aos titulares e verificar prontamente os deveres de comunicação à ANPD e aos afetados. A perda de acesso, sozinha, não resolve essa avaliação.
+
+## Recuperar o Instagram encerra o incidente?
+Ainda é preciso conferir pessoas e parceiros autorizados, anúncios, pagamentos e integrações do portfólio. Anote o que foi restabelecido e o que permanece fora do controle da empresa.
+
+## Fontes para consulta
+
+- Meta · gestão de acesso à Página do Facebook (https://pt-br.facebook.com/business/learn/lessons/facebook-creator-page-roles)
+- ANPD · comunicação de incidente de segurança (https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis)
+
+## Guias relacionados
+
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- Instagram vinculado a um portfólio desconhecido da Meta. Como investigar? (https://rumosadv.com.br/artigos/instagram-vinculado-portfolio-desconhecido/)
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/
+Atualizado em: 2026-12-13
+Resumo: Monte um conjunto de provas sobre a origem da conta, o uso da marca e quem podia administrar o perfil.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# Como provar que uma conta comercial pertence à empresa?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Uma loja usa a mesma conta há seis anos. A primeira agência fez o cadastro, um sócio pagou os anúncios e a equipe atual atende os clientes. Cada fato explica uma parte da história. Para demonstrar o vínculo com a empresa, organize os documentos conforme a pergunta que cada um responde.
+
+## Qual é a conta em discussão?
+Registre a URL, o nome atual, os nomes anteriores conhecidos e o identificador numérico, se disponível. Associe cada captura a uma data e à origem. Para uma disputa envolvendo duas Páginas parecidas, guarde os dois endereços e identifique qual deles aparece no site e nas embalagens da empresa.
+
+## Quem criou, quem pagou e em nome de quem?
+Separe os primeiros convites e e-mails de criação, o contrato que autorizou o trabalho e os comprovantes de pagamento vinculados à conta. Depois acrescente registros de uso público, como catálogos e links antigos. Se o cadastro estiver em nome de pessoa física, procure mensagens que expliquem em que qualidade ela atuou.
+
+## Como preservar uma tela que pode mudar
+Guarde o arquivo original e uma cópia para compartilhamento com dados de terceiros ocultos. Quando o conteúdo é transitório ou há disputa sobre o que aparecia na tela, avalie documentá-lo em ata notarial. O art. 384 do CPC permite ao tabelião registrar fatos observados, inclusive dados em imagem ou som. A ata documenta a constatação e não decide a titularidade.
+
+## O registro da marca resolve a disputa pela conta?
+Ele pode ajudar a vincular o sinal à empresa. Ainda será preciso explicar a origem do perfil, os acordos sobre sua gestão e qual permissão ou entrega está sendo discutida.
+
+## Fontes para consulta
+
+- Código de Processo Civil, art. 384 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art384)
+
+## Guias relacionados
+
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- A agência não devolve o acesso ao portfólio da Meta. O que pedir? (https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/)
+- O sócio saiu e ficou com o Instagram da empresa. Como organizar a entrega? (https://rumosadv.com.br/artigos/socio-saiu-empresa-controle-instagram/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/questionario-lgpd-cliente-fornecedor/
 Atualizado em: 2026-10-18
 Resumo: Como organizar respostas a um questionário LGPD de cliente: fluxos de dados, documentos, responsabilidades e pendências antes de declarar conformidade.
@@ -9942,6 +10163,51 @@ Não. Questões técnicas exigem verificação por quem tem competência e acess
 - LGPD para empresas: escopo de análise (https://rumosadv.com.br/lgpd-empresas/)
 Informações sobre a atuação da Rumos nesta frente (https://rumosadv.com.br/lgpd-empresas/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/
+Atualizado em: 2026-12-13
+Resumo: Identifique o que impede a gestão da conta e escolha o guia para agência, ex-administrador, invasão, saída de sócio ou compra da empresa.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# A empresa perdeu o acesso às contas digitais. Qual é o problema?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Conseguir publicar no Instagram e conseguir decidir quem administra a conta são coisas diferentes. Para localizar o problema, anote a última ação que funcionou, a primeira que falhou e o texto exato do aviso. Se há gastos desconhecidos ou troca inesperada de administradores, comece pela contenção do possível incidente.
+
+## O perfil ainda funciona, mas ninguém consegue mudar os acessos
+Confira quem gerencia pessoas na Página e no portfólio empresarial. Uma agência que saiu, um antigo gestor e um vínculo com um negócio desconhecido exigem pedidos diferentes. Use os guias a seguir para localizar a situação mais próxima.
+
+- Portfólio da Meta invadido e administradores removidos. Por onde começar? (https://rumosadv.com.br/artigos/portfolio-meta-invadido-administradores-removidos/)
+- A agência não devolve o acesso ao portfólio da Meta. O que pedir? (https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/)
+- O único administrador da Página do Facebook saiu da empresa. E agora? (https://rumosadv.com.br/artigos/ex-funcionario-unico-administrador-pagina-facebook/)
+- Instagram vinculado a um portfólio desconhecido da Meta. Como investigar? (https://rumosadv.com.br/artigos/instagram-vinculado-portfolio-desconhecido/)
+
+## A plataforma aplicou uma restrição
+Uma recusa ao conectar o Instagram, um anúncio rejeitado e uma conta desativada podem atingir recursos diferentes. Confira o identificador exibido no aviso e as opções de análise disponíveis naquele ambiente. Guarde a resposta e o protocolo de cada pedido.
+
+- Portfólio empresarial restrito (https://rumosadv.com.br/artigos/instagram-preso-portfolio-empresarial-restrito-meta/)
+- Restrição de anúncios ou desativação do Instagram? (https://rumosadv.com.br/artigos/conta-anuncios-restrita-vs-instagram-desativado-meta/)
+
+## A empresa mudou de mãos
+Reúna os documentos da operação e compare o que deveria ter sido entregue com as funções que estão disponíveis. A transição pode estar completa em uma plataforma e pendente em outra.
+
+- O sócio saiu e ficou com o Instagram da empresa. Como organizar a entrega? (https://rumosadv.com.br/artigos/socio-saiu-empresa-controle-instagram/)
+- Comprou uma empresa e ficou sem acesso às contas digitais? (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+
+## O que incluir no primeiro relato sobre o problema?
+Informe o canal afetado, a data aproximada, a função indisponível e se existe alguma cobrança desconhecida. Guarde documentos para o canal adequado. Não envie senhas, códigos ou conversas de clientes no primeiro contato.
+
+## Fontes para consulta
+
+- Meta · gestão de acesso à Página do Facebook (https://pt-br.facebook.com/business/learn/lessons/facebook-creator-page-roles)
+
+## Guias relacionados
+Instagram suspenso e portfólio empresarial (https://rumosadv.com.br/instagram-suspenso/) · Contas comerciais suspensas (https://rumosadv.com.br/marketplace/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -10418,6 +10684,42 @@ Não. O possível dever de indenizar depende das circunstâncias e não decorre 
 - Divórcio com imóvel financiado: partilha (https://rumosadv.com.br/artigos/divorcio-imovel-financiado-partilha/)
 Informações sobre a atuação da Rumos nesta frente (https://rumosadv.com.br/divorcio/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/socio-saiu-empresa-controle-instagram/
+Atualizado em: 2026-12-13
+Resumo: Como tratar um perfil que mistura imagem pessoal do sócio, marca empresarial e atendimento aos clientes.
+
+Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
+# O sócio saiu e ficou com o Instagram da empresa. Como organizar a entrega?
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O ponto de partida é saber se o perfil nasceu como canal da empresa ou se já pertencia ao sócio antes do negócio. Compare o histórico de uso com os documentos da sociedade e da saída. A resposta pode ser diferente para o perfil, o catálogo e a conta de anúncios.
+
+## Quando o perfil existia antes da sociedade
+Imagine uma confeiteira que já publicava receitas no perfil pessoal e passou a receber encomendas de uma sociedade pelo mesmo canal. Separe o acervo anterior, as campanhas pagas pela empresa e os pedidos em andamento. Verifique se houve acordo de cessão, licença ou uso temporário e se ele previa o fim da parceria.
+
+## Quando o perfil era a vitrine da empresa
+Localize o e-mail de criação, a primeira campanha e as deliberações sobre quem administraria o canal. Compare o contrato social, as alterações e o instrumento de saída. Se o acordo menciona apenas a marca, verifique se houve negociação específica sobre o nome de usuário, o conteúdo e as contas vinculadas.
+
+## O que registrar no termo de transição
+Identifique cada ativo e a pessoa autorizada a recebê-lo. Descreva como serão tratados pedidos pendentes, mensagens com dados de clientes e publicações que usam a imagem do antigo sócio. Defina o teste de entrega e o procedimento para pendências que dependam da plataforma. O art. 422 do Código Civil é relevante para avaliar a boa-fé na execução dos acordos.
+
+## Como manter o atendimento durante a disputa?
+Se houver concordância, registre uma autorização provisória e delimitada para atender pedidos. Sem consenso, use um canal empresarial sob controle legítimo e preserve o histórico da divergência antes de decidir sobre medidas jurídicas.
+
+## Fontes para consulta
+
+- Código Civil, art. 422 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art422)
+
+## Guias relacionados
+
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+- Comprou uma empresa e ficou sem acesso às contas digitais? (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
