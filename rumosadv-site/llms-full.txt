@@ -602,6 +602,8 @@ Composição baseada em situações recorrentes em bloqueios pelo SISBAJUD (o si
 
 Envie o aviso ou extrato do bloqueio, o banco, a data e a identificação da empresa. Informe o número do processo, se souber. Não é preciso esperar reunir todos os documentos para fazer o primeiro contato; a localização do processo é uma das primeiras providências.
 
+Bloqueios em dois bancos? Confira o saldo que permanece indisponível em cada um (https://rumosadv.com.br/ferramentas/sisbajud-bloqueio-em-varios-bancos/).
+
 ### Para aprofundar
 
 Depois de identificar o processo, podem ser necessários a ordem e a intimação, extratos das instituições atingidas, demonstrativo do débito e provas do fundamento que se pretende alegar. Documentos contábeis e do caixa são pedidos quando pertinentes; valores destinados à folha não são automaticamente impenhoráveis por essa destinação.
@@ -1270,6 +1272,8 @@ Qual é a sua situação
 
 Clique no card que mais se aproxima da situação da empresa — a mensagem abre no WhatsApp já com o contexto pronto. Resposta direta do advogado.
 
+Recebeu um termo do Simples? Confira a diferença entre exclusão e indeferimento (https://rumosadv.com.br/ferramentas/simples-nacional-exclusao-ou-indeferimento/).
+
 A certidão não saiu depois de pagar ou parcelar? Confira os documentos e o canal de atendimento fiscal (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/). Se a exigência veio de um pregão, veja o prazo aplicável a ME e EPP (https://rumosadv.com.br/artigos/licitacao-me-epp-certidao-fiscal-prazo/).
 
 Sua situação não está aqui? ou mande pelo formulário.
@@ -1694,6 +1698,8 @@ Qual é a sua situação
 
 Clique no card que mais se aproxima da situação da empresa — a mensagem abre no WhatsApp já com o contexto pronto. Resposta direta do advogado.
 
+O banco cobrou no CPF do sócio? Organize as assinaturas e as datas do contrato (https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/).
+
 Conta da empresa já bloqueada? Veja como funciona a análise de bloqueio judicial de conta PJ. (https://rumosadv.com.br/bloqueio-judicial/)
 
 Sua situação não está aqui? ou mande pelo formulário.
@@ -1813,29 +1819,49 @@ Envie o número do processo. Em até 48h úteis você recebe o diagnóstico e o 
 ---
 
 URL: https://rumosadv.com.br/ferramentas/
-Resumo: Confira documentos da empresa e do imóvel, compare orçamentos de inventário ou organize a recuperação de acessos digitais.
+Resumo: Confira bloqueios bancários, cobranças e documentos fiscais. Compare custos de inventário, metragens do imóvel ou acessos a contas digitais.
 
 Guias práticos · Rumos Advocacia
 
 # Ferramentas para empresas e famílias
-Confira documentos da empresa e do imóvel, compare orçamentos de inventário ou organize a recuperação de acessos digitais.
-Dívida ativa · Pessoa jurídica
+Confira bloqueios bancários, cobranças e documentos fiscais. Compare custos de inventário, metragens do imóvel ou acessos a contas digitais.
 
-## A CAPAG ficou acima do que a empresa consegue pagar?
-Monte uma lista para a reunião com o contador. Veja o que falta para explicar à PGFN de onde vem a diferença.
-Abrir ferramenta → (https://rumosadv.com.br/ferramentas/revisao-capag-pgfn/)Inventário · São Paulo
+## Bloqueio e cobrança bancária
+Conta PJ · SISBAJUD
 
-## Qual orçamento de inventário inclui o registro da casa?
-Compare duas propostas, item por item. Se uma delas só vai até a escritura, a diferença pode aparecer justamente no registro do imóvel.
-Abrir ferramenta → (https://rumosadv.com.br/ferramentas/comparar-orcamentos-inventario-sp/)Imóveis · Venda e financiamento
+## O mesmo bloqueio apareceu em dois bancos?
+Some o que ainda está indisponível e compare com o limite da ordem. Separe o que já voltou à conta e o que foi transferido ao juízo.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/sisbajud-bloqueio-em-varios-bancos/)Cobrança bancária · Sócios
 
-## A casa tem uma metragem no IPTU e outra na matrícula?
-Compare as áreas construídas e veja o que perguntar ao banco, ao cartório e à prefeitura antes de combinar a data da venda.
-Abrir ferramenta → (https://rumosadv.com.br/ferramentas/area-construida-iptu-matricula/)Empresas · Certidão federal
+## O banco cobrou no seu CPF uma dívida da empresa?
+Coloque a assinatura, a saída da sociedade e a renegociação em ordem. Veja quais documentos ajudam a entender por que o banco incluiu seu nome.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/)
+
+## Tributos e certidões
+Simples Nacional · 2027
+
+## Qual documento do Simples chegou à sua empresa?
+Um aviso de exclusão e a recusa de um novo pedido podem tratar da mesma dívida. Identifique o ato e separe as provas que o contador precisa conferir.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/simples-nacional-exclusao-ou-indeferimento/)Empresas · Certidão federal
 
 ## A certidão federal da empresa não sai. O que falta conferir?
 Já pagou a guia ou parcelou a dívida? Separe os comprovantes e veja onde conferir a pendência antes de responder ao banco ou ao órgão da licitação.
-Abrir ferramenta → (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/)
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/)Dívida ativa · Pessoa jurídica
+
+## A CAPAG ficou acima do que a empresa consegue pagar?
+Monte uma lista para a reunião com o contador. Veja o que falta para explicar à PGFN de onde vem a diferença.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/revisao-capag-pgfn/)
+
+## Imóveis e inventário
+Imóveis · Venda e financiamento
+
+## A casa tem uma metragem no IPTU e outra na matrícula?
+Compare as áreas construídas e veja o que perguntar ao banco, ao cartório e à prefeitura antes de combinar a data da venda.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/area-construida-iptu-matricula/)Inventário · São Paulo
+
+## Qual orçamento de inventário inclui o registro da casa?
+Compare duas propostas, item por item. Se uma delas só vai até a escritura, a diferença pode aparecer justamente no registro do imóvel.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/comparar-orcamentos-inventario-sp/)
 
 ## Ativos digitais
 Ferramentas digitais em Português · English (https://rumosadv.com.br/en/tools/) · Español (https://rumosadv.com.br/es/herramientas/)
@@ -4781,15 +4807,17 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/banco-cobrando-avalista-documentos/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-13
 Resumo: Cobrança contra avalista: veja quais documentos reunir e como distinguir aval, fiança e assinatura pela empresa antes de avaliar a defesa.
 
 Garantias e execução (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # O banco está cobrando o avalista: o que conferir antes de responder
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
+Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
 Receber uma cobrança no CPF por uma dívida da empresa exige conferir em que condição você assinou. A palavra “avalista” usada em uma conversa com o gerente não substitui a leitura do título e dos documentos da operação.
+
+Você saiu da sociedade e agora o banco quer receber no seu CPF? Organize as datas do contrato, da saída e da renegociação (https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/) para comparar o que o banco cobra com o que você assinou.
 
 ## O que fazer primeiro
 
@@ -4812,6 +4840,12 @@ Acrescente uma cronologia: contratação, vencimentos, pagamentos, alterações 
 ## E se a cobrança já chegou à Justiça?
 A existência e o tipo de processo alteram a análise. Uma execução, uma ação de cobrança e um cumprimento de sentença não têm o mesmo procedimento. Veja o artigo Citação do banco: identificação do processo e prazos (https://rumosadv.com.br/artigos/citacao-execucao-banco-prazos/) para reconhecer essa diferença inicial. A contagem do seu prazo depende dos documentos e das comunicações do processo.
 Conversar com o gerente não deve ser tratado como confirmação de que um prazo judicial foi suspenso. Leve a negociação e o processo para a mesma análise, evitando providências contraditórias.
+
+### Saí da empresa há mais de dois anos. E se o banco renegociou depois?
+
+Ponha lado a lado o título original, a alteração registrada na Junta e o documento que o banco chama de renegociação. O número da operação continua o mesmo? O saldo anterior foi substituído? Quem assinou a nova via? Procure cláusulas sobre liberação, substituição ou manutenção das garantias.
+
+O STJ examinou o caso de um ex-sócio que assinou uma cédula de crédito bancário como devedor solidário (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/11102021-Ex-socio-que-assinou-como-devedor-solidario-responde-por-divida-mesmo-apos-o-prazo-de-dois-anos.aspx). A obrigação pessoal assumida na cédula permitiu a cobrança mesmo depois de dois anos da saída. Esse julgamento tratou de solidariedade contratual. Para analisar um aval, é preciso localizar a garantia no título e verificar o que ocorreu com a obrigação garantida.
 
 ## Antes de aceitar uma renegociação
 Peça a proposta completa. Compare a identificação dos devedores, o saldo, as garantias, as condições de quitação e o que acontece em caso de atraso. Um documento apresentado como simples atualização pode conter novas declarações ou compromissos.
@@ -6095,7 +6129,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-13
 Resumo: Bloqueio judicial na conta da empresa? Entenda o acordo do CNJ com os bancos, o prazo de 5 dias para reagir, a "teimosinha" e as alternativas ao dinheiro travado.
 
 Defesa em execução (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -6104,11 +6138,11 @@ Defesa em execução (https://rumosadv.com.br/execucao/) · Artigos (https://rum
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 16 de outubro de 2026 · Atualizado em 7 de dezembro de 2026
+Publicado em 16 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Na execução cível regida pelo CPC, a empresa intimada do bloqueio tem, em regra, 5 dias úteis para demonstrar excesso ou impenhorabilidade. O prazo é contado a partir da intimação, observados sua modalidade, a exclusão do dia inicial e o calendário do tribunal. Não espere a devolução espontânea pelo banco para conferir o processo.
 
-Este artigo explica o que mudou no SISBAJUD, quais prazos correm depois do bloqueio e quais alternativas podem ser pedidas para liberar o caixa da empresa.
+Recebeu avisos de dois bancos? Compare os saldos que continuam bloqueados (https://rumosadv.com.br/ferramentas/sisbajud-bloqueio-em-varios-bancos/) com o limite da ordem, sem repetir um valor que já foi transferido ao juízo.
 
 ## O que é o SISBAJUD
 
@@ -6121,6 +6155,12 @@ O sistema já permitia a chamada reiteração automática — a "teimosinha" —
 Em maio de 2026, o CNJ anunciou acordo com Banco do Brasil, Caixa, Itaú, Nubank e XP para um projeto-piloto de transição do Sisbajud. O anúncio oficial (https://www.cnj.jus.br/ministro-fachin-assina-acordo-com-instituicoes-financeiras-para-aperfeicoar-sisbajud/) e o manual do sistema (https://atos.cnj.jus.br/files/compilado143216202605126a0339f0ec1dd.pdf) descrevem processamento mais rápido e ordens permanentes, com vigência de até um ano ou cancelamento anterior.
 
 A implantação depende de desenvolvimento técnico, cronograma e instituições participantes. O anúncio não comprova que toda ordem já siga o novo modelo. A análise deve conferir a ordem efetivamente lançada no processo, inclusive sua vigência e eventual repetição.
+
+### Apareceram dois bloqueios. O que entra na conta?
+
+Imagine que a ordem tenha limite de R$ 30 mil. Pela manhã, um banco bloqueou R$ 22 mil e o outro, R$ 15 mil. À tarde, o segundo extrato mostra a liberação de R$ 7 mil. Quem soma os avisos da manhã vê R$ 37 mil. Quem confere os saldos ainda bloqueados à tarde encontra R$ 30 mil.
+
+Guarde os dois registros. Confira se os valores se referem ao mesmo processo, à mesma ordem e à mesma empresa. Se já houve transferência para conta judicial, confira a movimentação nos autos. Para explicar o impacto sobre a folha, junte também os vencimentos e a posição de caixa daquela data.
 
 ## Quais prazos correm depois do bloqueio
 
@@ -6859,15 +6899,17 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/divida-empresa-patrimonio-socio-cobranca/
-Atualizado em: 2026-10-28
+Atualizado em: 2026-12-13
 Resumo: Dívida da empresa pode atingir o sócio? Entenda o que conferir na cobrança, nas garantias e no processo antes de avaliar a responsabilidade pessoal.
 
 Responsabilidade dos sócios (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # Dívida da empresa e patrimônio do sócio: quem está sendo cobrado?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 28 de outubro de 2026
+Publicado em 28 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Uma cobrança dirigida à empresa não significa, por si só, que todos os sócios devam pagar com seus bens pessoais. A primeira pergunta é documental: a dívida está sendo exigida do CNPJ, do CPF ou de ambos — e com qual fundamento?
+
+Se você só se lembra de ter assinado pela empresa, confira a assinatura e monte a sequência dos documentos (https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/) antes de responder à cobrança.
 
 ## O que fazer primeiro
 
@@ -6887,6 +6929,12 @@ Por isso, a ficha cadastral e o contrato social precisam acompanhar os documento
 Desconsideração é o mecanismo que, em determinadas situações, permite estender obrigações da pessoa jurídica a bens particulares. Nas relações civis e empresariais regidas pelo art. 50 do Código Civil, exige demonstração de abuso, por desvio de finalidade ou confusão patrimonial. O STJ reafirmou no Tema 1210 que a falta de bens ou o encerramento irregular, isoladamente, não bastam nesse regime.
 Essa orientação não pode ser transportada automaticamente para cobrança tributária, trabalhista ou relação de consumo, que podem envolver fundamentos e regras diferentes. Também não serve para afastar uma garantia que o próprio sócio tenha prestado.
 O pedido pode aparecer em um incidente dentro do processo ou já na petição inicial. Nesta última hipótese, o CPC dispensa instaurar o incidente e prevê a citação de quem se pretende atingir. Por isso, a ausência de processo separado não basta para concluir que a cobrança pessoal é inválida.
+
+### O banco pediu a desconsideração. Já existe uma decisão contra mim?
+
+Procure três documentos separados. No pedido, veja quais fatos o banco atribuiu a você. Na decisão, confira o que o juiz efetivamente determinou. No ato de comunicação, identifique quem foi chamado e para quê. Um pedido do credor pode estar nos autos antes de qualquer decisão sobre o patrimônio do sócio.
+
+Se foi instaurado o incidente de desconsideração, o art. 135 do Código de Processo Civil (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm) prevê citação para manifestação e requerimento de provas em 15 dias. Quando a desconsideração já foi pedida na petição inicial, o art. 134, § 2º, dispensa a abertura desse incidente. Confira a modalidade de citação e o prazo aplicável antes de fazer qualquer contagem.
 
 ## Como organizar a análise
 Monte uma cronologia com contratação, vencimentos, pagamentos, ingresso ou saída da sociedade e recebimento da cobrança. Relacione cada assinatura à condição em que foi dada. Se houver bloqueio no CPF, registre o número do processo e a decisão que o determinou.
@@ -7797,47 +7845,51 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/
-Atualizado em: 2026-12-05
-Resumo: Quem recebeu o Termo de Exclusão em 2026 e não regularizou as dívidas sai do Simples em 1º de janeiro de 2027. Neste ano a opção para 2027 foi antecipada para setembro e outubro. Veja o que ainda dá para fazer, inclusive para o MEI.
+Atualizado em: 2026-12-13
+Resumo: Entenda o que conferir no Termo de Exclusão por débitos, no indeferimento da opção para 2027 e no pedido de retorno ao SIMEI em janeiro.
 
 Simples Nacional · Artigos (https://rumosadv.com.br/artigos/)
 # Sua empresa sai do Simples Nacional em 1º de janeiro de 2027 por dívidas? O que ainda dá para fazer
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 5 de dezembro de 2026
+Publicado em 5 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-Se a sua empresa recebeu em 2026 o aviso de exclusão do Simples por dívidas e não pagou nem parcelou tudo a tempo, ela sai do Simples em 1º de janeiro de 2027. Até 31 de dezembro, continua no regime. Para empresas que não são MEI, o pedido para voltar ao Simples em 2027 já terminou: era de 1º de setembro a 15 de outubro de 2026. Para o MEI, ainda há uma chance: pedir a volta ao MEI até 29 de janeiro de 2027, com as dívidas resolvidas. Veja abaixo como confirmar a sua situação e o que fazer em cada caso.
+A empresa pagou uma guia e o aviso de exclusão continua na caixa postal. Antes de concluir que vai mudar de regime, abra o termo e o relatório que veio com ele. Qual dívida foi paga? Havia outra cobrança na lista?
+
+Se você recebeu um Termo de Exclusão da Receita por débitos em 2026, confira a ciência e a regularização de todas as pendências. Se tentou entrar novamente e houve indeferimento, guarde também a resposta ao novo pedido. Identifique o documento e monte a lista para o contador (https://rumosadv.com.br/ferramentas/simples-nacional-exclusao-ou-indeferimento/).
 
 ## O que aconteceu em 2026
 
-- A Receita enviou os Termos de Exclusão pelo Domicílio Tributário Eletrônico do Simples Nacional (DTE-SN), a caixa postal da empresa no Portal do Simples.
-- A empresa foi considerada avisada ("ciência") no dia em que abriu a mensagem ou, se ninguém abriu, automaticamente 45 dias depois do envio.
-- A partir dessa data, a empresa tinha 90 dias para pagar ou parcelar todas as dívidas, ou 20 dias úteis para contestar a exclusão. Para quem recebeu o aviso em março, os dois prazos acabaram no meio do ano.
-- Quem não fez nem uma coisa nem outra está excluído com efeitos a partir de 1º de janeiro de 2027. Até 31 de dezembro de 2026, continua no Simples.
-Muita empresa só descobre a exclusão agora, porque ninguém abria a caixa postal do Portal do Simples.
+A Receita disponibilizou os Termos de Exclusão por débitos no Domicílio Tributário Eletrônico do Simples Nacional. Abra o documento e procure a data registrada de ciência. A consulta ao teor do termo pode gerar a ciência. Mesmo sem abrir a mensagem, há ciência presumida, em regra no 45º dia contado da disponibilização, com ajuste para o próximo dia útil se a data cair em dia não útil. Confira a regra completa e o registro no sistema.
+
+Para essa campanha federal, há dois prazos distintos contados da ciência. A Receita informa 90 dias para regularizar todas as pendências do relatório e 20 dias úteis para contestar a exclusão. Eles não se somam. A regularização integral no prazo torna a exclusão sem efeito automaticamente.
+
+Se a exclusão foi mantida com efeitos em 1º de janeiro de 2027, a empresa continua no Simples até 31 de dezembro de 2026. Confira também se houve contestação ou novo pedido de opção e qual foi o resultado.
 
 ## Como conferir se a sua empresa foi excluída
 
 - No Portal do Simples Nacional: entre com o CNPJ, abra "Comunicações" e o Domicílio Tributário Eletrônico. Procure o Termo de Exclusão e o "Relatório de Pendências", que lista as dívidas.
 - No e-CAC: entre com a conta gov.br ou o certificado digital do responsável e abra a Caixa Postal.
-Se não sabe fazer isso, peça ao seu contador hoje mesmo. Ele tem acesso a essas telas.
+Se precisar, peça ao contador que confira as comunicações com você e guarde uma cópia dos documentos.
 
-## Por que não dá mais para voltar em janeiro
-O pedido para entrar ou voltar ao Simples se chama "opção". Até o ano passado, a empresa excluída podia pagar as dívidas e fazer a opção em janeiro, com efeito no mesmo ano. Para 2027, a Receita antecipou essa janela por causa da reforma tributária:
+## Quais datas se aplicam à opção para 2027?
 
-- A opção pelo Simples para 2027 foi feita de 1º de setembro a 15 de outubro de 2026.
-- As pendências precisavam ser regularizadas até 30 de outubro de 2026.
-- Empresas excluídas em 2026, com efeito em 2027, também tinham de usar esse período.
-Quem perdeu essas datas passa 2027 fora do Simples, em outro regime de tributação. Quanto isso pesa depende da atividade, do faturamento e da folha de pagamento.
+Para empresas já em atividade, a janela geral de opção para 2027 foi de 1º de setembro a 15 de outubro de 2026. O prazo para regularizar pendências desse pedido terminou em 30 de outubro. Essas datas também alcançaram as empresas excluídas com efeitos em 2027 que precisavam solicitar nova opção.
+
+### Por que aparece a data de 20 de dezembro?
+
+O calendário prevê o cancelamento da solicitação de opção de 3 de novembro a 20 de dezembro de 2026. É uma desistência irretratável. Quem cancela fica impedido de apresentar novo pedido para o mesmo período. Se a intenção é permanecer no Simples, confira com o contador a operação que aparece na tela antes de confirmar qualquer mudança.
+
+### Meu pedido foi indeferido. Qual documento preciso conferir?
+
+Localize cada Termo de Indeferimento. Para o emitido pela Receita Federal na opção para 2027, o roteiro do Comitê Gestor indica 20 dias úteis da emissão para impugnar. O lembrete posterior no DTE-SN não reinicia a contagem. Se houve restrição de Estado, DF ou município, confira também o procedimento e o prazo no termo daquele ente.
 
 ## O que fazer agora, em cada caso
-Se a empresa não é MEI:
 
-- Confirme a exclusão no Portal do Simples, como mostrado acima.
-- Peça ao contador, ainda em dezembro, uma simulação dos tributos de 2027 fora do Simples, para não ser pego de surpresa nas primeiras guias.
-- Negocie as dívidas: elas não somem com a exclusão e continuam impedindo a certidão negativa. Compare a entrada, o prazo e o total a pagar na transação com a PGFN e no parcelamento disponível.
-- Confira se a exclusão foi correta (próxima seção). Se não foi, ela pode ser discutida na Justiça.
-Se a empresa é MEI:
-O MEI com dívidas que recebeu o aviso sai do Simples e deixa de ser MEI automaticamente, passando a ser tratado como microempresa. Diferente das outras empresas, o MEI ainda pode pedir para voltar ao MEI em janeiro de 2027, até 29 de janeiro, com efeito desde 1º de janeiro. Para isso, precisa estar sem dívidas em aberto: pague ou parcele antes de fazer o pedido.
+Empresa em atividade. Confira o resultado do pedido e peça ao contador uma simulação para o regime aplicável em 2027. Antes de negociar, separe os débitos efetivamente devidos daqueles já pagos, suspensos ou discutidos. Se a certidão também estiver travada, confira se o apontamento está na Receita ou na PGFN (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/).
+
+Retorno ao MEI. A exclusão do Simples também implica desenquadramento do SIMEI. O roteiro de 2027 prevê o pedido de opção pelo SIMEI em janeiro, até 29/01/2027. Se o interessado ainda não estiver no Simples, a solicitação de opção pelo Simples será gerada automaticamente a partir do pedido do SIMEI. É preciso atender aos requisitos de ambos e conferir os dois resultados.
+
+Empresa em abertura. O início de atividade tem procedimento próprio no Módulo Administração Tributária (MAT). Confira o comprovante de abertura e a manifestação de opção feita naquele momento.
 
 ## Quando vale discutir a exclusão
 A exclusão só se justifica se a dívida estava em aberto, sem parcelamento ou outra causa que suspenda a cobrança. Vale olhar o Relatório de Pendências com atenção se:
@@ -7846,7 +7898,7 @@ A exclusão só se justifica se a dívida estava em aberto, sem parcelamento ou 
 - a dívida estava parcelada ou em transação com a PGFN, com as parcelas em dia;
 - a cobrança estava suspensa por decisão judicial;
 - a dívida era de outro CNPJ ou de um sócio, não da empresa.
-Nesses casos, mesmo perdido o prazo administrativo, a exclusão pode ser discutida na Justiça.
+Se houver divergência, a análise dos comprovantes e dos prazos indicará se ainda cabe medida administrativa ou judicial.
 Sua empresa foi excluída do Simples?
 A Rumos confere se a exclusão se baseou em dívida que já estava paga, parcelada ou suspensa e indica o caminho para negociar o que ficou. Atendimento online, em todo o Brasil.
 
@@ -7856,19 +7908,20 @@ A Rumos confere se a exclusão se baseou em dívida que já estava paga, parcela
 Sim. A exclusão não apaga as dívidas. Elas continuam cobradas e podem ser negociadas, por exemplo pela transação com a PGFN.
 
 **Se eu pagar tudo agora, volto ao Simples em janeiro de 2027?**
-Pelas regras divulgadas para 2027, não: a opção para 2027 terminou em 15 de outubro de 2026. Pagar agora evita outros problemas e prepara a volta na próxima janela de opção.
+O pagamento por si só não garante o retorno. Para empresas já em atividade, a janela geral terminou em 15/10/2026. O pedido de opção pelo SIMEI tem regra própria em janeiro de 2027.
 
 **O MEI excluído perde o CNPJ?**
-Não. O CNPJ continua ativo, mas deixa de ser MEI e passa a recolher como microempresa, até conseguir voltar ao SIMEI.
+O desenquadramento do SIMEI, por si só, não extingue o CNPJ. Confira com o contador a situação cadastral e o regime tributário aplicável.
 
 **Até quando a empresa continua no Simples?**
-Até 31 de dezembro de 2026. A exclusão vale a partir de 1º de janeiro de 2027.
+Se a exclusão foi mantida com efeitos em 1º de janeiro de 2027, a empresa continua no regime até 31 de dezembro de 2026. Confira também o resultado de eventual nova opção.
 
 ## Fontes
 
 - Receita Federal — Termo de Exclusão do Simples Nacional 2026: perguntas e respostas (https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/marco/receita-federal-emite-termo-de-exclusao-para-devedores-do-simples-nacional-incluindo-mei/perguntas-e-respostas-contribuinte-2026.pdf)
 - Receita Federal — Roteiro da opção pelo Simples Nacional para o ano de 2027 (https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20da%20op%C3%A7%C3%A3o%20pelo%20Simles%20Nacional%20para%20o%20ano%20de%202027.pdf)
 - Lei Complementar 123/2006, arts. 17, V, e 31 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm)
+- Receita Federal — calendário da opção e do cancelamento em 2026 (https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade)
 
 ## Leitura relacionada
 
