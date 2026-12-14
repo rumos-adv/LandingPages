@@ -10018,6 +10018,48 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/google-merchant-center-suspenso-declaracoes-falsas/
+Atualizado em: 2026-12-14
+Resumo: Como conferir uma oferta e decidir entre corrigir o problema e contestar uma suspensão por declarações falsas no Google Merchant Center.
+
+Artigos (https://rumosadv.com.br/artigos/) · Comércio eletrônico
+
+# Google Merchant Center suspenso por “declarações falsas”. Corrigir ou contestar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Se a oferta está errada, corrija a origem do erro antes de pedir análise. Se a loja cumpre a política e você tem como demonstrar isso, reúna as provas antes de contestar.
+
+O tênis do anúncio custa R$ 189. Na loja, o mesmo modelo também aparece por R$ 189. O problema surge quando alguém escolhe o número 40, justamente o anunciado. A oferta de R$ 189 vale só para o 36. O par 40 sai por R$ 239.
+
+Quem compara apenas a página inicial do produto com a oferta enviada ao Google pode jurar que os preços conferem. Antes de contestar, tente comprar o item exato do anúncio até a última tela anterior ao pagamento.
+
+## Faça o teste com uma única oferta
+
+Anote o código do item, a cor e o horário. Ao abrir o link, veja se o tamanho 40 já vem selecionado com o preço correto (https://support.google.com/merchants/answer/9773429?hl=pt-BR). Se precisar, selecione o 40. Informe um CEP de teste e confira o total. Guarde as telas sem dados de clientes.
+
+Um erro de preço pode levar à reprovação do anúncio. A causa da suspensão da conta exige apuração própria. A política de declarações falsas do Google (https://support.google.com/merchants/answer/6150127?hl=pt-BR), que alguns lojistas chamam de “deturpação”, é mais ampla. Confira também quem aparece como vendedor, os contatos disponíveis, as condições de entrega e a política de devolução. Nas vendas a consumidores no Brasil, o Decreto 7.962 (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html) exige, entre outras informações, a identificação do fornecedor e o destaque das despesas adicionais.
+
+## Qual opção usar na revisão?
+
+Se o preço estava errado, descubra de onde veio. Se a integração da loja envia a cada madrugada o menor preço da grade para todos os tamanhos, a correção manual pode durar só até amanhã. Corrija a origem, confira o próximo envio e use “O problema foi corrigido” e “Pedir análise”, quando disponíveis.
+
+Se há evidência de engano, use “Discordo desse problema” e apresente os elementos que sustentam a contestação. O Google informa que há uma única oportunidade de discordar do problema (https://support.google.com/merchants/answer/13585221?hl=pt-BR). Uma captura do tênis 36 pouco ajuda a explicar o anúncio do 40.
+
+O botão está desativado? Confira se há ao menos um item na fonte de dados. Veja na guia “Requer atenção” se falta verificar o comerciante ou se há um período de espera, com data para novo pedido.
+
+## Guias relacionados
+
+- Google Ads não verifica a empresa. Como explicar a relação com a agência? (https://rumosadv.com.br/artigos/google-ads-verificacao-operacoes-comerciais-agencia/)
+
+- A Shopify tirou a loja do ar com pedidos pendentes. O que conferir primeiro? (https://rumosadv.com.br/artigos/shopify-loja-indisponivel-pedidos-pendentes/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/google-play-console-conta-encerrada-por-associacao/
 Atualizado em: 2026-12-13
 Resumo: Como organizar a relação entre estúdio, cliente e prestador, verificar a data da decisão e documentar uma contestação ao Google Play.
@@ -13172,6 +13214,50 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/parcelamento-fiscal-conta-empresa-bloqueada/
+Atualizado em: 2026-12-14
+Resumo: O parcelamento fiscal libera a conta da empresa? Confira a dívida incluída no acordo, a data da concessão e o dia em que o banco bloqueou o dinheiro.
+
+Artigos (https://rumosadv.com.br/artigos/) · Execução fiscal
+
+# Parcelei o imposto e a conta da empresa continua bloqueada. Por quê?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Se o Fisco concedeu o parcelamento antes do bloqueio da mesma dívida, o dinheiro deve ser liberado. Se o banco reteve o valor antes da concessão, em regra ele continua como garantia.
+
+Na quarta-feira, dia 12, a empresa conseguiu parcelar o imposto. Na sexta, dia 14, o banco mostrava R$ 18 mil indisponíveis. O contador mostrou a guia da primeira parcela, já paga. Faltava descobrir desde quando o dinheiro estava preso.
+
+Numa execução fiscal, o parcelamento em vigor suspende a exigibilidade da dívida incluída no acordo (https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm#art151). Para saber se o dinheiro deve ser liberado, compare a data em que o Fisco concedeu o parcelamento com o dia em que o banco reteve o valor.
+
+## O bloqueio veio antes ou depois do dia 12?
+
+Imagine duas respostas do banco para os mesmos R$ 18 mil.
+
+O banco bloqueou no dia 10. Em regra, o dinheiro continua como garantia da execução. A empresa pode pedir, em caráter excepcional, a troca por fiança bancária ou seguro garantia. Cabe a ela demonstrar de forma inequívoca por que precisa de uma medida menos onerosa. Se a folha vence amanhã, por exemplo, o valor dos salários e o fluxo de caixa ajudam a mostrar quanto falta para pagar a equipe.
+
+O banco bloqueou no dia 14. Se a cobrança é da mesma dívida, o bloqueio deve ser levantado. É o que prevê o Tema 1.012 do STJ (https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&num_processo_classe=1696270&sg_classe=REsp&tipo_pesquisa=T). A empresa pode levar a prova das datas ao juízo da execução e pedir a liberação.
+
+## A cobrança é a mesma?
+
+Uma empresa pode ter duas inscrições de ISS do mesmo município e ter parcelado só uma. Compare o número da certidão de dívida ativa do processo com a relação de débitos do acordo. Se faltar a inscrição que motivou a penhora, a cronologia daquele acordo pouco vai explicar.
+
+Procure no comprovante a data de concessão, que pode ser diferente da data do pedido. Depois, consulte no processo a resposta do banco à ordem judicial. Se houve mais de um bloqueio, anote cada valor com a respectiva data.
+
+Mantenha as parcelas no calendário. Em um caso de bloqueio anterior ao acordo, o TRF da 3ª Região negou o uso dos valores retidos pelo Sisbajud (https://web.trf3.jus.br/acordaos/Acordao/BuscarDocumentoPje/313613171) para pagar as parcelas seguintes.
+
+## Guias relacionados
+
+- Conta da empresa bloqueada pelo SISBAJUD: o que mudou em 2026 e o que fazer nos primeiros 5 dias (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
+
+- Execução fiscal: prazos para pagar, garantir e embargar, e quando a dívida prescreve (https://rumosadv.com.br/artigos/execucao-fiscal-prazos-garantia-prescricao/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/parceria-agricola-divisao-soja-adiantamento-sacas/
 Atualizado em: 2026-12-13
 Resumo: Compare o percentual do contrato com os romaneios, os adiantamentos e o extrato do armazém antes de dar quitação pela safra de soja.
@@ -15963,6 +16049,48 @@ Conteúdo informativo. O procedimento e a documentação definitiva dependem da 
 - Código Nacional de Normas do CNJ, Provimento nº 149/2023, texto atualizado, arts. 398 a 401, 410 e 440-A a 440-G (https://atos.cnj.jus.br/atos/detalhar/5243): instrução dos procedimentos, análise dos títulos e ata notarial.
 
 Fontes conferidas em 24 de outubro de 2026.
+
+---
+
+URL: https://rumosadv.com.br/artigos/venda-imovel-financiado-saldo-vendedor/
+Atualizado em: 2026-12-14
+Resumo: O banco quitou o financiamento antigo, mas o saldo da venda ainda não caiu na conta? Confira o termo de quitação, o registro e a cláusula de liberação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Venda de imóvel
+
+# Meu financiamento foi quitado. Por que ainda não recebi o saldo da venda?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Quitar o financiamento antigo é só uma parte do pagamento. Confira qual documento o banco do comprador exige para liberar o saldo ao vendedor e quando o recebeu.
+
+O vendedor abriu o aplicativo e viu o saldo devedor zerado. Abriu o extrato da conta para conferir o dinheiro da venda. Nada.
+
+Suponha que o comprador tenha financiado R$ 360 mil. Pelo contrato, R$ 140 mil seriam pagos ao banco do vendedor para quitar o financiamento antigo. Os outros R$ 220 mil iriam ao vendedor, sem outros descontos neste exemplo. Ver o primeiro pagamento no aplicativo só confirma uma parte da operação.
+
+## Qual foi o último documento entregue?
+
+Se a dívida antiga foi liquidada, pergunte ao banco que recebeu os R$ 140 mil quando e para quem enviou o documento de quitação. Confira se o credor anterior assinou o contrato de venda e autorizou ali o cancelamento da garantia. Pergunte ao Registro de Imóveis se a cláusula basta para a baixa.
+
+Na alienação fiduciária, o art. 25 da Lei 9.514 (https://www2.camara.leg.br/legin/fed/lei/1997/lei-9514-20-novembro-1997-365383-normaatualizada-pl.html) dá ao credor 30 dias a partir da liquidação da dívida para fornecer o termo de quitação. Com o termo, o Registro de Imóveis cancela o registro da garantia. Esses 30 dias dizem respeito à entrega do termo. O prazo para receber os R$ 220 mil é outra questão.
+
+Se o contrato foi para o cartório, peça o número do protocolo e confira o andamento. Se houver exigência, peça a nota escrita do oficial (https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm#art198). Ela permite saber, por exemplo, se falta a autorização do banco anterior ou se há um dado do contrato a corrigir. O recibo de protocolo comprova a entrega do título. O registro pode estar pendente.
+
+Se a venda já foi registrada, confira quando o banco do comprador recebeu o contrato registrado. A CAIXA informa (https://www.caixa.gov.br/voce/habitacao/perguntas-frequentes-novos-financiamentos/Paginas/default.aspx) que libera o financiamento ao vendedor depois da apresentação desse documento. Em outra instituição, leia a cláusula de liberação da operação contratada.
+
+## Uma pergunta para mandar ao banco
+
+“O banco recebeu o contrato registrado em [data], conforme o comprovante de entrega [número]. Que condição da cláusula [número] ainda falta cumprir para o crédito do saldo ao vendedor? Se já foi cumprida, qual é a data prevista para o depósito?”
+
+## Guias relacionados
+
+- Matrícula, escritura e IPTU: o que cada documento esclarece? (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
+
+- A construção não aparece na matrícula: o que conferir antes de vender (https://rumosadv.com.br/artigos/construcao-nao-averbada-venda-imovel/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
