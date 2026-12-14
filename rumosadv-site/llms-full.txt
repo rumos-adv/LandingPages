@@ -4724,6 +4724,52 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/apartamento-alugado-vendido-sem-aviso-preferencia-inquilino/
+Atualizado em: 2026-12-14
+Resumo: O inquilino que ficou de fora da venda pode pedir o imóvel em certas condições. Veja qual data inicia o prazo e quando cabe discutir indenização.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito imobiliário
+
+# Venderam o apartamento que alugo sem me avisar. Ainda posso comprar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Em uma venda comum, o inquilino preterido pode pedir o imóvel em juízo se cumprir os requisitos da Lei do Inquilinato. Entre eles estão a averbação prévia da locação e o depósito do preço e das despesas da transferência. O prazo de seis meses começa no registro da venda.
+
+Em dezembro, chega uma mensagem com novos dados bancários para o depósito do aluguel. Foi assim que você soube da venda. Ao tirar uma certidão atualizada da matrícula do apartamento, descobre que o comprador registrou a aquisição em agosto. Quanto tempo sobrou para tentar ficar com o imóvel?
+
+Nesse exemplo, parte do prazo já passou. O artigo 33 da Lei do Inquilinato (https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm) dá ao inquilino seis meses a partir do registro da venda para pedir o imóvel em juízo. O aviso de dezembro não reinicia o prazo. Antes de mudar a conta de destino do aluguel, confirme a instrução por um canal que você já usava com a imobiliária ou com o proprietário.
+
+## A imobiliária chegou a perguntar se você queria comprar?
+
+Vale recuperar essa conversa inteira. Uma pergunta como “O dono está pensando em vender. Você tem interesse?” deixa de fora justamente o que permitiria tomar uma decisão.
+
+Pelos artigos 27 e 28 da mesma lei, quem aluga o apartamento tem preferência para comprar em igualdade de condições com terceiros. O dono precisa garantir que o inquilino tomou conhecimento das condições da venda. A proposta deve incluir o preço, a forma de pagamento, os ônus que pesam sobre o imóvel, como uma hipoteca, e o local e horário para examinar os documentos. Com a proposta completa em mãos, o inquilino tem 30 dias para aceitar integralmente e de forma clara.
+
+## Procure a locação na matrícula
+
+Volte à certidão e localize a averbação do contrato de aluguel. Para obter o imóvel, a lei exige que essa anotação tenha ocorrido pelo menos 30 dias antes da alienação. Para a averbação, o contrato deve ter também a assinatura de duas testemunhas. Confira a data do negócio no instrumento de venda. Ela pode ser anterior à do registro.
+
+Além de agir a tempo, é preciso depositar judicialmente o preço e as despesas da transferência. Uma simulação de financiamento, por si só, não cumpre essa exigência.
+
+## E se o contrato ficou na gaveta?
+
+Mesmo sem a averbação, ainda pode caber indenização contra o vendedor. No REsp 1.554.437 (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2018/2018-05-13_06-53_Alugueis-disputas-judiciais-e-a-interpretacao-do-STJ.aspx), o Superior Tribunal de Justiça destacou a necessidade de demonstrar que o inquilino podia comprar nas condições aceitas pelo terceiro.
+
+Se o comprador pagou à vista, por exemplo, procure extratos e documentos de crédito da época da venda. Eles ajudam a demonstrar quais recursos estavam disponíveis naquele momento. Também será preciso identificar e comprovar o prejuízo causado pelo desrespeito à preferência.
+
+## Guias relacionados
+
+- Matrícula, escritura e IPTU: o que cada documento esclarece? (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
+
+- A imobiliária só recebe as chaves se eu concordar com a vistoria. O aluguel continua? (https://rumosadv.com.br/artigos/imobiliaria-recusa-chaves-vistoria-aluguel/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/
 Atualizado em: 2026-12-13
 Resumo: Como conferir o contrato de desenvolvimento, separar licença e titularidade e testar se outra equipe consegue manter o aplicativo.
@@ -5703,6 +5749,50 @@ Material informativo. A orientação para um caso concreto depende dos documento
 
 ---
 
+URL: https://rumosadv.com.br/artigos/cheque-devolvido-dois-anos-cobrar-emitente/
+Atualizado em: 2026-12-14
+Resumo: A data de emissão do cheque define o início do prazo da ação monitória contra o emitente. Veja como conferir o prazo e preparar o cálculo do saldo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Cobrança empresarial
+
+# O banco devolveu o cheque há dois anos. Ainda posso cobrar quem emitiu?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Pode haver tempo para cobrar o emitente por ação monitória, mesmo depois de prescrever a execução do cheque. Em regra, os cinco anos contam do dia seguinte à data de emissão escrita no cheque. A data da devolução pelo banco pode ser bem diferente.
+
+O relatório de cheques devolvidos de uma distribuidora começa pela data em que o banco recusou o pagamento. É uma boa coluna para conferir o extrato. Para decidir quais cobranças precisam de atenção primeiro, vale acrescentar a data de emissão que está na frente de cada cheque.
+
+## De qual dia partem os cinco anos?
+
+Suponha que uma oficina compre peças e emita um cheque em favor da distribuidora. No campo de emissão consta 12 de março de 2024. A distribuidora deposita o cheque no fim do mês e o banco o devolve em 2 de abril.
+
+Para a ação monitória contra a oficina emitente, a contagem começa em 13 de março de 2024, conforme a Súmula 503 do STJ (https://www.stj.jus.br/internet_docs/biblioteca/clippinglegislacao/SUM_503_2S.pdf#page=1). Se usasse a devolução como referência, a distribuidora acreditaria ter cerca de três semanas a mais para agir.
+
+## Onde entram os seis meses da execução?
+
+A Lei do Cheque, nos artigos 33 e 59 (https://www.planalto.gov.br/ccivil_03/leis/l7357.htm) dá 30 dias para apresentação quando o lugar da emissão coincide com o do pagamento e 60 dias quando são diferentes. Esgotado o prazo de apresentação, contam-se seis meses para a execução pelo portador.
+
+Os cinco anos da monitória já estão correndo durante esse período. Somar os dois prazos pode levar a empresa a perder a oportunidade de cobrar por essa via. Antes de fixar a data final, verifique se houve algum fato capaz de suspender ou interromper a prescrição.
+
+## Quanto a oficina ainda deve?
+
+A monitória permite usar o cheque que perdeu força executiva como prova escrita. Para pedir dinheiro, o artigo 700 do Código de Processo Civil (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art700) exige uma memória de cálculo. Se a oficina fez uma transferência parcial, registre o abatimento na data do crédito e guarde o comprovante.
+
+O Tema 564 do STJ (https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=564&cod_tema_inicial=564&novaConsulta=true&tipo_pesquisa=T) dispensa descrever a venda que deu origem ao cheque nessa ação contra o emitente. Ainda assim, preserve o original, a nota fiscal e o recibo de entrega das peças. Se a oficina alegar que devolveu parte da mercadoria, o registro de entrada no estoque pode explicar uma diferença que o extrato bancário jamais mostraria.
+
+## Guias relacionados
+
+- Cliente PJ não pagou contrato ou nota fiscal: notificação extrajudicial, protesto ou execução? (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
+
+- Cliente PJ pediu para parcelar dívida vencida: como fazer uma confissão de dívida segura (https://rumosadv.com.br/artigos/confissao-de-divida-b2b-garantias-parcelamento-cliente/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/citacao-execucao-banco-prazos/
 Atualizado em: 2026-12-07
 Resumo: A empresa foi citada pelo banco? Veja como saber se é execução, monitória ou cobrança, quando correm os prazos de 3 e 15 dias e o que pode ser alegado na defesa.
@@ -6247,6 +6337,52 @@ Material informativo. A orientação para um caso concreto depende dos documento
 
 ---
 
+URL: https://rumosadv.com.br/artigos/compra-quotas-marca-inpi-cpf-socio/
+Atualizado em: 2026-12-14
+Resumo: O que conferir no INPI antes de pagar pela empresa quando a marca da fachada está registrada no CPF do sócio que vai sair.
+
+Artigos (https://rumosadv.com.br/artigos/) · Marcas e contratos empresariais
+
+# Comprei todas as quotas da empresa. A marca no CPF do antigo sócio veio junto?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+A compra das quotas, por si só, não transfere a marca registrada no CPF do vendedor. Confira se o titular assinou a cessão, quem deve receber a marca e quais pedidos ou registros entram no negócio. Se a própria sociedade já é a titular, a simples troca dos sócios preserva essa titularidade.
+
+Quanto vale uma cafeteria sem o direito de continuar usando o nome pelo qual o bairro a conhece? Antes de discutir o preço das quotas, peça ao vendedor que entregue, junto com o balanço, o extrato atualizado do processo da marca no INPI.
+
+## De quem é a marca na data da venda?
+
+Suponha que a cafeteria seja uma sociedade limitada. O fundador registrou o nome em seu CPF anos antes de abrir a empresa. Desde então, a sociedade pagou as embalagens, as placas e até a renovação do registro.
+
+Esses pagamentos mostram quem arcou com as despesas. Para saber quem pode ceder a marca, confira a titularidade no INPI e eventuais instrumentos de cessão já assinados. O artigo 49-A do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) distingue o patrimônio da sociedade do patrimônio dos sócios.
+
+Se a titular já for a própria limitada e ela apenas mudar de razão social, o Manual de Marcas do INPI (https://manualdemarcas.inpi.gov.br/projects/manual/wiki/09_Anota%C3%A7%C3%B5es_e_altera%C3%A7%C3%B5es_diversas) prevê uma anotação específica para atualizar esse dado.
+
+## Há outro pedido com o mesmo nome?
+
+Voltemos ao fundador. A busca pelo CPF revela um segundo processo, agora com o nome da cafeteria acompanhado do desenho de uma xícara, para o mesmo serviço. A minuta menciona somente o primeiro registro.
+
+Vale interromper a assinatura para comparar os dois. O artigo 135 da Lei da Propriedade Industrial (https://www.planalto.gov.br/ccivil_03/leis/l9279.htm) exige incluir na cessão os registros e pedidos do mesmo titular de marcas iguais ou semelhantes para produtos ou serviços idênticos, semelhantes ou afins. Deixar um deles de fora pode levar ao cancelamento do registro ou ao arquivamento do pedido omitido.
+
+## Quem assina e quem recebe?
+
+Se a intenção é colocar a marca no patrimônio da cafeteria, identifique a sociedade como destinatária da cessão. Confira a compatibilidade da atividade e inclua no documento de cessão apresentado ao INPI (https://manualdemarcas.inpi.gov.br/projects/manual/wiki/08_Transfer%C3%AAncia_de_direitos) a qualificação das partes, os poderes de representação, as assinaturas, a data e os números dos processos.
+
+Por fim, combine quem vai pedir a anotação no INPI e acompanhar a publicação. Pelo artigo 137 da Lei da Propriedade Industrial, é a partir da publicação que a anotação produz efeitos perante terceiros.
+
+## Guias relacionados
+
+- Compra e venda de empresa PME ou ponto comercial (trespasse): como evitar passivos ocultos (https://rumosadv.com.br/artigos/compra-venda-empresa-pme-trespasse-passivos-contrato/)
+
+- Comprou uma empresa e ficou sem acesso às contas digitais? (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/compra-venda-empresa-pme-trespasse-passivos-contrato/
 Atualizado em: 2026-12-13
 Resumo: Vai comprar ou vender uma empresa, clínica, comércio ou ponto comercial? Entenda due diligence de passivos, sucessão (CC art. 1.146 e CTN art. 133), retenção de preço e cláusula de não concorrência.
@@ -6361,6 +6497,50 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 - O sócio saiu e ficou com o Instagram da empresa. Como organizar a entrega? (https://rumosadv.com.br/artigos/socio-saiu-empresa-controle-instagram/)
 - O único administrador da Página do Facebook saiu da empresa. E agora? (https://rumosadv.com.br/artigos/ex-funcionario-unico-administrador-pagina-facebook/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/condominio-atrasado-antigo-dono-comprador-reembolso/
+Atualizado em: 2026-12-14
+Resumo: Saiba como conferir cotas, juros, multas e honorários de uma ação antiga antes de pagar o condomínio e pedir reembolso ao vendedor do apartamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito imobiliário
+
+# Comprei o apartamento com condomínio atrasado. Posso pagar e cobrar do vendedor?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Em regra, sim. O condomínio pode cobrar do comprador as cotas antigas, com multas e juros. Se a dívida já existia quando o vendedor entregou o imóvel e o contrato não mudou essa responsabilidade, o comprador que pagar pode pedir reembolso.
+
+Uma cobrança de R$ 8.000 chega logo depois do registro da compra. Na escritura, o vendedor declarou que todas as despesas do apartamento estavam em dia. A administradora insiste em receber de você. A quem apresentar a escritura?
+
+Guarde essa declaração para a conversa com o vendedor. Pelo artigo 1.345 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art1345), quem compra uma unidade responde perante o condomínio pelas dívidas do antigo dono, inclusive pelas multas e pelos juros de atraso. A declaração pode ajudar a recuperar o dinheiro, mas, sozinha, não impede a cobrança.
+
+## Como se chegou aos R$ 8.000?
+
+Peça à administradora uma planilha por mês, com o vencimento de cada cota, os encargos e os pagamentos já feitos. Se houver processo, peça também o número e a decisão que fixou os valores.
+
+Imagine que a planilha mostre R$ 6.200 em cotas, R$ 800 em multas e juros e mais R$ 1.000 de honorários impostos ao antigo proprietário porque ele perdeu uma ação de cobrança. Você não participou daquele processo.
+
+Nesse exemplo, peça que a administradora separe os R$ 7.000 de cotas e encargos dos R$ 1.000 de honorários. No REsp 1.730.651 (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/Comprador-nao-responde-por-honorarios-arbitrados-contra-o-antigo-proprietario-em-acao-de-cobranca-de-cotas-condominiais.aspx), o Superior Tribunal de Justiça decidiu que os honorários de sucumbência fixados contra o antigo dono não passam ao comprador com o imóvel. Se a planilha só diz “honorários”, descubra de onde veio a cobrança antes de aplicar essa decisão.
+
+## O que ficou combinado na entrega das chaves?
+
+Na relação entre comprador e vendedor, o artigo 502 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art502) atribui ao vendedor os débitos que pesavam sobre o imóvel até a entrega, salvo acordo em contrário. Releia a proposta e o contrato. O preço já incluía um abatimento para você quitar aqueles mesmos boletos?
+
+Se o vendedor assumiu os atrasados, encaminhe a planilha por escrito e peça que ele pague diretamente ao condomínio. Enquanto aguarda, acompanhe os vencimentos. Se já houve citação judicial, a conversa com ele não suspende o prazo de defesa.
+
+Caso você pague, peça um recibo que identifique o apartamento e os meses quitados. Junte o comprovante bancário e o termo de entrega das chaves. Assim, no pedido de reembolso, dá para apontar quais parcelas pertenciam ao período do vendedor e quanto saiu de fato da sua conta.
+
+## Guias relacionados
+
+- Como não cair em golpe na compra de um imóvel: checklist antes do sinal (https://rumosadv.com.br/artigos/como-nao-cair-em-golpe-compra-imovel/)
+
+- Matrícula, escritura e IPTU: o que cada documento esclarece? (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
+
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
@@ -11944,6 +12124,54 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/lgpd-excluir-cadastro-cliente-cpf-nota-fiscal/
+Atualizado em: 2026-12-14
+Resumo: Como responder ao pedido de exclusão de dados de um cliente quando a loja precisa guardar a NF-e e o e-mail também está na lista de ofertas.
+
+Artigos (https://rumosadv.com.br/artigos/) · LGPD e comércio eletrônico
+
+# O cliente pediu para apagar tudo da loja. E o CPF na nota fiscal?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+A loja deve preservar a NF-e com os dados originais enquanto durar a obrigação fiscal de guarda. Examine separadamente o cadastro de compras, os endereços salvos e as campanhas de publicidade. Explique ao cliente o que a loja excluiu, o que precisou conservar e por quanto tempo.
+
+“Precisamos guardar sua nota fiscal.” A loja pode ter toda a razão e ainda deixar o cliente com uma dúvida. Por que, uma semana depois de pedir a exclusão dos dados, ele recebeu um cupom de aniversário?
+
+Imagine uma compra de tênis já entregue. Na hora de pagar, o cliente informou o CPF para a nota, salvou dois endereços para compras futuras e autorizou o envio de ofertas por e-mail. Agora quer encerrar a conta e apagar tudo.
+
+## O que a loja precisa guardar?
+
+A Secretaria da Fazenda de São Paulo (https://www.fazenda.sp.gov.br/nfe/perguntas_frequentes/respostas_V.asp) explica que o emitente deve conservar a nota fiscal eletrônica em arquivo digital pelo prazo previsto na legislação tributária. O artigo 16, inciso I, da LGPD (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) permite conservar dados para cumprir obrigação legal ou regulatória.
+
+Por isso, preserve o arquivo original da NF-e. Peça à contabilidade que identifique até quando se aplica a obrigação de guarda daquela nota. E repare num detalhe da compra de tênis. O segundo endereço, salvo para presentear alguém no futuro, sequer participou da venda. Qual seria a razão fiscal para mantê-lo?
+
+## Onde o cupom ficou programado?
+
+A loja pode encerrar o cadastro hoje e a plataforma de e-mail continuar com a lista de aniversariantes que recebeu na sexta-feira. Aqui, o cliente também pediu que a loja parasse de enviar ofertas. Isso revoga a autorização que ele deu na compra. A ANPD explica os direitos de revogação e eliminação (https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados/direito-dos-titulares), inclusive as exceções legais.
+
+Confira a campanha que já está na fila. O artigo 18, § 6º, da LGPD (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) manda comunicar imediatamente a eliminação aos agentes com quem houve compartilhamento, para que repitam a medida, salvo impossibilidade comprovada ou esforço desproporcional.
+
+## O que dizer ao cliente?
+
+A resposta pode ser curta, desde que descreva as providências que a loja já confirmou.
+
+“Encerramos sua conta, apagamos os endereços salvos e retiramos seu e-mail das campanhas. Seu CPF permanece na nota da compra porque a legislação exige a guarda desse documento.”
+
+Acrescente o período de guarda confirmado pela contabilidade. Se alguma providência ainda depende de outra empresa, explique o que falta em vez de dar o pedido por encerrado.
+
+## Guias relacionados
+
+- Cliente grande exigiu cláusula de LGPD no contrato: o que uma PME realmente precisa ter? (https://rumosadv.com.br/artigos/clausula-lgpd-contrato-fornecedor-pme-o-que-ter/)
+
+- Cliente grande enviou questionário LGPD: como preparar as respostas (https://rumosadv.com.br/artigos/questionario-lgpd-cliente-fornecedor/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/licitacao-me-epp-certidao-fiscal-prazo/
 Atualizado em: 2026-12-13
 Resumo: Veja quando começam os cinco dias úteis para regularizar a documentação fiscal no pregão, como conferir os limites do benefício e o que guardar da sessão.
@@ -13214,6 +13442,96 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/paguei-fornecedor-antes-aviso-cessao-credito/
+Atualizado em: 2026-12-14
+Resumo: Como responder à cobrança de uma fatura já paga ao fornecedor quando o aviso de cessão do crédito chega depois do pagamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Contratos empresariais
+
+# Paguei o fornecedor antes de saber da cessão do crédito. Tenho de pagar de novo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Em uma cessão civil de crédito, a empresa que pagou ao fornecedor original antes de saber da transferência fica liberada quanto ao valor pago. Para responder à nova cobrança, é preciso mostrar quando a empresa soube da cessão e qual parcela quitou.
+
+Uma loja combinou pagar a instalação de estantes no depósito em duas parcelas de R$ 12 mil. Uma vence na entrega do material, a outra na conclusão da montagem. O financeiro tem um comprovante de R$ 12 mil e acaba de receber uma cobrança, de outra empresa, no mesmo valor. Qual das duas parcelas está no comprovante?
+
+## A data do contrato de cessão resolve a dúvida?
+
+Imagine que o fornecedor tenha transferido a uma terceira empresa, no dia 6, o direito de receber pela montagem. No dia 9, a loja pagou a montagem diretamente ao fornecedor. Só no dia 11 ficou sabendo da transferência.
+
+Nessa sequência, a loja pode apresentar o recibo a quem comprou o crédito e recusar a cobrança da mesma parcela. Os artigos 290 e 292 do Código Civil (https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art290) protegem o devedor que paga ao credor original enquanto ainda desconhece a cessão.
+
+Vale procurar o primeiro aviso também na caixa de entrada de compras e nos aditivos assinados pela diretoria. Se a empresa já tinha ciência da transferência quando pagou, a data em que o financeiro abriu o e-mail pode induzir a uma conclusão errada.
+
+## Como identificar a parcela sem depender do valor
+
+Volte ao pedido de compra. Procure o termo de conclusão da montagem, a fatura correspondente e o recibo do fornecedor. Se o extrato mostra só a transferência, peça ao fornecedor que identifique por escrito a parcela que ele baixou. Com o recibo em mãos, a loja já pode responder por escrito.
+
+“Recebemos em 11 de junho o aviso referente à montagem do pedido 84. Quitamos essa etapa em 9 de junho, conforme recibo anexo. Poderiam confirmar se a cobrança abrange a montagem ou a entrega do material e enviar a identificação da parcela cedida?”
+
+## E se a cobrança vier por processo?
+
+O STJ reconheceu que a própria citação pode dar ciência da cessão (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/18102021-Corte-Especial-citacao-na-acao-de-cobranca-basta-para-informar-o-devedor-sobre-a-cessao-de-credito.aspx). A falta de aviso anterior, sozinha, não extingue uma parcela em aberto. Leve a cronologia e os comprovantes à defesa dentro do prazo processual.
+
+O exemplo trata de crédito contratual comum. Se a cobrança mencionar uma duplicata transferida por endosso, examine o título e a forma de circulação antes de aplicar essa conclusão.
+
+## Guias relacionados
+
+- A mesma dívida aparece em duas cobranças: como conferir? (https://rumosadv.com.br/artigos/mesma-divida-cobrancas-diferentes/)
+
+- Cliente PJ não pagou contrato ou nota fiscal: notificação extrajudicial, protesto ou execução? (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/paguei-fornecedor-protesto-sem-carta-anuencia/
+Atualizado em: 2026-12-14
+Resumo: Quem deve pedir a baixa de um protesto pago diretamente ao fornecedor, quando a anuência é necessária e o que fazer se o banco aparece no registro.
+
+Artigos (https://rumosadv.com.br/artigos/) · Cobrança empresarial
+
+# Paguei o fornecedor e a carta de anuência não veio. Como tirar o protesto?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Se o protesto era legítimo e a dívida foi quitada depois, em regra cabe ao devedor providenciar o cancelamento, salvo acordo claro em contrário. O título original pode dispensar a carta de anuência. Se não for possível apresentá-lo, confira no registro quem deve autorizar a baixa.
+
+“Já demos baixa aqui.” Para quem acabou de pagar uma dívida da empresa, a resposta do fornecedor parece encerrar o assunto. Ele anotou o recebimento no sistema da empresa ou já obteve o cancelamento no tabelionato?
+
+O Tema 725 do STJ (https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=725&cod_tema_inicial=725&novaConsulta=true&tipo_pesquisa=T) atribui ao devedor a providência de cancelar o protesto legítimo depois da quitação, salvo ajuste inequívoco em contrário. Se o fornecedor assumiu essa tarefa no acordo, peça o protocolo. Se o pagamento veio antes do protesto, a própria legitimidade do registro pode estar em discussão.
+
+## O banco aparece no registro. Quem assina?
+
+Imagine uma gráfica que quitou diretamente com a distribuidora de papel a segunda de três parcelas. A gráfica consulta o registro e encontra o nome do banco que apresentou o título a protesto. Antes de procurar o gerente, vale pedir ao tabelionato que identifique o credor e esclareça a participação do banco.
+
+Pelo artigo 26 da Lei de Protestos (https://planalto.gov.br/ccivil_03/leis/l9492.htm#art26), o interessado pode apresentar ao tabelionato o original do documento protestado. Se isso for impossível, a lei prevê a anuência de quem figura como credor no registro, com identificação e firma reconhecida na declaração em papel.
+
+Se o banco apenas recebeu poderes de cobrança por endosso-mandato, basta a anuência do credor que lhe deu esses poderes. Se houve transferência da titularidade por endosso, confira quem passou a figurar como credor antes de pedir a carta.
+
+## Como pedir a anuência sem deixar a parcela em dúvida
+
+O STJ já afastou a obrigação de envio espontâneo do documento (https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT%3D016862). A gráfica pode fazer o pedido por escrito e guardar o comprovante de entrega.
+
+“Quitamos em 8 de maio a parcela 2 de 3 da fatura 481, protestada sob o registro 732 no 1º Tabelionato. Segue o recibo. Solicitamos a anuência para cancelar esse registro. Se já foi encaminhada ao cartório, pedimos o protocolo para acompanhar a baixa.”
+
+Se o pedido ficar sem resposta, solicite ao tabelionato a indicação por escrito do documento que falta. Com essa informação, o recibo e as tentativas de contato, é possível avaliar uma medida para obter a anuência. Quando chegar a confirmação da baixa, compare o número do registro com o da consulta inicial. Para a gráfica, o que precisa aparecer como cancelado é o registro 732.
+
+## Guias relacionados
+
+- Cliente PJ não pagou contrato ou nota fiscal: notificação extrajudicial, protesto ou execução? (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
+
+- Parcelei a dívida na PGFN. Por que o protesto continua no cartório? (https://rumosadv.com.br/artigos/protesto-pgfn-continua-apos-parcelamento/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/parcelamento-fiscal-conta-empresa-bloqueada/
 Atualizado em: 2026-12-14
 Resumo: O parcelamento fiscal libera a conta da empresa? Confira a dívida incluída no acordo, a data da concessão e o dia em que o banco bloqueou o dinheiro.
@@ -13544,6 +13862,48 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - Comprou uma empresa e ficou sem acesso às contas digitais? (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
 - Google Ads não verifica a empresa. Como explicar a relação com a agência? (https://rumosadv.com.br/artigos/google-ads-verificacao-operacoes-comerciais-agencia/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/perfil-empresa-google-suspenso-mudanca-endereco/
+Atualizado em: 2026-12-14
+Resumo: O que conferir quando a loja muda de endereço, o Google suspende o perfil e a conta de luz ainda mostra o ponto antigo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Perfil da Empresa no Google
+
+# Mudei a loja de endereço e o Google suspendeu o perfil. Posso mandar os comprovantes depois?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Anexe os comprovantes antes de enviar a contestação. O Google informa que ela só pode ser enviada uma vez e que uma segunda análise depende do caso. Se a conta de luz ainda traz o endereço antigo, procure um documento aceito que já identifique a loja no ponto novo.
+
+Na segunda-feira, a loja de móveis abre as portas na rua nova. Na terça, o perfil aparece suspenso. O gerente tem a primeira conta de luz do imóvel, ainda em nome do proprietário, e a última fatura de internet da loja, que chegou no endereço antigo. Qual delas vale a pena anexar?
+
+Nenhuma das duas, por enquanto. Uma identifica o imóvel. A outra identifica a empresa. Falta um documento que ligue a loja ao endereço novo.
+
+## A mudança foi mesmo o motivo da suspensão?
+
+A proximidade das datas justifica a suspeita. Para conferir, abra a decisão na ferramenta de contestações. Ali aparecem a data, o motivo informado pelo Google e um link para a regra que a plataforma considera violada.
+
+Se a discussão envolve o novo ponto, comece pela calçada. O cliente que chegar ao número indicado vai encontrar o nome da loja em uma placa fixa? Segundo as diretrizes do Google (https://support.google.com/business/answer/3038177?hl=pt-BR), quem exibe o endereço precisa ter uma identificação permanente com o nome da empresa no local.
+
+## E se a primeira conta da loja só chegar no mês que vem?
+
+Confira o alvará atualizado. Se já trouxer o mesmo nome e endereço do perfil, a loja pode usá-lo sem esperar pela conta de luz. A Central de Ajuda do Google (https://support.google.com/business/answer/4569145?hl=pt-br) também cita registro oficial da empresa, certidões de regularidade fiscal e contas de consumo. A orientação de conferir nome e endereço vale para cada documento enviado.
+
+Na justificativa, indique quando a loja deixou de atender no ponto antigo, quando abriu no novo e em qual documento aparece a mudança. Isso explica, por exemplo, por que uma fatura emitida ontem ainda se refere ao mês passado.
+
+Antes do envio, a ferramenta pede que o responsável confirme que anexou todas as provas que deseja apresentar. Uma nova análise após a recusa só está disponível em alguns casos. Se ainda falta o alvará que esclarece a divergência, vale resolver essa pendência antes de marcar a caixa de confirmação.
+
+## Guias relacionados
+
+- O antigo dono perdeu o acesso ao Perfil da Empresa no Google. E agora? (https://rumosadv.com.br/artigos/perfil-empresa-google-antigo-dono-sem-acesso/)
+
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
@@ -16381,6 +16741,52 @@ O que estava incluído no serviço contratado? (https://rumosadv.com.br/artigos/
 Licença de conteúdo e monetização de vídeos no YouTube (https://rumosadv.com.br/artigos/youtube-desmonetizado-conteudo-reutilizado-licenca/)
 Contratos de prestação de serviços para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
 Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/viuva-outro-imovel-herdeiros-cobrar-aluguel/
+Atualizado em: 2026-12-14
+Resumo: A viúva tem outro imóvel e continua na casa do casal. Veja como conferir o direito real de habitação antes de descontar aluguéis da herança.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito das sucessões
+
+# A viúva tem outro imóvel. Os filhos podem cobrar aluguel pela casa do casal?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Ter outro imóvel em nome próprio, por si só, não retira da viúva o direito real de habitação. Enquanto esse direito existir, os filhos não podem cobrar aluguel dela pelo uso da casa da família.
+
+Os filhos fizeram as contas. A casa do pai renderia R$ 3.000 de aluguel por mês. A viúva continua morando lá e tem um apartamento onde, na opinião deles, poderia morar. Na primeira conversa sobre a partilha, alguém sugere descontar da parte dela o aluguel dos últimos seis meses.
+
+Antes de lançar R$ 18.000 na conta do inventário, convém abrir as matrículas dos dois imóveis.
+
+## De quem era o apartamento?
+
+Imagine que a viúva tenha herdado o apartamento da mãe e que ele pertença exclusivamente a ela. O marido era o único dono da casa onde o casal vivia. Se o falecido não deixou outro imóvel residencial, a casa é a única residência a inventariar, mesmo que a família esteja falando de dois endereços.
+
+O artigo 1.831 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art1831) assegura ao cônjuge sobrevivente o direito de morar no imóvel destinado à residência da família, desde que seja o único dessa natureza a inventariar. A proteção vale qualquer que seja o regime de bens.
+
+Ao julgar o REsp 1.582.178 (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/27062021-Ate-que-a-morte-os-separe-e-a-moradia-permaneca-o-direito-real-de-habitacao-na-visao-do-STJ.aspx), o STJ rejeitou a ideia de que a viúva precisaria provar que não tinha outros imóveis no patrimônio pessoal. Na dúvida sobre a quem pertence o apartamento, confira a escritura de aquisição e o regime de bens do casamento.
+
+## E a parte que cada filho herdou?
+
+Os filhos podem receber a sua parte na propriedade. O uso da casa pela viúva, porém, é gratuito, conforme o artigo 1.414 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art1414). Enquanto durar o direito de habitação, os herdeiros tampouco podem forçar a venda judicial da casa para dividir o dinheiro, como explicou o STJ no REsp 2.189.529 (https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2025/03092025-direito-real-de-habitacao-impede-extincao-do-condominio-e-alienacao-do-imovel.aspx).
+
+## Quando a situação financeira pesa?
+
+Em um caso excepcional julgado pela Terceira Turma (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/12112024-Para-Terceira-Turma--direito-real-de-habitacao-pode-ser-mitigado-se-nao-atende-a-sua-finalidade-social.aspx), a viúva recebia pensão elevada e tinha recursos para manter moradia semelhante. O imóvel era o único bem da herança. Pela pequena diferença de idade entre os herdeiros e a viúva, os filhos alegaram que dificilmente usufruiriam da casa. O tribunal considerou o conjunto das circunstâncias e afastou a proteção.
+
+Quem recebeu uma proposta de partilha com esse desconto pode pedir que os herdeiros indiquem, por escrito, o fundamento da cobrança. Uma estimativa da imobiliária mostra quanto a casa poderia render. Sozinha, não cria uma dívida. Enquanto a viúva morar ali amparada pelo direito de habitação, os R$ 18.000 ficam fora da conta.
+
+## Guias relacionados
+
+- Posso vender o imóvel da herança antes de terminar o inventário? (https://rumosadv.com.br/artigos/vender-imovel-heranca-antes-terminar-inventario/)
+
+- Quais documentos reunir antes de abrir o inventário? (https://rumosadv.com.br/artigos/documentos-para-abrir-inventario/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
