@@ -1,0 +1,22 @@
+name: Padrão visual (D-003) — avisa quando uma página foge do padrão Rumos
+
+on:
+  push:
+    branches: [main]
+    paths: ['rumosadv-site/**/*.html', 'rumosadv-site/**/*.css']
+  pull_request:
+    paths: ['rumosadv-site/**/*.html', 'rumosadv-site/**/*.css']
+  workflow_dispatch:
+
+jobs:
+  visual:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Conferir padrão visual
+        # Fase 1: só avisa. Para bloquear, trocar STRICT para "1" (decisão do Rod).
+        env:
+          STRICT: "0"
+        run: python3 ferramentas/checar_visual.py
