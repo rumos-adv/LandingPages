@@ -260,6 +260,8 @@ Atuação integrada
 
 Contabilidade e advocacia empresarial não competem — atuam em pontas complementares da mesma operação.
 
+Em escolas particulares, vale conferir o acordo de mensalidades que ainda bloqueia uma rematrícula (https://rumosadv.com.br/artigos/escola-rematricula-bloqueada-acordo-mensalidades-em-dia/) e os valores a devolver se a família desistir antes das aulas (https://rumosadv.com.br/artigos/escola-desistencia-antes-aulas-devolver-matricula-campinas/).
+
 Frente contábil
 
 ### O que o escritório de contabilidade conduz
@@ -1957,6 +1959,8 @@ Contrato, escritura e registro
 ## Ter um contrato não é o mesmo que ter o registro
 
 Na compra e venda, a transferência da propriedade imobiliária depende do registro do título no Registro de Imóveis. A escritura e o contrato precisam ser examinados junto à matrícula e às demais circunstâncias da aquisição.
+
+Na área rural, verifique também o arrendamento verbal de pasto em caso de venda da fazenda (https://rumosadv.com.br/artigos/fazenda-vendida-arrendamento-verbal-retirar-gado/) e a documentação da partilha de grãos entre parceiros (https://rumosadv.com.br/artigos/parceria-agricola-divisao-soja-adiantamento-sacas/).
 Isso não significa que quem comprou sem registro perderá automaticamente o imóvel por dívidas do vendedor. Existem situações em que o comprador pode defender sua posse, inclusive com base em compromisso de compra e venda não registrado. Documentos, datas, boa-fé e eventuais restrições precisam ser avaliados.
 O objetivo da análise é identificar a situação jurídica atual e as providências cabíveis, sem presumir nem a perda do bem nem a possibilidade de regularização.
 Referências: Código Civil, art. 1.245 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) e Súmula 84 do STJ (https://arquivocidadao.stj.jus.br/index.php/sumula-84?listLimit=98&sort=identifier&sortDir=desc).
@@ -4218,6 +4222,70 @@ Conteúdo informativo. A avaliação depende dos documentos e das circunstância
 
 ---
 
+URL: https://rumosadv.com.br/artigos/agencia-entregar-arquivos-editaveis-cliente/
+Atualizado em: 2026-12-13
+Resumo: Entenda quando a proposta inclui o arquivo aberto, como conferir os direitos de edição e quais licenças podem impedir o envio de fontes e fotos.
+
+Arquivos de criação (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+# O cliente pagou pela campanha. A agência precisa entregar os arquivos editáveis?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A agência entregou doze artes para a campanha de dezembro. Em janeiro, o cliente pede os arquivos abertos para trocar os preços por conta própria. A quitação da fatura, sozinha, não resolve se a agência deve entregar esses arquivos. Uma boa pista está na conversa em que o cliente explicou o que pretendia fazer com as peças.
+
+## O que ficou combinado sobre as próximas campanhas?
+
+Em um orçamento, a agência prometeu doze imagens prontas para publicar. Em outro, prometeu doze modelos que o time do cliente poderia atualizar todo mês. Os dois orçamentos usavam a expressão “pacote de redes sociais”. A segunda proposta dá ao cliente uma razão concreta para exigir uma forma de editar os preços.
+
+Procure a proposta aceita, as respostas às dúvidas do cliente e o histórico de entrega. Se nos últimos seis meses a agência enviou um link de edição a cada aprovação, vale entender por que essa prática mudou. O art. 113 do Código Civil leva em conta a boa-fé e o comportamento das partes após a contratação.
+
+Pergunte ainda qual alteração a equipe precisa fazer. Talvez um modelo com campos para preço e data cumpra o que foi combinado. Se o orçamento já previa o projeto completo com as camadas separadas, a troca por um modelo simplificado precisa ser negociada.
+
+## Quem pode alterar as ilustrações e as fotos?
+
+Uma agência pode ter criado a composição e contratado uma ilustradora para desenhar os personagens. Antes de prometer que outra equipe poderá redesenhar os personagens, confira os direitos recebidos da ilustradora.
+
+Pela Lei de Direitos Autorais, em regra, receber um exemplar de uma obra protegida não transfere os direitos patrimoniais do autor. A adaptação da obra depende, em princípio, de autorização prévia e expressa. A cessão total ou parcial de direitos autorais deve ser escrita.
+
+Faça uma relação curta para cada elemento da campanha.
+
+- Quem forneceu a ilustração ou a fotografia?
+- A licença permite que o cliente ou a próxima agência faça alterações?
+- Quais usos, prazos e canais ficaram documentados?
+Se a agência assumiu uma obrigação maior do que a licença permite, identifique a diferença antes da entrega. Pode ser preciso negociar uma ampliação ou aprovar a substituição daquele elemento.
+
+## Como evitar que a peça mude ao abrir no computador do cliente?
+
+Faça um teste com uma única arte. Peça à equipe do cliente que abra a cópia, altere o preço e gere a imagem final. Se o valor de R$ 99 passar para R$ 119, os três algarismos ainda cabem na etiqueta? A fonte mudou?
+
+A Adobe informa que os termos do Adobe Fonts impedem copiar ou mover os arquivos de fonte. Quem vai editar precisa ter acesso próprio à fonte por assinatura ou licença adequada. Outras fontes podem seguir regras diferentes.
+
+Registre na entrega o nome da fonte, onde obtê-la, quais imagens estão vinculadas ao projeto e qual versão foi testada. Quando o cliente confirmar que conseguiu editar, guarde a resposta com a relação dos arquivos enviados.
+
+## Perguntas frequentes
+
+**A agência pode cobrar à parte pelo arquivo aberto?**
+Se a entrega já estava incluída no preço aceito, a agência deve cumprir o que prometeu. Se houver um pedido novo, combinem antes o preço da preparação, as licenças necessárias e a data de entrega.
+
+**Preciso dar acesso à conta da agência para o cliente editar?**
+Confira se uma cópia do projeto na conta do cliente atende ao combinado. Restrinja o compartilhamento aos materiais daquele trabalho e preserve os arquivos de outros clientes.
+
+## Fontes oficiais e documentação
+
+- Código Civil, art. 113 · Interpretação do contrato (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Lei 9.610/1998, arts. 4º, 7º, 29, 37, 49 e 50 · Uso, adaptação e cessão de direitos (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm)
+- Adobe Fonts · Empacotamento de arquivos e licenças de fontes (https://helpx.adobe.com/br/fonts/web/getting-and-using-fonts/package-font-files.html)
+
+## Leitura relacionada
+Até onde vai a autorização para anunciar um vídeo do TikTok Shop (https://rumosadv.com.br/artigos/video-tiktok-shop-anuncio-facebook-autorizacao/)
+Como delimitar as revisões e o retrabalho da agência (https://rumosadv.com.br/artigos/escopo-retrabalho-contrato-servicos/)
+O que serve como aceite do cliente? (https://rumosadv.com.br/artigos/pagamento-condicionado-aceite-cliente/)
+Como organizar a troca de agência (https://rumosadv.com.br/ferramentas/troca-de-agencia/)
+Revisão de contratos de prestação de serviços (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/
 Atualizado em: 2026-12-13
 Resumo: Como identificar o que ficou com a agência, organizar o contrato e pedir a transição sem perder campanhas ou histórico.
@@ -5879,6 +5947,8 @@ Ação monitória
 Você tem nota fiscal + comprovante de entrega, e-mails de aprovação ou proposta aceita, mas falta requisito formal de título executivo.
 CPC, art. 700: mais célere que uma ação comum; se o réu não embargar em 15 dias, converte-se automaticamente em título executivo judicial.
 
+No transporte de cargas, o horário do recibo pode ser diferente da hora de chegada. Confira como documentar a espera para descarregar e calcular a estadia do caminhão (https://rumosadv.com.br/artigos/estadia-caminhao-descarga-agendada-prova-chegada/).
+
 ## Passo a passo para não perder tempo nem fragilizar a prova
 
 - Organize o dossiê completo antes de notificar: contrato ou proposta, nota fiscal, boletos vencidos, comprovante de entrega da mercadoria ou evidências da prestação do serviço (relatórios, e-mails, logs) e planilha atualizada com os encargos previstos no contrato.
@@ -6044,6 +6114,66 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
+URL: https://rumosadv.com.br/artigos/compra-clinica-odontologica-tratamentos-pagos-gestao-anterior/
+Atualizado em: 2026-12-13
+Resumo: Veja como conferir pagamentos, estimar o custo de concluir os tratamentos e tratar com o vendedor as diferenças encontradas após a compra da clínica.
+
+Compra de clínica (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# Comprei uma clínica odontológica. Quem termina os tratamentos já pagos à gestão anterior?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A primeira paciente de segunda-feira traz o recibo de um tratamento quitado. O sistema novo mostra seis consultas pela frente e nenhum valor a receber. Se você comprou as quotas e a mesma clínica assinou o contrato com a paciente, a mudança de sócios, por si só, não desfaz o compromisso assumido pela empresa.
+
+## O que mudou de mãos na venda?
+
+Procure o CNPJ no contrato da paciente, no recibo e no documento da compra. Se você entrou na sociedade, confira quem tem poderes para responder pela clínica e como o vendedor declarou os serviços ainda pendentes.
+
+Se outra empresa adquiriu o estabelecimento, examine o contrato de transferência. O art. 1.148 do Código Civil prevê, salvo ajuste em contrário, que o adquirente assume os contratos de exploração do estabelecimento que não tenham caráter pessoal. Em odontologia, faz diferença saber se a paciente contratou a clínica ou escolheu um dentista específico para executar o serviço.
+
+Também vale conferir a oferta feita na transição. Se a nova empresa anunciou que terminaria os tratamentos nas condições originais, preserve a mensagem. Uma oferta suficientemente precisa vincula o fornecedor que a divulga ou utiliza.
+
+## Quanto custa cumprir o que já foi pago?
+
+Imagine doze contratos quitados, cada um com seis retornos previstos. A agenda precisará acomodar 72 consultas. Se o custo interno estimado por retorno for de R$ 90, a clínica terá uma despesa projetada de R$ 6.480. Materiais cobrados pelo laboratório à parte podem mudar essa conta.
+
+Essa estimativa serve para negociar com o vendedor. Para saber se ele deve reembolsar alguma quantia, confira a data de corte, as declarações sobre tratamentos em curso, os ajustes de preço e o prazo contratual para comunicar divergências.
+
+Monte uma relação com um código por contrato, o valor recebido, a etapa pendente e o custo previsto. Para a primeira discussão de preço, leve os totais por grupo. Dados de saúde são sensíveis. Identifique a base legal, limite o acesso e evite circular prontuários entre compradores, vendedores e corretores.
+
+## O que dizer à paciente enquanto a conta é conferida?
+
+Reserve um momento em particular. Confirme o que o recibo cobre e informe quando a clínica dará retorno. Se houver cobrança em aberto no sistema, confira o documento de origem antes de enviá-la. O Código de Defesa do Consumidor proíbe constrangimento na cobrança e exige livre negociação para alterar um orçamento aprovado.
+
+Peça ao profissional que dará sequência ao caso que confira o prontuário e registre a avaliação. Se houver indicação de mudar o plano, explique à paciente as alternativas, os riscos e os custos, com o consentimento cabível. Mantenha a continuidade do cuidado em pauta enquanto os sócios acertam a diferença financeira.
+
+Uma semana depois, confira se os retornos foram agendados e se a cobrança contestada ainda está programada para sair por mensagem automática.
+
+## Perguntas frequentes
+
+**Comprei apenas as cadeiras e os aparelhos. Assumi os tratamentos?**
+Examine o que foi adquirido na prática, se houve continuidade da operação e quais compromissos foram apresentados aos pacientes. Uma nota de compra de equipamento, isoladamente, não responde a essas perguntas.
+
+**Ainda vou assinar. Que relatório devo pedir ao vendedor?**
+Peça uma posição dos contratos em andamento com valores já recebidos, parcelas futuras, etapas pendentes e despesas de laboratório. Combine como atualizar a relação até o dia da transferência e como comunicar diferenças posteriores.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 1.142 a 1.148 · Transferência de estabelecimento (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Código de Defesa do Consumidor, arts. 30, 40, § 2º, e 42 (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+- Lei Geral de Proteção de Dados Pessoais, arts. 5º, II, 6º, III, 11 e 46 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+- Código de Ética Odontológica, arts. 9º, 11, 14 e 17 (https://website.cfo.org.br/wp-content/uploads/2018/03/codigo_etica.pdf)
+
+## Leitura relacionada
+A baixa de responsabilidade técnica do dentista que saiu (https://rumosadv.com.br/artigos/dentista-saiu-clinica-baixa-responsavel-tecnico-crosp/)
+Compra das quotas ou do estabelecimento e revisão de passivos (https://rumosadv.com.br/artigos/compra-venda-empresa-pme-trespasse-passivos-contrato/)
+Como incluir os ativos digitais na compra de uma empresa (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
+Proteção de dados pessoais na empresa (https://rumosadv.com.br/lgpd-empresas/)
+Assessoria jurídica empresarial (https://rumosadv.com.br/assessoria-empresarial/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/compra-venda-empresa-pme-trespasse-passivos-contrato/
 Atualizado em: 2026-12-13
 Resumo: Vai comprar ou vender uma empresa, clínica, comércio ou ponto comercial? Entenda due diligence de passivos, sucessão (CC art. 1.146 e CTN art. 133), retenção de preço e cláusula de não concorrência.
@@ -6087,6 +6217,8 @@ A Rumos Advocacia estrutura operações de compra e venda de empresas PME, tresp
 Vai comprar ou vender uma empresa, clínica ou ponto comercial?
 Conte o estágio da negociação para estruturarmos a auditoria prévia (due diligence) e o contrato com segurança antes do pagamento do sinal.
 Direito societário (https://rumosadv.com.br/societario/)
+
+Na compra de uma clínica, a agenda pode estar cheia de atendimentos já quitados. Confira quem assumiu os tratamentos odontológicos pagos à gestão anterior (https://rumosadv.com.br/artigos/compra-clinica-odontologica-tratamentos-pagos-gestao-anterior/).
 
 ## Perguntas rápidas
 
@@ -7217,6 +7349,68 @@ Conteúdo informativo. Referências e valores conferidos em 29 de outubro de 202
 
 ---
 
+URL: https://rumosadv.com.br/artigos/dentista-saiu-clinica-baixa-responsavel-tecnico-crosp/
+Atualizado em: 2026-12-13
+Resumo: Veja como documentar a saída da clínica odontológica, comunicar o afastamento ao CROSP e conferir o que ainda depende dos sócios.
+
+Responsabilidade técnica (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
+# Saí da clínica e ainda sou o responsável técnico no CRO. Como peço a baixa se meu sócio não responde?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A alteração do contrato social já foi registrada e seu nome saiu do quadro de sócios. No cadastro da clínica no Conselho Regional de Odontologia, você continua como responsável técnico. Para pedir a baixa, comunique o afastamento por escrito ao Conselho e comprove que a clínica soube da sua decisão.
+
+## O que constava na mensagem de saída?
+
+Volte ao e-mail em que avisou que deixaria a sociedade. Você mencionou a responsabilidade técnica pela clínica? Em uma negociação de quotas, é possível combinar que o antigo sócio continue na função por mais um mês. Por isso, a data da venda pode deixar o assunto em aberto.
+
+O art. 90, §§ 5º e 6º, da consolidação aprovada pela Resolução CFO 63/2005 exige comunicação escrita ao Conselho e prova de ciência da entidade. Descumprir essa regra pode manter a responsabilidade do dentista pelas infrações éticas da clínica.
+
+Se o aviso ficou ambíguo, esclareça por escrito quando você deixou a função e identifique a razão social, o CNPJ, a unidade e o número de inscrição da clínica no Conselho. Preserve o aviso inteiro e a prova de que chegou à empresa. Se usou uma carta, guarde uma cópia do texto junto com o comprovante de entrega.
+
+## Como proceder quando falta a assinatura da clínica?
+
+O formulário de baixa do CROSP tem um campo para o dentista e outro para a declaração de ciência do sócio ou responsável legal. As instruções pedem também documentos de identificação.
+
+Imagine que a clínica confirmou por e-mail que recebeu o aviso no dia 4. No dia 12, o formulário ainda não voltou assinado. Guarde a resposta do dia 4 com o histórico da conversa. Veja quem respondeu e em nome de qual empresa.
+
+Procure o CROSP de imediato, apresente a comunicação escrita com as provas disponíveis e peça orientação formal sobre como instruir o pedido sem a assinatura. Registre a falta de colaboração, solicite o protocolo e acompanhe eventuais exigências. Cabe ao Conselho avaliar os documentos apresentados.
+
+Se ninguém confirmou o recebimento, discuta uma forma de notificação que documente tanto o conteúdo quanto a entrega. Enquanto isso, informe a dificuldade ao Conselho.
+
+## A clínica tem 30 dias para encontrar outro dentista?
+
+A substituição deve ser imediata. Os 30 dias previstos no art. 90, § 4º, são para a empresa enviar a alteração ao Conselho, acompanhada da declaração do novo responsável técnico. O descumprimento pode levar ao cancelamento da inscrição da entidade.
+
+Na passagem da função, identifique as orientações técnicas e éticas já entregues por escrito à gestão. Se o responsável técnico constatar infração ética na empresa, o art. 33 do Código de Ética prevê comunicação imediata e escrita ao Conselho. Esse assunto exige atenção própria, mesmo durante a negociação de saída.
+
+Confira também com a vigilância sanitária local como informar a mudança do titular ou do substituto. A RDC 1.002/2025 prevê essa comunicação ao órgão sanitário.
+
+## Perguntas frequentes
+
+**A baixa no CRO encerra minha participação na empresa?**
+A baixa trata da função técnica. Confira em separado o contrato social, a alteração registrada ou o procedimento de retirada e os documentos relativos ao acerto das quotas.
+
+**E se meu nome ainda aparecer no site da clínica?**
+Registre o endereço da página e a data da consulta. Peça a correção por escrito e confira a situação no próprio Conselho. A página pode estar desatualizada mesmo depois de uma baixa.
+
+## Fontes oficiais e documentação
+
+- CFO · Consolidação das Normas para Procedimentos nos Conselhos de Odontologia, art. 90, §§ 4º a 6º (https://website.cfo.org.br/wp-content/uploads/2019/01/Consolida%C3%A7%C3%A3o-das-Normas-1.pdf#page=27)
+- CROSP · Requerimento de baixa e instruções de protocolo (https://cdn.crosp.org.br/content/bf041aac-a19e-428f-abdc-4f72c1c52514-20241029.pdf)
+- Código de Ética Odontológica, art. 33 (https://website.cfo.org.br/wp-content/uploads/2018/03/codigo_etica.pdf)
+- Anvisa · RDC 1.002/2025, arts. 5º, 7º e 182 (https://visa.jundiai.sp.gov.br/wp-content/uploads/2025/12/RDC-10022025-BP-ODONTO.pdf)
+
+## Leitura relacionada
+Quem responde pelos tratamentos pagos antes da compra da clínica (https://rumosadv.com.br/artigos/compra-clinica-odontologica-tratamentos-pagos-gestao-anterior/)
+Como documentar a retirada quando o outro sócio não responde (https://rumosadv.com.br/artigos/retirada-socio-notificacao-junta-comercial/)
+Saída da sociedade e cálculo dos haveres (https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/)
+O que o acordo de sócios pode prever sobre a transição (https://rumosadv.com.br/artigos/acordo-de-socios-clausulas-essenciais-pme/)
+Orientação jurídica em conflitos societários (https://rumosadv.com.br/societario/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/desenvolvedor-pj-cliente-consultoria-contratacao-direta/
 Atualizado em: 2026-12-13
 Resumo: O convite partiu do cliente. Veja como conferir a cláusula de não aliciamento, quem pode dever multa e o que pedir por escrito antes da mudança.
@@ -8217,6 +8411,70 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/empreiteiro-cliente-mandou-parar-obra-servicos-extras/
+Atualizado em: 2026-12-13
+Resumo: Registre a ordem de parada, separe o saldo da empreitada dos serviços extras e veja como documentar o que sua empresa deixou de ganhar.
+
+Empreitada interrompida (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+# O cliente mandou minha equipe sair da obra. Como cobrar o que fizemos e os serviços extras?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O encarregado liga do portão. O cliente pediu que todos fossem embora e disse que vai chamar outra empresa. Peça ao encarregado que anote quem deu a ordem, a hora e o que a equipe estava fazendo. A primeira mensagem que você enviar ao cliente pode esclarecer se ele quer suspender o serviço, corrigir uma etapa ou encerrar a contratação.
+
+## Como registrar a saída sem dar a entender que abandonamos o serviço?
+
+Se a ordem foi verbal, confirme por escrito o que a equipe entendeu. Uma mensagem possível seria “Hoje, a seu pedido, interrompemos a instalação dos revestimentos do térreo. A orientação vale também para os próximos dias? Podemos conferir juntos o que ficou pronto e combinar a retirada das ferramentas?”
+
+Registre as condições do local e as providências de segurança com o responsável técnico. Se a entrada foi proibida, peça uma visita acompanhada. Guarde o diário da obra, a última medição assinada, as versões do projeto e a relação de materiais deixados no imóvel.
+
+Se houver correções em discussão, peça que o cliente indique o ambiente e o problema. Quando outra empresa está prestes a cobrir ou remover o serviço e a verificação posterior pode ficar muito difícil, cabe avaliar a produção antecipada de prova em juízo.
+
+## Quanto falta receber pelo projeto original?
+
+Imagine um contrato que paga R$ 100 por metro quadrado de revestimento instalado. O boletim assinado na sexta registra 180 m². Na segunda, a equipe saiu depois de assentar mais 12 m². A empresa já recebeu R$ 16 mil.
+
+- Os 180 m² medidos correspondem a R$ 18 mil. Confira o vencimento dos R$ 2 mil restantes e as retenções previstas.
+- Os 12 m² de segunda representam outros R$ 1.200 a conferir. Indique na planta onde ficam e proponha a medição.
+- Se o cliente apontou defeito em uma parede, identifique se a área questionada entrou no boletim de sexta ou no trabalho de segunda.
+Para obras divididas em partes distintas ou executadas por medida, o art. 614 do Código Civil admite a verificação por partes ou medidas e o pagamento proporcional ao que foi executado.
+
+## Trocaram o projeto sem assinar aditivo. E agora?
+
+Recupere o desenho original e a mensagem em que o cliente pediu a mudança. Se o pedido veio do gerente da loja, confira se ele podia aprovar o gasto em nome da empresa. Guarde também a resposta ao orçamento adicional.
+
+Na empreitada com plano aceito, salvo ajuste em contrário, o art. 619 exige instruções escritas do dono da obra para cobrar o acréscimo por modificações. Há uma exceção quando o dono acompanhou a obra em visitas contínuas, não podia ignorar as mudanças e nunca protestou. Nesse caso, o valor fica sujeito a arbitramento.
+
+Em relação de consumo, confira também a negociação da mudança com o consumidor. O orçamento aprovado vincula as partes e só pode ser alterado mediante livre negociação.
+
+## Posso cobrar o que ganharia até a entrega?
+
+Se o dono decidiu suspender a obra por conveniência, o art. 623 prevê as despesas e os lucros dos serviços feitos e uma indenização razoável em função do ganho esperado até a conclusão. Mostre quais custos a empresa ainda teria para terminar. Se a paralisação decorreu de descumprimento atribuído à empreiteira, examine primeiro a reclamação e a resposta técnica.
+
+## Perguntas frequentes
+
+**Uma foto do material entregue prova que a instalação ficou pronta?**
+A nota e a foto ajudam a provar a entrega. Para a instalação, procure o registro da frente de trabalho, a medição e a identificação dos ambientes atendidos.
+
+**O cliente quer um recibo para liberar só a parte que reconhece. O que conferir?**
+Compare o texto do recibo com o valor e a etapa que serão pagos. Verifique se ele dá quitação geral ou preserva os itens em discussão.
+
+## Fontes oficiais e documentação
+
+- Código de Processo Civil, arts. 369 e 381, I · Provas e risco de perda da prova (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- Código Civil, arts. 475, 614, 619, 623 e 624 · Pagamento e suspensão da empreitada (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Código de Defesa do Consumidor, art. 40, § 2º · Mudança do orçamento (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+
+## Leitura relacionada
+Como o contratante pode calcular o custo de concluir a reforma (https://rumosadv.com.br/artigos/reforma-abandonada-outra-equipe-custo-conclusao/)
+Como diferenciar retrabalho de um pedido novo (https://rumosadv.com.br/artigos/escopo-retrabalho-contrato-servicos/)
+O que conferir quando o pagamento depende de aceite (https://rumosadv.com.br/artigos/pagamento-condicionado-aceite-cliente/)
+Como descontar pagamentos parciais na cobrança empresarial (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/)
+Contratos de prestação de serviços para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/empresa-certidao-negativa-impedimento/
 Atualizado em: 2026-12-13
 Resumo: Confira o que fazer quando a CND federal da empresa não sai após pagamento ou parcelamento e como distinguir uma pendência na Receita de uma inscrição na PGFN.
@@ -8401,14 +8659,135 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/escola-desistencia-antes-aulas-devolver-matricula-campinas/
+Atualizado em: 2026-12-13
+Resumo: Veja como a escola pode responder à desistência em Campinas, conferir a reserva de vaga e calcular o reembolso quando a matrícula foi parcelada no cartão.
+
+Devolução da matrícula (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+# A família desistiu antes das aulas. A escola pode descontar uma parte da matrícula?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O pedido chegou em dezembro. A criança vai estudar em outra escola e as aulas só começam em fevereiro. A secretaria abre o contrato e encontra uma cláusula de retenção. Antes de aplicar o desconto, vale conferir a orientação do Procon-SP. Para a desistência anterior ao início das aulas, o órgão orienta devolver o valor integral pago pela matrícula.
+
+## O que a escola de Campinas deve conferir antes de responder?
+
+Guarde a primeira comunicação da família, a confirmação de recebimento e o calendário da turma. Se o pedido chegou antes das aulas e o financeiro só o examinou depois, registre as duas datas. Faz diferença saber quando a família manifestou a desistência.
+
+Uma cartilha do Procon de Campinas admite, em termos gerais, a possibilidade de retenção parcial por despesas administrativas, com transparência e equilíbrio contratual. O trecho não fixa percentual nem diferencia as fases do ano letivo.
+
+Já a orientação do Procon-SP de setembro de 2026 trata expressamente do momento da desistência. Antes das aulas, indica devolução integral. Depois do início das atividades, admite retenção por despesas administrativas previamente informadas e justificadas.
+
+Para a escola que recebe o pedido antes das aulas, seguir a orientação estadual específica reduz o risco de contestação. Se houver uma despesa individual que a direção entenda merecer outro tratamento, examine o comprovante, a cláusula e a natureza do serviço antes de descontar qualquer quantia. Uma cláusula que coloque o consumidor em desvantagem exagerada pode ser nula.
+
+## A reserva já foi abatida da matrícula?
+
+Suponha que o colégio tenha recebido R$ 400 pela reserva da vaga e depois lançado R$ 1.100 no cartão, em duas parcelas de R$ 550. O recibo da matrícula indica R$ 1.500 e informa que a reserva já foi aproveitada.
+
+Para devolver integralmente a matrícula, o financeiro precisa localizar os R$ 400 e desfazer a compra de R$ 1.100. Somar a reserva aos R$ 1.500 do recibo devolveria R$ 400 a mais. Estornar apenas o cartão deixaria esses mesmos R$ 400 com a escola.
+
+A reserva deve compor o preço total da anuidade. Confira o extrato da operação no cartão, cancele os boletos futuros relacionados à matrícula desfeita e envie à família o comprovante de cada providência.
+
+## E se a família fez tudo pela internet?
+
+Em uma contratação de consumo concluída fora do estabelecimento, o art. 49 do Código de Defesa do Consumidor prevê sete dias para arrependimento, contados da assinatura ou do recebimento do produto ou serviço, conforme o caso. Exercido o direito no prazo, os valores pagos devem ser devolvidos de imediato, com atualização monetária.
+
+No comércio eletrônico, permita que a família use a mesma ferramenta da contratação para exercer esse direito. Confirme imediatamente o recebimento e comunique de imediato a instituição financeira ou a administradora do cartão para impedir o lançamento ou providenciar o estorno.
+
+Se a família contratou em outubro e cancelou em dezembro, o prazo de arrependimento pode já ter passado. Ainda assim, verifique a data de início das aulas. A orientação do Procon-SP sobre a desistência antes do ano letivo continua relevante.
+
+## Perguntas frequentes
+
+**A escola pode prever retenção fixa de 20%?**
+Esse percentual não é uma autorização geral para descontar. Confira quando o pedido chegou, como ocorreu a contratação e qual despesa a escola pretende justificar.
+
+**A criança nunca foi à escola, mas a turma já começou. Isso muda a análise?**
+Sim. Identifique quando a escola disponibilizou as aulas e quando recebeu a desistência. A primeira falta do aluno pode ser anterior ao pedido de cancelamento.
+
+## Fontes oficiais e documentação
+
+- Procon Campinas · Cartilha sobre matrícula, mensalidade, material e transporte escolar (https://procon.campinas.sp.gov.br/sites/procon.campinas.sp.gov.br/files/arquivos-pesquisa/matr%C3%ADcula%2C%20mensalidade%2C%20material%20e%20transporte%20escolar-2-7.pdf)
+- Procon-SP · Desistência e devolução de valores, orientação de 1º de setembro de 2026 (https://www.procon.sp.gov.br/procon-sp-alerta-para-cuidados-na-rematricula-escolar-e-orienta-sobre-reajustes-de-mensalidades/)
+- Código de Defesa do Consumidor, arts. 46, 49 e 51, IV (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+- Lei 9.870/1999, art. 1º, § 5º · Planos de pagamento da anuidade (https://www.planalto.gov.br/ccivil_03/leis/l9870.htm)
+- Decreto 7.962/2013, art. 5º · Arrependimento em contratos eletrônicos (https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm)
+
+## Leitura relacionada
+Como conferir a rematrícula bloqueada por uma dívida renegociada (https://rumosadv.com.br/artigos/escola-rematricula-bloqueada-acordo-mensalidades-em-dia/)
+Revisão de contratos de prestação de serviços (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Assessoria para empresas com contratos recorrentes (https://rumosadv.com.br/assessoria-empresarial/)
+Cuidados da escola com os dados de alunos e responsáveis (https://rumosadv.com.br/lgpd-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/escola-rematricula-bloqueada-acordo-mensalidades-em-dia/
+Atualizado em: 2026-12-13
+Resumo: Como a escola pode conferir o parcelamento feito pela plataforma de cobrança, identificar o que ainda está vencido e responder antes do fim do prazo.
+
+Rematrícula escolar (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# A família está pagando o acordo, mas o sistema bloqueou a rematrícula. A escola pode recusar?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Na tela da secretaria aparece “pendência financeira”. No celular da mãe, a entrada do acordo consta como paga. Se a família renegociou a dívida e está em dia, a orientação do Procon-SP é que a escola não a trate como inadimplente por aquelas parcelas. Antes de recusar a rematrícula, descubra qual lançamento mantém o bloqueio.
+
+## Quem fechou o acordo e o que entrou nele?
+
+Peça ao financeiro o termo aceito, com a identificação de quem negociou em nome do credor. Se a cobrança ficou com outra empresa, confira no contrato com a prestadora quais poderes ela recebeu e como deve informar os pagamentos à escola.
+
+Uma simulação de parcelamento pode ficar disponível no aplicativo mesmo sem o aceite da família. Um acordo válido também pode levar alguns dias para aparecer no sistema escolar. Localize o número da negociação, a data de confirmação e o recibo da entrada, se exigida.
+
+Outra pergunta costuma atrapalhar essa conversa. A dívida antiga deixou de existir? O Código Civil exige intenção inequívoca de substituir a obrigação anterior por uma nova para que haja novação. O parcelamento, por si só, não resolve essa questão. Para decidir sobre a renovação, confira o que venceu segundo o acordo e se a família cumpriu o combinado.
+
+## Qual boleto ainda está vencido?
+
+Imagine que a família tenha renegociado R$ 3 mil de mensalidades do primeiro semestre. Deu R$ 1 mil de entrada e assumiu duas parcelas de R$ 1 mil para janeiro e fevereiro. Em dezembro, o painel ainda mostra R$ 2 mil a receber.
+
+Se a entrada foi confirmada e as mensalidades seguintes estão pagas, esses R$ 2 mil representam parcelas futuras. Peça a correção do bloqueio e permita que a família prossiga com a renovação dentro do calendário.
+
+Agora suponha que a mensalidade de novembro também esteja vencida e tenha ficado fora do acordo. Identifique o boleto e confira se houve pagamento por outro canal. Dê ao responsável a oportunidade de apresentar um recibo antes de tomar a decisão. No ensino fundamental e médio particular, a Lei 9.870 admite a recusa de renovação por inadimplência, observados o calendário, o regimento e o contrato. A dívida precisa estar corretamente identificada.
+
+## E se o prazo de rematrícula termina hoje?
+
+Registre a tentativa com data e hora. Se o aplicativo não concluir a operação, ofereça um canal para a família protocolar o pedido. Indique quem vai conferir a informação com a empresa de cobrança e quando dará retorno.
+
+Uma resposta possível é “Recebemos hoje o pedido de renovação e o comprovante da entrada. Vamos conferir com o financeiro a quais mensalidades o acordo se refere. Você receberá nossa resposta até amanhã às 10h pelo e-mail cadastrado.”
+
+Combine antes como preservar a vaga durante a conferência. Quando houver decisão, comunique-a em particular ao responsável. A escola não pode usar a dívida para impedir provas, reter documentos de transferência ou aplicar penalidades pedagógicas durante o ano letivo.
+
+## Perguntas frequentes
+
+**A escola precisa aceitar a proposta de pagar em dez vezes?**
+A simples proposta da família não obriga a escola a aceitar esse prazo. Confira se algum canal autorizado já ofereceu as condições e se a família as aceitou.
+
+**O acordo de um irmão vale para o outro?**
+Confira quais contratos e parcelas o termo identifica. Um cadastro financeiro compartilhado pode reunir cobranças de mais de um aluno. Examine separadamente a renovação de cada um.
+
+## Fontes oficiais e documentação
+
+- Procon-SP · Rematrícula, inadimplência e renegociação, orientação de 1º de setembro de 2026 (https://www.procon.sp.gov.br/procon-sp-alerta-para-cuidados-na-rematricula-escolar-e-orienta-sobre-reajustes-de-mensalidades/)
+- Código Civil, arts. 360 e 361 · Novação (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Lei 9.870/1999, arts. 5º e 6º · Renovação e documentos escolares (https://www.planalto.gov.br/ccivil_03/leis/l9870.htm)
+- Código de Defesa do Consumidor, art. 42 · Cobrança de dívidas (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+
+## Leitura relacionada
+O que devolver quando a família desiste antes das aulas (https://rumosadv.com.br/artigos/escola-desistencia-antes-aulas-devolver-matricula-campinas/)
+Acompanhamento jurídico da rotina da empresa (https://rumosadv.com.br/assessoria-empresarial/)
+Quais cuidados tomar com os dados enviados à empresa de cobrança? (https://rumosadv.com.br/artigos/clausula-lgpd-contrato-fornecedor-pme-o-que-ter/)
+Revisão de contratos de prestação de serviços (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/escopo-retrabalho-contrato-servicos/
-Atualizado em: 2026-10-28
+Atualizado em: 2026-12-13
 Resumo: Contrato de serviços com escopo aberto? Veja como conferir entregas, revisões, aprovações e mudanças para reduzir dúvidas sobre retrabalho e cobrança.
 
 Contratos e escopo (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Escopo aberto e retrabalho: o que conferir no contrato de serviços
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 28 de outubro de 2026
+Publicado em 28 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 “Ajustes até a aprovação” pode parecer uma facilidade na contratação e virar uma discussão sobre trabalho sem limite. Antes de assinar, a empresa precisa entender o que será entregue, como a entrega será avaliada e quando um pedido muda o serviço contratado.
 
@@ -8423,6 +8802,7 @@ Para tratar do seu caso, veja o atendimento em Contratos de prestação de servi
 ## O que precisa estar compreensível no escopo
 Escopo é a descrição do trabalho contratado. Deve permitir identificar entregáveis, quantidades, etapas, formatos, exclusões e dependências relevantes. “Gestão completa” ou “suporte integral”, sem explicação, pode deixar cliente e fornecedor com expectativas incompatíveis.
 Procure também a ordem de prevalência entre documentos. Se a proposta menciona duas revisões e o contrato fala em revisões ilimitadas, o conflito precisa ser esclarecido antes da assinatura. A interpretação considera boa-fé, usos e comportamento das partes; uma lista de cláusulas isoladas não resolve todo desacordo.
+Em uma obra, o cliente mandou parar depois de pedir alterações? Veja como registrar a ordem de saída, as medições e os serviços extras da empreiteira (https://rumosadv.com.br/artigos/empreiteiro-cliente-mandou-parar-obra-servicos-extras/).
 
 ## Correção de falha e pedido novo são a mesma coisa?
 Não necessariamente. Corrigir uma entrega que não atende ao que foi contratado é diferente de acrescentar uma funcionalidade ou mudar uma decisão anteriormente aprovada. O contrato pode definir critérios para registrar essa diferença, sem transformar toda correção de defeito em trabalho extra.
@@ -8462,6 +8842,67 @@ Depende das circunstâncias e das regras válidas do negócio. O silêncio não 
 - Multa e saída antecipada no contrato (https://rumosadv.com.br/artigos/multa-saida-antecipada-contrato-servicos/)
 Informações sobre a atuação da Rumos nesta frente (https://rumosadv.com.br/assessoria)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/estadia-caminhao-descarga-agendada-prova-chegada/
+Atualizado em: 2026-12-13
+Resumo: Veja como conferir a espera na descarga, a capacidade do veículo e o valor por hora quando a senha da fila e o registro da doca mostram horários diferentes.
+
+Estadia de caminhão (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# O caminhão esperou oito horas para descarregar e a portaria anotou quatro. Como cobrar a estadia?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A descarga estava marcada para as oito da manhã. O caminhão chegou na hora, entrou na doca ao meio-dia e saiu às quatro da tarde. O comprovante mostra quatro horas. O motorista conta oito. Antes de discutir o preço da estadia, procure o registro de quem recebeu o aviso de chegada às oito.
+
+## O agendamento prova a hora de chegada?
+
+Ele mostra a hora reservada. Se a senha da portaria só foi emitida quando abriram a cancela, procure a orientação que o motorista recebeu para aguardar do lado de fora. Quem mandou esperar ali? Em qual endereço? O destinatário já sabia que o caminhão estava disponível para descarregar?
+
+No AREsp 3.098.246/SC, a Quarta Turma do STJ destacou a necessidade de comunicar a chegada em tempo hábil ao expedidor ou ao destinatário. Naquele processo, o tribunal de origem considerou que faltava prova dessa comunicação e o STJ não reexaminou os fatos.
+
+O rastreador ajuda a localizar o caminhão. Para mostrar que o aviso chegou a quem deveria, tente juntar a mensagem recebida pela portaria, a resposta do responsável pela descarga ou o protocolo do aplicativo do destinatário.
+
+## O que pedir antes de ir embora?
+
+Peça o histórico completo do atendimento pela placa e pelo número da viagem. Pode haver registros de apresentação, pré-entrada, chamada, pesagem e liberação. Em um caso de carregamento, o Tribunal de Justiça de São Paulo usou justamente a sequência de horários de um tíquete para examinar a espera.
+
+Se o comprovante for incompleto, preserve o original e peça a correção por escrito. Um pedido simples pode resolver a divergência.
+
+“Na viagem de hoje, a portaria confirmou nossa chegada às 8h e pediu que aguardássemos na fila externa. O recibo começa às 12h, quando entramos na doca. Podem enviar o registro da apresentação e da liberação do veículo?”
+
+Anexe a confirmação das 8h, se existir. Se a ordem de aguardar foi verbal, registre o local, o horário e o setor que deu a orientação enquanto a equipe ainda se lembra dos detalhes.
+
+## Na conta entram oito horas ou só as três que passaram de cinco?
+
+O art. 11 da Lei 11.442/2007 estabelece o limite de cinco horas. Uma vez devido o pagamento, o § 8º manda calcular o período desde a chegada. O § 7º considera a capacidade total de transporte do veículo, mesmo quando a carga ocupa apenas parte dela.
+
+Suponha que o caminhão tenha capacidade para 20 toneladas e leve 12. Se ficarem comprovadas as oito horas da operação, com o valor de R$ 2,50 por tonelada e por hora ou fração divulgado pela ANTT em 2026, a conta será de 20 × 8 × R$ 2,50. São R$ 400.
+
+Se a única prova aceita for o intervalo das 12h às 16h, as quatro horas documentadas ficam abaixo do limite. É por isso que vale recuperar o primeiro registro, mesmo numa viagem de frete pequeno.
+
+## Perguntas frequentes
+
+**Posso usar o valor de 2026 para cobrar uma viagem antiga?**
+Consulte a atualização da ANTT que valia na data da operação. Em uma cobrança de várias viagens, indique o valor aplicado em cada linha.
+
+**Sou motorista empregado. Esse valor entra no meu holerite?**
+A conta é da estadia devida ao transportador autônomo de cargas ou à empresa de transporte rodoviário de cargas. A apuração da jornada e do pagamento de um empregado segue regras trabalhistas próprias.
+
+## Fontes oficiais e documentação
+
+- STJ, Quarta Turma, AREsp 3.098.246/SC · Comunicação da chegada (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=19%2F06%2F2026&num_registro=202504360202)
+- TJSP, Apelação 1006644-30.2024.8.26.0606 · Registros de carregamento (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?casChecked=true&cdAcordao=19287461&cdForo=0#page=6)
+- Lei 11.442/2007, art. 11, §§ 5º a 9º · Transporte rodoviário de cargas (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11442.htm)
+- ANTT · Atualização de 2026 do valor por tonelada e por hora ou fração (https://www.gov.br/antt/pt-br/assuntos/cargas/carga-descarga)
+
+## Leitura relacionada
+Como pedir a liberação de uma mercadoria retida por pendência financeira (https://rumosadv.com.br/artigos/transportadora-carga-retida-pendencia-financeira-outro-frete/)
+Como cobrar uma empresa que deixou a fatura vencer (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
+Conferir o saldo quando só parte da cobrança foi paga (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/)
+Cobrança empresarial e notificações extrajudiciais (https://rumosadv.com.br/cobranca-empresarial/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -9134,6 +9575,66 @@ Guarde a confirmação do crédito, a decisão e os valores ainda pendentes. Sep
 Organizar uma cronologia de documentos e mensagens (https://rumosadv.com.br/ferramentas/organizar-provas/)
 Verificar documentos antes de uma negociação imobiliária (https://rumosadv.com.br/artigos/como-nao-cair-em-golpe-compra-imovel/)
 Atuação imobiliária em Campinas (https://rumosadv.com.br/imoveis/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/fazenda-vendida-arrendamento-verbal-retirar-gado/
+Atualizado em: 2026-12-13
+Resumo: Confira como provar o arrendamento verbal, verificar o prazo aplicável à criação de bovinos e responder ao comprador que exige a saída do rebanho.
+
+Arrendamento rural (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
+# Arrendei o pasto de boca e a fazenda foi vendida. O comprador pode mandar tirar o gado em 30 dias?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O comprador avisa que o caminhão com o gado dele chega no mês que vem. Você tem recibos do pasto, mas nunca assinou um contrato. Se havia um arrendamento rural em vigor, a venda voluntária da fazenda, por si só, não dá ao comprador o direito de encerrar o ajuste em 30 dias.
+
+## Quem cuidava do rebanho e decidia como usar o pasto?
+
+Imagine que você pagava todos os meses pelo uso de dois piquetes, escolhia a lotação e cuidava das cercas. Agora imagine que o dono recebia por cabeça para alimentar e cuidar dos seus animais, decidindo onde colocá-los. Nos dois casos o recibo pode dizer apenas “pasto de abril”.
+
+No primeiro exemplo há sinais de cessão do uso da terra mediante pagamento. No segundo é preciso investigar se o serviço de trato dos animais era o objeto principal. Essa diferença pode mudar a regra aplicável ao prazo.
+
+O arrendamento pode ser verbal. Reúna os comprovantes desde a entrada dos animais, as mensagens sobre a área cedida e os nomes de quem acompanhou o acordo. Testemunhas são admitidas. Um desenho simples com os piquetes, a passagem e o acesso à água ajuda a explicar exatamente o que estava incluído.
+
+## De quando se conta o prazo para a criação de bovinos?
+
+Em uma venda comum, o comprador assume os direitos e as obrigações do proprietário no arrendamento em vigor. A data da compra não reinicia a contagem. Se a mudança decorreu de decisão judicial reconhecendo que a terra pertencia a outra pessoa, a análise muda. Foi essa a distinção feita pelo STJ no REsp 2.187.412.
+
+No REsp 1.980.953, a Quarta Turma do STJ aplicou o prazo mínimo de cinco anos ao arrendamento para criação de bovinos, mesmo em área pequena. O porte considerado foi o do animal.
+
+Se a criação começou há três anos, procure o registro da entrada no imóvel e confira se o mesmo arrendamento continuou durante todo esse período. Uma revisão semestral do preço pode ter ocorrido sem troca de contrato. Verifique também se houve distrato, falta de pagamento ou outra causa de encerramento.
+
+## Como responder antes de chegarem os animais do comprador?
+
+Peça por escrito a identificação da área que ele pretende usar, o fundamento do prazo e uma cópia da comunicação que teria encerrado o ajuste. Informe desde quando ocupa o pasto, em que condições e se há discordância quanto à saída.
+
+Se houver risco imediato de bloqueio do acesso ou de mistura dos lotes, registre a situação atual e a data anunciada. Reúna a documentação do rebanho e os custos de transporte e de pasto alternativo para avaliar providências urgentes. Uma negociação de saída pode prever retirada por etapas, acesso à água e recibo da entrega de cada área.
+
+Se você também pretendia comprar, anote em separado a data da notificação da oferta e a do registro da venda. O STJ já afastou a preferência quando faltavam os requisitos de exploração direta e familiar.
+
+## Perguntas frequentes
+
+**Os 30 dias da preferência são o prazo de desocupação?**
+São assuntos diferentes. O art. 92, § 3º, prevê 30 dias a partir da notificação regular para o exercício da preferência na compra por quem preenche os requisitos. Esse prazo não determina a retirada do gado.
+
+**E se eu quisesse comprar a fazenda e só soube depois?**
+Obtenha a matrícula atualizada imediatamente. O art. 92, § 4º, prevê, para o arrendatário com direito à preferência que não foi notificado, o depósito do preço e o pedido em seis meses contados do registro da venda. O STJ exige verificar a exploração direta e familiar da atividade.
+
+## Fontes oficiais e documentação
+
+- Estatuto da Terra, art. 92, §§ 3º a 6º e 8º (https://www.planalto.gov.br/ccivil_03/leis/l4504compilada.htm)
+- Decreto 59.566/1966, arts. 3º, 11, 13, 26 e 38 (https://www.planalto.gov.br/ccivil_03/decreto/antigos/d59566.htm)
+- STJ, REsp 2.187.412/MT · Perda do imóvel por decisão em ação reivindicatória (https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022153)
+- STJ, REsp 1.980.953/RS · Prazo mínimo na criação de bovinos (https://processo.stj.jus.br/docs_internet/informativos/PDF/Inf0015E.pdf#page=22)
+- STJ, REsp 2.140.209 · Requisitos da preferência na compra (https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2025/09122025-arrendatario-sem-perfil-de-homem-do-campo-nao-tem-direito-de-preferencia-sobre-imovel.aspx)
+
+## Leitura relacionada
+Como documentar a partilha de grãos na parceria agrícola (https://rumosadv.com.br/artigos/parceria-agricola-divisao-soja-adiantamento-sacas/)
+Como examinar os riscos antes de comprar um imóvel (https://rumosadv.com.br/due-diligence-imobiliaria/)
+O que a matrícula informa sobre a propriedade (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
+Regularização e contratos imobiliários (https://rumosadv.com.br/imoveis/)
 Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
@@ -12003,13 +12504,13 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/mesma-divida-cobrancas-diferentes/
-Atualizado em: 2026-11-02
+Atualizado em: 2026-12-13
 Resumo: Cobrança do banco, de uma assessoria ou de outro credor? Veja como comparar contratos, pagamentos e processos sem presumir duplicidade.
 
 Cobrança e pagamentos (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # A mesma dívida aparece em duas cobranças: como conferir?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 2 de novembro de 2026
+Publicado em 2 de novembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 ## Resposta curta
 
@@ -12020,6 +12521,8 @@ Não pague duas vezes sem conferir: duas mensagens podem tratar da mesma operaç
 - Compare número do contrato, parcelas, saldo e quem aparece em cada cobrança.
 - Peça por escrito prova da cessão ou da autorização para cobrar e dar quitação.
 - Reúna pagamentos e encaminhe a divergência identificada, com protocolo, sem deixar passar prazo judicial.
+
+Se a entrega foi interrompida por uma cobrança em aberto, confira a qual frete a transportadora atribuiu a pendência e como pedir a liberação da mercadoria (https://rumosadv.com.br/artigos/transportadora-carga-retida-pendencia-financeira-outro-frete/).
 
 ## Quais informações preciso comparar?
 
@@ -12188,6 +12691,7 @@ Para tratar do seu caso, veja o atendimento em Contratos de prestação de servi
 - Localize as cláusulas de prazo, renovação, encerramento e penalidades.
 - Peça esclarecimento por escrito sobre o fato que gera a cobrança, a base de cálculo, o prazo e o canal do aviso.
 - Escolha uma data de saída, conte as parcelas que restariam e aplique a fórmula escrita. A simulação abaixo mostra como fazer.
+Se o empreiteiro deixou o serviço pela metade, compare o custo da nova equipe com o saldo que faltava pagar pela reforma (https://rumosadv.com.br/artigos/reforma-abandonada-outra-equipe-custo-conclusao/) antes de somar a multa ao pedido.
 
 ## Qual situação faz a multa aparecer?
 Comece pelo fato que aciona a cobrança. A multa foi prevista para atraso de pagamento, descumprimento de uma obrigação ou encerramento antes de um prazo mínimo? Há regras diferentes para cada hipótese?
@@ -12519,6 +13023,8 @@ Para tratar do seu caso, veja o atendimento em Contratos de prestação de servi
 
 Em clínicas, às vezes a data depende do crédito de uma operadora. Veja como calcular o repasse ao médico PJ quando há turnos fixos e honorários variáveis (https://rumosadv.com.br/artigos/medico-pj-clinica-atraso-repasse-convenio/).
 
+No trabalho de criação, confira se a entrega abrange a arte final ou também os arquivos editáveis da campanha e as licenças para alterá-los (https://rumosadv.com.br/artigos/agencia-entregar-arquivos-editaveis-cliente/).
+
 ## O que significa aceite no contrato?
 
 É o reconhecimento, pelo cliente, de que determinada entrega atende aos critérios combinados. Pode ser uma etapa, um relatório, uma instalação ou o serviço completo. A palavra sozinha não define quais testes devem ser feitos.
@@ -12590,6 +13096,67 @@ Na modalidade de revisão pontual, a Rumos identifica riscos e ambiguidades do c
 - Escopo e retrabalho (https://rumosadv.com.br/artigos/escopo-retrabalho-contrato-servicos/)
 - Revisão de contratos (https://rumosadv.com.br/assessoria)
 Conteúdo informativo. A análise depende dos documentos e das circunstâncias do caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/parceria-agricola-divisao-soja-adiantamento-sacas/
+Atualizado em: 2026-12-13
+Resumo: Compare o percentual do contrato com os romaneios, os adiantamentos e o extrato do armazém antes de dar quitação pela safra de soja.
+
+Parceria agrícola (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# Recebi soja pela parceria agrícola. Como conferir se as sacas entregues quitam a minha parte?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O armazém confirmou 1.600 sacas no seu nome. O produtor pede um recibo de quitação da safra. Antes de assinar, pegue o extrato desde a primeira entrada de soja. As 1.600 sacas são o total recebido no ano ou só a transferência feita ontem? Uma antecipação pode aparecer duas vezes nessa conta.
+
+## De onde veio o percentual da colheita?
+
+Leia a cláusula que identifica a área cedida, os bens que cada parceiro forneceu e como ficou a divisão. O Decreto 59.566 prevê que o contrato escrito detalhe as contribuições e as condições da partilha, inclusive a forma e a época do acerto.
+
+O Estatuto da Terra limita a parcela do proprietário conforme o que ele oferece. Quando contribui apenas com a terra nua, por exemplo, o teto é de 20%. O art. 35 do decreto de 1966 ainda mostra o percentual antigo, de 10%. Para essa faixa, vale a redação do Estatuto da Terra dada pela Lei 11.443/2007. Se o contrato prevê metade da safra para o proprietário, confira quem forneceu a terra preparada, as benfeitorias, o maquinário, os implementos e os demais itens exigidos para essa faixa. Uma lista de máquinas na fazenda pode incluir equipamentos trazidos pelo próprio produtor.
+
+Para cada item controvertido, procure o documento de entrega e a data em que ficou à disposição da lavoura. Identifique também como as partes repartiram os riscos da produção.
+
+## O adiantamento já aparece no extrato?
+
+Suponha que, no encerramento da parceria, a produção apurada para divisão seja de 10 mil sacas. Os romaneios de pesagem e classificação já foram conferidos. A participação acordada e admitida no exemplo é de 20%, equivalente a 2 mil sacas.
+
+Em março, o proprietário recebeu 400 sacas antecipadamente. Em maio, o armazém informou um crédito de 1.600 sacas.
+
+- Se as 1.600 são um lançamento novo, as duas entregas completam as 2 mil sacas.
+- Se as 1.600 representam o total de entradas desde março, faltam 400 sacas naquela conta.
+- Se o documento só mostra o saldo em estoque, procure também as saídas. Uma retirada feita pelo próprio proprietário pode explicar a diferença.
+É possível prever antecipadamente uma quantidade para a participação do proprietário. O art. 96, §§ 2º e 3º, exige o ajuste do percentual ao final do contrato conforme a produção. O adiantamento, sozinho, não descaracteriza a parceria.
+
+## O que deve constar no recibo?
+
+Identifique a safra, a área, o armazém, a quantidade, a unidade de peso e os comprovantes correspondentes. Se houver divergência, especifique o que foi recebido e qual lançamento depende de conferência. Leia com cuidado qualquer trecho que dê quitação também a outras safras ou despesas.
+
+Antes de vender os grãos, confira se a partilha já ocorreu. O regulamento prevê aviso antecipado da colheita ao proprietário e veda às partes dispor dos produtos antes da divisão.
+
+A documentação fiscal depende da operação. Em São Paulo, a Resposta à Consulta 29.770/2024 examinou um pagamento em dinheiro ligado à venda de cana. A conclusão sobre aquele pagamento não resolve a entrega física de soja. Leve ao contador o contrato, os extratos e a descrição de quem entrega, recebe e vende cada lote.
+
+## Perguntas frequentes
+
+**Posso calcular a minha parte pelo peso bruto dos caminhões?**
+Primeiro confira a tara, os descontos de classificação e a base de cálculo ajustada. Peça o romaneio de cada carga e verifique se algum desconto já foi aplicado pelo armazém.
+
+**O contrato garante o mesmo número de sacas até quando a safra quebra. É parceria?**
+Confira se existe acerto final conforme a produção e como os riscos são repartidos na prática. Uma quantidade garantida sem ajuste pode exigir a revisão do enquadramento do contrato.
+
+## Fontes oficiais e documentação
+
+- Decreto 59.566/1966, arts. 12, VII e VIII, 13, VII, c, e 35, I · Partilha e percentual anterior (https://www.planalto.gov.br/ccivil_03/decreto/antigos/d59566.htm)
+- Estatuto da Terra, art. 96, VI e §§ 1º a 3º · Participação e adiantamento (https://www.planalto.gov.br/ccivil_03/leis/l4504compilada.htm)
+- Sefaz-SP, Resposta à Consulta 29.770/2024 · Pagamento em dinheiro (https://legislacao.fazenda.sp.gov.br/Paginas/RC29770_2024.aspx)
+
+## Leitura relacionada
+A venda da fazenda encerra o arrendamento verbal? (https://rumosadv.com.br/artigos/fazenda-vendida-arrendamento-verbal-retirar-gado/)
+Assessoria jurídica para empresas e revisão de contratos (https://rumosadv.com.br/assessoria-empresarial/)
+Como organizar a documentação de uma cobrança empresarial (https://rumosadv.com.br/cobranca-empresarial/)
+Documentos para examinar o imóvel antes de uma negociação (https://rumosadv.com.br/due-diligence-imobiliaria/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -13596,6 +14163,69 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/reforma-abandonada-outra-equipe-custo-conclusao/
+Atualizado em: 2026-12-13
+Resumo: Confira o preço da obra restante, o valor adiantado e o custo de corrigir defeitos. Veja como evitar que a mesma despesa entre duas vezes na conta.
+
+Reforma abandonada (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
+# O empreiteiro sumiu e outra equipe vai cobrar mais para terminar a reforma. Quanto posso pedir de volta?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A nova equipe ofereceu um preço fechado para terminar a reforma. Antes de aceitar, peça que separe o que falta fazer, o que precisa ser corrigido e as melhorias que você resolveu incluir agora. Essa divisão ajuda a calcular quanto a troca de empreiteiro realmente acrescentou ao seu orçamento.
+
+## Posso chamar outra equipe já?
+
+Confira a data de entrega, o último dia de trabalho e o motivo da interrupção. Havia material que você ficou de entregar? Alguma etapa aprovada ficou sem pagamento? Essas respostas ajudam a distinguir uma falta injustificada de uma suspensão que o contrato ou a lei admite.
+
+Registre as tentativas de contato. Pelo canal previsto no contrato, peça uma posição sobre a retomada e indique as pendências. Confira se há prazo para corrigir a falha e como formalizar o encerramento. Quando não há data de vencimento, o art. 397 do Código Civil prevê a interpelação judicial ou extrajudicial para caracterizar a mora.
+
+Se outra equipe puder executar o serviço e houver recusa ou mora, o art. 249 do Código Civil prevê a execução por terceiro à custa do devedor. Em caso de urgência, admite expressamente a providência sem autorização judicial prévia, com posterior ressarcimento. Se houver disputa sobre a saída do primeiro contratado, avalie a situação jurídica antes de autorizar uma intervenção sem urgência.
+
+## Que registro fazer antes de a obra mudar?
+
+Fotografe cada ambiente e preserve os arquivos originais. Peça a um profissional habilitado que identifique as quantidades executadas, os defeitos e os materiais aproveitáveis. Convide o primeiro contratado a acompanhar a conferência e guarde a resposta.
+
+Se a próxima equipe precisar remover o piso para corrigir um problema, a causa pode ficar difícil de verificar depois. Nessa hipótese, vale avaliar a produção antecipada de prova. Em caso de risco, dê prioridade à proteção das pessoas e às medidas para conter os danos.
+
+Se houver relação de consumo e o serviço apresentar vício de qualidade, a reexecução pode ser confiada a terceiros capacitados, por conta e risco do fornecedor.
+
+## Como comparar os dois orçamentos?
+
+Suponha que a reforma custasse R$ 32 mil. Você pagou R$ 20 mil. A medição aponta R$ 17 mil de trabalho executado pelos preços originais, antes de qualquer desconto por defeitos. Para terminar o combinado, faltavam serviços avaliados em R$ 15 mil.
+
+A nova equipe pede R$ 22 mil. Ao detalhar a proposta, você descobre a seguinte divisão.
+
+- R$ 18 mil para concluir as mesmas tarefas que custariam R$ 15 mil. A diferença é de R$ 3 mil.
+- R$ 2 mil para corrigir um defeito na parte já medida.
+- R$ 2 mil para instalar armários que você acrescentou agora.
+O adiantamento acima da medição foi de R$ 3 mil. Somando mais R$ 3 mil pelo aumento do custo de conclusão e R$ 2 mil pelo reparo, a estimativa é de R$ 8 mil. Veja por outro caminho. Para receber o projeto original, você gastaria R$ 20 mil com a primeira equipe e R$ 20 mil com a segunda, ante os R$ 32 mil previstos.
+
+A conta pressupõe que a primeira equipe responda pela interrupção e pelo defeito. Confira se o reparo já foi abatido da medição e documente os gastos efetivos. O valor recuperável depende das provas e das condições do contrato.
+
+## Perguntas frequentes
+
+**Posso somar a multa do contrato aos R$ 8 mil?**
+Confira se a multa cobre atraso ou descumprimento definitivo. Pela regra do art. 416 do Código Civil, para pedir indenização suplementar pelo mesmo prejuízo é preciso que isso tenha sido convencionado e que o excedente seja provado.
+
+**E se o problema for só um serviço malfeito?**
+Em relação de consumo, para os vícios previstos no art. 20 do Código de Defesa do Consumidor, há alternativas como reexecução, restituição do valor pago ou abatimento proporcional. Confira qual delas se ajusta ao serviço em discussão.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 249, 397, 402, 403, 410, 411, 416, 475, 476, 624 e 625 · Descumprimento e prejuízos (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Código de Processo Civil, arts. 369 e 381, I · Documentação e produção antecipada da prova (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- Código de Defesa do Consumidor, art. 20 · Vícios na prestação de serviços (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+
+## Leitura relacionada
+Como a empreiteira pode demonstrar o serviço feito e a ordem de parar (https://rumosadv.com.br/artigos/empreiteiro-cliente-mandou-parar-obra-servicos-extras/)
+Multa e saída antecipada de um contrato de serviços (https://rumosadv.com.br/artigos/multa-saida-antecipada-contrato-servicos/)
+O que estava incluído no orçamento inicial (https://rumosadv.com.br/artigos/escopo-retrabalho-contrato-servicos/)
+Como organizar as mensagens e os comprovantes (https://rumosadv.com.br/ferramentas/organizar-provas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/reforma-tributaria-cbs-ibs-clausulas-contratos-empresas/
 Atualizado em: 2026-12-13
 Resumo: Precisa revisar cláusulas de preço, reajuste e tributos nos contratos B2B por causa da CBS e do IBS? Veja os 6 pontos práticos para ajustar antes de 2027 (EC 132/2023 e LC 214/2025).
@@ -13946,6 +14576,8 @@ Quando o motivo da apuração é o falecimento do sócio, confira o que pedir ao
 - Passivos fiscais e PGFN não mapeados: débitos tributários antigos podem afetar tanto o valor real dos haveres quanto o risco de redirecionamento em caso de encerramento irregular. Confira Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/).
 
 - Falta de cláusula de não concorrência e carteira de clientes: sem acordo claro sobre sigilo, marca e abordagem de clientes, a saída de um sócio operacional pode comprometer o faturamento logo no mês seguinte.
+
+Em uma clínica odontológica, a retirada da sociedade pode deixar uma pendência no conselho profissional. Como confirmar a baixa da responsabilidade técnica no CROSP? (https://rumosadv.com.br/artigos/dentista-saiu-clinica-baixa-responsavel-tecnico-crosp/)
 
 ## Documentos para organizar antes de negociar
 
@@ -15006,6 +15638,64 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/transportadora-carga-retida-pendencia-financeira-outro-frete/
+Atualizado em: 2026-12-13
+Resumo: Descubra a qual viagem pertence a cobrança e o que pedir à transportadora quando a carga já foi coletada e o prazo de entrega está perto de vencer.
+
+Carga retida (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+# A transportadora reteve minha mercadoria por uma dívida que não reconheço. Como pedir a liberação?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A peça que o cliente precisa para voltar a produzir está no terminal. No rastreamento aparece “pendência financeira”. Sua empresa tem o recibo do frete. A primeira pergunta ao setor de cobrança é a qual viagem pertence o título em aberto. A resposta muda até quem precisa intervir para liberar a peça.
+
+## O boleto e a carga parada são da mesma viagem?
+
+Imagine que uma distribuidora tenha pago R$ 900 pelo transporte de uma peça na segunda-feira. A transportadora informa que há R$ 900 em aberto. Só quando o financeiro pede a segunda via percebe que o vencimento foi há dois meses.
+
+Compare o número do Conhecimento de Transporte Eletrônico (CT-e), a nota fiscal da mercadoria, a data da coleta e o CNPJ de quem contratou o frete. Se a fatura reúne várias viagens, peça a relação dos conhecimentos incluídos nela e a identificação do pagamento que ficou sem baixa.
+
+Confira também se houve coleta. Uma cotação recusada pelo departamento de crédito e uma peça já recebida no terminal exigem providências diferentes. No transporte rodoviário remunerado de cargas, a Lei 11.442/2007 trata da responsabilidade pela mercadoria desde o recebimento até a entrega. Recupere o canhoto de coleta, ainda que você esteja aguardando a cópia do CT-e.
+
+## Uma fatura antiga autoriza segurar a carga atual?
+
+A simples indicação de saldo devedor no cadastro não esclarece o fundamento da retenção. Peça a cláusula invocada e confira se o contrato permite recusar novos pedidos ou se também prevê alguma medida sobre cargas já coletadas. A validade e o alcance dessa previsão precisam ser examinados.
+
+Se o próprio frete deveria ter sido pago antes da entrega, confira a ordem das obrigações no contrato. O art. 476 do Código Civil trata do cumprimento das obrigações recíprocas. Para vincular uma fatura anterior a essa viagem, é preciso explicar a relação entre as duas operações.
+
+Há ainda um caso diferente. Se o terminal cobra despesas de guarda, peça a tabela, os dias cobrados e o motivo da permanência. O Código Civil admite a aplicação das regras de depósito à guarda em armazém do transportador quando compatíveis. O art. 644 prevê hipóteses específicas de retenção pelo depositário.
+
+## O que escrever se a fábrica depende da peça amanhã?
+
+“O frete da coleta de segunda-feira consta como pago no comprovante anexo. Podem identificar o título que bloqueou a remessa e a operação a que ele se refere? Precisamos confirmar hoje se haverá entrega amanhã ou se o remetente poderá providenciar a retirada no terminal.”
+
+Envie o pedido à operação e ao financeiro, com o número da coleta. Se você é o destinatário, envolva o remetente. Quando o transporte se torna inviável ou sofre longa interrupção, cabe ao transportador pedir instruções ao remetente e cuidar da mercadoria. Uma mudança de destino ou devolução por iniciativa do remetente pode gerar despesas.
+
+Se a demora ameaça paralisar a produção, reúna o pedido de compra, o relatório de manutenção, a posição da carga e as tentativas de obter uma peça substituta. Esses registros ajudam a avaliar um pedido judicial de entrega urgente. O juiz examina, entre outros pontos, a probabilidade do direito e o risco concreto da demora.
+
+## Perguntas frequentes
+
+**O prejuízo pela parada da produção será reembolsado integralmente?**
+Confira se o contrato ou o conhecimento define a responsabilidade pelo atraso. Quando ambos são omissos, o art. 15 da Lei 11.442/2007 prevê como limite o valor do frete. A aplicação dessa regra depende da natureza do dano e da operação.
+
+**E se a mercadoria estiver parada por ordem do Fisco?**
+Solicite o termo fiscal, a indicação do órgão responsável e o motivo da retenção. O comprovante do pagamento à transportadora pode não resolver uma exigência tributária.
+
+## Fontes oficiais e documentação
+
+- Lei 11.442/2007, arts. 6º a 10 e 15 · Recebimento, prazos e responsabilidade pelo atraso (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11442.htm)
+- Código Civil, arts. 476, 644, 748 a 751 e 753 · Contrato, depósito e instruções ao transportador (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Código de Processo Civil, arts. 300, 497 e 498 · Tutela de urgência e entrega de coisa (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Leitura relacionada
+Quais registros comprovam a espera do caminhão para descarregar (https://rumosadv.com.br/artigos/estadia-caminhao-descarga-agendada-prova-chegada/)
+Como conferir o limite de responsabilidade por prejuízos no contrato (https://rumosadv.com.br/artigos/limitacao-responsabilidade-indenizacao-contrato/)
+Como conferir se duas cobranças se referem à mesma dívida (https://rumosadv.com.br/artigos/mesma-divida-cobrancas-diferentes/)
+Contratos entre empresas e revisão de obrigações (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/trocar-nome-logotipo-conferir-marca/
 Atualizado em: 2026-12-07
 Resumo: Antes de trocar nome ou logotipo, confira marcas anteriores, titularidade, atividade protegida e contratos com quem criou a identidade.
@@ -15431,6 +16121,68 @@ Material informativo. A orientação para um caso concreto depende dos documento
 
 ---
 
+URL: https://rumosadv.com.br/artigos/video-tiktok-shop-anuncio-facebook-autorizacao/
+Atualizado em: 2026-12-13
+Resumo: Confira a licença do vendedor, as permissões da plataforma e os termos da campanha antes de pedir a retirada do anúncio ou negociar o uso da sua imagem.
+
+Imagem em publicidade (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+# Gravei um vídeo para o TikTok Shop e a marca usou no Facebook. Minha autorização vale lá?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Uma amiga manda o anúncio que apareceu no Facebook. É você demonstrando o produto, com o preço de uma promoção que nunca mencionou. A marca diz que você liberou o vídeo no TikTok Shop. Se ela se apoia apenas na licença padrão do vendedor, essa permissão não basta para justificar a publicação no Facebook.
+
+## Quem recebeu a autorização para usar o vídeo?
+
+Nos Termos de Uso do Criador da TikTok Shop, procure o trecho sobre os direitos relativos ao conteúdo. A licença padrão do vendedor permite disponibilizar o vídeo na plataforma TikTok, na forma original, sem edição. Já a licença concedida à plataforma, à TikTok Shop e às empresas afiliadas da TikTok prevê usos mais amplos, inclusive a promoção da própria TikTok Shop em outras mídias.
+
+Por isso, identifique quem aparece como anunciante. Uma campanha da plataforma para divulgar a loja e um anúncio da marca para levar compradores ao site dela podem exibir o mesmo vídeo. Para saber qual permissão se aplica, confira quem promoveu a peça, com qual finalidade e de quem obteve a licença.
+
+Recupere a versão dos termos vigente quando aceitou a campanha. Veja também se houve outro acordo com a marca ou a agência para usar o conteúdo em redes sociais, em anúncios pagos ou por determinado período.
+
+## O que guardar antes de pedir a retirada?
+
+Comece pelo anúncio, que pode desaparecer assim que a campanha for pausada. Grave a tela mostrando a página responsável, o vídeo completo, a indicação de patrocínio e o destino do botão de compra. Salve o endereço, a data e o identificador do anúncio, se disponível.
+
+Em seguida, recupere o arquivo original e as condições da parceria. O TikTok descreve duas formas de autorizar anúncios de afiliados em Shop Ads. Uma alcança as postagens de afiliado em conjunto. A outra usa o código de um vídeo específico. Alterar uma dessas permissões não modifica a outra.
+
+Se a agência disser que recebeu o código, peça que indique onde foi combinado o uso fora do TikTok. Compare o trecho indicado com a publicação. Se a oferta acompanhava o vídeo apenas na legenda original, registre também como o novo preço foi acrescentado.
+
+## Posso pedir a suspensão do anúncio e discutir o valor depois?
+
+Você pode solicitar uma pausa enquanto a marca verifica a autorização. Um pedido objetivo ajuda a localizar a campanha.
+
+“Encontrei este anúncio no Facebook hoje. A autorização que localizei trata do TikTok Shop. Podem pausar a veiculação e enviar o documento que permite usar essa versão no Facebook? Peço também as datas de início e fim da campanha.”
+
+O Código Civil protege a imagem usada para fins comerciais. A Súmula 403 do STJ dispensa a prova do prejuízo para a indenização por publicação não autorizada da imagem com finalidade econômica ou comercial. Continua sendo importante demonstrar a veiculação e esclarecer os limites da autorização.
+
+Se quiser negociar a continuidade, defina o que será pago pelo período anterior e até quando a nova campanha poderá rodar. Identifique a versão aprovada, os perfis autorizados e quem poderá editar a peça.
+
+## Perguntas frequentes
+
+**Receber comissão pelas vendas já libera o uso em outras redes?**
+O extrato comprova o repasse. Confira se a oferta aceita também previa uma licença para outras redes e quais condições a marca precisava cumprir.
+
+**A marca apagou a publicação. O que ainda devo conferir?**
+Peça confirmação de que os anúncios pagos com aquela peça também foram interrompidos. Guarde a resposta junto dos registros da veiculação anterior.
+
+## Fontes oficiais e documentação
+
+- TikTok Shop Brasil · Termos de Uso do Criador, direitos sobre o conteúdo (https://seller-br.tiktok.com/university/essay?default_language=pt-BR&knowledge_id=3275818982590224)
+- TikTok for Business · Autorização de afiliados e código de vídeo em Shop Ads (https://ads.tiktok.com/help/article/differences-between-affiliate-creative-authorization-and-video-code?lang=pt)
+- Código Civil, art. 20 · Uso comercial da imagem (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Superior Tribunal de Justiça · Súmula 403 (https://scon.stj.jus.br/SCON/SearchBRS?b=SUMU&livre=%40NUM%3D403#page=1)
+
+## Leitura relacionada
+O que o cliente recebe quando paga pela criação da campanha (https://rumosadv.com.br/artigos/agencia-entregar-arquivos-editaveis-cliente/)
+Como organizar as provas de uma publicação digital (https://rumosadv.com.br/ferramentas/organizar-provas/)
+O que estava incluído no serviço contratado? (https://rumosadv.com.br/artigos/escopo-retrabalho-contrato-servicos/)
+Licença de conteúdo e monetização de vídeos no YouTube (https://rumosadv.com.br/artigos/youtube-desmonetizado-conteudo-reutilizado-licenca/)
+Contratos de prestação de serviços para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/whatsapp-banido-restricao-temporaria-ou-banimento/
 Atualizado em: 2026-12-05
 Resumo: A mensagem na tela diz se o WhatsApp só restringiu sua conta por um tempo ou se baniu o número. Veja a diferença, como pedir análise e quando a Justiça manda reativar.
@@ -15653,6 +16405,8 @@ Imagine um canal de economia que usa imagens licenciadas de portos e fábricas. 
 
 ## Antes de apagar vídeos
 O YouTube orienta que o canal seja apresentado em seu estado atual na contestação. Excluir vídeos antes dessa etapa pode prejudicar a análise. Se a opção for corrigir o canal para uma futura inscrição, confira as condições específicas desse procedimento.
+
+Se a marca usou o seu vídeo fora do canal combinado, veja o que a autorização do TikTok Shop permite em anúncios no Facebook (https://rumosadv.com.br/artigos/video-tiktok-shop-anuncio-facebook-autorizacao/).
 
 ## O mesmo recurso resolve uma reivindicação do Content ID?
 Não. Uma reivindicação sobre determinada música ou trecho segue uma via própria. Identifique o vídeo, quem reivindicou o conteúdo e a licença aplicável. O programa de monetização pode avaliar o conjunto do canal mesmo sem reivindicações autorais.
