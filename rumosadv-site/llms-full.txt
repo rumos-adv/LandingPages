@@ -5271,7 +5271,7 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 URL: https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/
 Atualizado em: 2026-12-14
-Resumo: Como verificar um arquivo de saída do sistema, registrar o que falta e pedir ao fornecedor uma nova entrega com proteção dos dados pessoais.
+Resumo: Como separar dados pessoais de registros empresariais e descrever ao fornecedor o que faltou na exportação do ERP.
 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável?
