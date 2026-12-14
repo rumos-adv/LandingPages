@@ -173,6 +173,8 @@ A assessoria jurídica empresarial mensal ("partido jurídico") vale a pena quan
 
 Na prática, pequenas e médias empresas em Campinas e em todo o Brasil contratam acompanhamento mensal para ter um advogado que já conhece o modelo de negócio, revisa contratos B2B com agilidade, estrutura notificações de cobrança, responde exigências de clientes maiores (como LGPD) e atua em alinhamento com a contabilidade.
 
+Dois exemplos de questões que surgem durante o contrato são a abertura de uma segunda franquia em território disputado (https://rumosadv.com.br/artigos/franquia-preferencia-segunda-unidade-cidade/) e a venda direta da fábrica por um preço menor que o do distribuidor (https://rumosadv.com.br/artigos/distribuidor-fornecedor-vende-mais-barato-meu-cliente/).
+
 Sinal 1 · Contratos recorrentes
 Você assina ou altera contratos de prestação de serviços, fornecimento, parceria ou locação comercial com frequência.
 
@@ -727,6 +729,8 @@ Resposta objetiva
 
 Comece pelo que a empresa entregou, pelo preço combinado e pela data de pagamento. Confira a proposta, a prova de entrega e os extratos. Se o cliente questionou a qualidade ou pediu um abatimento, separe também a conversa em que vocês trataram disso.
 
+Para prestadores de saúde, veja como documentar a falha no portal ao recorrer de uma glosa (https://rumosadv.com.br/artigos/glosa-convenio-portal-recurso-fora-do-ar/) e como conferir o repasse dos honorários médicos pela clínica (https://rumosadv.com.br/artigos/medico-pj-clinica-atraso-repasse-convenio/).
+
 Recebeu só uma parte? Calcule o saldo de cada entrega e confira a documentação (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/).
 
 Se não houver pagamento nem acordo consistente, a documentação e as características da dívida ajudam a definir se cabe execução direta, ação monitória ou ação de cobrança. Leia também o guia detalhado Cliente PJ não pagou nota fiscal ou contrato: notificação, protesto ou execução? (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/).
@@ -1010,6 +1014,10 @@ Conte sua situação ao Dr. Rodrigo Moura Silva.
 - Multa e saída antecipada: o que revisar antes de assinar um contrato de serviços (https://rumosadv.com.br/artigos/multa-saida-antecipada-contrato-servicos/)
 - Meu pagamento depende do aceite do cliente: o que revisar? (https://rumosadv.com.br/artigos/pagamento-condicionado-aceite-cliente/)
 - Renovação automática de contrato: prazo, aviso e custo de saída (https://rumosadv.com.br/artigos/renovacao-automatica-contrato-prazo-aviso/)
+- Sou desenvolvedor PJ e o cliente da consultoria me chamou para trabalhar direto. Posso aceitar? (https://rumosadv.com.br/artigos/desenvolvedor-pj-cliente-consultoria-contratacao-direta/)
+- Um cliente pagou por uma função nova no meu software. Posso oferecê-la aos demais? (https://rumosadv.com.br/artigos/software-reutilizar-funcionalidade-paga-por-cliente/)
+- Sou distribuidor e meu cliente compra mais barato direto da fábrica. Posso contestar? (https://rumosadv.com.br/artigos/distribuidor-fornecedor-vende-mais-barato-meu-cliente/)
+- A fábrica pode descontar a dívida de um cliente das minhas comissões de outras vendas? (https://rumosadv.com.br/artigos/representante-comercial-desconto-comissao-cliente-inadimplente/)
 
 ## Fontes
 
@@ -2914,6 +2922,12 @@ Entenda a janela de 1 ano a 6 meses antes do fim do contrato, a soma de contrato
 
 Como encerrar a locação sem continuar pagando aluguel, quando a multa deve ser proporcional e o que o locador pode ou não exigir na vistoria.
 
+### Minha loja tem entrada pela rua. Preciso pagar o elevador do prédio? (https://rumosadv.com.br/artigos/loja-terrea-entrada-independente-rateio-condominio-elevador/)
+O elevador atende a garagem da loja ou só a torre residencial? Veja como conferir a convenção, a planta e a parcela do boleto que está em discussão.
+
+### O condomínio vai fazer uma obra e preciso fechar a sala por duas semanas. Pago o aluguel inteiro? (https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/)
+Veja quando cabe abatimento do aluguel e como calcular os dias excedentes. Confira os documentos da obra e como registrar a perda de receita.
+
 Se sua empresa também busca revisão contínua de contratos comerciais, societário e cobranças, conheça nossa assessoria jurídica empresarial mensal (https://rumosadv.com.br/assessoria-empresarial/) e a página de regularização de imóveis (https://rumosadv.com.br/imoveis/).
 
 ## Perguntas frequentes
@@ -3574,6 +3588,8 @@ Resposta objetiva
 
 A maioria das sociedades limitadas nasce com um contrato social enxuto, focado apenas no registro na Junta Comercial, sem regras claras sobre saída de sócio, critério de avaliação da empresa, não concorrência ou sucessão. Enquanto tudo vai bem, essa lacuna não aparece. Quando um sócio quer sair, reduz a dedicação ou ocorre divórcio ou falecimento, o silêncio do contrato social transforma um ajuste comercial em disputa longa sobre apuração de haveres e paralisação de contas.
 
+Em caso de falecimento, confira quem pode assinar pela empresa familiar (https://rumosadv.com.br/artigos/socio-unico-faleceu-procuracao-digital-administrador-ltda/) e quais documentos sustentam o valor das quotas no inventário (https://rumosadv.com.br/artigos/inventario-declaracao-apuracao-haveres-quotas-socio-falecido/).
+
 Um acordo de sócios bem estruturado — ou uma condução técnica na hora da retirada — define regras objetivas antes que o caixa da empresa seja comprometido. Para aprofundar a saída de sócio, leia também nosso guia Retirada de sócio e apuração de haveres: como funciona e o que revisar (https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/).
 
 Frentes de atuação
@@ -3985,6 +4001,8 @@ CláusulaProblema que evita na prática
 6. Não concorrência, sigilo e carteiraDelimita prazo razoável, território e segmento para impedir que o sócio retirante abra operação concorrente levando clientes e equipe.
 
 7. Sucessão (falecimento, incapacidade e divórcio)Define se herdeiros ou ex-cônjuges ingressam na sociedade ou recebem o valor das quotas de forma organizada e parcelada.
+
+Quem pode movimentar a empresa se faltar o administrador? Veja o que acontece com a assinatura de uma limitada após a morte do sócio único (https://rumosadv.com.br/artigos/socio-unico-faleceu-procuracao-digital-administrador-ltda/).
 
 ## Por que alinhar o acordo ao contrato social
 
@@ -4485,7 +4503,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/analise-juridica-cof-contrato-franquia-antes-assinar/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-13
 Resumo: Recebeu a Circular de Oferta de Franquia (COF)? Veja o prazo legal de 10 dias (Lei 13.966/2019), os 7 pontos críticos para revisar na COF e no contrato antes de pagar a taxa de franquia.
 
 Contratos e Franquias (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -4494,7 +4512,7 @@ Contratos e Franquias (https://rumosadv.com.br/contratos-prestacao-servicos-empr
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 8 de dezembro de 2026
+Publicado em 8 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 A Lei de Franquias (Lei nº 13.966/2019, art. 2º, § 2º) obriga a franqueadora a entregar a Circular de Oferta de Franquia (COF) com no mínimo 10 dias de antecedência antes de qualquer assinatura ou pagamento de taxa inicial. Esse prazo existe exatamente para que o investidor faça uma auditoria jurídica e financeira completa — conferindo processos judiciais da rede, situação da marca no INPI, exclusividade territorial, royalties, multas rescisórias e a lista obrigatória de ex-franqueados que saíram nos últimos 24 meses.
 
@@ -4517,6 +4535,8 @@ Ponto auditadoO que verificar antes da assinatura
 6. Multas, saída e não concorrênciaMulta por rescisão antecipada, penalidades por descumprimento de padrão e restrição de atuação no mesmo ramo após o encerramento.
 
 7. Foro, arbitragem e ponto comercialCusto de eventual câmara arbitral (art. 7º, § 1º) e regras caso o ponto comercial seja sublocado pela franqueadora (art. 3º).
+
+Se o mapa da COF prevê preferência na expansão, confira quando a rede precisa oferecer a segunda unidade ao franqueado (https://rumosadv.com.br/artigos/franquia-preferencia-segunda-unidade-cidade/). Na compra de uma unidade em funcionamento, verifique também a autorização para permanecer no ponto (https://rumosadv.com.br/artigos/repasse-franquia-minimercado-condominio-retirada/).
 
 ## Sinais de alerta antes de pagar a taxa de franquia
 
@@ -5869,6 +5889,8 @@ CPC, art. 700: mais célere que uma ação comum; se o réu não embargar em 15 
 
 - Avalie a solvência antes de judicializar: antes de desembolsar custas processuais, verifique sinais públicos de atividade do CNPJ para calibrar o investimento jurídico ao potencial real de recuperação.
 
+Se o comprador deixou a fatura em aberto e o fabricante descontou esse valor do representante, compare as comissões de pedidos pagos com a dívida que ficou em aberto (https://rumosadv.com.br/artigos/representante-comercial-desconto-comissao-cliente-inadimplente/).
+
 ## Por que formalizar confissão de dívida quando o cliente pede prazo
 
 Imagine que a nota seja de R$ 12.500, o cliente tenha pago R$ 5 mil e vocês tenham combinado um abatimento de R$ 500. Se o acordo partir do valor original da nota, vai incluir R$ 5.500 que já foram pagos ou abatidos. Mostre como chegaram aos R$ 7 mil de principal e identifique cada parcela no termo de confissão de dívida. Confira quem pode assinar pela empresa e quais formalidades o documento exige.
@@ -6023,7 +6045,7 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 ---
 
 URL: https://rumosadv.com.br/artigos/compra-venda-empresa-pme-trespasse-passivos-contrato/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-13
 Resumo: Vai comprar ou vender uma empresa, clínica, comércio ou ponto comercial? Entenda due diligence de passivos, sucessão (CC art. 1.146 e CTN art. 133), retenção de preço e cláusula de não concorrência.
 
 Direito Societário (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -6032,7 +6054,7 @@ Direito Societário (https://rumosadv.com.br/societario/) · Artigos (https://ru
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 8 de dezembro de 2026
+Publicado em 8 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Comprar ou vender uma pequena ou média empresa, clínica, comércio ou ponto comercial exige definir corretamente a estrutura da operação — compra de quotas (do CNPJ) ou trespasse de estabelecimento — e fazer auditoria prévia (due diligence) antes de transferir o sinal. Mesmo quando o comprador abre um CNPJ novo para assumir o ponto, regras de sucessão no Código Civil (art. 1.146) e no Código Tributário Nacional (art. 133) podem transferir passivos anteriores se o contrato não trouxer mecanismos concretos de proteção.
 
@@ -6045,6 +6067,8 @@ ModeloComo funciona e principal atenção
 Compra e venda de quotas (CNPJ)O comprador assume a sociedade com contratos, cadastros, licenças e histórico. Todo o passivo da pessoa jurídica acompanha o CNPJ — exige due diligence fiscal, cível e contratual completa.
 
 Trespasse de estabelecimento (ponto + ativos)Transfere-se o conjunto de bens, equipamentos, clientela e ponto comercial para outro CNPJ (CC, arts. 1.142 a 1.149). Exige anuência do locador para transferência do aluguel e cautela contra sucessão (CC art. 1.146; CTN art. 133).
+
+Um exemplo é o repasse de um minimercado instalado em condomínio (https://rumosadv.com.br/artigos/repasse-franquia-minimercado-condominio-retirada/). A rede pode aprovar a transferência da franquia enquanto o prédio ainda discute quem pode explorar o espaço.
 
 ## 5 cláusulas que protegem comprador e vendedor
 
@@ -7006,7 +7030,7 @@ CláusulaO que conferir antes da assinatura
 
 2. LGPD e aditivo de dados (DPA)Definir quem é controlador e quem é operador (Lei 13.709/2018), suboperadores em nuvem, prazo de notificação de incidentes e medidas mínimas de segurança.
 
-3. Propriedade intelectualEm SaaS, a licença é de uso; em desenvolvimento sob encomenda ou integrações proprietárias, definir expressamente a cessão de direitos patrimoniais (Lei nº 9.609/1998, art. 4º).
+3. Propriedade intelectualDistinguir a licença do sistema existente dos direitos sobre o código encomendado. Registrar quais componentes cada parte pode reutilizar e como será feita a entrega (Lei 9.609/1998, arts. 4º, 5º e 9º (https://www.planalto.gov.br/ccivil_03/leis/l9609.htm)).
 
 4. SLA e suporteExigir métricas claras de disponibilidade, tempo de resposta em falhas críticas e consequência prática (desconto ou rescisão sem multa) em caso de indisponibilidade recorrente.
 
@@ -7017,6 +7041,8 @@ CláusulaO que conferir antes da assinatura
 ## E se sua empresa é quem desenvolve ou vende o SaaS/IA?
 
 Para empresas de tecnologia, agências de automação e fornecedores de SaaS, o contrato precisa proteger o negócio na direção oposta: deixar claro que a ferramenta é licença de uso (sem cessão do código-base), delimitar escopo de implantação e suporte, definir responsabilidade do cliente pelos dados inseridos e pelos prompts/aprovações humanas em fluxos de IA, e prever teto de indenização compatível com o valor anual do contrato.
+
+Um assinante pagou pela criação de uma função? Veja como comparar versões do software e verificar se a melhoria pode ser liberada aos demais clientes (https://rumosadv.com.br/artigos/software-reutilizar-funcionalidade-paga-por-cliente/).
 
 A Rumos Advocacia atua em Direito Digital, LGPD e revisão ou elaboração de contratos de software, SaaS e inteligência artificial em Campinas/SP e online em todo o Brasil — conheça contratos para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/), LGPD para empresas (https://rumosadv.com.br/lgpd-empresas/) e a assessoria jurídica mensal (https://rumosadv.com.br/assessoria-empresarial/).
 
@@ -7036,7 +7062,7 @@ Mesmo diante do avanço regulatório da ANPD e das discussões sobre marco legal
 
 ### Quem fica com a propriedade do código quando contrato desenvolvimento sob medida?
 
-Pela Lei do Software (Lei nº 9.609/1998, art. 4º), em contratos de desenvolvimento ou prestação de serviços, a titularidade depende do que foi estipulado em contrato. Sem cláusula expressa de cessão dos direitos patrimoniais sobre as customizações encomendadas, a contratante pode pagar pelo projeto e não deter o código-fonte.
+Se o desenvolvimento faz parte dos serviços contratados, os direitos sobre o programa criado durante o contrato cabem, em regra, ao contratante, salvo ajuste em contrário (Lei 9.609/1998, art. 4º). Identifique os componentes que o fornecedor já possuía e combine como serão entregues o código-fonte e a documentação.
 
 ### O que verificar na cláusula de saída (offboarding) de um contrato de SaaS ou ERP?
 
@@ -7188,6 +7214,62 @@ Antes de transferir qualquer valor, confirme a cobrança pelos canais oficiais d
 Na Rumos Advocacia, o Dr. Rodrigo Moura Silva conduz pessoalmente o atendimento e explica o escopo do trabalho proposto. Conheça a página de atendimento de inventário em Campinas e região (https://rumosadv.com.br/inventario/) para enviar um resumo da situação.
 
 Conteúdo informativo. Referências e valores conferidos em 29 de outubro de 2026. A estimativa de despesas depende dos documentos, da legislação aplicável e dos atos necessários em cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/desenvolvedor-pj-cliente-consultoria-contratacao-direta/
+Atualizado em: 2026-12-13
+Resumo: O convite partiu do cliente. Veja como conferir a cláusula de não aliciamento, quem pode dever multa e o que pedir por escrito antes da mudança.
+
+Contratação direta em TI (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+# Sou desenvolvedor PJ e o cliente da consultoria me chamou para trabalhar direto. Posso aceitar?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+“Se você puder começar na segunda, a vaga é sua.” Antes de confirmar a data, procure no contrato com a consultoria o verbo que descreve a conduta proibida. Se a cláusula fala em abordar clientes, importa saber quem fez o convite. Se também proíbe prestar serviços diretamente, mesmo um convite espontâneo pode expor sua empresa a uma cobrança de multa.
+
+## Quem assumiu a obrigação de não contratar?
+
+Nessa conversa costumam aparecer dois contratos. Um foi assinado pela sua empresa e pela consultoria. O outro regula a relação da consultoria com o cliente final. Cada um pode tratar da mudança de um jeito.
+
+Imagine que o cliente esteja disposto a pagar uma taxa à consultoria para trazer você para a equipe. A sua empresa, por sua vez, prometeu pedir autorização prévia para atender aquele cliente. Antes de contar com o acerto entre eles, confira se o documento de liberação cobre também a obrigação da sua PJ.
+
+Pergunte a quem fez a oferta se a consultoria já concordou com a sua saída. Ele pode cuidar dessa etapa sem repassar a você o contrato comercial inteiro.
+
+## Se foi o cliente que me procurou, para que guardar o convite?
+
+A mensagem original ajuda a mostrar quando a negociação começou, quem tomou a iniciativa e o que foi oferecido. Guarde a conversa com o contexto e preserve o sigilo das informações do projeto. A interpretação do contrato considera a boa-fé e o comportamento das partes.
+
+Há uma questão à parte para quem fez a oferta. O art. 608 do Código Civil trata da responsabilidade de quem alicia uma pessoa já obrigada por contrato escrito a prestar serviço a outra.
+
+Ao julgar uma disputa envolvendo um artista e emissoras de TV, o STJ levou em conta as práticas daquele mercado para avaliar o aliciamento. O julgamento ajuda a entender por que o contexto importa. A cláusula específica que a sua empresa assinou na área de TI ainda precisa ser examinada.
+
+## O que preciso acertar antes de marcar o primeiro dia?
+
+Confira se a restrição alcança o cliente em questão, o tipo de contratação proposto e os sócios da prestadora. Depois, marque no calendário o fim da alocação no projeto, o término do contrato com a consultoria e a data a partir da qual se conta eventual restrição. Essas datas podem ser diferentes.
+
+Se houver uma autorização negociada, peça que ela identifique as empresas, a pessoa que vai atuar, a cláusula abrangida, a data de início permitida e o destino da multa. Verifique quem tem poderes para assinar pela consultoria.
+
+Se já chegou uma cobrança, peça a indicação da obrigação descumprida e a memória de cálculo. O art. 413 prevê redução judicial equitativa da penalidade se a obrigação principal foi cumprida em parte ou se a multa for manifestamente excessiva, consideradas a natureza e a finalidade do negócio.
+
+## Perguntas frequentes
+
+**E se o cliente quiser me contratar pela CLT?**
+Confira se a restrição foi escrita apenas para os serviços da empresa ou se também menciona a contratação de seus sócios. A natureza da relação de trabalho exige análise própria.
+
+**A autorização do gerente do projeto resolve?**
+Depende de quem ele representa, dos poderes que recebeu e da forma de autorização exigida pelo contrato. O gerente do cliente pode ter autonomia para fazer a oferta sem poder liberar sua empresa de uma obrigação com a consultoria.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 113, 408 a 413, 422 e 608 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- STJ, REsp 2.023.942/SP, Terceira Turma, Informativo Extraordinário 9 (https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar&livre=%28%22REsp%22+adj+%28%222023942%22+ou+%222023942%22-SP+ou+%222023942%22%2FSP+ou+%222.023.942%22+ou+%222.023.942%22-SP+ou+%222.023.942%22%2FSP%29%29.prec%2Ctext.)
+
+## Leitura relacionada
+Como conferir a multa e o aviso de saída do contrato de serviços (https://rumosadv.com.br/artigos/multa-saida-antecipada-contrato-servicos/)
+Quando a renovação automática muda o prazo de aviso (https://rumosadv.com.br/artigos/renovacao-automatica-contrato-prazo-aviso/)
+Contratos de prestação de serviços entre empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -7356,6 +7438,65 @@ Só depois de conferir o cálculo. Depois de assinado, discutir os valores fica 
 - Compra de imóvel na planta: revisão do contrato (https://rumosadv.com.br/compra-imovel-na-planta/)
 - Assessoria em imóveis da Rumos (https://rumosadv.com.br/imoveis/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/distribuidor-fornecedor-vende-mais-barato-meu-cliente/
+Atualizado em: 2026-12-13
+Resumo: Compare a oferta no aplicativo com o custo por unidade entregue e confira se o fabricante podia atender aquele cliente pelo canal direto.
+
+Preço na distribuição (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# Sou distribuidor e meu cliente compra mais barato direto da fábrica. Posso contestar?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Você vai tirar o pedido e o lojista mostra a tela do celular. A fábrica oferece a caixa por menos do que você pagou na última carga. Antes de discutir o desconto com o gerente comercial, confira se a oferta vale para uma reposição inteira e se aquele cliente estava reservado à sua empresa.
+
+## Quanto custa a caixa entregue na loja?
+
+Se o cliente quiser mostrar a oferta, peça que abra também as condições da promoção. Uma foto do preço pode deixar de fora o limite de compra, a data de entrega e a exigência de pagamento à vista. Registre apenas as informações que ele autorizar, sem acessar a conta dele.
+
+Imagine que a sua última nota indique R$ 90 por caixa. A cada dez caixas compradas, o fornecedor entrega uma de bonificação. Em uma compra de dez caixas com frete total de R$ 35, você desembolsa R$ 935 e recebe onze caixas. Cada uma chega por R$ 85, antes de eventuais ajustes tributários.
+
+No aplicativo, a oferta de R$ 82 tem frete de R$ 6 por caixa. Naquele pedido, são R$ 88. O preço que parecia R$ 8 abaixo do seu custo agora está R$ 3 acima. Ainda falta pagar a entrega ao lojista e sustentar a sua margem. Se a promoção só vale para a primeira compra, faça outra conta com o preço de reposição.
+
+## A fábrica podia vender para aquele cliente?
+
+Abra duas notas fiscais. Se a primeira registra a sua compra da indústria e a segunda a sua revenda ao lojista, investigue as condições da distribuição por revenda. Se você encaminha pedidos e a indústria fatura ao lojista, a relação pode ser de agência ou representação comercial, com regras próprias de remuneração.
+
+No contrato de revenda, localize o anexo que separa as contas atendidas diretamente pela indústria. Confira a versão em vigor na data da oferta. A proteção alcança lojas independentes? Inclui pedidos feitos pelo aplicativo? Uma exceção para grandes redes vale também para o pequeno comerciante que entrou num grupo de compras?
+
+Se o texto for impreciso, procure pedidos anteriores em que a fábrica encaminhou a venda digital a você ou concedeu algum crédito pela operação. O comportamento das partes durante a execução ajuda a interpretar o acordo.
+
+## E se a diferença continuar aparecendo em todos os pedidos?
+
+Peça uma resposta que o fornecedor possa conferir. “No pedido 28 compramos quarenta caixas com entrega no nosso depósito. Qual tabela foi aplicada? A promoção do aplicativo alcança as lojas da carteira prevista no anexo 2? Como funciona o crédito pela venda direta nesse caso?”
+
+A diferença de preços, por si só, não garante equiparação. O Cade reconhece justificativas comerciais para certos descontos, como o volume comprado. Uma possível infração à ordem econômica depende do objeto ou dos efeitos potenciais da conduta sobre a concorrência. A análise pode exigir informações sobre poder de mercado e alternativas de fornecimento.
+
+Para discutir uma perda contratual, comece por pedidos identificáveis. Guarde as propostas que o lojista recusou, as respostas da indústria e o custo de atender cada venda perdida. O faturamento da encomenda inteira superestima o que ficaria no seu caixa depois das despesas.
+
+## Perguntas frequentes
+
+**O contrato diz que a região é exclusiva. Isso inclui o aplicativo?**
+Confira o alcance da exclusividade, as contas reservadas, as regras de venda digital e como os pedidos anteriores foram tratados. A lista de municípios pode deixar a questão em aberto.
+
+**E se eu tiver apenas um print da promoção?**
+Anote quando a oferta apareceu e o código do produto. Peça ao fornecedor o regulamento da campanha. Para demonstrar uma venda concluída, procure a confirmação do pedido ou um comprovante obtido com autorização.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 113, 422, 425 e 710 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Lei 4.886/1965, arts. 1º, 27, 31 e 32 (https://www.planalto.gov.br/ccivil_03/leis/l4886.htm)
+- Cade · Discriminação de preços e condições comerciais (https://www.gov.br/cade/pt-br/acesso-a-informacao/perguntas-frequentes/perguntas-sobre-infracoes-a-ordem-economica)
+- Lei 12.529/2011, art. 36, caput e § 3º, X (https://www2.camara.leg.br/legin/fed/lei/2011/lei-12529-30-novembro-2011-611850-normaatualizada-pl.html)
+
+## Leitura relacionada
+Quando o fabricante desconta uma dívida das comissões do representante (https://rumosadv.com.br/artigos/representante-comercial-desconto-comissao-cliente-inadimplente/)
+Como ler a cláusula que limita a indenização contratual (https://rumosadv.com.br/artigos/limitacao-responsabilidade-indenizacao-contrato/)
+O prazo de aviso antes da renovação automática (https://rumosadv.com.br/artigos/renovacao-automatica-contrato-prazo-aviso/)
+Assessoria jurídica empresarial (https://rumosadv.com.br/assessoria-empresarial/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -9053,6 +9194,66 @@ Material informativo. A orientação para um caso concreto depende dos documento
 
 ---
 
+URL: https://rumosadv.com.br/artigos/franquia-preferencia-segunda-unidade-cidade/
+Atualizado em: 2026-12-13
+Resumo: Veja quando a rede precisa oferecer a nova unidade, o que conta como aviso e como registrar seu interesse antes da inauguração.
+
+Território de franquia (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# A rede vai abrir outra franquia na minha cidade. Tinha que me oferecer a unidade primeiro?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Você descobre a nova loja pelo anúncio de contratação de vendedores. Na reunião em que entrou na rede, ouviu que teria preferência na expansão. Guarde o anúncio e procure no contrato qual fato obriga a franqueadora a consultar você. A preferência depende do que foi combinado. O prazo para exercê-la pode começar antes mesmo da obra.
+
+## O que significa ter preferência?
+
+Se o contrato dá a você a primeira oportunidade de abrir uma segunda unidade, procure ali o procedimento para exercer esse direito. Já uma cláusula de exclusividade pode limitar a instalação de outras lojas em uma área. É possível que o contrato trate dos dois assuntos em trechos diferentes.
+
+A Lei de Franquias exige que a Circular de Oferta de Franquia informe se existe preferência ou exclusividade territorial e em que condições. A lei também exige informações sobre a concorrência na rede. Ser o primeiro franqueado da cidade, por si só, não garante a próxima loja.
+
+Abra o mapa anexo ao contrato e marque o novo endereço. Confira se a proteção abrange o município inteiro, um bairro ou um raio a partir do seu ponto. Se a expansão for para um quiosque em shopping, veja se a regra inclui esse formato e se vale também para unidades próprias.
+
+## Uma conversa sobre expansão já conta como oferta?
+
+Compare duas mensagens hipotéticas. Em março, o consultor pergunta se você pensa em crescer. Em maio, a rede identifica o ponto disponível, indica o investimento e pede uma resposta até determinada data. Se a cláusula prevê uma oferta com endereço e condições financeiras, a diferença entre as mensagens importa.
+
+Anote a sequência dos fatos e procure os comprovantes de cada etapa.
+
+- Em que momento a preferência deveria ser oferecida, segundo a cláusula?
+- O contrato exige que sua unidade esteja em dia ou tenha alcançado alguma meta? Qual era a situação na data prevista para a oferta?
+- Por qual canal a proposta deveria chegar e a partir de qual evento começa o prazo de resposta?
+Se o compromisso ficou na reunião de expansão, reúna a apresentação comercial, as mensagens posteriores e os registros de como as partes aplicaram a regra antes. A interpretação considera a boa-fé e o comportamento das partes após a contratação.
+
+## Como pedir esclarecimentos antes da inauguração?
+
+Se houver interesse real, manifeste-o pelo canal combinado. Uma mensagem possível seria “Tenho interesse na unidade anunciada para o bairro Jardim. Peço a confirmação do estágio da negociação e das condições para exercer a preferência prevista na cláusula 8. Caso já tenha havido oferta, solicito cópia e comprovante de envio.”
+
+Adapte o texto ao contrato. Se ele exigir uma proposta formal ou documentos financeiros dentro de um prazo, uma consulta genérica pode ser insuficiente. Guarde o protocolo. Se o anúncio puder desaparecer, registre o endereço da página e a data. Uma ata notarial pode documentar o conteúdo exibido.
+
+## Perguntas frequentes
+
+**Posso pedir que a rede suspenda a abertura?**
+Você pode solicitar uma pausa na negociação. Para discutir uma suspensão judicial urgente, é necessário avaliar a prova do direito e o risco concreto da demora, entre outros requisitos.
+
+**Uma queda nas vendas prova o prejuízo?**
+Compare períodos equivalentes e examine margem, sazonalidade, estoque e mudanças nos preços. É preciso demonstrar a ligação entre a conduta discutida e a perda alegada.
+
+## Fontes oficiais e documentação
+
+- Lei 13.966/2019, art. 2º, XI e XXI · Política territorial e concorrência na rede (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13966.htm)
+- Código Civil, arts. 113, 402, 403 e 422 · Interpretação, boa-fé e prejuízos (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Código de Processo Civil, arts. 300 e 384 · Tutela de urgência e ata notarial (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Leitura relacionada
+Repasse de franquia e autorização para usar o ponto comercial (https://rumosadv.com.br/artigos/repasse-franquia-minimercado-condominio-retirada/)
+O que conferir na circular de oferta e nos anexos da franquia (https://rumosadv.com.br/artigos/analise-juridica-cof-contrato-franquia-antes-assinar/)
+Prazo para pedir a renovação do aluguel do ponto comercial (https://rumosadv.com.br/artigos/acao-renovatoria-aluguel-comercial-prazo-ponto/)
+Ferramenta para organizar as provas (https://rumosadv.com.br/ferramentas/organizar-provas/)
+Assessoria jurídica empresarial (https://rumosadv.com.br/assessoria-empresarial/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/github-socio-bloqueou-repositorio-startup/
 Atualizado em: 2026-12-13
 Resumo: Como separar a permissão no repositório, os direitos sobre o software e a continuidade de um SaaS.
@@ -9090,6 +9291,70 @@ Atendimento online no Brasil. Para a primeira conversa, descreva o que ocorreu e
 - O administrador do Microsoft 365 ou Google Workspace saiu. Como recuperar a gestão? (https://rumosadv.com.br/artigos/microsoft-365-google-workspace-sem-administrador/)
 Todos os guias de ativos digitais (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 Conteúdo informativo. A avaliação depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/glosa-convenio-portal-recurso-fora-do-ar/
+Atualizado em: 2026-12-13
+Resumo: Registre a falha, peça um canal alternativo e confirme quais guias entraram no recurso. Veja como conferir o prazo no contrato da clínica.
+
+Glosa do convênio (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# O convênio glosou o lote da clínica e o portal não aceita o recurso. Como provar que tentei no prazo?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A clínica tem até amanhã para contestar o corte no pagamento. Ao clicar em “enviar”, a tela volta ao início. O suporte responde com um número de chamado. Antes de guardar esse número e dar o assunto por resolvido, confira se a operadora recebeu a contestação das guias ou apenas o aviso de erro.
+
+## Quando começa o prazo para contestar?
+
+Abra o contrato de credenciamento e procure a parte de auditoria e glosas. Identifique o fato que inicia a contagem, o número de dias e se são úteis ou corridos. Se o contrato contar da disponibilização do demonstrativo, por exemplo, salve a data em que ele apareceu no portal. O depósito na conta da clínica pode ter ocorrido depois.
+
+Segundo a ANS, o contrato deve prever as hipóteses de glosa, o prazo de contestação, o de resposta e o de pagamento após a reversão. O tempo concedido à clínica para contestar deve ser igual ao que a operadora tem para responder.
+
+## Como registrar o que aconteceu antes do vencimento?
+
+Imagine um lote com 12 guias. O portal confirmou oito contestações e travou na nona. A equipe tentou transmitir as quatro guias restantes de uma vez ou o erro ocorreu ao enviar apenas a nona? Um print da mensagem de erro pode deixar essa dúvida em aberto.
+
+- Guarde o demonstrativo, os recibos das oito contestações e o arquivo que a equipe tentou transmitir. Confira se o recibo identifica os itens recebidos.
+- Relacione as quatro guias pendentes com o motivo da glosa, o valor e a justificativa de cada uma. Anote o horário das tentativas e a etapa em que o erro apareceu.
+- Registre a falha no atendimento oficial ao prestador. Peça por escrito, ainda no prazo, uma forma segura de apresentar as contestações e a confirmação de que serão recebidas.
+Na captura destinada ao suporte, oculte nomes, diagnósticos e outros dados pessoais desnecessários. Mantenha os originais em ambiente restrito. Informações de saúde são dados pessoais sensíveis.
+
+## O suporte respondeu. Já posso encerrar o chamado?
+
+Leia a resposta procurando o que foi recebido. “O problema foi encaminhado à equipe técnica” deixa em aberto o destino das guias. Vale insistir em dois pontos.
+
+“As quatro contestações pendentes foram registradas? Podem indicar o protocolo de recebimento de cada uma ou o canal para encaminhá-las hoje?”
+
+Se a operadora indicar um canal alternativo, guarde a orientação, a íntegra do envio e o recibo. Se o sistema voltar, consulte o histórico e protocole o que ainda estiver pendente. Não presuma que a falha prorrogou o prazo.
+
+## E se a operadora impedir a contestação?
+
+Quando a clínica envia o faturamento no padrão vigente de Troca de Informações na Saúde Suplementar (TISS), a ANS veda regras que impeçam o acesso às justificativas das glosas ou a contestação. Um erro pontual, por si só, não esclarece se houve infração.
+
+Se o bloqueio persistir, a clínica pode avaliar o registro de uma demanda de prestador na ANS pelo SEI Externo. A agência orienta como juntar o contrato e os documentos complementares. Mantenha em paralelo o acompanhamento do recurso junto à operadora.
+
+## Perguntas frequentes
+
+**Existe um prazo único de 30 dias para recorrer da glosa?**
+Consulte o prazo pactuado para aquele credenciamento. Se o portal exibir uma data diferente da contratual, documente a divergência e tente concluir o envio antes da primeira delas.
+
+**Posso enviar as guias ao e-mail pessoal do atendente?**
+Peça um canal institucional autorizado e seguro. Verifique quais documentos são necessários para analisar cada item e como obter o recibo.
+
+## Fontes oficiais e documentação
+
+- ANS · Faturamento e pagamento dos serviços prestados (https://www.gov.br/ans/pt-br/assuntos/prestadores/fator-de-qualidade-1/obrigatoriedade-do-contrato-escrito-1/faturamento-e-pagamento-dos-servicos-prestados)
+- Lei Geral de Proteção de Dados Pessoais, arts. 5º, II, 6º, III, e 46 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+- ANS · Registro de demandas de prestadores pelo SEI Externo (https://www.gov.br/ans/pt-br/assuntos/prestadores/central-de-atendimento-a-prestadores/registro-de-demandas)
+
+## Leitura relacionada
+Como conferir o repasse da clínica ao médico PJ (https://rumosadv.com.br/artigos/medico-pj-clinica-atraso-repasse-convenio/)
+Conferir o saldo de uma cobrança entre empresas após pagamento parcial (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/)
+Quando avaliar uma notificação de cobrança (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
+Proteção de dados na empresa (https://rumosadv.com.br/lgpd-empresas/)
+Cobrança empresarial (https://rumosadv.com.br/cobranca-empresarial/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -10753,6 +11018,62 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
+URL: https://rumosadv.com.br/artigos/inventario-declaracao-apuracao-haveres-quotas-socio-falecido/
+Atualizado em: 2026-12-13
+Resumo: Um exemplo com estoque, dívidas e uma venda a prazo mostra como conferir o cálculo das quotas de um sócio falecido antes de aceitar a quitação.
+
+Quotas no inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
+# Pediram uma declaração de haveres no inventário. Como conferir o valor das quotas da empresa?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Na última página do contrato social, ao lado do nome da sua mãe, aparecem 30 mil quotas de um real. A declaração que chegou para o inventário repete os mesmos R$ 30 mil. Antes de concordar com o valor, peça a conta que levou a ele. É possível que alguém tenha apenas copiado o capital que ela subscreveu anos atrás.
+
+## A família vai receber as quotas ou o valor delas?
+
+Considere uma loja com dois sócios. Sua mãe tinha 30% e o irmão dela, 70%. Leia a cláusula sobre falecimento antes de negociar com seu tio.
+
+Na limitada regida nesse ponto pelo Código Civil, a regra é liquidar a participação de quem morreu, ou seja, calcular quanto ela vale para fazer o acerto. O contrato pode prever outra solução, os sócios remanescentes podem optar pela dissolução da sociedade ou pode haver acordo com os herdeiros para substituir a sócia falecida.
+
+Se o caminho for a liquidação, procure no contrato o critério de avaliação e a forma de pagamento. No inventário judicial, o Código de Processo Civil prevê a apuração dos haveres e a nomeação de perito para avaliar as quotas ou apurar o valor devido. Confira o que o juiz pediu antes de encomendar uma declaração avulsa.
+
+## Como os mesmos 30% poderiam representar R$ 90 mil?
+
+Imagine que o contrato seja omisso sobre a avaliação. Na apuração judicial por dissolução parcial, a referência é a data do óbito. O balanço de determinação avalia bens e direitos, inclusive intangíveis, pelo preço de saída e leva em conta as obrigações na mesma data.
+
+Numa conta simplificada, suponha que o caixa, o estoque, os equipamentos e os valores a receber somem R$ 480 mil após a avaliação. Com R$ 180 mil de obrigações, sobram R$ 300 mil. Se as quotas tiverem direitos econômicos iguais e estiverem integralizadas, a parcela de 30% corresponde a R$ 90 mil nesse exemplo. Esse é o valor da participação inteira, ainda sujeito à divisão cabível na família.
+
+Uma venda a prazo ajuda a testar a conta. A loja entregou a mercadoria antes do falecimento e recebeu depois. Peça a nota, a baixa do estoque e o registro do crédito a receber. Vale conferir se a mercadoria saiu da conta do estoque e se o crédito entrou uma única vez.
+
+## O que pedir antes de assinar o recibo?
+
+Peça ao responsável pelo cálculo a data de referência, a cláusula aplicada, o balanço e a memória que liga os valores à participação da sócia. Se houver diferença, aponte o lançamento específico e solicite o documento correspondente.
+
+Confira se o recibo trata de uma parcela ou dá quitação de todo o valor. Na ausência de acordo ou cláusula em contrário, o Código Civil prevê pagamento em dinheiro em 90 dias a partir da liquidação da quota. Para conferir o prazo, identifique quando a liquidação ocorreu. A certidão de óbito, sozinha, não informa essa data.
+
+## Perguntas frequentes
+
+**Posso usar o balanço de dezembro se minha mãe faleceu em maio?**
+Ele pode ser um ponto de partida. Confira com o contador como foram considerados os fatos ocorridos entre o fechamento de dezembro e a data aplicável à avaliação.
+
+**Se minha mãe tinha 30%, tenho direito a 30% do dinheiro em caixa?**
+A participação de 30% é na sociedade. O caixa é só um dos itens do patrimônio da loja. A apuração considera outros bens, créditos e dívidas. A parte de cada sucessor depende também da composição da família e da partilha.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 1.028, 1.031 e 1.053 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Código de Processo Civil, arts. 605, I, 606, 609, 620, § 1º, II, e 630, parágrafo único (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Leitura relacionada
+Quem pode assinar se o sócio único da empresa faleceu? (https://rumosadv.com.br/artigos/socio-unico-faleceu-procuracao-digital-administrador-ltda/)
+Como o contrato social afeta a apuração de haveres na saída de um sócio (https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/)
+O que prever no acordo de sócios da empresa (https://rumosadv.com.br/artigos/acordo-de-socios-clausulas-essenciais-pme/)
+Documentos para o inventário (https://rumosadv.com.br/artigos/documentos-para-abrir-inventario/)
+Inventário e partilha (https://rumosadv.com.br/inventario/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/inventario-sem-pagar-itcmd-sp-resolucao-695/
 Atualizado em: 2026-12-13
 Resumo: O CNJ alterou a regra da escritura. Entenda o que a Fazenda paulista continua exigindo e o que perguntar antes de prometer uma data ao comprador.
@@ -11219,6 +11540,66 @@ Conteúdo informativo. A avaliação depende dos documentos e das circunstância
 
 ---
 
+URL: https://rumosadv.com.br/artigos/loja-terrea-entrada-independente-rateio-condominio-elevador/
+Atualizado em: 2026-12-13
+Resumo: O elevador atende a garagem da loja ou só a torre residencial? Veja como conferir a convenção, a planta e a parcela do boleto que está em discussão.
+
+Condomínio misto (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
+# Minha loja tem entrada pela rua. Preciso pagar o elevador do prédio?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A porta para a rua, sozinha, não dispensa a loja de pagar pelo elevador. Há uma pergunta que vale fazer ao síndico. Quem estaciona na vaga da loja pode usar o elevador para chegar ao térreo? A resposta ajuda a identificar quais áreas do prédio estão à disposição da unidade.
+
+## O que a loja pode usar, mesmo quando está fechada?
+
+Peça a convenção com as alterações, a planta dos acessos e a planilha do rateio. Procure a identificação da loja nesses três documentos. Às vezes há duas torres, uma garagem comum e contratos separados de manutenção dos elevadores.
+
+Imagine que o elevador da garagem pare no térreo e dê acesso às vagas dos lojistas. Já o elevador da segunda torre começa num hall de uso exclusivo dos moradores. Se os dois contratos aparecem na mesma linha do balancete, vale pedir a separação dos valores.
+
+O Código Civil adota a fração ideal como critério de contribuição, salvo regra diferente na convenção. O art. 1.340 atribui as despesas das partes comuns de uso exclusivo de um ou alguns condôminos a quem delas se serve. Deixar o carro em outro lugar por escolha própria dificilmente demonstra essa exclusividade.
+
+## Por que duas lojas com porta para a rua tiveram resultados diferentes?
+
+Em um caso do Rio de Janeiro, o tribunal local examinou a perícia e afastou a inclusão da loja no rateio discutido. O STJ ressaltou os limites legais da convenção e entendeu que rever aquela conclusão exigiria reexaminar as provas.
+
+Já o Tribunal de Justiça do Paraná reconheceu a obrigação de contribuir em outro prédio. A convenção permitia às lojas o acesso aos serviços e o tribunal não identificou uso exclusivo por parte dos demais condôminos.
+
+Antes de levar a questão à assembleia, confira se a restrição aparece na convenção, na configuração física do prédio ou apenas no cadastro da portaria. Um erro na emissão do cartão de acesso pode pedir uma solução bem diferente.
+
+## Qual valor pedir para a administradora revisar?
+
+Suponha que o condomínio tenha dividido R$ 4 mil de manutenção entre todas as unidades e aplicado à loja uma participação de 3%. A parcela do elevador seria de R$ 120. Se o boleto total é de R$ 950, a discussão sobre o elevador deixa R$ 830 em outras despesas a conferir.
+
+Peça a memória de cálculo desse mês, a indicação dos equipamentos incluídos e a cláusula usada para distribuir o custo. Protocole o pedido antes do vencimento. A reclamação, por si só, não suspende a cobrança. Contribuições previstas na convenção ou aprovadas em assembleia e comprovadas por documentos podem ser cobradas em execução.
+
+Se a loja for alugada, há uma segunda conferência. O inquilino pode exigir a comprovação da previsão orçamentária e do rateio mensal das despesas ordinárias, como a manutenção do elevador.
+
+## Perguntas frequentes
+
+**O proprietário me repassou uma obra de modernização do elevador. Vale a mesma regra?**
+Peça o orçamento detalhado. Um contrato pode reunir conservação rotineira e instalação de novos equipamentos. Confira a natureza de cada serviço antes de aceitar o repasse integral.
+
+**A loja tem medidor de luz próprio. Isso resolve a discussão?**
+O medidor ajuda a identificar o consumo interno da loja. Verifique separadamente a energia e a manutenção dos equipamentos que atendem às áreas comuns.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 1.334, 1.336 e 1.340 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- STJ, AREsp 3.056.853/RJ, loja térrea e prova do benefício (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=07%2F04%2F2026&num_registro=202503676667)
+- TJPR, Apelação 0016023-60.2024.8.16.0001 (https://portal.tjpr.jus.br/jurisprudencia/j/4100000036129331/Ac%C3%B3rd%C3%A3o-0016023-60.2024.8.16.0001)
+- Código de Processo Civil, art. 784, X (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- Lei do Inquilinato, art. 23, XII e §§ 1º e 2º (https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm)
+
+## Leitura relacionada
+O aluguel da sala comercial durante uma obra do condomínio (https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/)
+Documentos para conferir antes de comprar uma loja (https://rumosadv.com.br/due-diligence-imobiliaria/)
+Locação comercial e obrigações do contrato (https://rumosadv.com.br/locacao-comercial/)
+Questões jurídicas sobre imóveis (https://rumosadv.com.br/imoveis/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/marca-oposicao-inpi-manifestacao/
 Atualizado em: 2026-12-13
 Resumo: Recebeu oposição ao pedido de marca no INPI? Confira a publicação na RPI, o prazo de manifestação e os documentos para analisar os argumentos.
@@ -11398,6 +11779,66 @@ Conteúdo informativo. Os documentos e o procedimento adequado dependem das circ
 - Prefeitura de Campinas — atualização cadastral do IPTU (https://portal-adm.campinas.sp.gov.br/servico/iptu-atualizacao-cadastral-nome-do-proprietario).
 
 - Prefeitura de Campinas — Certificado de Conclusão de Obras ou Habite-se (https://portal-adm.campinas.sp.gov.br/servico/emitir-certificado-de-conclusao-de-obras-ou-habite-se).
+
+---
+
+URL: https://rumosadv.com.br/artigos/medico-pj-clinica-atraso-repasse-convenio/
+Atualizado em: 2026-12-13
+Resumo: Compare a data do pagamento com a cláusula de repasse e calcule quanto a clínica já deve pelo trabalho do mês, mesmo com parte das guias em discussão.
+
+Honorários médicos (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# Sou médico PJ. Tenho que esperar o convênio pagar à clínica para receber meus honorários?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Você atendeu o mês inteiro. No dia do pagamento, o financeiro diz que a operadora ainda está analisando algumas guias. Por que isso atrasaria o pagamento dos turnos de valor fixo? Se o contrato marcou uma data fixa para os turnos, o atraso do convênio, por si só, não muda esse vencimento. Já o adicional por procedimento pode seguir outra regra.
+
+## O que a clínica se comprometeu a pagar?
+
+Procure no contrato entre a sua empresa e a clínica o trecho que liga o valor a uma data. “Até o dia 10 do mês seguinte aos atendimentos” e “até dez dias após o crédito da operadora” levam a contas diferentes. Confira também quem contratou o serviço, quem recebeu a nota fiscal e se existe outra condição, como a entrega do relatório mensal.
+
+Se o adicional depende do crédito da operadora, peça o demonstrativo que identifica a entrada do dinheiro e os itens ainda em análise.
+
+O Código Civil manda considerar a boa-fé, o comportamento das partes ao longo do contrato e a divisão de riscos acordada. Vale recuperar os fechamentos anteriores, sobretudo se a clínica começou a usar um critério diferente neste mês.
+
+## Quanto ficou em aberto no último fechamento?
+
+Suponha que a clínica e o médico tenham ajustado, para o mesmo mês, quatro turnos fixos de R$ 700 e uma remuneração adicional de 30% sobre o que a clínica receber por certos procedimentos.
+
+Os turnos somam R$ 2.800. Dos R$ 5 mil faturados pelos procedimentos, o convênio pagou R$ 4 mil e ainda analisa R$ 1 mil. Nesse exemplo, o adicional sobre o valor recebido é de R$ 1.200. Se os dois prazos já venceram e não há outros descontos, o total devido até aqui é de R$ 4 mil.
+
+Se a clínica depositou R$ 2.800 pelos turnos, restam R$ 1.200 vencidos. Os outros R$ 300 são uma previsão para acompanhar, caso a operadora aceite e pague os R$ 1 mil restantes.
+
+## Como pedir a conferência da diferença?
+
+No exemplo dos quatro turnos, o médico já pode fazer uma pergunta precisa ao financeiro.
+
+“Recebi o valor dos quatro turnos. No demonstrativo constam R$ 4 mil recebidos pelos procedimentos. Em qual data entrou esse crédito e em qual fechamento foi incluída a minha parte? Há previsão para a análise do saldo?”
+
+Peça uma versão do demonstrativo limitada aos lançamentos pertinentes. Em geral, os valores, as datas e as referências financeiras bastam para a primeira conferência. Evite encaminhar prontuários ou listas de pacientes para o setor de cobrança.
+
+Se a divergência persistir, reúna o contrato, o relatório de produção validado, as notas, os extratos e a troca de mensagens. Para uma dívida de valor definido e com vencimento certo, o atraso imputável ao devedor pode constituí-lo em mora no próprio vencimento. Na falta de termo, o art. 397 do Código Civil prevê interpelação judicial ou extrajudicial.
+
+## Perguntas frequentes
+
+**O convênio recusou uma guia. O desconto pode recair sobre mim?**
+Confira o motivo da recusa, quem ficou responsável pelo faturamento e o que o contrato prevê sobre descontos. Peça o resultado da contestação e confira se um valor recuperado entrou em fechamento posterior.
+
+**Só tenho o acordo por mensagens. O que vale guardar?**
+Preserve a conversa completa com a proposta aceita, os valores, o calendário, a identificação da contratante e os pagamentos anteriores. Uma nota isolada pode deixar dúvidas sobre as condições combinadas.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 113, 396, 397, 421-A e 422 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Lei Geral de Proteção de Dados Pessoais, arts. 5º, II, 6º, III, e 46 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+
+## Leitura relacionada
+O portal do convênio falhou no prazo de contestar uma glosa (https://rumosadv.com.br/artigos/glosa-convenio-portal-recurso-fora-do-ar/)
+Calcular o saldo depois de um pagamento parcial (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/)
+Quando o pagamento depende do aceite do contratante (https://rumosadv.com.br/artigos/pagamento-condicionado-aceite-cliente/)
+Notificação, protesto e execução na cobrança entre empresas (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
+Contratos empresariais de prestação de serviços (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -11751,6 +12192,7 @@ Para tratar do seu caso, veja o atendimento em Contratos de prestação de servi
 ## Qual situação faz a multa aparecer?
 Comece pelo fato que aciona a cobrança. A multa foi prevista para atraso de pagamento, descumprimento de uma obrigação ou encerramento antes de um prazo mínimo? Há regras diferentes para cada hipótese?
 Leia a cláusula junto com a proposta e os anexos. “Cancelamento” pode estar descrito em uma seção, enquanto a renovação e o aviso necessário aparecem em outra. Anote as referências cruzadas para não avaliar uma frase isoladamente.
+O cliente da consultoria ofereceu uma vaga direta? Confira a cláusula de contratação, o alcance da multa e quem pode autorizar a mudança (https://rumosadv.com.br/artigos/desenvolvedor-pj-cliente-consultoria-contratacao-direta/).
 
 ## Faça uma simulação com números
 Exemplo hipotético: um contrato prevê mensalidade de R$ 2.000, prazo de doze meses e multa de 20% sobre as parcelas restantes. Se restarem seis parcelas, a aplicação dessa fórmula resulta em R$ 2.400. É uma simulação da redação, não uma conclusão sobre a validade da cobrança.
@@ -11891,6 +12333,62 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/
+Atualizado em: 2026-12-13
+Resumo: Veja quando cabe abatimento do aluguel e como calcular os dias excedentes. Confira os documentos da obra e como registrar a perda de receita.
+
+Obras em sala comercial (https://rumosadv.com.br/locacao-comercial/) · Artigos (https://rumosadv.com.br/artigos/)
+# O condomínio vai fazer uma obra e preciso fechar a sala por duas semanas. Pago o aluguel inteiro?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A administração avisa que a obra já está paga. Para quem atende com hora marcada, a pergunta que ficou sem resposta é quanto vai custar deixar a sala fechada. Antes de cancelar a agenda, peça o cronograma da sua unidade e a descrição do serviço. O desconto previsto na Lei do Inquilinato para certos reparos urgentes não vale automaticamente para toda obra do condomínio.
+
+## Quem paga a instalação e quem responde pelo aluguel?
+
+Imagine que o condomínio vá instalar equipamentos de combate a incêndio. Na locação comercial comum, a instalação desses equipamentos pelo condomínio é uma despesa extraordinária que cabe ao locador. A manutenção rotineira de equipamentos de segurança segue outra regra.
+
+O aviso de instalação, sozinho, ainda deixa uma dúvida. Trata-se de reparo urgente de responsabilidade do locador ou de uma nova instalação planejada para o edifício? Se o comunicado mencionar uma exigência de autoridade pública, solicite o documento, o prazo e a explicação técnica sobre a necessidade de interromper o atendimento.
+
+Encaminhe a comunicação ao proprietário. Em caso de risco, siga as orientações de segurança desde logo. Discuta o ajuste do aluguel em paralelo.
+
+## Em uma obra de 14 dias, de onde saem os quatro dias de desconto?
+
+O art. 26 da Lei do Inquilinato obriga o locatário a permitir reparos urgentes que caibam ao locador. Nesse caso, se os reparos durarem mais de dez dias, cabe abatimento proporcional ao período excedente. Acima de trinta dias, o locatário pode encerrar o contrato.
+
+Suponha que o reparo urgente tenha durado 14 dias na sala e que o aluguel seja de R$ 6 mil. Usando um mês de 30 dias como exemplo, cada dia corresponde a R$ 200. Os quatro dias que excedem os dez iniciais representam R$ 800.
+
+A obra do prédio pode durar dois meses e passar pela sua sala em duas tardes. Guarde as ordens de serviço, as datas de início e conclusão na unidade e a liberação para voltar a atender. Se a instalação planejada ficar fora da hipótese do art. 26, negocie por escrito o período de fechamento e as condições de uso de outra sala.
+
+## O que aconteceu com os atendimentos já marcados?
+
+Numa agenda de 24 horários, talvez 18 clientes consigam voltar na semana seguinte. Anote quais atendimentos foram remarcados, quais se perderam e quanto custou alugar outro espaço. Para negociar, apresente uma relação sem dados pessoais dos clientes.
+
+Uma eventual indenização exige analisar a responsabilidade pela interrupção e a ligação entre a conduta e o prejuízo. Para estimar o lucro que razoavelmente deixou de entrar, confira o histórico de atendimentos e desconte os custos operacionais pertinentes. Somar os preços dos 24 horários superestimaria a perda.
+
+## Perguntas frequentes
+
+**Posso descontar os R$ 800 do próximo boleto por conta própria?**
+O valor é ilustrativo. Apresente o cálculo ao locador e peça a confirmação por escrito ou um boleto ajustado. Um pagamento parcial sem acordo pode gerar cobrança da diferença.
+
+**O prazo anunciado mudou duas vezes. Qual documento devo pedir?**
+Peça o cronograma atualizado por unidade e o registro do que a equipe executou em cada visita. Guarde também os avisos que exigiram o cancelamento da agenda.
+
+## Fontes oficiais e documentação
+
+- Lei do Inquilinato, arts. 22, 23 e 26 (https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm)
+- Código Civil, arts. 402 e 403, perdas e danos (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- STJ, EDcl no AREsp 1.784.804/SP, custos operacionais e lucros cessantes (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=08%2F05%2F2026&num_registro=202002894425)
+
+## Leitura relacionada
+Como conferir o rateio de despesas de uma loja térrea (https://rumosadv.com.br/artigos/loja-terrea-entrada-independente-rateio-condominio-elevador/)
+Locação comercial e proteção do ponto (https://rumosadv.com.br/locacao-comercial/)
+Como conferir o prazo para renovar a locação comercial (https://rumosadv.com.br/artigos/acao-renovatoria-aluguel-comercial-prazo-ponto/)
+Vistoria e devolução da sala comercial (https://rumosadv.com.br/artigos/devolucao-imovel-comercial-multa-rescisoria-vistoria/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/openai-api-organizacao-sem-proprietario/
 Atualizado em: 2026-12-13
 Resumo: Como localizar a responsabilidade por projetos, faturamento e continuidade da aplicação após a saída do desenvolvedor.
@@ -11999,13 +12497,13 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/pagamento-condicionado-aceite-cliente/
-Atualizado em: 2026-11-02
+Atualizado em: 2026-12-13
 Resumo: Contrato de serviço com pagamento após aceite: confira critérios, prazo de avaliação, correções e prova da entrega antes de assinar.
 
 Aceite e pagamento (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Meu pagamento depende do aceite do cliente: o que revisar?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 2 de novembro de 2026
+Publicado em 2 de novembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 ## Resposta curta
 
@@ -12018,6 +12516,8 @@ Para tratar do seu caso, veja o atendimento em Contratos de prestação de servi
 - Reúna contrato, escopo e prova da entrega ou disponibilização.
 - Envie pelo canal contratual um pedido de aceite ou de indicação objetiva das pendências.
 - Confira o prazo combinado e, se ele não existir, avalie notificação adequada com prazo compatível antes de declarar vencimento ou mora.
+
+Em clínicas, às vezes a data depende do crédito de uma operadora. Veja como calcular o repasse ao médico PJ quando há turnos fixos e honorários variáveis (https://rumosadv.com.br/artigos/medico-pj-clinica-atraso-repasse-convenio/).
 
 ## O que significa aceite no contrato?
 
@@ -13279,6 +13779,122 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/repasse-franquia-minimercado-condominio-retirada/
+Atualizado em: 2026-12-13
+Resumo: A rede aprovou o repasse. Confira quem autorizou o uso do espaço, o prazo de retirada e o que foi prometido na venda do minimercado.
+
+Repasse de franquia (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# Comprei uma franquia de minimercado e o condomínio pediu a retirada. E agora?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O e-mail da franqueadora diz “transferência aprovada”. A carta do síndico pede que você retire as geladeiras. Antes de responder, procure o documento que colocou o mercado dentro do prédio. Quem assinou pelo lado da loja? A autorização da rede, sozinha, não esclarece se a sua empresa pode continuar usando a área do condomínio.
+
+## O que a franqueadora aprovou?
+
+Ponha lado a lado o termo de aprovação, o contrato de compra e o acordo de uso do espaço. Circule o CNPJ e o endereço em cada um. Se você comprou mais de uma unidade, faça a conferência por condomínio.
+
+A Circular de Oferta de Franquia deve informar se há regras de transferência ou sucessão e, se houver, quais são. Veja o que a rede se comprometeu a verificar e que serviço a taxa de transferência remunerava.
+
+Imagine que o vendedor tenha cedido os equipamentos e o direito de operar com a marca. No contrato com o prédio, porém, há uma cláusula exigindo autorização por escrito para trocar o operador. Peça ao vendedor a autorização do condomínio e confira se ela identifica a sua empresa e a data em que você poderia assumir a operação.
+
+## O contrato do prédio passou para a minha empresa?
+
+Depende da estrutura da compra. Se você adquiriu as quotas e a mesma empresa continuou a operar, confira se o acordo trata de mudança de controle. Se comprou o estabelecimento para operar com outro CNPJ, a regra do art. 1.148 do Código Civil prevê a transferência dos contratos de exploração que não tenham caráter pessoal, salvo disposição em contrário. O artigo também prevê a possibilidade de rescisão por justa causa pelo terceiro em 90 dias contados da publicação da transferência.
+
+Confira a natureza do acordo. Quando há cessão de uma locação urbana sujeita à Lei do Inquilinato, a lei exige consentimento prévio e escrito do locador. Um termo de instalação de equipamentos em área comum pode ter outra natureza.
+
+Peça a ata que autorizou a instalação, se houver, e a decisão que fundamenta a retirada. O síndico representa o condomínio e deve observar a convenção, o regimento e as deliberações da assembleia.
+
+## O que registrar enquanto corre o prazo da carta?
+
+Responda pelo canal previsto no contrato. Confirme a data de recebimento, pergunte qual cláusula foi acionada e se há alguma pendência que possa ser corrigida. Se precisar de mais tempo para retirar o estoque, peça uma prorrogação por escrito. Acompanhe o prazo original enquanto aguarda.
+
+Guarde a oferta de venda, as mensagens sobre a continuidade do ponto e os avisos anteriores à compra. Faça um inventário das mercadorias, registre a validade dos perecíveis e obtenha orçamento de desmontagem e transporte. Esses documentos ajudam a separar despesas comprovadas de estimativas e a avaliar o que pode ser discutido com cada parte.
+
+## Perguntas frequentes
+
+**Posso pedir de volta a taxa de transferência?**
+Confira quem recebeu a taxa, o que prometeu em troca e o que efetivamente entregou. A perda do ponto, isoladamente, não resolve a questão da devolução.
+
+**A troca de síndico encerra o acordo?**
+A simples mudança de síndico não encerra por si só o contrato com o condomínio. Examine a vigência, as condições de saída e o fundamento da comunicação.
+
+## Fontes oficiais e documentação
+
+- Lei 13.966/2019, art. 2º, IX e XVII · Taxas e transferência da franquia (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13966.htm)
+- Código Civil, arts. 402, 403, 422, 1.148 e 1.348 · Contratos, prejuízos e poderes do síndico (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Lei do Inquilinato, art. 13 · Cessão da locação (https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm)
+
+## Leitura relacionada
+A rede precisa oferecer a próxima unidade ao franqueado? (https://rumosadv.com.br/artigos/franquia-preferencia-segunda-unidade-cidade/)
+Compra de uma empresa e riscos do trespasse (https://rumosadv.com.br/artigos/compra-venda-empresa-pme-trespasse-passivos-contrato/)
+Como ler a Circular de Oferta de Franquia (https://rumosadv.com.br/artigos/analise-juridica-cof-contrato-franquia-antes-assinar/)
+Devolução de imóvel comercial e prova da entrega (https://rumosadv.com.br/artigos/devolucao-imovel-comercial-multa-rescisoria-vistoria/)
+Assessoria jurídica empresarial (https://rumosadv.com.br/assessoria-empresarial/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/representante-comercial-desconto-comissao-cliente-inadimplente/
+Atualizado em: 2026-12-13
+Resumo: Veja como conferir dois pedidos no extrato de comissões e identificar quando a indústria está cobrando do representante a dívida do comprador.
+
+Representação comercial (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# A fábrica pode descontar a dívida de um cliente das minhas comissões de outras vendas?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se você é representante comercial autônomo, a fábrica não pode usar a inadimplência de um comprador como motivo suficiente para cobrar de você a dívida dele. Comece pelo extrato do mês. O pedido em aberto ficou sem comissão ou o financeiro tirou dinheiro de vendas que outros clientes já pagaram?
+
+## Dois pedidos ajudam a entender o desconto
+
+Pense numa representação com comissão de 4% e contrato em vigor. A loja A recebeu R$ 20 mil em mercadorias e deixou a fatura vencer. A loja B pagou integralmente uma compra de R$ 30 mil em maio.
+
+Em regra, o direito à comissão surge com o pagamento do pedido. Os R$ 800 da loja A podem estar pendentes. Se o comprador pagar depois, confira em qual extrato a venda entrou. Há situações específicas em que a lei afasta a remuneração, como a falta de pagamento por insolvência do comprador.
+
+A venda à loja B gerou R$ 1.200. Pela regra do art. 32, § 1º, da Lei 4.886/1965, a representada deve pagar a comissão até 15 de junho e encaminhar as cópias das notas fiscais correspondentes.
+
+Se o depósito foi de R$ 900 e o extrato traz um débito de R$ 300 pela dívida da loja A, você já sabe o que questionar. Nesse exemplo, há R$ 300 descontados de uma comissão devida e R$ 800 vinculados à fatura em aberto. Somar os dois valores como dívida vencida da indústria pode comprometer a cobrança.
+
+## O que acontece se assinei uma cláusula de garantia?
+
+Procure a frase que descreve o que você assumiu. Se a cláusula obriga o representante a garantir que o cliente pague, trata-se da chamada cláusula del credere, proibida pelo art. 43 da Lei de Representação Comercial. No REsp 1.784.914, o STJ também reconheceu a proibição nos contratos de agência ou de distribuição por aproximação.
+
+Essa distinção interessa a quem tem “distribuição” na capa do contrato. A empresa que intermedeia pedidos por conta da fábrica pode estar no campo dessa decisão. Quem comprou a mercadoria da indústria para revendê-la em nome próprio assumiu uma obrigação de compra que precisa ser examinada separadamente.
+
+Se o financeiro alega que o representante causou um prejuízo, peça que identifique a conduta atribuída a ele e os documentos que sustentam a acusação. O art. 37 restringe a retenção de comissões devidas a hipóteses que exigem motivo justo para a rescisão e têm finalidade de ressarcimento ou compensação.
+
+## O que pedir ao financeiro antes de fechar o mês?
+
+Anote os números das duas notas, a data em que o comprador pagou e o código do desconto. Se houve adiantamento em mês anterior, confira o comprovante para saber qual pedido gerou o crédito inicial.
+
+Uma pergunta que ajuda a esclarecer o lançamento é “Os R$ 300 debitados na comissão da loja B correspondem à recuperação de algum adiantamento que recebi ou ao saldo que a loja A ainda deve à fábrica? Podem enviar o cálculo e o documento de origem?”
+
+Se o desconto se repetir, some os débitos mês a mês e desconte os valores já devolvidos. Ao receber uma proposta de acerto, confira se a quitação alcança só os pedidos da planilha ou também as vendas que ainda vão vencer.
+
+## Perguntas frequentes
+
+**Se a empresa chama o desconto de estorno, a análise muda?**
+O nome sozinho explica pouco. Confira se algum valor foi antecipado, qual venda originou o crédito e se houve pagamento, cancelamento ou devolução da mercadoria.
+
+**A mesma regra vale para um vendedor com carteira assinada?**
+O exemplo trata de representação comercial autônoma. Com vínculo de emprego, a análise segue a legislação trabalhista e deve considerar os recibos salariais e as regras de comissionamento.
+
+## Fontes oficiais e documentação
+
+- Lei 4.886/1965, arts. 32, 33, 35, 37 e 43 (https://www.planalto.gov.br/ccivil_03/leis/l4886.htm)
+- STJ · Quarta Turma, REsp 1.784.914, garantia de pagamento na agência e distribuição por aproximação (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/08072024-E-vedada-a-pactuacao-da-clausula-del-credere-nos-contratos-de-distribuicao-por-aproximacao-ou-agencia-.aspx)
+
+## Leitura relacionada
+O fabricante vende mais barato ao cliente do distribuidor (https://rumosadv.com.br/artigos/distribuidor-fornecedor-vende-mais-barato-meu-cliente/)
+Como organizar uma cobrança com pagamentos parciais (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/)
+Cobrança de cliente empresarial e prova do crédito (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
+Cobrança empresarial (https://rumosadv.com.br/cobranca-empresarial/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/
 Atualizado em: 2026-12-13
 Resumo: Como funciona a retirada de sócio na sociedade limitada, o aviso prévio de 60 dias (CC art. 1.029), o cálculo de apuração de haveres (art. 1.031) e a responsabilidade por 2 anos.
@@ -13318,6 +13934,8 @@ Previsibilidade para quem sai e proteção do capital de giro para quem fica.
 Contrato social é omisso (caso mais comum em PMEs)
 Balanço especial de determinação na data da resolução da sociedade (CC, art. 1.031; CPC, art. 606), apurando ativos reais tangíveis e intangíveis menos passivos, com pagamento em dinheiro em até 90 dias após a liquidação.
 Risco de perícia judicial longa e disputa sobre fluxo de caixa descontado, passivos fiscais ocultos e capacidade de pagamento à vista.
+
+Quando o motivo da apuração é o falecimento do sócio, confira o que pedir ao contador antes de apresentar a declaração de haveres no inventário (https://rumosadv.com.br/artigos/inventario-declaracao-apuracao-haveres-quotas-socio-falecido/).
 
 ## 4 pontos que costumam virar processo após a saída
 
@@ -13830,6 +14448,119 @@ Quando é preciso esclarecer uma gestão e apurar seu resultado, identifique o p
 Prever uma rotina de informações no acordo de sócios (https://rumosadv.com.br/artigos/acordo-de-socios-clausulas-essenciais-pme/)
 Como apurar o valor da participação na saída (https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/)
 Direito societário para empresas (https://rumosadv.com.br/societario/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/socio-unico-faleceu-procuracao-digital-administrador-ltda/
+Atualizado em: 2026-12-13
+Resumo: Confira como pedir a procuração digital da limitada unipessoal na Receita e como nomear quem poderá assinar pela empresa enquanto o inventário corre.
+
+Sucessão na empresa (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
+# Meu pai era o único sócio da empresa e faleceu. Como regularizar a assinatura antes da partilha?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O escritório de contabilidade liga e diz que precisa de uma assinatura para resolver a folha. A família já tem o termo de nomeação do inventariante. Ele basta? Peça ao contador que mostre a tela em que parou. Autorizar o acesso a um serviço da Receita e assinar um contrato pela empresa exigem providências diferentes.
+
+## O que está escrito no último ato da Junta Comercial?
+
+Pegue o contrato social atualizado e procure também atos de nomeação em separado. Uma sociedade limitada pode ter um único dono e dois administradores. Se houver outro administrador em exercício, confira quais atos ele pode praticar sozinho e quais exigem assinatura conjunta.
+
+Vamos supor que seu pai fosse o único sócio e o único administrador de uma pequena fábrica. A contabilidade precisa transmitir informações de pessoal e o banco pede uma assinatura para liberar um pagamento. Há dinheiro na conta. O que falta é identificar quem tem poderes para cada ato.
+
+## Como dar acesso ao contador na Receita?
+
+Confira com o contador a validade da autorização anterior e quais serviços ela abrange. Se for preciso pedir uma nova procuração digital para uma limitada unipessoal ativa cujo responsável legal faleceu, a Receita Federal orienta informar o inventariante pelo evento 407 do Documento Básico de Entrada, o DBE. Nessa hipótese, o inventariante assina a solicitação de procuração digital.
+
+Se o sistema impedir a própria geração do DBE, salve a tela inteira com o motivo. A Receita orienta abrir o processo com a indicação “sem DBE” no lugar do código de controle e anexar o pedido por escrito e a imagem do impedimento. Guarde também o protocolo.
+
+A empresa tinha um segundo sócio, ainda que com uma participação mínima? Confira a orientação específica para sociedades com mais de um sócio antes de escolher o evento cadastral.
+
+## E quem pode assinar pela fábrica no banco?
+
+O termo comprova quem representa o espólio, o conjunto de bens e obrigações deixados pelo falecido. A nomeação para administrar a empresa exige decisão própria.
+
+O manual do Departamento Nacional de Registro Empresarial e Integração admite que o inventariante represente o espólio numa alteração contratual para nomear o novo administrador antes da partilha. Se houver ordem judicial que limite a atuação do inventariante, confira seu alcance antes de protocolar o ato. A representação é comprovada pelo termo ou pela escritura pública de nomeação. Pode ser escolhido o próprio inventariante ou outra pessoa física capaz e sem impedimento legal.
+
+Na minuta, localize o nome de quem representa o espólio no início do documento e a cláusula que designa o administrador. Peça ao banco a relação dos documentos necessários para atualizar os poderes de movimentação. Se a empresa ficou sem administração e há um impasse, o art. 49 do Código Civil permite ao interessado pedir ao juiz a nomeação de administrador provisório.
+
+## Perguntas frequentes
+
+**Nomear minha irmã administradora já transfere as quotas para ela?**
+A nomeação cuida da gestão. A transferência das quotas por sucessão exige documentação própria. Confira o alcance do ato antes de assiná-lo.
+
+**O que separar se a folha vence amanhã?**
+Reúna o ato societário atualizado, a certidão de óbito, o termo ou a escritura de nomeação, se houver, o aviso do banco e as mensagens de erro. Registre o valor e o vencimento de cada obrigação para avaliar a urgência.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 49, 49-A, 1.052, 1.060 e 1.061 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Receita Federal, procuração digital de pessoa jurídica após o falecimento do responsável legal (https://www.gov.br/receitafederal/pt-br/canais_atendimento/atendimento-virtual/ecac-falecidos/pj)
+- DREI, Manual de Registro de Sociedade Limitada, item 4.5, falecimento de sócio (https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/anexo-iv-limitada_compilada.pdf/%40%40download/file#page=75)
+
+## Leitura relacionada
+Como conferir o valor das quotas no inventário (https://rumosadv.com.br/artigos/inventario-declaracao-apuracao-haveres-quotas-socio-falecido/)
+Documentos para abrir o inventário (https://rumosadv.com.br/artigos/documentos-para-abrir-inventario/)
+Como recuperar a administração da página da empresa no Facebook após um falecimento (https://rumosadv.com.br/artigos/administrador-facebook-faleceu-pagina-empresa/)
+Administração e contratos societários (https://rumosadv.com.br/societario/)
+Inventário e partilha (https://rumosadv.com.br/inventario/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/software-reutilizar-funcionalidade-paga-por-cliente/
+Atualizado em: 2026-12-13
+Resumo: Veja como separar o programa original, a melhoria encomendada e as regras internas do cliente antes de incluir uma função na versão geral do software.
+
+Software sob encomenda (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+# Um cliente pagou por uma função nova no meu software. Posso oferecê-la aos demais?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Sua empresa fornece um sistema de vendas por assinatura. Uma loja pagou à parte para receber um alerta de estoque baixo. A função fez sucesso e agora a equipe quer liberar o alerta para toda a base. Antes de anunciar a novidade, recupere a proposta que a loja aprovou. Quem pagou pelo desenvolvimento pode ter direitos sobre o código novo, mesmo que a plataforma já fosse sua.
+
+## O que a loja comprou naquele orçamento?
+
+Leia a proposta junto com o contrato de assinatura, os anexos e a conversa em que o cliente aprovou a despesa. Em um pedido, a loja pode ter pago apenas para configurar um alerta que o sistema já oferecia. Em outro, pode ter encomendado um módulo inteiro de previsão de estoque.
+
+Quando o programa é desenvolvido na vigência de um contrato que prevê essa atividade ou em que ela decorre das tarefas assumidas, o art. 4º da Lei do Software atribui, em regra, os direitos ao contratante, salvo estipulação em contrário. A análise precisa identificar qual programa ou parte dele foi efetivamente desenvolvido por encomenda.
+
+O fato de a mensalidade e o desenvolvimento terem saído na mesma nota fiscal diz pouco sobre o que cada parte poderá explorar depois.
+
+## Como mostrar o que já existia na plataforma?
+
+Peça à equipe que recupere a versão anterior ao pedido e a primeira em que o cliente recebeu a mudança. Quem conhece o produto consegue montar um quadro simples com três colunas.
+
+- Na primeira, registre o que já funcionava, como a leitura do saldo de cada produto. Indique a versão e a documentação da época.
+- Na segunda, descreva o que a equipe programou para o pedido, como a rotina de envio dos alertas. Aponte as alterações correspondentes no histórico do código.
+- Na terceira, identifique o que veio da loja, como as margens de segurança por filial e os prazos negociados com fornecedores. Confira as obrigações de sigilo antes de usar esses dados em uma demonstração.
+A ideia de avisar que um produto está acabando, por si só, fica fora da proteção autoral. A forma como o programa foi escrito merece análise própria. Trocar o logotipo da loja na tela dificilmente resolve uma dúvida sobre o direito de reutilizar a rotina.
+
+## O que negociar se o cliente concorda em compartilhar a melhoria?
+
+Se a loja detiver os direitos sobre o módulo, descrevam em um aditivo qual versão a empresa de software poderá incorporar ao produto, alterar e disponibilizar a outros assinantes. Delimitem eventual exclusividade por segmento e prazo, a remuneração, o suporte e o destino das atualizações.
+
+Se a mudança for uma derivação autorizada de programa alheio, confira ainda o art. 5º da Lei do Software. Salvo ajuste contratual diferente, os direitos sobre a derivação, inclusive sua exploração econômica, cabem a quem recebeu autorização e a realizou. Verifique também os limites da licença do programa original.
+
+## Perguntas frequentes
+
+**O cliente passa a ser dono do sistema inteiro?**
+O pagamento por uma melhoria isolada, por si só, não transfere o produto anterior. A proposta, as cláusulas de titularidade e o histórico de versões ajudam a delimitar o que entrou na negociação.
+
+**Se eu usar meu próprio computador, o código fica comigo?**
+Isso, sozinho, não resolve. Também importa saber se o desenvolvimento fazia parte do serviço contratado e quais recursos e informações foram usados.
+
+## Fontes oficiais e documentação
+
+- Lei 9.609/1998, arts. 2º, 4º, 5º, 6º e 9º (https://www.planalto.gov.br/ccivil_03/leis/l9609.htm)
+- Lei 9.610/1998, arts. 7º, XII e § 1º, e 8º, I (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm)
+
+## Leitura relacionada
+Quais cláusulas revisar num contrato de software e SaaS (https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/)
+Como documentar um pedido que mudou o escopo do projeto (https://rumosadv.com.br/artigos/escopo-retrabalho-contrato-servicos/)
+Entrega do aplicativo e acesso ao repositório de código (https://rumosadv.com.br/artigos/aplicativo-entregue-sem-codigo-fonte-repositorio/)
+Contratos de desenvolvimento e prestação de serviços (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
 Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
