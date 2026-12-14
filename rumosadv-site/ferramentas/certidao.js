@@ -62,10 +62,10 @@ el('dados').onsubmit=e=>e.preventDefault();
 el('dados').addEventListener('input',e=>{if(e.target.type==='checkbox')refresh();else render()});
 el('demo').onclick=()=>{
  if((+val('pedido')||+val('fato')||+val('origem')||val('data')||el('lista').querySelector(':checked'))&&!confirm('Trocar a lista atual pelo exemplo?'))return;
- el('dados').reset();el('pedido').value=1;el('origem').value=3;el('fato').value=1;
+ HTMLFormElement.prototype.reset.call(el('dados'));el('pedido').value=1;el('origem').value=3;el('fato').value=1;
  render(true);el('i0').checked=el('i7').checked=true;refresh();el('demoMsg').textContent='Exemplo fictício. Use Limpar para iniciar a sua lista.';
 };
-el('reset').onclick=()=>{el('dados').reset();el('demoMsg').textContent='';render(true)};
+(el('limpar') || el('reset')).onclick=()=>{HTMLFormElement.prototype.reset.call(el('dados'));el('demoMsg').textContent='';render(true)};
 el('print').onclick=()=>window.print();
 el('save').onclick=()=>{
  const lines=[document.querySelector('h1').textContent,el('demoMsg').textContent,...Array.from(el('saida').querySelectorAll('h2,h3,p,li'),t=>(t.tagName==='LI'?'• ':'')+t.textContent+(t.querySelector('a')?' — '+t.querySelector('a').href:'')),document.querySelector('[rel=canonical]').href];
