@@ -56,3 +56,15 @@ descreva o risco ao Rod e aguarde a resposta dele, sem alterar o site.
   passa a bloquear (STRICT=1) por decisão do Rod.
 - **Motivo:** o estilo das ferramentas nasceu sem passar por nenhuma regra visual e ficou
   destoando do restante do site.
+
+## D-004 — Humanização antes da curadoria externa
+
+Decisão de 14/12/2026. Vale para qualquer artigo destinado a aprovação, curadoria ou publicação por terceiros, inclusive Migalhas, Jusbrasil, portais setoriais e suas versões traduzidas. Revise também a mensagem de apresentação e o anexo efetivo.
+
+1. Confira o público, as regras editoriais, o ineditismo e as exigências do veículo sobre autoria e uso de IA.
+2. Reescreva a abertura a partir de uma situação concreta. Explicite a tese, corte clichês e repetições e use a linguagem do leitor. Não invente experiências, opiniões pessoais, casos ou falas do autor.
+3. Faça uma segunda leitura crítica da versão final. Confira naturalidade, originalidade, precisão jurídica, fontes primárias, datas e sigilo. Destaque para Rodrigo as afirmações em primeira pessoa que dependem de validação.
+4. Quando houver avaliador gratuito adequado ao idioma e à confidencialidade, registre o resultado real e suas limitações. Caso contrário, registre a triagem automatizada como pendente. Pontuação não prova autoria nem substitui revisão. Não exponha inéditos ou dados privados a serviços externos sem autorização.
+5. Registre em controle privado o veículo, a versão, a data, os ajustes e as pendências. Mantenha o texto como rascunho até concluir a revisão editorial. Se mudar o texto, revise a versão que será submetida. Só envie ou submeta com autorização expressa de Rodrigo.
+
+Não coloque inéditos, dados de clientes ou relatórios privados neste repositório público.
