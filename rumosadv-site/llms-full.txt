@@ -1270,6 +1270,8 @@ Qual é a sua situação
 
 Clique no card que mais se aproxima da situação da empresa — a mensagem abre no WhatsApp já com o contexto pronto. Resposta direta do advogado.
 
+A certidão não saiu depois de pagar ou parcelar? Confira os documentos e o canal de atendimento fiscal (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/). Se a exigência veio de um pregão, veja o prazo aplicável a ME e EPP (https://rumosadv.com.br/artigos/licitacao-me-epp-certidao-fiscal-prazo/).
+
 Sua situação não está aqui? ou mande pelo formulário.
 
 A cobrança é de banco ou fornecedor? Veja a página de defesa em execução para empresas (https://rumosadv.com.br/execucao/).
@@ -1811,12 +1813,12 @@ Envie o número do processo. Em até 48h úteis você recebe o diagnóstico e o 
 ---
 
 URL: https://rumosadv.com.br/ferramentas/
-Resumo: Organize a revisão da CAPAG, compare orçamentos de inventário, confira a metragem da casa ou resolva uma pendência de acesso digital.
+Resumo: Confira documentos da empresa e do imóvel, compare orçamentos de inventário ou organize a recuperação de acessos digitais.
 
 Guias práticos · Rumos Advocacia
 
 # Ferramentas para empresas e famílias
-Organize a revisão da CAPAG, compare orçamentos de inventário, confira a metragem da casa ou resolva uma pendência de acesso digital.
+Confira documentos da empresa e do imóvel, compare orçamentos de inventário ou organize a recuperação de acessos digitais.
 Dívida ativa · Pessoa jurídica
 
 ## A CAPAG ficou acima do que a empresa consegue pagar?
@@ -1829,7 +1831,11 @@ Abrir ferramenta → (https://rumosadv.com.br/ferramentas/comparar-orcamentos-in
 
 ## A casa tem uma metragem no IPTU e outra na matrícula?
 Compare as áreas construídas e veja o que perguntar ao banco, ao cartório e à prefeitura antes de combinar a data da venda.
-Abrir ferramenta → (https://rumosadv.com.br/ferramentas/area-construida-iptu-matricula/)
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/area-construida-iptu-matricula/)Empresas · Certidão federal
+
+## A certidão federal da empresa não sai. O que falta conferir?
+Já pagou a guia ou parcelou a dívida? Separe os comprovantes e veja onde conferir a pendência antes de responder ao banco ou ao órgão da licitação.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/)
 
 ## Ativos digitais
 Ferramentas digitais em Português · English (https://rumosadv.com.br/en/tools/) · Español (https://rumosadv.com.br/es/herramientas/)
@@ -7502,15 +7508,19 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/empresa-certidao-negativa-impedimento/
-Atualizado em: 2026-10-18
-Resumo: Não conseguiu emitir a certidão da empresa? Identifique a certidão exigida, consulte as pendências e diferencie CND de positiva com efeitos de negativa.
+Atualizado em: 2026-12-13
+Resumo: Confira o que fazer quando a CND federal da empresa não sai após pagamento ou parcelamento e como distinguir uma pendência na Receita de uma inscrição na PGFN.
 
 Regularidade fiscal (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
-# Certidão fiscal federal da empresa não sai: como identificar a pendência
+# Certidão negativa federal do CNPJ não sai mesmo após o pagamento?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
+Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
-Um cliente ou órgão público exigiu certidão e sua empresa não conseguiu emiti-la? Primeiro confirme qual documento foi pedido. Este roteiro trata principalmente da certidão federal conjunta, que não substitui automaticamente as certidões estadual, municipal, trabalhista ou de regularidade do FGTS.
+Você pagou o DARF, o débito sumiu da consulta e o banco continua esperando a certidão. Antes de emitir outra guia, abra o relatório fiscal atualizado e confira se o que bloqueia a emissão é mesmo o valor que acabou de pagar.
+
+Se ainda não tentou, peça a certidão federal no portal oficial (https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal). Se houve recusa, consulte as pendências fiscais (https://www.gov.br/pt-br/servicos/consultar-dividas-e-pendencias-fiscais) e guarde a mensagem com a data. Para conversar com o contador, monte sua lista de comprovantes (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/).
+
+Este guia trata da certidão conjunta da Receita Federal e da Procuradoria-Geral da Fazenda Nacional (PGFN). Para FGTS, débitos trabalhistas, estaduais ou municipais, confirme o órgão indicado no pedido.
 
 ## O que fazer primeiro
 
@@ -7524,7 +7534,7 @@ A certidão conjunta da Fazenda Nacional retrata a situação perante Receita Fe
 
 ## CND e positiva com efeitos de negativa são diferentes?
 A certidão negativa comprova a regularidade fiscal perante o órgão emissor. A positiva com efeitos de negativa tem os mesmos efeitos legais da negativa, embora registre créditos existentes. O art. 206 do CTN inclui valores ainda não vencidos, dívida em cobrança judicial com penhora efetivada e créditos cuja cobrança esteja suspensa por hipótese legal. Um parcelamento regularmente concedido pode ser relevante para essa análise, mas os demais apontamentos também precisam ser conferidos. A certidão não garante aprovação na contratação, que pode exigir outros documentos.
-Ter dívida não exige sempre quitar tudo antes de obter a certidão. Um parcelamento regularmente concedido, por exemplo, pode suspender a exigibilidade do crédito e permitir certidão positiva com efeitos de negativa, desde que não existam outros impedimentos. O simples protocolo do pedido não basta: confira se o parcelamento já foi efetivado e se as demais pendências foram resolvidas.
+O simples protocolo de um pedido de parcelamento não basta. Confira se o parcelamento já foi efetivado e se as demais pendências foram resolvidas.
 
 ## Monte um quadro por pendência
 Para cada apontamento, registre tributo ou obrigação, período, valor, órgão responsável e situação atual. Separe pagamento não reconhecido, declaração pendente, discussão administrativa, inscrição em dívida ativa e processo judicial.
@@ -7534,10 +7544,31 @@ Associe os documentos: comprovante, recibo da declaração, decisão, extrato da
 A providência depende do diagnóstico. Se a cobrança já foi paga, compare os dados do pagamento com os do débito, como código, período e identificação do contribuinte: é isso que se precisa esclarecer ao conferir sua vinculação. Declaração ausente exige verificar a obrigação; dívida discutida exige examinar os efeitos do procedimento ou da decisão.
 Não escolha parcelamento apenas porque há pressa. Compare a pendência com os documentos e avalie os efeitos da adesão antes de reconhecer um débito que pode estar incorreto. A atuação contábil e a jurídica podem ser necessárias em pontos diferentes.
 
-## Existe uma contratação com data marcada
-Organize a análise pelo prazo real e preserve a comunicação de quem exigiu o documento. Se houver prova da regularidade, mas a emissão federal continuar bloqueada, consulte Comprovar regularidade fiscal para liberar emissão de certidão (https://www.gov.br/pt-br/servicos/comprovar-regularidade-para-liberar-emissao-de-certidao). A página oficial orienta o pedido por processo digital quando a liberação não ocorre automaticamente ou depende de comprovação adicional. Essa providência não substitui a resolução das pendências efetivamente existentes.
-Exemplo hipotético: o relatório aponta um débito, mas a empresa apresenta comprovante de pagamento com código diferente do informado na cobrança. Antes de pagar novamente, é necessário entender a vinculação e o procedimento cabível.
-Uma eventual providência judicial exige avaliação própria. Não há garantia de emissão imediata nem de aprovação da empresa pelo contratante, que pode exigir outros documentos.
+## Paguei ou parcelei. Quando a certidão fica disponível?
+
+A Receita Federal informa que a liberação automática ocorre entre dois e cinco dias após a regularização. A data do pagamento e a da regularização podem ser diferentes. Se o banco deu prazo até amanhã, confirme hoje o que ainda consta no relatório. Esse intervalo de processamento não altera a data combinada com o banco.
+
+Imagine que o financeiro pagou uma guia de março e a cobrança que sobrou se refere a abril. As duas têm o mesmo valor. Olhar apenas o extrato bancário pode levar a empresa a contestar a cobrança errada. Compare também código de receita, período e identificação do contribuinte.
+
+### Quando a pendência está na Receita Federal
+
+Se a liberação automática falhou ou a situação exige comprovação adicional, a Receita orienta abrir um processo digital para comprovar a regularidade (https://www.gov.br/pt-br/servicos/comprovar-regularidade-para-liberar-emissao-de-certidao). Relacione o documento ao apontamento específico. Guarde o protocolo e acompanhe o resultado.
+
+### Quando a pendência está na PGFN
+
+O pedido de liberação de pendência na PGFN (https://www.gov.br/pt-br/servicos/liberar-emissao-de-certidao-de-regularidade-fiscal-perante-a-pgfn) atende aos casos em que todos os impedimentos sob a gestão da Procuradoria são comprovadamente indevidos. Há situações com procedimento próprio.
+
+- Decisão judicial que suspende a exigibilidade ou depósito judicial integral ainda sem reconhecimento no sistema. A PGFN orienta usar o Pedido de Revisão de Dívida Inscrita (PRDI).
+
+- Garantia integral e suficiente aceita na execução fiscal. A orientação é solicitar a averbação da garantia.
+
+Se houver registros tanto na Receita quanto na PGFN, confira o resultado de cada um. O desaparecimento de uma linha do relatório pode deixar a outra pendente.
+
+## O banco ou o contratante já marcou uma data
+
+Peça a exigência por escrito. Se você recebeu uma certidão positiva com efeitos de negativa, confira o CNPJ, a validade e o órgão emissor. Em caso de recusa, peça a indicação do requisito que o documento deixou de atender. A regularidade fiscal é apenas uma das questões que o banco pode avaliar.
+
+Se for uma licitação, guarde também a ata e as mensagens do sistema. Para microempresas e empresas de pequeno porte, veja quando começa o prazo de regularização no pregão (https://rumosadv.com.br/artigos/licitacao-me-epp-certidao-fiscal-prazo/).
 
 ## Perguntas frequentes
 
@@ -7556,6 +7587,7 @@ O pedido, isoladamente, não comprova o atendimento dos requisitos. É preciso v
 - CTN — arts. 151, 205 e 206 (https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm)
 - Receita Federal — consultar dívidas e pendências fiscais (https://www.gov.br/pt-br/servicos/consultar-dividas-e-pendencias-fiscais)
 - Receita Federal — comprovar regularidade fiscal para liberar emissão de certidão (https://www.gov.br/pt-br/servicos/comprovar-regularidade-para-liberar-emissao-de-certidao)
+- PGFN — liberação de pendência, revisão e averbação de garantia (https://www.gov.br/pt-br/servicos/liberar-emissao-de-certidao-de-regularidade-fiscal-perante-a-pgfn)
 
 ## Leitura relacionada
 
@@ -10091,6 +10123,80 @@ Até 5 anos, contados de cada desconto, e só a partir da data de início da doe
 - Dívidas do falecido e herança (https://rumosadv.com.br/artigos/dividas-falecido-heranca-documentos/)
 - Documentos para abrir o inventário (https://rumosadv.com.br/artigos/documentos-para-abrir-inventario/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/licitacao-me-epp-certidao-fiscal-prazo/
+Atualizado em: 2026-12-13
+Resumo: Veja quando começam os cinco dias úteis para regularizar a documentação fiscal no pregão, como conferir os limites do benefício e o que guardar da sessão.
+
+Regularidade fiscal (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
+# Minha empresa venceu o pregão com restrição fiscal. Qual é o prazo da ME ou EPP?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A sessão terminou e o contador avisa que a certidão federal ainda não saiu. Abra a ata do pregão e localize a declaração de vencedor. É esse registro que você precisa conferir antes de contar os dias.
+
+Para a microempresa ou empresa de pequeno porte que tem direito ao tratamento favorecido, a Lei Complementar 123 prevê cinco dias úteis para regularizar a documentação fiscal e trabalhista, a partir da declaração de vencedor. A Administração pode prorrogar por mais cinco dias úteis. A prorrogação depende de decisão.
+
+## Qual mensagem marca o início do prazo?
+Imagine uma fornecedora de Campinas que terminou a etapa de lances em primeiro lugar na segunda-feira. Na quarta, depois da análise da proposta e da habilitação, o sistema registrou a declaração de vencedora. Nesse exemplo, a equipe deve usar o registro de quarta como referência para conferir a contagem. Guarde os dois eventos, com data e horário.
+
+Em licitações regidas pela Lei 14.133, a contagem em dias úteis considera os dias com expediente administrativo no órgão competente. A regra geral exclui o dia do começo e inclui o do vencimento. Confira a convocação e o calendário do órgão que conduz o pregão, especialmente se a sede da empresa fica em outro município.
+
+O aviso que chegou ao e-mail do contador pode ser posterior. Se o sistema mostrar um prazo diferente do que a equipe apurou, peça esclarecimento no canal oficial e preserve os registros antes de deixar passar a data mais próxima.
+
+## Preciso mandar a documentação mesmo com a restrição?
+Sim. A ME ou EPP deve apresentar a documentação exigida de regularidade fiscal e trabalhista, inclusive a que mostrar restrição. A lei permite sanar a restrição e exige a regularidade para a assinatura do contrato. Não conte com essa regra para omitir um documento, corrigir uma falha de qualificação técnica ou deixar de atender à convocação.
+
+Há uma diferença importante entre uma certidão positiva simples e uma positiva com efeitos de negativa. Esta última produz os mesmos efeitos da negativa, nos termos do art. 206 do CTN. Se o documento já saiu, leia o título por inteiro e confira se abrange a exigência do edital.
+
+## Toda empresa pequena pode usar esse prazo?
+Confira o enquadramento da empresa e os limites do art. 4º da Lei 14.133. O valor informado na proposta vencedora, sozinho, não resolve essa questão.
+
+- Para bens e serviços em geral, verifique o valor estimado do item. Em obras e serviços de engenharia, verifique o valor estimado da licitação. A lei compara esses valores com o teto de receita bruta para enquadramento como EPP.
+
+- Confira também a soma dos contratos que a empresa já celebrou com a Administração Pública no ano-calendário da licitação e a declaração exigida quanto ao limite legal.
+
+- Nas contratações com vigência superior a um ano, considere o valor anual para aplicar esses limites.
+
+## O que fazer enquanto a certidão não sai?
+Deixe uma pessoa acompanhando o pregão e outra conferindo a pendência com a contabilidade. A Receita informa um intervalo de dois a cinco dias para liberação automática após a regularização. Esse tempo de processamento corre independentemente do prazo da licitação.
+
+- No sistema do pregão, salve o edital, a ata, a declaração de vencedor, a convocação e os recibos de envio.
+
+- Com o contador, confira se a pendência é da Receita ou da PGFN. Separe o relatório atualizado, a guia, o comprovante e o extrato de eventual negociação. Para organizar esse trabalho, monte uma lista conforme o impedimento (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/).
+
+- Se precisar de prorrogação, registre o pedido antes do vencimento. Identifique o item, a pendência, o que foi feito e a prova disponível. Acompanhe a decisão no canal do certame.
+
+Não presuma que o protocolo fiscal interrompa o prazo da licitação. A falta de regularização no prazo aplicável pode levar à perda do direito à contratação. Se a empresa já tem uma decisão judicial, uma garantia ou uma certidão recusada, reúna também o documento e a justificativa de recusa para análise individual.
+
+## Perguntas frequentes
+
+**Fiquei em primeiro nos lances. O prazo já começou?**
+Confira na ata a declaração de vencedor. A primeira colocação ao fim dos lances, isoladamente, não demonstra que esse ato já ocorreu.
+
+**A prorrogação por mais cinco dias úteis é automática?**
+Não. A decisão cabe à Administração. Se precisar de mais tempo, justifique o pedido pelo canal do certame antes do vencimento e acompanhe a resposta.
+
+**Posso apresentar só o comprovante do pagamento?**
+O comprovante ajuda a demonstrar a providência adotada. Confirme no edital e na convocação qual prova de regularidade deve ser apresentada e acompanhe a emissão da certidão.
+
+**Essa regra vale para o prazo que meu banco deu?**
+O prazo especial da Lei Complementar 123 rege a participação em licitações públicas. Uma exigência privada de crédito tem de ser conferida com o próprio banco.
+
+## Fontes oficiais
+
+- Lei Complementar 123/2006, arts. 42 e 43 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm)
+- Lei 14.133/2021, arts. 4º e 183 (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm)
+- Tribunal de Contas da União — participação de ME e EPP (https://licitacoesecontratos.tcu.gov.br/4-5-2-4-participacao-de-microempresas-e-de-empresas-de-pequeno-porte-2/)
+- Código Tributário Nacional, art. 206 (https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm)
+- Receita Federal — comprovação da regularidade fiscal (https://www.gov.br/pt-br/servicos/comprovar-regularidade-para-liberar-emissao-de-certidao)
+
+## Leitura relacionada
+A certidão da empresa não sai mesmo após o pagamento (https://rumosadv.com.br/artigos/empresa-certidao-negativa-impedimento/)
+Atuação da Rumos em dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/)
+Conteúdo informativo. A análise de uma licitação depende do edital, dos atos do procedimento e da documentação apresentada.
 
 ---
 
