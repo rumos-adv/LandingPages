@@ -5269,13 +5269,13 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 ---
 
 URL: https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/
-Atualizado em: 2026-12-13
+Atualizado em: 2026-12-14
 Resumo: Como verificar um arquivo de saída do sistema, registrar o que falta e pedir ao fornecedor uma nova entrega com proteção dos dados pessoais.
 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 13 de dezembro de 2026
+Publicado em 13 de dezembro de 2026 · Atualizado em 14 de dezembro de 2026
 
 Quando o fornecedor envia um arquivo e a nova equipe não consegue recuperar os cadastros, confirme primeiro se o arquivo veio vazio, se exige uma ferramenta específica ou se inclui apenas parte dos módulos. O nome “backup completo” não permite saber o que pode ser restaurado.
 A empresa pediu o cancelamento na segunda e recebeu o arquivo na sexta. O acesso ao sistema termina hoje. Qual venda o financeiro consegue conferir em poucos minutos? Escolha uma que teve devolução parcial. Veja se a nota, o estorno e o valor líquido continuam ligados. Se o vínculo sumiu, registre o número do pedido e o campo que falta.
@@ -5293,8 +5293,13 @@ Leia a proposta, as condições válidas na contratação e a confirmação de c
 ## Exemplo de solicitação de correção
 “Recebemos o arquivo de saída em 12 de maio. A planilha de clientes contém apenas os cabeçalhos, embora o relatório de abril registre 842 cadastros ativos. A pasta de anexos não foi localizada. Pedimos a confirmação do período exportado, as instruções de leitura e a verificação desses dois itens.” Os números são ilustrativos.
 
-## A LGPD obriga a entregar todo o sistema?
-A LGPD disciplina o tratamento de dados pessoais. O alcance da entrega empresarial depende também do contrato e das funções de cada parte. Onde o fornecedor atua como operador, importam as instruções legítimas do controlador, a segurança da transferência e as regras de conservação ou eliminação após o tratamento.
+## A LGPD dá à empresa um botão universal de portabilidade?
+Não. O titular protegido pelo artigo 18 da LGPD é a pessoa natural a quem o dado pessoal se refere. A empresa que contratou o ERP pode ser controladora de dados de clientes, empregados e fornecedores, mas a base também contém notas, parâmetros, códigos internos e outros registros empresariais. O contrato e as instruções entre controlador e operador continuam decisivos para saber o que deveria sair do sistema.
+A LGPD não descreve um formato universal de migração entre ERPs. O direito de acesso do titular e a obrigação do operador de seguir as instruções do controlador não respondem, sozinhos, se a exportação inclui anexos, vínculos entre tabelas ou uma conversão para o programa concorrente.
+
+## O que pedir quando a exportação está incompleta?
+Troque o pedido genérico de “backup completo” por uma lista verificável. Identifique o módulo, o período, a quantidade esperada, o registro usado no teste e o campo ou anexo ausente. Pergunte também qual formato foi entregue, qual programa consegue abri-lo e se a conversão para outro sistema é um serviço diferente.
+Relatos públicos recentes mostram empresas pagando dois sistemas porque a saída trouxe só parte do histórico ou exigia manter a assinatura para consultar os dados. Esses relatos são sinais de problema, não prova de que todo fornecedor tenha a mesma obrigação. A resposta jurídica depende da proposta, dos termos vigentes, das funções de tratamento e do que a equipe consegue demonstrar que faltou.
 Atendimento jurídico da Rumos Advocacia
 A revisão jurídica pode especificar a entrega pendente, avaliar a necessidade de preservação temporária e distinguir falha de exportação, incompatibilidade de formato e recusa de cooperação.
 Para o primeiro contato, descreva a situação sem enviar senhas, códigos de acesso ou documentos de terceiros.
@@ -5302,7 +5307,7 @@ Para o primeiro contato, descreva a situação sem enviar senhas, códigos de ac
 
 ## Fontes para consulta
 
-- Lei Geral de Proteção de Dados Pessoais · arts. 16, 39 e 46 (https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm)
+- Lei Geral de Proteção de Dados Pessoais · arts. 5º, 18, 19, 39 e 46 (https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm)
 - Código Civil · art. 422, boa-fé na execução contratual (https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
 - ANPD · guia de agentes de tratamento (https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_agentes_de_tratamento_e_encarregado___defeso_eleitoral.pdf#page=25)
 Quando procurar um advogado para recuperar uma conta empresarial? (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/)
@@ -5914,6 +5919,65 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 - Lei Geral de Proteção de Dados (Lei nº 13.709/2018) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm).
 
 - Resolução CD/ANPD nº 2/2022 (https://www.gov.br/anpd/pt-br) (Regulamento de aplicação da LGPD para agentes de tratamento de pequeno porte).
+
+---
+
+URL: https://rumosadv.com.br/artigos/cliente-nao-paga-nao-retira-carro-oficina/
+Atualizado em: 2026-12-14
+Resumo: Como avisar que o carro está disponível, preservar a cobrança do conserto e tratar o veículo que continua no pátio sem recorrer à retenção.
+
+Cobrança empresarial (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
+# O carro está pronto, mas o cliente não paga nem retira. O que a oficina pode fazer?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 14 de dezembro de 2026
+
+A embreagem foi trocada, o teste terminou e o cliente responde que só terá dinheiro no fim do mês. A oficina precisa registrar duas coisas separadas desde já: o automóvel está disponível para retirada e o preço do serviço continua em aberto. Condicionar a entrega da chave ao Pix pode transformar uma cobrança documentada em uma disputa pela posse do carro.
+
+## Entregar o carro não significa dar quitação
+No REsp 1.628.385/ES, a Terceira Turma do STJ examinou um reparo autorizado que não foi pago. A oficina tinha a detenção do veículo para executar o serviço, não a posse de boa-fé exigida pelo artigo 1.219 do Código Civil. Por isso, a retenção do automóvel para forçar o pagamento foi afastada. O julgamento envolvia uma concessionária e uma empresa proprietária do carro. Ele não decidiu o valor de diárias de pátio nem autorizou a oficina a abandonar o bem na rua.
+A entrega pode ser registrada em um recibo que identifique o veículo, a data, quem recebeu a chave e o estado aparente do automóvel. Se houver saldo, escreva que a retirada não representa quitação do serviço. Não peça ao cliente que assine uma confissão diferente da ordem de serviço sem lhe dar oportunidade de ler e obter uma cópia.
+
+## Antes de cobrar, descubra quem autorizou e quem prometeu pagar
+A oficina deve juntar o orçamento, a ordem de serviço, as mensagens de aprovação e as notas das peças. Separe o proprietário do veículo, a pessoa que pediu o reparo e a pessoa ou empresa que assumiu o pagamento. Em consertos ligados a seguradora, condomínio, locadora ou frota, esses papéis podem pertencer a sujeitos diferentes.
+Quando o cliente é consumidor, o CDC exige orçamento prévio com mão de obra, materiais, condições de pagamento e datas de início e término. Depois de aprovado, ele vincula as partes e só pode ser alterado por negociação. Executar serviço sem orçamento e autorização expressa é prática vedada, ressalvadas as práticas anteriores entre as partes.
+Se apareceu um defeito adicional, a conversa precisa mostrar o que foi encontrado, quanto custaria e quem aprovou. Uma mensagem genérica como ‘pode fazer o necessário’ merece ser lida no contexto. Não a trate automaticamente como autorização para qualquer peça ou preço.
+
+## Como avisar que o veículo está pronto
+O aviso deve permitir a retirada de verdade. Informe o veículo, a data de conclusão, o endereço, os horários disponíveis e o nome de quem entregará a chave. Confirme também o saldo e o meio pelo qual a oficina enviará os documentos da cobrança.
+Um texto possível é: ‘O veículo placa final 23 está pronto e disponível para retirada a partir de 14 de dezembro, das 8h às 17h. O saldo do serviço é de R$ X, conforme a ordem de serviço Y. Se outra pessoa for retirar, responda com o nome e o documento. O valor em aberto será tratado separadamente.’ Adapte os dados ao caso real. Não use o exemplo para criar um prazo ou uma diária que não haviam sido combinados.
+Guarde a mensagem enviada, a confirmação de leitura e as respostas. Se o cliente comparecer, registre a entrega. Se ele não comparecer, anote a tentativa sem escrever que o carro foi ‘abandonado’ antes de avaliar os fatos.
+
+## A diária do pátio não nasce apenas porque o carro ficou parado
+Confira se o orçamento ou a ordem de serviço informavam o valor, o início e as condições da estadia. Um aviso posterior ajuda a demonstrar que o cliente soube da conclusão, mas não resolve sozinho toda discussão sobre uma cobrança que nunca foi combinada. O valor também pode ser questionado se for desproporcional.
+Enquanto o veículo permanece na oficina, continue registrando a guarda. Fotografe o estado externo, anote movimentações necessárias e restrinja o acesso às chaves. Colocar o automóvel na via pública, usar, desmontar ou vender por conta própria cria riscos que não desaparecem com a existência da dívida.
+
+## E se o cliente não retirar depois do aviso?
+Uma notificação formal pode repetir a disponibilidade para retirada, identificar o saldo e pedir uma resposta em prazo adequado ao caso. Se o impasse continuar, avalie com orientação jurídica a medida para entregar ou consignar a coisa e a cobrança do serviço. O Código Civil prevê consignação quando o credor não recebe a coisa no lugar, tempo e condição devidos, e o CPC disciplina a consignação de quantia ou coisa devida. A aplicação depende de quem deve receber o veículo e do que já foi oferecido.
+A cobrança pode seguir por notificação, protesto de título que preencha os requisitos legais ou medida judicial compatível com os documentos disponíveis. Orçamento, ordem de serviço e conversa de aprovação não têm sempre a mesma força executiva. Antes de escolher o procedimento, confira quem é o devedor e se houve contestação sobre preço, garantia ou autorização.
+
+## Perguntas frequentes
+
+**A oficina pode entregar o carro e continuar cobrando?**
+Sim. A retirada do veículo e a cobrança do serviço podem ser registradas separadamente. O recibo pode informar que a entrega não representa quitação do saldo, sem criar obrigação que não havia sido combinada.
+
+**Posso começar a cobrar diária depois de mandar uma mensagem?**
+O aviso comprova que o cliente soube que o carro estava pronto. A exigibilidade da diária depende também do que foi informado e aceito, do momento em que a cobrança começaria e da proporcionalidade do valor.
+
+**O cliente sumiu. Posso vender o carro para pagar a dívida?**
+Não faça a venda, o uso ou o desmonte por conta própria. Preserve o veículo, formalize a disponibilidade para retirada e avalie a solução de entrega ou consignação e a cobrança por via própria.
+
+## Fontes oficiais
+
+- STJ — REsp 1.628.385/ES, inteiro teor (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=29%2F08%2F2017&num_registro=201600067640)
+- Código Civil — arts. 335, II, 389, 422 e 1.219 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Código de Processo Civil — arts. 539 e seguintes (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- Código de Defesa do Consumidor — arts. 39, VI, e 40 (https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+
+## Leitura relacionada
+Cliente PJ não pagou: como organizar a notificação e a cobrança (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
+Ferramenta para conferir cobrança entre empresas com pagamento parcial (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/)
+Contratos de prestação de serviços para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Conteúdo informativo. A análise depende da ordem de serviço, da autorização, dos avisos enviados e das circunstâncias da guarda do veículo.
 
 ---
 
