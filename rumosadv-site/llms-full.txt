@@ -4287,18 +4287,24 @@ Material informativo. A orientação para um caso concreto depende dos documento
 ---
 
 URL: https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/
-Atualizado em: 2026-12-13
-Resumo: Como identificar o que ficou com a agência, organizar o contrato e pedir a transição sem perder campanhas ou histórico.
+Atualizado em: 2026-12-14
+Resumo: O que pedir à ex-agência para recuperar o acesso à Página e à conta de anúncios da Meta, inclusive quando há uma mensalidade em discussão.
 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # A agência não devolve o acesso ao portfólio da Meta. O que pedir?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 13 de dezembro de 2026
+Publicado em 13 de dezembro de 2026. Atualizado em 14 de dezembro de 2026.
 
 O contrato acabou. A loja continua publicando no Instagram, mas a nova agência não consegue administrar anúncios. Antes de pedir a devolução de “tudo”, descubra qual conta ficou inacessível e em qual portfólio ela está. A resposta muda se a agência era parceira de um ambiente da loja ou usava uma estrutura própria para atender vários clientes.
 
 ## Quem criou o ambiente de anúncios?
 Compare o nome e o identificador da conta nas faturas com os que aparecem nas configurações acessíveis. Procure o convite inicial, a proposta e o relatório da primeira campanha. Se a agência recebeu acesso como parceira, confira quem na empresa ainda consegue gerenciar permissões. Se o ambiente era compartilhado entre vários clientes, pedir controle integral pode expor dados de terceiros.
+
+## A agência pode bloquear meu acesso à Página do Facebook até eu pagar a mensalidade atrasada?
+O atraso, por si só, não dá à agência autorização para retirar um acesso que a empresa já tinha. Confira o que o contrato prevê para o atraso e para a entrega dos acessos ao fim do serviço. Uma cláusula que permite suspender a produção de anúncios não resolve, sozinha, quem pode administrar a Página.
+Imagine que a agência se recuse a devolver uma permissão enquanto houver uma fatura em aberto. Guarde a conversa inteira e o aviso da plataforma sobre a mudança, se houver. Em vez de pedir “o acesso à Meta”, descreva o que deixou de funcionar.
+“Até sexta-feira, eu conseguia gerenciar quem tinha acesso à Página [nome e ID]. Desde segunda, só consigo publicar. Peço que restabeleçam minha permissão anterior e confirmem a alteração por escrito. Se houver impedimento, qual é a cláusula ou a restrição da plataforma que se aplica a essa Página?”
+Em Maringá, uma agência trocou sem autorização o e-mail de acesso ao Instagram de um cliente. O contrato previa multa pelo atraso e não previa bloqueio. Ao rever o valor da indenização, a 5ª Turma Recursal do Paraná considerou a medida desproporcional naquele caso. O julgamento tratou do acesso ao perfil. Ficou fora da discussão a titularidade de um portfólio de anúncios usado por vários clientes.
 
 ## O que escrever no pedido de transição
 Um exemplo adaptável ao contrato é “Na transição prevista para [data], pedimos a identificação do portfólio e da conta usados nas campanhas de [marca], a indicação das permissões atuais e a habilitação do representante autorizado no que couber. Para itens que não possam ser transferidos, solicitamos a justificativa e a entrega dos relatórios contratados.” Guarde o comprovante do envio.
@@ -4323,6 +4329,8 @@ A fatura ajuda a demonstrar quem custeou a campanha. Compare-a com o contrato e 
 
 - Meta · gestão de acesso à Página do Facebook (https://pt-br.facebook.com/business/learn/lessons/facebook-creator-page-roles)
 - Código Civil, art. 422 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art422)
+- Código Civil, art. 476 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art476)
+- TJPR, 5ª Turma Recursal, processo 0002722-29.2023.8.16.0018, julgado em 21/10/2024 (https://portal.tjpr.jus.br/jurisprudencia/j/2100000029649151/Ac%C3%B3rd%C3%A3o-0002722-29.2023.8.16.0018)
 Quando procurar um advogado para recuperar uma conta empresarial? (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/)
 
 ## Guias relacionados
