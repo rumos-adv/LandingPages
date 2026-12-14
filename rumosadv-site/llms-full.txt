@@ -725,9 +725,11 @@ Resposta objetiva
 
 ## Cliente PJ não pagou contrato ou nota fiscal: qual é o primeiro passo?
 
-Quando a cobrança amigável do financeiro não funciona, o primeiro passo técnico é auditar os documentos da venda ou prestação de serviço e enviar uma notificação extrajudicial formal com prazo definido. Em muitos casos B2B, a notificação jurídica — combinada, quando cabível, com aviso de protesto ou proposta de termo de confissão de dívida com garantia — resolve o pagamento em dias, sem custas judiciais.
+Comece pelo que a empresa entregou, pelo preço combinado e pela data de pagamento. Confira a proposta, a prova de entrega e os extratos. Se o cliente questionou a qualidade ou pediu um abatimento, separe também a conversa em que vocês trataram disso.
 
-Se não houver pagamento nem acordo consistente, o tipo de documento que você possui define se cabe execução direta (mais célere), ação monitória ou ação de cobrança. Leia também o guia detalhado Cliente PJ não pagou nota fiscal ou contrato: notificação, protesto ou execução? (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/).
+Recebeu só uma parte? Calcule o saldo de cada entrega e confira a documentação (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/).
+
+Se não houver pagamento nem acordo consistente, a documentação e as características da dívida ajudam a definir se cabe execução direta, ação monitória ou ação de cobrança. Leia também o guia detalhado Cliente PJ não pagou nota fiscal ou contrato: notificação, protesto ou execução? (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/).
 
 Escalonamento técnico
 
@@ -765,7 +767,7 @@ Documentos disponíveis
 Via jurídica usual
 Cuidado essencial
 
-Contrato assinado (com 2 testemunhas ou assinatura eletrônica válida) + demonstrativo
+Instrumento particular que atenda ao art. 784, III e § 4º, do CPC, acompanhado do demonstrativo
 Notificação extrajudicial e, sem acordo, execução de título extrajudicial (CPC, art. 784, III e § 4º).
 Conferir se a prestação/entrega foi cumprida e se o valor é líquido e demonstrável por cálculo simples.
 
@@ -787,11 +789,11 @@ Perguntas frequentes
 
 **Nota fiscal vencida sem contrato assinado pode ser cobrada juridicamente?**
 
-Sim. A nota fiscal isolada não é título executivo extrajudicial, mas acompanhada do comprovante de entrega da mercadoria ou da prestação do serviço (canhoto, e-mails, aceite ou mensagens) permite notificação extrajudicial, protesto de duplicata quando preenchidos os requisitos legais e ação monitória (CPC, art. 700), que é mais rápida do que uma ação comum.
+Sim. Reúna a nota, a proposta, as mensagens de aprovação e a prova da entrega. Uma ação monitória pode ser considerada quando existe prova escrita sem força de título executivo (CPC, art. 700). Para protestar uma duplicata, confira a documentação e as condições específicas do título.
 
 **Quando vale começar pela notificação extrajudicial antes de entrar na Justiça?**
 
-Na maioria das cobranças B2B. A notificação formal assinada por advogado constitui o devedor em mora, delimita prazo curto para pagamento ou proposta, documenta a boa-fé do credor e frequentemente resolve o débito sem custas judiciais — ou prepara um termo de confissão de dívida com garantia sólida.
+A notificação ajuda quando há dúvida sobre o saldo, o vencimento ou a entrega. Se a obrigação for positiva, líquida e tiver vencimento definido, a mora pode decorrer do próprio atraso. Sem termo, o art. 397 do Código Civil prevê interpelação judicial ou extrajudicial. Confira também os prazos e as regras específicas do contrato.
 
 **Um contrato assinado eletronicamente serve para execução direta?**
 
@@ -799,7 +801,7 @@ Sim, desde que preencha os requisitos do art. 784 do Código de Processo Civil (
 
 **Qual a vantagem de assinar uma confissão de dívida antes de parcelar com cliente inadimplente?**
 
-Parcelar apenas por conversa de WhatsApp mantém o risco de discutir tudo do zero se o cliente voltar a atrasar. Um termo de confissão de dívida bem redigido consolida o valor líquido, prevê vencimento antecipado, multa e, quando cabível, garantia de sócio ou avalista — permitindo execução direta em caso de novo descumprimento.
+O termo ajuda a identificar quais faturas entram no acordo, o saldo depois dos pagamentos, os novos vencimentos e o que acontece em caso de atraso. A possibilidade de execução direta depende dos requisitos do título e da obrigação.
 
 **Vocês fazem pesquisa prévia de bens antes de ajuizar uma ação de cobrança?**
 
@@ -960,6 +962,8 @@ Resumo: Revisão e redação de contratos empresariais de prestação de serviç
 A Rumos revisa contratos de prestação de serviços que sua empresa recebeu e redige contratos do zero. Atendemos quem contrata o serviço e quem vai prestá-lo. Se já tem um contrato e quer examinar um ponto específico, basta contar o que aconteceu. O advogado identifica a cláusula. Saiba como funciona a revisão pontual de contratos (https://rumosadv.com.br/assessoria).
 
 ## Qual cláusula precisa de atenção?
+
+Vai trocar de sistema? Compare o aviso de saída, a renovação do ERP e a entrega da base de dados (https://rumosadv.com.br/ferramentas/cancelamento-erp-saas/).
 
 ## O que fazer hoje
 
@@ -1698,6 +1702,8 @@ Qual é a sua situação
 
 Clique no card que mais se aproxima da situação da empresa — a mensagem abre no WhatsApp já com o contexto pronto. Resposta direta do advogado.
 
+O banco reteve vendas de cartão? Confira quais repasses entraram no pagamento do capital de giro (https://rumosadv.com.br/ferramentas/capital-giro-recebiveis-cartao/).
+
 O banco cobrou no CPF do sócio? Organize as assinaturas e as datas do contrato (https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/).
 
 Conta da empresa já bloqueada? Veja como funciona a análise de bloqueio judicial de conta PJ. (https://rumosadv.com.br/bloqueio-judicial/)
@@ -1819,12 +1825,31 @@ Envie o número do processo. Em até 48h úteis você recebe o diagnóstico e o 
 ---
 
 URL: https://rumosadv.com.br/ferramentas/
-Resumo: Confira bloqueios bancários, cobranças e documentos fiscais. Compare custos de inventário, metragens do imóvel ou acessos a contas digitais.
+Resumo: Organize documentos de marca, contratos, recebíveis e cobranças. Confira também inventário, imóveis, bloqueios e acessos digitais.
 
 Guias práticos · Rumos Advocacia
 
 # Ferramentas para empresas e famílias
-Confira bloqueios bancários, cobranças e documentos fiscais. Compare custos de inventário, metragens do imóvel ou acessos a contas digitais.
+Organize documentos de marca, contratos, recebíveis e cobranças. Confira também inventário, imóveis, bloqueios e acessos digitais.
+
+## Marcas, crédito e contratos
+Marcas · INPI
+
+## Recebi uma oposição à minha marca. Que provas separo?
+Identifique a publicação e organize os documentos de acordo com o argumento de quem se opôs ao registro.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/oposicao-marca-inpi/)Capital de giro · Cartão
+
+## O banco reteve vendas de cartão. Onde entrou esse dinheiro?
+Compare a retenção no extrato da credenciadora com o que voltou ao caixa e o que o banco lançou no financiamento.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/capital-giro-recebiveis-cartao/)Cobrança · Cliente PJ
+
+## O cliente pagou uma parte. Quanto ficou em aberto?
+Confira o saldo de uma entrega e veja quais mensagens, comprovantes e documentos ajudam a explicar a cobrança.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/)Contratos · ERP e SaaS
+
+## O ERP renovou e o acesso aos dados vai acabar?
+Organize os avisos, confira a cobrança e veja se os arquivos recebidos permitem continuar o trabalho em outro sistema.
+Abrir ferramenta → (https://rumosadv.com.br/ferramentas/cancelamento-erp-saas/)
 
 ## Bloqueio e cobrança bancária
 Conta PJ · SISBAJUD
@@ -2932,6 +2957,8 @@ Frentes de atuação
 
 O pedido é uma etapa. A estratégia começa na análise do negócio e continua durante todo o processo. Clique no card mais próximo da sua situação — a mensagem abre no WhatsApp já com o contexto pronto.
 
+Já recebeu uma oposição? Confira o despacho e prepare a lista de documentos (https://rumosadv.com.br/ferramentas/oposicao-marca-inpi/).
+
 Sua situação não está aqui? ou mande pelo formulário.
 
 ## Conte um pouco sobre o seu projeto
@@ -3036,7 +3063,7 @@ O prazo é da autarquia e varia conforme a fila de exame e as intercorrências d
 
 **O que acontece se alguém apresentar oposição ao meu pedido?**
 
-A oposição é publicada na RPI e abre prazo para manifestação. Não significa indeferimento: significa que um terceiro apresentou razões contra o registro e que o INPI decidirá depois de ouvir os dois lados. O que compromete o pedido não é a oposição em si — é deixar o prazo de resposta passar em branco.
+Uma oposição é uma objeção de terceiro. A partir da notificação oficial, o depositante pode se manifestar em 60 dias. A manifestação é facultativa. O INPI examina o pedido mesmo que o depositante não responda. Confira o despacho na RPI e os argumentos apresentados antes de decidir.
 
 **Posso depositar o pedido sozinho?**
 
@@ -5093,6 +5120,8 @@ Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (ht
 Publicado em 13 de dezembro de 2026
 
 Quando o fornecedor envia um arquivo e a nova equipe não consegue recuperar os cadastros, confirme primeiro se o arquivo veio vazio, se exige uma ferramenta específica ou se inclui apenas parte dos módulos. O nome “backup completo” não permite saber o que pode ser restaurado.
+A empresa pediu o cancelamento na segunda e recebeu o arquivo na sexta. O acesso ao sistema termina hoje. Qual venda o financeiro consegue conferir em poucos minutos? Escolha uma que teve devolução parcial. Veja se a nota, o estorno e o valor líquido continuam ligados. Se o vínculo sumiu, registre o número do pedido e o campo que falta.
+Use a linha do tempo de cancelamento do ERP (https://rumosadv.com.br/ferramentas/cancelamento-erp-saas/) para registrar o aviso, a renovação e a data em que o acesso termina. Guarde o resumo junto com os testes de importação.
 
 ## O que a empresa precisava receber?
 Leia a proposta, as condições válidas na contratação e a confirmação de cancelamento. Procure cláusulas sobre acesso após a rescisão, prazo para solicitar cópia, formatos disponíveis, anexos e custos de migração. Uma cópia destinada a restaurar o sistema original pode ser diferente de uma exportação para outro programa.
@@ -5436,7 +5465,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-13
 Resumo: Quando cobrar cliente PJ inadimplente por notificação extrajudicial, protesto de duplicata, ação monitória (CPC art. 700) ou execução direta (CPC art. 784). Guia prático para PMEs.
 
 Cobrança B2B (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -5445,9 +5474,11 @@ Cobrança B2B (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https:
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 7 de dezembro de 2026
+Publicado em 7 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-Quando um cliente empresa deixa de pagar uma nota fiscal ou contrato, o caminho mais eficiente raramente é pular direto para um processo lento — mas também não é deixar meses correndo em mensagens informais. A escolha entre notificação extrajudicial, protesto, ação monitória ou execução de título extrajudicial depende de dois fatores concretos: quais provas documentais você tem e se o devedor ainda está operando com crédito ativo no mercado.
+O cliente pagou a entrada e deixou o restante para depois da entrega. Você entregou, emitiu a nota e agora ele diz que o serviço ficou pela metade. Antes de mandar uma cobrança, procure a mensagem em que vocês definiram o que seria entregue e o que autorizava a última parcela.
+
+Se o cliente pediu um desconto, confira se houve acordo e a qual etapa ele se refere. Confira o saldo da entrega e organize os comprovantes (https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/). A escolha entre notificar, protestar ou propor uma ação depende também do vencimento, das provas e das objeções do cliente.
 
 ## Comparativo: notificação, protesto, monitória ou execução
 
@@ -5457,14 +5488,14 @@ MedidaQuando usarBase legal e vantagem
 
 Notificação extrajudicial
 Primeiro passo formal após falha na cobrança amigável; ideal para preservar o histórico, fixar prazo curto (ex.: 5 dias) e forçar resposta do sócio ou jurídico do cliente.
-Constitui mora, gera prova de boa-fé e frequentemente destrava pagamento ou acordo sem custas judiciais.
+Documenta a cobrança, permite esclarecer divergências e pode constituir o devedor em mora, conforme a obrigação.
 
 Protesto em cartório
 Dívida líquida e incontroversa representada por duplicata (com nota fiscal + comprovante de entrega/serviço) ou contrato executivo, contra empresa ativa que depende de crédito.
 Lei nº 9.492/1997 e Lei nº 5.474/1968. Forte efeito prático de pressão comercial — exige conferência rigorosa para evitar protesto indevido.
 
 Execução de título extrajudicial
-Há título executivo pronto: contrato assinado com 2 testemunhas ou assinatura eletrônica válida (Lei 14.620/2023), confissão de dívida, cheque no prazo ou duplicata protestada com entrega.
+Há título executivo que representa obrigação certa, líquida e exigível. Confira as formalidades do documento, inclusive as do art. 784, III e § 4º, do CPC para o instrumento particular.
 CPC, art. 784 e art. 829: o devedor é citado para pagar em 3 dias, sob pena de bloqueio pelo SISBAJUD e penhora.
 
 Ação monitória
@@ -5483,7 +5514,7 @@ CPC, art. 700: mais célere que uma ação comum; se o réu não embargar em 15 
 
 ## Por que formalizar confissão de dívida quando o cliente pede prazo
 
-É muito comum o cliente responder à notificação pedindo parcelamento em 3 ou 6 vezes. Aceitar o acordo apenas por WhatsApp é arriscado: se o devedor pagar a primeira parcela e sumir, você volta à estaca zero. Ao formalizar um termo de confissão de dívida (com assinatura eletrônica válida, vencimento antecipado, multa e, quando cabível, aval do sócio), o crédito ganha força de título executivo (CPC, art. 784) para execução imediata em caso de novo atraso.
+Imagine que a nota seja de R$ 12.500, o cliente tenha pago R$ 5 mil e vocês tenham combinado um abatimento de R$ 500. Se o acordo partir do valor original da nota, vai incluir R$ 5.500 que já foram pagos ou abatidos. Mostre como chegaram aos R$ 7 mil de principal e identifique cada parcela no termo de confissão de dívida. Confira quem pode assinar pela empresa e quais formalidades o documento exige.
 
 A Rumos Advocacia, em Campinas/SP, apoia pequenas e médias empresas em todo o Brasil tanto em cobranças pontuais (cobrança B2B e notificações (https://rumosadv.com.br/cobranca-empresarial/)) quanto na revisão preventiva de contratos pela assessoria jurídica empresarial mensal (https://rumosadv.com.br/assessoria-empresarial/).
 
@@ -5495,11 +5526,11 @@ Cobrança B2B e notificações (https://rumosadv.com.br/cobranca-empresarial/)
 
 ### Posso executar diretamente uma nota fiscal não paga?
 
-A nota fiscal sozinha não é título executivo extrajudicial. Para execução direta, é preciso ter um título previsto no art. 784 do CPC — como contrato assinado (com duas testemunhas ou assinatura eletrônica válida), confissão de dívida ou duplicata acompanhada de protesto e comprovante de entrega. Sem título executivo, a via rápida é a ação monitória (CPC, art. 700).
+A nota fiscal sozinha não basta para executar. Confira se há título executivo e obrigação certa, líquida e exigível. No documento particular do art. 784, III, do CPC, verifique a assinatura do devedor e de duas testemunhas. Para o título eletrônico, a dispensa das testemunhas depende da integridade conferida por provedor de assinatura (§ 4º). Se houver prova escrita sem força executiva, avalie a ação monitória.
 
 ### É possível protestar duplicata ou nota fiscal sem aceite do cliente PJ?
 
-Sim, desde que acompanhada da prova de entrega da mercadoria ou da efetiva prestação do serviço e sem recusa motivada do comprador. A Lei das Duplicatas (Lei nº 5.474/1968, art. 15, II) e a Lei nº 13.775/2018 (duplicata escritural) admitem o protesto por falta de pagamento e a execução da duplicata não aceita quando reunidos protesto, comprovante de entrega e ausência de motivo legal de recusa. Sem esses requisitos, prefira notificação extrajudicial ou ação monitória (CPC, art. 700).
+É preciso distinguir a nota fiscal da duplicata. A duplicata pode ser protestada por falta de aceite, devolução ou pagamento, conforme o caso. Para executar uma duplicata de venda de mercadorias sem aceite contra o comprador, confira os requisitos cumulativos do art. 15, II, da Lei 5.474/1968. Eles incluem protesto, prova de entrega e recebimento e ausência de recusa regular pelos motivos legais. Em serviços, confira também a prova da efetiva prestação e do vínculo contratual.
 
 ### Protestar o boleto ou a duplicata sem conferir a entrega gera risco?
 
@@ -5511,7 +5542,7 @@ Em regra, dívidas líquidas constantes de instrumento público ou particular pr
 
 ### E se o cliente PJ quiser parcelar depois de receber a notificação?
 
-Formalize o parcelamento em um termo de confissão de dívida com valor líquido atualizado, vencimento antecipado em caso de novo atraso, multa e, sempre que possível, aval de um sócio. Assim, se houver novo descumprimento, a cobrança já segue por execução direta.
+Antes de aceitar as parcelas, confira o valor que o cliente reconhece e os pagamentos que já entraram. Registre saldo, datas, encargos e consequências do atraso. Uma confissão de dívida pode permitir execução se atender aos requisitos legais.
 
 Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A estratégia de cobrança depende dos documentos e do perfil de cada devedor.
 
@@ -6526,7 +6557,7 @@ Conteúdo informativo. A definição do procedimento depende dos documentos e da
 ---
 
 URL: https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-13
 Resumo: O que revisar antes de assinar contratos de software, SaaS, desenvolvimento ou inteligência artificial: propriedade intelectual, dados/LGPD, SLA, saída e responsabilidade.
 
 Tecnologia e LGPD (https://rumosadv.com.br/lgpd-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -6535,9 +6566,10 @@ Tecnologia e LGPD (https://rumosadv.com.br/lgpd-empresas/) · Artigos (https://r
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 7 de dezembro de 2026
+Publicado em 7 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-Antes de assinar um contrato de software, ERP, SaaS ou automação com inteligência artificial, a empresa precisa revisar seis pontos críticos: uso de dados para treino de IA, papéis na LGPD (controlador x operador), propriedade intelectual do que for customizado, níveis de disponibilidade (SLA), teto de responsabilidade e exportação integral dos dados em caso de cancelamento. Contratos de tecnologia costumam vir em minutas padronizadas que transferem quase todo o risco operacional para o cliente — ou deixam o fornecedor exposto a indenizações ilimitadas.
+Se a empresa encerrar o contrato na sexta, em qual sistema o financeiro vai trabalhar na segunda? Antes de contratar um ERP ou serviço de software por assinatura, peça uma exportação de teste. Confira o formato, os anexos, o custo da migração e por quanto tempo a equipe terá acesso aos arquivos.
+Se já existe uma data de saída, use o roteiro de cancelamento e teste de exportação (https://rumosadv.com.br/ferramentas/cancelamento-erp-saas/). As cláusulas sobre dados, propriedade intelectual, disponibilidade e responsabilidade também merecem atenção durante a contratação.
 
 ## Os 6 pontos críticos em contratos de software, SaaS e IA
 
@@ -7993,7 +8025,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/execucao-capital-de-giro-bloqueio-recebiveis-empresa/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-13
 Resumo: Empréstimo PJ de capital de giro executado, trava bancária de recebíveis de cartão ou cobrança contra avalistas: prazos no CPC, o que conferir no contrato e como defender o caixa.
 
 Execução bancária (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -8002,9 +8034,13 @@ Execução bancária (https://rumosadv.com.br/execucao/) · Artigos (https://rum
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 7 de dezembro de 2026
+Publicado em 7 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-Quando o banco ajuíza execução de empréstimo de capital de giro (em geral formalizado em CCB — Cédula de Crédito Bancário) ou aciona a trava de recebíveis de cartão, a prioridade imediata é controlar os prazos processuais e auditar o contrato e o demonstrativo de débito antes de qualquer assinatura de renegociação. Na execução de título extrajudicial, correm prazos curtos de 3 dias para pagamento, 15 dias para embargos à execução e 5 dias para impugnar bloqueio judicial no SISBAJUD (CPC, arts. 829, 854 e 915).
+A venda apareceu no relatório da maquininha, mas o dinheiro não entrou na conta. Abra o extrato da credenciadora e procure o repasse daquela data. Depois abra o demonstrativo da cédula de crédito bancário (CCB). Onde o banco registrou a parcela que reteve?
+
+Se uma parte voltou ao caixa e outra abateu o capital de giro, compare os lançamentos do mesmo repasse (https://rumosadv.com.br/ferramentas/capital-giro-recebiveis-cartao/). Confira a referência de cada baixa antes de aceitar o saldo de uma renegociação.
+
+Se já existe execução, leve a citação ao advogado enquanto confere os extratos. A citação para pagar, a contagem do prazo para embargos e a intimação de bloqueio judicial têm regras próprias (CPC, arts. 231, 829, 854 e 915).
 
 ## O que conferir na CCB de capital de giro e na trava de recebíveis
 
@@ -10392,15 +10428,17 @@ Conteúdo informativo. A avaliação depende dos documentos e das circunstância
 ---
 
 URL: https://rumosadv.com.br/artigos/marca-oposicao-inpi-manifestacao/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-13
 Resumo: Recebeu oposição ao pedido de marca no INPI? Confira a publicação na RPI, o prazo de manifestação e os documentos para analisar os argumentos.
 
 Registro de marcas (https://rumosadv.com.br/marcas/) · Artigos (https://rumosadv.com.br/artigos/)
 # Minha marca recebeu oposição no INPI: o que conferir e quais documentos reunir
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
+Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
-Oposição é a contestação de um terceiro ao pedido de registro de marca, e não seu indeferimento. A providência urgente é conferir a publicação na Revista da Propriedade Industrial: a manifestação do depositante tem prazo de 60 dias, com contagem própria explicada abaixo.
+Chegou um e-mail dizendo que outra empresa se opôs à sua marca? Procure o número do pedido na Revista da Propriedade Industrial. A publicação que abre o pedido a oposições e a que comunica uma oposição já apresentada são atos diferentes. É a segunda que importa para o prazo de 60 dias da manifestação do depositante.
+
+Antes de reunir notas e fotos, leia o que a outra empresa alegou. Se ela diz que o público pode confundir os produtos, uma página do catálogo da época talvez esclareça mais do que dezenas de comprovantes de venda. Use o roteiro de documentos para responder à oposição (https://rumosadv.com.br/ferramentas/oposicao-marca-inpi/) e marque o que já encontrou.
 
 ## O que fazer primeiro
 
@@ -10897,15 +10935,16 @@ Conteúdo informativo. A avaliação depende dos documentos e das circunstância
 ---
 
 URL: https://rumosadv.com.br/artigos/multa-saida-antecipada-contrato-servicos/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-13
 Resumo: Antes de assinar um contrato de serviços, confira multa, aviso prévio, renovação automática e a forma de calcular o custo de uma saída antecipada.
 
 Revisão de contratos (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Multa e saída antecipada: o que revisar antes de assinar um contrato de serviços
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
+Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
 Sua empresa vai contratar um serviço? O preço mensal não mostra sozinho quanto custará sair do contrato. Prazo mínimo, renovação, aviso prévio e multa podem alterar a conta quando o encerramento ocorre antes do previsto.
+Na saída de um sistema de gestão, peça ao fornecedor que detalhe a multa, as mensalidades e a exportação da base em linhas separadas. Depois compare as datas da cobrança com o aviso de saída e o corte do acesso (https://rumosadv.com.br/ferramentas/cancelamento-erp-saas/).
 
 Para tratar do seu caso, veja o atendimento em Contratos de prestação de serviços para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/).
 
@@ -11100,7 +11139,7 @@ Conteúdo informativo. A avaliação depende dos documentos e das circunstância
 ---
 
 URL: https://rumosadv.com.br/artigos/oposicao-marca-inpi-uso-indevido-google-ads-instagram/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-13
 Resumo: Recebeu oposição no INPI (prazo de 60 dias), notificação extrajudicial ou descobriu concorrente usando sua marca no Google Ads, Instagram ou marketplace? Veja como agir (Lei 9.279/1996).
 
 Marcas e INPI (https://rumosadv.com.br/marcas/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -11109,9 +11148,9 @@ Marcas e INPI (https://rumosadv.com.br/marcas/) · Artigos (https://rumosadv.com
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 8 de dezembro de 2026
+Publicado em 8 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-Tanto na defesa de um pedido de registro que recebeu oposição no INPI (prazo de 60 dias — Lei nº 9.279/1996, art. 158) quanto no combate a um concorrente que usa sua marca registrada no Google Ads, Instagram ou marketplace, a velocidade e a documentação técnica definem o resultado. Agir sem checar classes de Nice, precedência de uso ou sem preservar provas digitais costuma enfraquecer a posição da empresa.
+Uma empresa contestou seu pedido no INPI ou está usando o nome da marca em um anúncio? Na primeira situação, localize a notificação publicada na RPI e organize os documentos para a manifestação (https://rumosadv.com.br/ferramentas/oposicao-marca-inpi/). Na segunda, registre a data, o endereço do anúncio, o texto exibido e a página de destino. A análise do uso por um concorrente depende do contexto em que o público vê a marca.
 
 ## 4 cenários comuns e a medida técnica indicada
 
@@ -12023,15 +12062,16 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A redaç
 ---
 
 URL: https://rumosadv.com.br/artigos/renovacao-automatica-contrato-prazo-aviso/
-Atualizado em: 2026-10-28
+Atualizado em: 2026-12-13
 Resumo: Seu contrato renovou automaticamente? Confira vigência, prazo e canal do aviso, multa e condições de encerramento antes de calcular o custo de saída.
 
 Renovação de contratos (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Renovação automática de contrato: prazo, aviso e custo de saída
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 28 de outubro de 2026
+Publicado em 28 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Para saber se a renovação automática criou uma nova obrigação, confira três pontos: por quanto tempo o contrato foi prorrogado, como comunicar a saída e quais valores podem ser cobrados. Reajuste de preço e nova permanência mínima são questões distintas; uma cláusula de renovação não responde sozinha por todas elas.
+Em contratos de software, é comum o financeiro ter a cobrança e o responsável pelo sistema guardar o protocolo de saída. Reúna os dois na linha do tempo de renovação e cancelamento (https://rumosadv.com.br/ferramentas/cancelamento-erp-saas/). Confira quem recebeu o aviso e em que dia.
 
 Para tratar do seu caso, veja o atendimento em Contratos de prestação de serviços para empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/).
 

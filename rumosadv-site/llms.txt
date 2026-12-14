@@ -36,7 +36,7 @@
 - [Due Diligence Imobiliária no Brasil](https://rumosadv.com.br/due-diligence-imobiliaria/): Due diligence imobiliária antes de assinar contrato ou dar lance em leilão: auditoria de matrícula, certidões dos vendedores, débitos propter rem e revisão contratual. Dr. Rodrigo Moura Silva, OAB/SP 188.004.
 - [Biblioteca de documentos para gestão de ativos digitais](https://rumosadv.com.br/biblioteca/): Sete modelos para organizar a troca de agência, as permissões de acesso, a saída de gestores e a documentação de incidentes.
 - [Observatório Rumos de Ativos Digitais](https://rumosadv.com.br/observatorio/): Oito acórdãos do TJSP sobre Facebook, Instagram, WhatsApp Business e Mercado Livre. Compare a prova considerada e a questão decidida em cada recurso.
-- [Ferramentas para empresas e famílias](https://rumosadv.com.br/ferramentas/): Confira bloqueios bancários, cobranças e documentos fiscais. Compare custos de inventário, metragens do imóvel ou acessos a contas digitais.
+- [Ferramentas para empresas e famílias](https://rumosadv.com.br/ferramentas/): Organize documentos de marca, contratos, recebíveis e cobranças. Confira também inventário, imóveis, bloqueios e acessos digitais.
 - [Recuperação de acesso à Meta e ao Facebook](https://rumosadv.com.br/ferramentas/recuperar-acesso-meta/): Você consegue postar, mas não consegue convidar a nova agência? Identifique onde o acesso parou e o que conferir primeiro.
 - [Checklist de troca de agência](https://rumosadv.com.br/ferramentas/troca-de-agencia/): O convite chegou. A equipe conseguiu entrar na conta certa? Faça os testes com os dois times e saia da reunião com uma lista de pendências.
 - [Organizador de provas digitais](https://rumosadv.com.br/ferramentas/organizar-provas/): O aviso chegou de manhã e a loja corrigiu o anúncio à tarde. Qual versão ficou guardada? Monte uma linha do tempo com os documentos que explicam cada passo.
@@ -48,6 +48,10 @@
 - [SISBAJUD em vários bancos e conferência de valores](https://rumosadv.com.br/ferramentas/sisbajud-bloqueio-em-varios-bancos/): Some o que ainda está indisponível e compare com o limite da ordem. Separe o que já voltou à conta e o que foi transferido ao juízo.
 - [Simples Nacional 2027 · exclusão, indeferimento ou cancelamento](https://rumosadv.com.br/ferramentas/simples-nacional-exclusao-ou-indeferimento/): Um aviso de exclusão e a recusa de um novo pedido podem tratar da mesma dívida. Identifique o ato e separe as provas que o contador precisa conferir.
 - [Dívida da empresa no CPF · assinatura, aval e saída do sócio](https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/): Coloque a assinatura, a saída da sociedade e a renegociação em ordem. Veja quais documentos ajudam a entender por que o banco incluiu seu nome.
+- [Oposição no INPI e documentos para manifestação](https://rumosadv.com.br/ferramentas/oposicao-marca-inpi/): Identifique a publicação e organize os documentos de acordo com o argumento de quem se opôs ao registro.
+- [Capital de giro e conciliação de recebíveis de cartão](https://rumosadv.com.br/ferramentas/capital-giro-recebiveis-cartao/): Compare a retenção no extrato da credenciadora com o que voltou ao caixa e o que o banco lançou no financiamento.
+- [Cobrança entre empresas com pagamento parcial](https://rumosadv.com.br/ferramentas/cobranca-pj-pagamento-parcial/): Confira o saldo de uma entrega e veja quais mensagens, comprovantes e documentos ajudam a explicar a cobrança.
+- [Cancelamento de ERP e SaaS, renovação e exportação](https://rumosadv.com.br/ferramentas/cancelamento-erp-saas/): Organize os avisos, confira a cobrança e veja se os arquivos recebidos permitem continuar o trabalho em outro sistema.
 
 ## Páginas internacionais (EN / ES / IT / FR)
 
