@@ -1595,6 +1595,8 @@ Triagem Rápida
 
 Selecione o tipo de operação e a fase atual para abrir o WhatsApp com o contexto pronto.
 
+Se alguém vai assinar em nome do proprietário, confira os poderes de venda e de recebimento do preço antes de entregar o sinal (https://rumosadv.com.br/artigos/procuracao-exterior-vender-imovel-brasil/).
+
 1. Qual é o tipo de aquisição?
 
 Compra direta
@@ -1921,6 +1923,8 @@ Atendimento direto com o advogado · Sigilo profissional
 Qual é a sua situação
 ## Por onde começar a regularização
 Os exemplos abaixo ajudam a explicar o problema no contato com o escritório. Nenhum deles define, sozinho, qual procedimento será cabível.
+
+Imóvel alugado? Veja como proceder diante de aluguel em atraso e imóvel fechado (https://rumosadv.com.br/artigos/aluguel-atrasado-inquilino-sumiu-imovel-fechado/). Em reservas de férias, confira as medidas em caso de anúncio falso e sinal por Pix (https://rumosadv.com.br/artigos/falso-aluguel-temporada-pix-reserva/).
 
 O vendedor faleceu? Leia o que verificar antes de definir o caminho para a escritura. (https://rumosadv.com.br/artigos/vendedor-faleceu-sem-escritura-campinas/) Se a questão é a partilha de uma herança, veja também inventário em cartório (https://rumosadv.com.br/inventario/).
 
@@ -3947,7 +3951,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/acordo-de-socios-clausulas-essenciais-pme/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-13
 Resumo: Quais cláusulas são essenciais em um acordo de sócios de PME? Divisão de funções, pró-labore, voto de desempate, saída e apuração de haveres, não concorrência e sucessão.
 
 Direito societário (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -3956,9 +3960,11 @@ Direito societário (https://rumosadv.com.br/societario/) · Artigos (https://ru
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 7 de dezembro de 2026
+Publicado em 7 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Um acordo de sócios bem redigido para pequenas e médias empresas precisa resolver sete pontos que o contrato social padrão quase sempre omite: divisão real de funções, regra de pró-labore e lucros, alçadas e desempate, entrada e saída de sócios, fórmula e parcelamento da apuração de haveres, não concorrência e sucessão em caso de falecimento ou divórcio. Fazer esse documento enquanto os sócios estão alinhados custa uma fração do desgaste financeiro e operacional de discutir cada item na Justiça.
+
+Se o administrador já pediu a aprovação do balanço e faltam documentos, comece pela conferência de uma venda, do extrato e da baixa contábil (https://rumosadv.com.br/artigos/socio-sem-acesso-extratos-aprovacao-contas/).
 
 ## As 7 cláusulas essenciais do acordo de sócios
 
@@ -4240,6 +4246,60 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
 - O sócio saiu e ficou com o Instagram da empresa. Como organizar a entrega? (https://rumosadv.com.br/artigos/socio-saiu-empresa-controle-instagram/)
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/aluguel-atrasado-inquilino-sumiu-imovel-fechado/
+Atualizado em: 2026-12-13
+Resumo: Saiba como agir diante de aluguel em atraso, suspeita de abandono e falta de entrega das chaves. Entenda quando a caução afeta o pedido de despejo.
+
+Aluguel em atraso (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
+# O aluguel de janeiro venceu e a casa está fechada. Posso entrar se o inquilino sumiu?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Evite usar a chave reserva para entrar. Uma família em viagem pode deixar a casa fechada por semanas. O atraso do aluguel, a ausência de resposta e a correspondência acumulada merecem atenção, mas ainda deixam em aberto se o inquilino pretende voltar. Você pode começar a documentar a cobrança enquanto esclarece a situação da posse.
+
+## O vizinho viu um caminhão de mudança. O que vale confirmar?
+
+Procure a última mensagem do inquilino. Ele anunciou uma mudança definitiva, marcou a entrega das chaves ou apenas avisou que passaria as férias fora? Registre as tentativas de contato pelos canais do contrato e procure a administradora para saber se alguém recebeu as chaves.
+
+Uma mensagem objetiva ajuda a esclarecer os dois problemas. “O aluguel de janeiro ainda aparece em aberto. Você consegue confirmar se pagou ou enviar o comprovante? Caso tenha desocupado a casa, podemos combinar a entrega das chaves e a vistoria?”
+
+Se receber uma resposta dizendo que ficaram móveis para retirar, combine data e acesso por escrito. Até esclarecer a situação, evite trocar fechaduras, retirar pertences ou oferecer o imóvel a um novo morador. A Lei do Inquilinato prevê a vistoria pelo locador mediante combinação prévia de dia e hora.
+
+## Tenho três aluguéis de caução. Preciso esperar o terceiro atraso?
+
+A lei não estabelece uma espera geral de três meses para pedir a rescisão por falta de pagamento. Confira o vencimento, os depósitos recebidos e eventual acordo sobre o uso da garantia. O limite de três aluguéis se refere ao valor da caução em dinheiro contratada com o inquilino.
+
+Outra caução aparece no art. 59, § 1º, da lei. Para a liminar de desocupação em 15 dias fundada exclusivamente na hipótese do inciso IX, exige-se, entre outros requisitos, que a locação esteja sem garantia e que o locador preste caução equivalente a três meses de aluguel. Se o contrato tem garantia, examine se ela continua vigente. O simples acúmulo de atrasos não demonstra sua extinção.
+
+## Como recuperar a casa e cobrar o saldo?
+
+Sem devolução voluntária, a via prevista para o locador reaver o imóvel é a ação de despejo. No caso de inadimplência, o pedido de rescisão pode ser acompanhado da cobrança de aluguéis e acessórios, com cálculo discriminado.
+
+O art. 66 trata do abandono ocorrido depois de ajuizada a ação. Se surgirem indícios nessa fase, comunique o advogado para avaliar pedido de constatação e de imissão na posse. Em caso analisado pelo TJSP, a diligência do oficial de justiça ajudou a esclarecer o estado do imóvel e a presença de mobiliário.
+
+Se a suspeita surgiu antes do processo, informe desde quando a casa parece vazia. Essa data ajuda a definir a medida apropriada e a prova necessária.
+
+## Perguntas frequentes
+
+**O inquilino pagou só parte de janeiro. Como registro?**
+Anote o aluguel devido, a data e o valor do depósito, o período a que se refere e o saldo. Separe os encargos e identifique a base de cada cobrança.
+
+**Se eu receber as chaves, perco o direito de cobrar os atrasados?**
+O recibo pode registrar a devolução do imóvel e especificar os valores pendentes. Confira o alcance de eventual declaração de quitação antes de assinar.
+
+## Fontes oficiais e documentação
+
+- Lei 8.245/1991, arts. 5º, 9º, 23, IX, 37, 38, 59, 62 e 66 (https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm)
+- TJSP · constatação de abandono e imissão na posse (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=18621761&cdForo=0#page=5)
+
+## Leitura relacionada
+Entrega das chaves e discussão sobre reparos (https://rumosadv.com.br/artigos/imobiliaria-recusa-chaves-vistoria-aluguel/)
+Como conferir a conta de devolução da caução (https://rumosadv.com.br/artigos/caucao-aluguel-desconto-pintura/)
+Direito imobiliário em Campinas (https://rumosadv.com.br/imoveis/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -5160,6 +5220,61 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/
+Atualizado em: 2026-12-13
+Resumo: Compare a data da venda com a do cancelamento, confira o prazo da credenciadora e separe a tarifa do cartão do custo de antecipar o dinheiro.
+
+Vendas e recebíveis (https://rumosadv.com.br/dinheiro-retido/) · Artigos (https://rumosadv.com.br/artigos/)
+# Cancelei a antecipação automática da maquininha. Por que as vendas ainda chegam com desconto?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Uma venda feita no dia 12 pode aparecer no extrato do dia 22. Se a antecipação automática terminou no dia 16, procurar apenas os descontos lançados depois do dia 16 mistura compras antigas e novas. A conferência começa pela data da transação.
+
+## Qual é o prazo para a credenciadora cancelar?
+
+Para a operação de antecipação pré-contratada sobre a agenda de recebíveis abrangida pelo art. 7º, II, da Resolução BCB 264, a credenciadora tem até quatro dias úteis após receber o pedido do lojista. A regra foi alterada pela Resolução BCB 562/2026. Os efeitos alcançam as transações realizadas depois do cancelamento.
+
+Anote três momentos. Quando a credenciadora recebeu o pedido? Quando efetivamente cancelou a operação? A que horas ocorreu a venda que você está conferindo? Se a venda e o cancelamento ocorreram no mesmo dia, peça o registro dos horários.
+
+Caso a empresa tenha demorado além do prazo para cancelar, guarde também as vendas feitas entre o fim do prazo e o cancelamento efetivo. Elas ajudam a demonstrar o impacto do atraso. A apuração de eventual ressarcimento é uma questão própria.
+
+## O que são a taxa da venda e a taxa de antecipação?
+
+Suponha que uma venda de R$ 1.000 gere R$ 970 a receber na data contratada, depois de R$ 30 pela operação com cartão. Com o repasse antecipado, a loja recebe R$ 950. Nesse exemplo, R$ 20 correspondem à antecipação. O fim da antecipação não elimina os R$ 30 do serviço de pagamento.
+
+Compare duas vendas semelhantes, uma anterior e outra posterior ao cancelamento. Use a mesma bandeira, o mesmo número de parcelas e o mesmo tipo de operação. Procure valor bruto, taxa da venda, valor líquido previsto, vencimento original, data de crédito e custo da antecipação.
+
+## Cancelei na máquina. Isso também vale para o link de pagamento?
+
+Confira o identificador do estabelecimento em cada canal. A loja física, o link e a loja virtual podem estar associados a configurações e contratos diferentes. O próprio protocolo pode dizer qual deles foi alterado.
+
+Se o extrato mencionar trava, cessão ou garantia de empréstimo, localize esse contrato. A norma trata separadamente do pedido de desconstituição de gravames ligados a promessa de cessão. É daí que pode aparecer a referência a dois dias úteis para outra providência.
+
+Para reclamar de uma cobrança, uma pergunta precisa ajuda. “O protocolo da loja informa cancelamento no dia 16. A venda do dia 18, identificada pelo número do comprovante anexo, teve desconto de antecipação. Qual operação autorizou esse desconto e como foi calculado?” Guarde a resposta e a memória de cálculo.
+
+## Perguntas frequentes
+
+**Toda plataforma que adianta o repasse está sujeita a esse mesmo prazo?**
+É preciso identificar a instituição, a operação e o contrato. Um plano de repasse de marketplace ou um crédito bancário pode ter estrutura diferente da antecipação pré-contratada de uma credenciadora.
+
+**As parcelas de uma venda antiga mudam de regime a cada mês?**
+Na operação tratada aqui, a referência é a transação que gerou o recebível. O fato de uma parcela vencer depois do cancelamento não transforma a compra antiga em venda nova.
+
+## Fontes oficiais e documentação
+
+- Banco Central · Resolução BCB 264/2022, art. 7º (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=264&tipo=Resolu%C3%A7%C3%A3o+BCB)
+- Banco Central · Resolução BCB 562/2026, arts. 1º a 3º (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=562&tipo=Resolu%C3%A7%C3%A3o+BCB)
+- Banco Central · como funciona a antecipação de recebíveis (https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-a-antecipacao-de-recebiveis)
+
+## Leitura relacionada
+Conferir repasses retidos para pagar capital de giro (https://rumosadv.com.br/ferramentas/capital-giro-recebiveis-cartao/)
+Quando a transação foi contestada pelo titular do cartão (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+Retenção de valores de vendas (https://rumosadv.com.br/dinheiro-retido/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/cancelar-opcao-simples-ibs-cbs-2027-contrato/
 Atualizado em: 2026-12-13
 Resumo: Entenda os dois pedidos, o prazo de 20 de dezembro de 2026 e o que conferir no contrato antes de responder ao comprador.
@@ -5300,6 +5415,61 @@ A análise jurídica começa pelo documento recebido e pela cronologia. O trabal
 - Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/)
 - Execução fiscal (https://rumosadv.com.br/artigos/execucao-fiscal-prazos-garantia-prescricao/)
 Conteúdo informativo. A análise depende dos documentos e das circunstâncias do caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/caucao-aluguel-desconto-pintura/
+Atualizado em: 2026-12-13
+Resumo: Aprenda a comparar o recibo das chaves, os laudos de vistoria e a conta de devolução da caução em dinheiro, incluindo os rendimentos da poupança.
+
+Caução de aluguel (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
+# O recibo das chaves diz que não há débitos. Ainda podem descontar a pintura da caução?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Procure no recibo a frase que vem logo depois de “nada consta”. Ela pode se referir aos aluguéis pagos até aquele dia ou incluir também o estado do apartamento. Se a pintura apareceu na conta uma semana depois, o alcance dessa declaração é um bom ponto de partida para discutir o desconto.
+
+## Quem assinou e o que ficou para depois?
+
+Separe o contrato, o recibo da caução, os laudos de entrada e saída e o termo de entrega. Confira quem assinou pelo proprietário e se o documento reservou algum item para conferência posterior. Uma ressalva sobre a última conta de água, por exemplo, diz pouco sobre o estado das paredes.
+
+Se o termo registra que o imóvel foi recebido nas condições combinadas, peça a quem fez a cobrança que explique a divergência. Solicite a identificação dos cômodos, as fotos com data e o orçamento discriminado. Vale conferir também quem teve acesso ao apartamento depois da entrega.
+
+## O orçamento inclui a casa inteira. Como conferir?
+
+Ponha as fotos de entrada e saída lado a lado. O art. 23, III, da Lei do Inquilinato prevê a devolução do imóvel no estado em que foi recebido, ressalvadas as deteriorações decorrentes do uso normal.
+
+- Sala. O laudo de entrada já menciona uma mancha perto da janela. Confira se a cobrança aponta essa mesma mancha e se havia registro de infiltração.
+- Quarto. Uma parede originalmente branca foi pintada de azul. Procure a autorização e o que ficou combinado sobre a cor na saída.
+- Corredor. As fotos mostram marcas de circulação após anos de uso. Peça a descrição do dano que justificaria a repintura.
+Confira a cláusula de pintura junto com as provas do estado inicial. Se falta o laudo, procure o anúncio original, o vídeo da mudança e as mensagens enviadas quando surgiram os primeiros problemas.
+
+## Quanto da caução está realmente em discussão?
+
+A caução em dinheiro tem limite de três meses de aluguel e deve ser depositada em poupança. As vantagens da aplicação ficam com o locatário no levantamento. Peça o extrato para conferir a conta.
+
+Imagine um depósito de R$ 4.000 com R$ 320 de rendimentos. As partes concordam em descontar R$ 180 de água. Restam R$ 4.140. O proprietário pede mais R$ 900 pela pintura e o inquilino contesta.
+
+Se esses forem os únicos itens, ambos reconhecem que pelo menos R$ 3.240 devem voltar ao inquilino. É possível propor o pagamento dessa parte e deixar os R$ 900 para discussão. Registre no recibo o valor recebido e a pendência que permanece aberta. Guarde também os pedidos de devolução e as respostas, úteis para avaliar a prescrição da cobrança.
+
+## Perguntas frequentes
+
+**O proprietário tem sempre 30 dias para devolver o dinheiro?**
+A Lei do Inquilinato não fixa esse prazo geral para a devolução. Confira o contrato, a data da entrega e as obrigações que ainda dependem de apuração.
+
+**Quanto tempo tenho para pedir a restituição na Justiça?**
+O STJ aplicou prazo prescricional de três anos à pretensão de restituição da caução locatícia no REsp 1.967.725/SP. O início da contagem precisa ser examinado conforme a exigibilidade da devolução.
+
+## Fontes oficiais e documentação
+
+- Lei 8.245/1991, arts. 23, III, 37, 38, § 2º, e 39 (https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm)
+- STJ · prazo para restituição da caução, REsp 1.967.725/SP (https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D018847)
+
+## Leitura relacionada
+Recusa das chaves por causa da vistoria (https://rumosadv.com.br/artigos/imobiliaria-recusa-chaves-vistoria-aluguel/)
+O aluguel venceu e o inquilino não responde (https://rumosadv.com.br/artigos/aluguel-atrasado-inquilino-sumiu-imovel-fechado/)
+Direito imobiliário em Campinas (https://rumosadv.com.br/imoveis/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -6027,15 +6197,17 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/confissao-divida-bancaria-antes-assinar/
-Atualizado em: 2026-10-28
+Atualizado em: 2026-12-13
 Resumo: Vai assinar uma confissão de dívida bancária? Confira saldo, encargos, garantias, vencimento antecipado e efeitos sobre contratos e processos anteriores.
 
 Cobrança e renegociação (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # Confissão de dívida bancária: o que revisar antes de assinar
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 28 de outubro de 2026
+Publicado em 28 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Uma parcela menor não mostra todos os efeitos de uma renegociação. A confissão de dívida pode consolidar valores, alterar vencimentos, manter ou acrescentar garantias e facilitar a cobrança judicial. A revisão começa pelo conjunto da operação, antes da assinatura.
+
+Se o banco propôs trocar o contrato antes mesmo da primeira prestação, veja como comparar a carência e o custo da renegociação do Pronampe (https://rumosadv.com.br/artigos/pronampe-primeira-parcela-renegociar-antes-atraso/).
 
 ## O que fazer primeiro
 
@@ -7020,7 +7192,7 @@ Conteúdo informativo. Referências e valores conferidos em 29 de outubro de 202
 ---
 
 URL: https://rumosadv.com.br/artigos/devolucao-imovel-comercial-multa-rescisoria-vistoria/
-Atualizado em: 2026-12-08
+Atualizado em: 2026-12-13
 Resumo: Vai entregar um imóvel comercial antes do fim do contrato? Veja como funciona a multa proporcional (Lei 8.245/1991, art. 4º), limites da vistoria de saída e recusa no recebimento das chaves.
 
 Locação comercial (https://rumosadv.com.br/locacao-comercial/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -7029,9 +7201,11 @@ Locação comercial (https://rumosadv.com.br/locacao-comercial/) · Artigos (htt
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 8 de dezembro de 2026
+Publicado em 8 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-Na devolução de um imóvel comercial, a responsabilidade pelos aluguéis só se encerra com a entrega formal das chaves — e a multa por saída antecipada deve ser proporcional ao tempo restante do contrato (Lei nº 8.245/1991, art. 4º), salvo em contratos built to suit. Também não é lícito que a imobiliária ou o proprietário recuse receber as chaves indefinidamente para obrigar a empresa a custear reformas além do desgaste natural ou continuar pagando aluguel com o imóvel vazio.
+Na saída de um imóvel comercial, confira a data do aviso e o que aconteceu quando a empresa tentou devolver as chaves. Se o proprietário condicionou o recebimento à aprovação da vistoria, documente essa exigência. Ela pode interferir na discussão sobre os aluguéis. Confira separadamente a multa por saída antes do prazo e a regra de proporcionalidade do art. 4º da Lei 8.245/1991, observadas as particularidades de contratos built to suit.
+
+A imobiliária quer a assinatura do laudo junto com as chaves? Separe a prova da tentativa de entrega da discussão sobre os reparos (https://rumosadv.com.br/artigos/imobiliaria-recusa-chaves-vistoria-aluguel/). Se o locador já recebeu o imóvel, confira os descontos na caução em dinheiro (https://rumosadv.com.br/artigos/caucao-aluguel-desconto-pintura/).
 
 ## Multa rescisória: prazo determinado x prazo indeterminado
 
@@ -7437,15 +7611,17 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/divorcio-cartorio-com-filho-menor-resolucao-cnj-571/
-Atualizado em: 2026-12-05
+Atualizado em: 2026-12-13
 Resumo: Desde agosto de 2024, casais com filhos menores podem se divorciar em cartório, desde que guarda, convivência e pensão já tenham sido resolvidas na Justiça. Veja o passo a passo e o que levar ao tabelião.
 
 Divórcio · Artigos (https://rumosadv.com.br/artigos/)
 # Divórcio em cartório com filho menor de idade: quando pode e como fazer
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 5 de dezembro de 2026
+Publicado em 5 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Pode, desde agosto de 2024, mas há uma condição: o que envolve os filhos (com quem ficam, como é a convivência e quanto é a pensão) precisa ter sido aprovado antes por um juiz. Na prática, são duas etapas. Primeiro, o casal faz um acordo sobre os filhos e o juiz analisa se pode aprová-lo. Depois, o divórcio e a divisão dos bens são feitos por escritura em cartório. Se guarda e pensão já foram decididas em um processo anterior, dá para ir direto ao cartório. O divórcio precisa ser de comum acordo, e basta um advogado para os dois.
+
+Com as férias marcadas, vale conferir duas questões separadas. O que vale quando a conversa por WhatsApp difere do calendário judicial? (https://rumosadv.com.br/artigos/ferias-escolares-guarda-compartilhada-acordo-whatsapp/) Que autorização é necessária para viajar com o filho ao exterior? (https://rumosadv.com.br/artigos/viagem-internacional-filho-autorizacao-outro-genitor/)
 
 ## O que mudou
 Antes, quem tinha filho menor ou incapaz só podia se divorciar na Justiça, mesmo que o casal estivesse de acordo em tudo. Em agosto de 2024, o CNJ passou a permitir a escritura de divórcio nesses casos, desde que fique comprovado que guarda, visitas e alimentos dos filhos já foram decididos pelo juiz. A escritura precisa mencionar essa decisão.
@@ -7502,6 +7678,60 @@ Vale. A escritura é averbada na certidão de casamento e tem o mesmo efeito de 
 - Pensão dos filhos: atendimento (https://rumosadv.com.br/alimentos/)
 - Dá para se divorciar antes de dividir os bens? (https://rumosadv.com.br/artigos/divorcio-antes-partilha-bens/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/divorcio-estrangeiro-averbacao-cartorio-stj/
+Atualizado em: 2026-12-13
+Resumo: Entenda como identificar um divórcio consensual simples, localizar a decisão completa e atualizar o registro brasileiro antes de novo casamento.
+
+Divórcio no exterior (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
+# Já me divorciei no exterior. Preciso passar pelo STJ antes de casar de novo no Brasil?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026English (https://rumosadv.com.br/en/foreign-divorce-brazil-marriage-record/) · Español (https://rumosadv.com.br/es/registrar-divorcio-extranjero-en-brasil/)
+
+O cartório pediu uma certidão de casamento atualizada e nela ainda consta o casamento anterior. Para saber se você pode levar o divórcio diretamente ao Registro Civil, leia a parte da decisão estrangeira que diz o que foi concedido. Procure também os acordos e anexos que o juiz incorporou à decisão.
+
+## O divórcio só dissolveu o casamento?
+
+Pense em dois casais que se divorciaram de comum acordo. No primeiro caso, a decisão se limita a dissolver o casamento. No segundo, o juiz também aprova um acordo que fixa alimentos e divide o patrimônio. Os dois divórcios são consensuais, mas a documentação segue caminhos diferentes no Brasil.
+
+- Divórcio consensual simples ou puro. Quando trata apenas da dissolução do vínculo, a regra admite a averbação direta no Registro Civil onde está o assento brasileiro de casamento, sem homologação prévia pelo STJ.
+- Divórcio consensual com outras disposições. Se a decisão trata de guarda, alimentos ou partilha, as normas do CNJ exigem a homologação prévia pelo Superior Tribunal de Justiça para a averbação.
+- Divórcio litigioso ou sem prova clara de consenso. Verifique como houve a citação, se o outro cônjuge participou e o que a decisão reconheceu. Uma sentença proferida sem contestação pode decorrer de ausência de resposta. Isso, sozinho, não demonstra acordo.
+Se o casamento aconteceu fora do país e você só tem a certidão estrangeira, localize eventual registro consular e confirme se o casamento foi trasladado no Brasil. Essa informação ajuda a identificar onde será feita a averbação.
+
+## Que documentos devo pedir enquanto ainda estou no exterior?
+
+Para a via direta, providencie a íntegra da decisão e a prova de que ela se tornou definitiva. Confirme a apostila ou legalização consular cabível e a tradução por tradutor público, quando aplicável. Peça também os anexos mencionados no dispositivo. Uma certidão resumida pode omitir o conteúdo do acordo.
+
+Confira a grafia dos nomes, as datas e a identificação do casamento. Se pretende voltar a usar o nome anterior, procure na decisão a previsão sobre o sobrenome. Se faltar, o art. 466 das normas do CNJ indica outras formas de demonstrar a mudança, conforme a legislação e os registros estrangeiros.
+
+## Preciso registrar a tradução em Títulos e Documentos?
+
+Em consulta decidida em 2026, o CNJ dispensou o registro prévio do título estrangeiro ou da tradução no Registro de Títulos e Documentos para a averbação direta do divórcio consensual simples ou puro. A dispensa é específica. As outras formalidades do documento estrangeiro continuam relevantes.
+
+Antes de assumir despesas com uma nova cerimônia, peça ao Registro Civil que confira a documentação e informe as exigências para a habilitação. Concluída a averbação, solicite uma nova certidão e confira o texto lançado à margem do casamento.
+
+## Perguntas frequentes
+
+**Preciso contratar advogado para pedir a averbação direta?**
+Na hipótese de divórcio consensual simples que admite a via direta, as normas do CNJ dispensam a assistência de advogado para a averbação. Uma dúvida sobre o conteúdo da sentença ou a necessidade de homologação merece análise própria.
+
+**Já tenho apostila. Posso apresentar só a primeira página da decisão?**
+A apostila não substitui a íntegra do documento nem a comprovação de que a decisão se tornou definitiva. Confira a lista de peças com o cartório responsável pelo registro.
+
+## Fontes oficiais e documentação
+
+- Código de Processo Civil, art. 961, § 5º (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- CNJ · Código Nacional de Normas do Foro Extrajudicial, arts. 464 a 466 (https://atos.cnj.jus.br/files/compilado1255232026031669b7fdbb2dbb1.pdf#page=267)
+- CNJ · consulta 0002166-24.2026.2.00.0000 sobre Registro de Títulos e Documentos (https://atos.cnj.jus.br/atos/detalhar/7138)
+
+## Leitura relacionada
+Quando o casal ainda precisa fazer o divórcio e mora fora (https://rumosadv.com.br/artigos/divorcio-videoconferencia-e-notariado-exterior/)
+Divórcio e partilha de bens em momentos diferentes (https://rumosadv.com.br/artigos/divorcio-antes-partilha-bens/)
+Atuação da Rumos em divórcio e dissolução de união estável (https://rumosadv.com.br/divorcio/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -7568,16 +7798,18 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/divorcio-videoconferencia-e-notariado-exterior/
-Atualizado em: 2026-12-11
+Atualizado em: 2026-12-13
 Resumo: Dá para fazer divórcio consensual em cartório por videoconferência pelo e-Notariado morando em outra cidade ou no exterior? Veja requisitos, certificado notarizado e procuração pública.
 
 Divórcio extrajudicial · Brasil e exterior
 
 # Divórcio por videoconferência pelo e-Notariado: dá para fazer morando no exterior?
 Por Dr. Rodrigo Moura Silva, OAB/SP 188.004
-Publicado em 11 de dezembro de 2026.
+Publicado em 11 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026.
 
 Sim, brasileiros que moram em cidades diferentes ou no exterior podem fazer o divórcio consensual em cartório sem viajar ao Brasil. A escritura pública pode ser assinada por videoconferência na plataforma nacional e-Notariado, utilizando certificado digital notarizado (ou ICP-Brasil), com assistência obrigatória de advogado (art. 733 do CPC). Quando não for possível emitir o certificado digital, a alternativa é a procuração pública lavrada em consulado brasileiro ou apostilada, observada a validade de 30 dias prevista no art. 36 da Resolução CNJ nº 35/2007.
+
+O divórcio já foi concedido por uma autoridade de outro país? Confira se basta averbar a decisão no Registro Civil ou se é preciso pedir homologação ao STJ (https://rumosadv.com.br/artigos/divorcio-estrangeiro-averbacao-cartorio-stj/).
 
 Para casais que se mudaram para os Estados Unidos, Europa ou outras regiões do Brasil e precisam encerrar o vínculo conjugal de forma rápida e documentada, o procedimento notarial eletrônico elimina deslocamentos e custos de passagem.
 
@@ -8299,6 +8531,8 @@ Publicado em 7 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 A venda apareceu no relatório da maquininha, mas o dinheiro não entrou na conta. Abra o extrato da credenciadora e procure o repasse daquela data. Depois abra o demonstrativo da cédula de crédito bancário (CCB). Onde o banco registrou a parcela que reteve?
 
+Se o desconto aparece na própria venda, confira se a loja contratou o recebimento antecipado. Veja como apurar cobranças depois de cancelar a antecipação da maquininha (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/).
+
 Se uma parte voltou ao caixa e outra abateu o capital de giro, compare os lançamentos do mesmo repasse (https://rumosadv.com.br/ferramentas/capital-giro-recebiveis-cartao/). Confira a referência de cada baixa antes de aceitar o saldo de uma renegociação.
 
 Se já existe execução, leve a citação ao advogado enquanto confere os extratos. A citação para pagar, a contagem do prazo para embargos e a intimação de bloqueio judicial têm regras próprias (CPC, arts. 231, 829, 854 e 915).
@@ -8703,6 +8937,119 @@ A análise jurídica começa pelo documento recebido e pela cronologia. O trabal
 - Defesa em execução (https://rumosadv.com.br/execucao/)
 - Leilão de imóvel (https://rumosadv.com.br/leilao-de-imovel/)
 Conteúdo informativo. A análise depende dos documentos e das circunstâncias do caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/falso-aluguel-temporada-pix-reserva/
+Atualizado em: 2026-12-13
+Resumo: Veja como contestar o Pix, documentar uma reserva falsa e preservar provas se o anunciante do imóvel de praia parar de responder.
+
+Locação de temporada (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
+# Paguei a reserva de temporada por Pix e o anunciante sumiu. O que faço agora?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026Español (https://rumosadv.com.br/es/estafa-alquiler-temporada-brasil-pix/)
+
+Se há indícios de golpe, avise imediatamente o banco ou a instituição que processou o Pix pelo canal oficial. Peça a abertura da contestação por fraude e guarde o protocolo. Se o anunciante exigir um segundo depósito para “liberar” as chaves ou devolver o primeiro, interrompa os pagamentos até verificar a reserva por um canal independente.
+
+## Tenho que esperar o boletim de ocorrência para procurar o banco?
+
+Avise o banco assim que perceber os indícios. Separe o comprovante da transação, a identificação do recebedor e as mensagens sobre a reserva. Registre a ocorrência e apresente a documentação solicitada pela instituição. O Banco Central prevê até 80 dias da data do Pix para pedir a devolução pelo Mecanismo Especial de Devolução, o MED. A possibilidade de recuperar valores depende da análise e dos recursos disponíveis.
+
+Imagine que a reserva tenha sido paga em setembro e a entrada seja no Réveillon. Quando a família chega à portaria, o prazo contado do pagamento pode já ter passado. Mesmo assim, comunique o ocorrido ao banco, preserve a resposta e apure outras medidas possíveis.
+
+Se houve um Pix para o sinal e outro para o saldo, identifique as duas transações. Uma contratação feita em plataforma também pode ter um canal próprio de atendimento. Use o aplicativo oficial e guarde o número do anúncio e o pedido de reserva.
+
+## A pessoa mostrou o apartamento em vídeo. O que mais vale guardar?
+
+O imóvel pode existir sem que o anunciante tenha autorização para alugá-lo. O histórico ajuda a mostrar como a oferta foi apresentada, quem recebeu o dinheiro e em que momento a família percebeu a divergência.
+
+- Salve o link, as imagens e a descrição do anúncio, com endereço, datas e identificação do perfil.
+- Preserve a conversa completa. Inclua a proposta original, os valores, o contrato e eventual pedido para pagar por fora da plataforma.
+- Guarde os comprovantes bancários e a resposta do anfitrião verdadeiro ou da administração do imóvel, se houver.
+- Se foi preciso contratar outra hospedagem, guarde a nota e o recibo. Indique quantas pessoas precisavam de acomodação e por quais noites.
+Evite publicar documentos do suposto locador em grupos. Eles podem pertencer a outra vítima. Entregue os arquivos pelos canais oficiais.
+
+## Quando a discussão é sobre as condições da hospedagem?
+
+Um imóvel inexistente, a falsa identidade do locador ou várias reservas incompatíveis podem indicar fraude. Já uma divergência sobre limpeza, cancelamento ou horário de entrada, por si só, é uma questão contratual. O MED não é o procedimento para resolver um simples desacordo comercial.
+
+Confira quem publicou a oferta, onde o pagamento ocorreu e o que a plataforma informou depois da reclamação. A responsabilidade de quem participou da operação exige analisar o serviço prestado e a relação entre a conduta e o prejuízo. Uma cronologia com esses dados é mais útil do que encaminhar dezenas de capturas sem data.
+
+## Perguntas frequentes
+
+**E se o pagamento foi por cartão?**
+Localize a transação e procure o emissor e a plataforma para conhecer o procedimento de contestação e os prazos. O MED se aplica ao Pix.
+
+**O banco devolveu parte do dinheiro. Como registro o restante?**
+Guarde a confirmação do crédito, a decisão e os valores ainda pendentes. Separe o prejuízo da reserva das despesas adicionais e desconte qualquer quantia já restituída.
+
+## Fontes oficiais e documentação
+
+- Banco Central · condições do MED (https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med)
+- Banco Central · medidas em caso de golpe com Pix (https://www.bcb.gov.br/meubc/faqs/p/vitima-fez-um-pix-e-caiu-em-um-golpe)
+- Polícia Civil de Santa Catarina · alertas sobre falso aluguel (https://pc.sc.gov.br/?p=3448)
+
+## Leitura relacionada
+Organizar uma cronologia de documentos e mensagens (https://rumosadv.com.br/ferramentas/organizar-provas/)
+Verificar documentos antes de uma negociação imobiliária (https://rumosadv.com.br/artigos/como-nao-cair-em-golpe-compra-imovel/)
+Atuação imobiliária em Campinas (https://rumosadv.com.br/imoveis/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/ferias-escolares-guarda-compartilhada-acordo-whatsapp/
+Atualizado em: 2026-12-13
+Resumo: Veja como comparar as mensagens com a decisão sobre convivência, resolver conflitos de datas e organizar a volta às aulas.
+
+Férias escolares (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
+# Combinamos as férias do nosso filho pelo WhatsApp e agora o outro genitor mudou de ideia. Qual calendário vale?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Comece pela decisão mais recente ou pelo acordo homologado. A conversa no WhatsApp ajuda a mostrar o que os dois aceitaram para aquelas férias. Se um deles voltou atrás, a troca de mensagens, sozinha, não substitui automaticamente o calendário fixado pela Justiça.
+
+## A escola volta na quinta. Quem busca na quarta?
+
+Imagine que a decisão prevê 15 dias de férias com cada um dos pais. Para acomodar as escalas de trabalho, os dois combinam alternar semanas. Na última segunda-feira de janeiro, percebem que a escola reabre na quinta e que ambos contavam com o mesmo fim de semana.
+
+Antes de discutir quem ficou com mais dias, coloquem três documentos lado a lado.
+
+- Decisão ou acordo homologado. Leiam os trechos sobre férias, Natal, Ano-Novo e fins de semana. Procurem uma regra sobre qual período prevalece quando as datas coincidem.
+- Calendário da turma. Confiram o último dia de aula e o primeiro dia de retorno da criança. O início do planejamento dos professores pode ser outro.
+- Conversa completa. Identifiquem qual proposta recebeu confirmação, quais horários ficaram em aberto e quando surgiu a divergência.
+Às vezes os dois concordaram em trocar as semanas, mas nenhum dos dois disse quando recomeçaria a alternância de fins de semana. É esse o ponto que falta resolver.
+
+## A guarda compartilhada dá direito a exatamente metade das férias?
+
+A guarda compartilhada, por si só, não determina uma divisão matemática dos dias. O Código Civil orienta uma convivência equilibrada, considerando as condições da família e os interesses dos filhos. O STJ já explicou que compartilhar responsabilidades admite diferentes arranjos de tempo.
+
+Se a decisão do seu caso reservou metade das férias a cada genitor, essa previsão importa. Confira se ela define também quem começa, onde a criança será buscada e como contar os feriados.
+
+## Como propor um ajuste sem envolver a criança na discussão?
+
+Quando houver condições seguras para conversar, mande uma proposta que possa receber uma resposta clara. Por exemplo, “Posso buscar a Luísa na quarta às 18h e levá-la à escola na quinta. Você consegue buscá-la na saída? Podemos confirmar também com quem ela fica no sábado?”
+
+Se a resposta for negativa, guarde as mensagens e evite buscar a criança à força ou descontar dias no período seguinte por conta própria. Leve os documentos ao advogado para distinguir uma omissão no calendário de um descumprimento da decisão. Conforme o caso, pode caber mediação, pedido de cumprimento ou revisão da convivência.
+
+## Perguntas frequentes
+
+**Quem escolhe a primeira quinzena se o acordo só fala em metade?**
+Confira se há outra cláusula sobre prioridade ou alternância anual. Se o documento for omisso, proponha datas e horários. Uma reserva de viagem, por si só, não dá preferência.
+
+**A mudança deste verão vale para o ano que vem?**
+Confira o alcance do que foi combinado. Se a família quer alterar a rotina de forma permanente, vale avaliar a formalização da mudança e a homologação judicial.
+
+## Fontes oficiais e documentação
+
+- Código de Processo Civil, arts. 515, 536, 693 e 694 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- Código Civil, arts. 1.583 e 1.584 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- STJ · Informativo 698, REsp 1.878.041/SP (https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar&aplicacao=informativo&livre=%40CNOT%3D%27018175%27)
+
+## Leitura relacionada
+Pensão nas férias e reembolso de material escolar (https://rumosadv.com.br/artigos/pensao-material-escolar-reembolso-ferias/)
+Autorização para viajar ao exterior com o filho (https://rumosadv.com.br/artigos/viagem-internacional-filho-autorizacao-outro-genitor/)
+Divórcio e dissolução de união estável (https://rumosadv.com.br/divorcio/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -9130,7 +9477,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/herdeiros-cidades-diferentes-inventario/
-Atualizado em: 2026-12-11
+Atualizado em: 2026-12-13
 Resumo: Herdeiros em outras cidades ou no exterior podem fazer inventário em cartório sem viajar? Veja como funciona a assinatura pelo e-Notariado e a procuração consular ou apostilada.
 
 Inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -9139,9 +9486,11 @@ Inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.c
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 24 de outubro de 2026 · Atualizado em 11 de dezembro de 2026
+Publicado em 24 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Herdeiros que moram em cidades diferentes podem organizar o mesmo inventário sem começar pela compra de passagens. O primeiro passo é identificar os participantes, reunir os documentos e avaliar com o advogado como cada pessoa poderá participar. Conforme o caso, a assinatura pode ocorrer presencialmente, por ato eletrônico no e-Notariado ou por representação com procuração adequada.
+
+Se alguém da família vai representar um herdeiro, confirme quais atos estão previstos. Uma procuração para administrar permite assinar a venda de um imóvel no Brasil? (https://rumosadv.com.br/artigos/procuracao-exterior-vender-imovel-brasil/)
 
 A distância, sozinha, não define se o inventário será feito em cartório ou na Justiça. Antes de combinar uma viagem ou emitir uma procuração, confirme o procedimento, o local competente e as exigências para a participação de cada interessado.
 
@@ -9371,6 +9720,63 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 - Lei Complementar nº 214/2025 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) (IBS e CBS sobre operações com bens imóveis).
 
 - Constituição Federal, art. 156, § 2º, I, e STF — Tema 796 da Repercussão Geral.
+
+---
+
+URL: https://rumosadv.com.br/artigos/imobiliaria-recusa-chaves-vistoria-aluguel/
+Atualizado em: 2026-12-13
+Resumo: Como documentar a tentativa de devolver o imóvel, conferir a cobrança de diárias e separar o recibo das chaves da discussão sobre reparos.
+
+Entrega das chaves (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
+# A imobiliária só recebe as chaves se eu concordar com a vistoria. O aluguel continua?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Na hora de devolver o apartamento, a imobiliária entrega uma folha para assinar. A primeira linha confirma o recebimento das chaves. A última diz que você aceita pagar a pintura e a troca do piso. Se discorda desses itens, peça um recibo separado. A recusa em receber as chaves pode mudar a conta dos aluguéis.
+
+## Que dia entra na conta do aluguel?
+
+Anote quando o locador recebeu o aviso de saída, quando o apartamento ficou vazio, quando você ofereceu todas as chaves e quando alguém as recebeu. Essas datas podem cair em semanas diferentes.
+
+Na locação por prazo indeterminado, o art. 6º da Lei do Inquilinato prevê aviso escrito com antecedência mínima de 30 dias. Na falta dele, o locador pode exigir o equivalente a um mês de aluguel e encargos. Se o contrato ainda estiver no prazo determinado, confira as condições de devolução antecipada e eventual multa proporcional.
+
+O STJ admitiu o aviso por e-mail desde que a comunicação chegue ao locador ou a quem possa recebê-la em seu nome. Guarde a resposta da administradora e o agendamento da entrega.
+
+## O que registrar se o atendente recusar as chaves?
+
+Imagine que a mudança terminou no dia 5, a entrega foi marcada para o dia 8 e o vistoriador só poderá voltar no dia 16. Se o boleto inclui os oito dias entre as visitas, procure a conversa do dia 8. Quem pediu para ficar com as chaves?
+
+Se a imobiliária condicionou o recebimento à assinatura do laudo, registre por escrito o que ocorreu. Uma mensagem possível seria “Estive hoje no horário combinado com as duas chaves e o controle da garagem. O apartamento está desocupado. Posso entregar tudo mediante recibo e responder separadamente aos itens da vistoria? Quem pode receber?”
+
+Se a recusa persistir, avalie com o advogado a consignação judicial das chaves. O TJSP já reconheceu que reparos pendentes não justificavam a recusa em uma locação por prazo indeterminado com aviso prévio cumprido.
+
+## Receber as chaves impede o proprietário de cobrar danos?
+
+O proprietário pode receber as chaves, registrar ressalvas e discutir os danos documentados. O STJ afastou a cobrança de aluguéis dos fiadores em caso de recusa condicionada à concordância com a vistoria. Era uma locação comercial por prazo indeterminado, com posterior consignação. O resultado de uma disputa residencial depende das provas do caso.
+
+Em outro julgamento, o STJ reconheceu indenização pelo período em que a deterioração do imóvel devolvido impediu seu uso. Para analisar essa cobrança, confira o dano, a causa e o tempo necessário para recuperar as condições de uso.
+
+## Perguntas frequentes
+
+**Posso deixar as chaves com o porteiro?**
+Confirme antes se ele está autorizado a recebê-las pelo locador. Peça recibo com data, identificação de quem recebeu e relação dos itens entregues.
+
+**E se eu pegar as chaves de volta para pintar?**
+Combine por escrito o período de acesso, a finalidade, quem ficará com as cópias e como serão tratados os dias de obra. Registre a nova entrega.
+
+## Fontes oficiais e documentação
+
+- Lei 8.245/1991, arts. 4º, 6º e 23 (https://www.planalto.gov.br/ccivil_03/leis/l8245compilado.htm)
+- STJ · aviso por e-mail, REsp 2.089.739/MG (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/28022024-Vontade-de-rescindir-contrato-de-aluguel-pode-ser-comunicada-por-e-mail--decide-Terceira-Turma.aspx)
+- TJSP · recusa das chaves por reparos pendentes (https://www.tjsp.jus.br/Imprensa/Noticias/Noticia?codigoNoticia=91064&pagina=1)
+- STJ · responsabilidade dos fiadores, REsp 2.220.656/RJ (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16012026-Fiador-fica-liberado-dos-alugueis-se-o-locador-se-recusa-a-receber-as-chaves.aspx)
+- STJ · indisponibilidade do imóvel, REsp 1.919.208/MA (https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D018112)
+
+## Leitura relacionada
+Desconto da pintura na caução (https://rumosadv.com.br/artigos/caucao-aluguel-desconto-pintura/)
+Imóvel fechado com aluguel em atraso (https://rumosadv.com.br/artigos/aluguel-atrasado-inquilino-sumiu-imovel-fechado/)
+Devolução em locação comercial (https://rumosadv.com.br/artigos/devolucao-imovel-comercial-multa-rescisoria-vistoria/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -11688,15 +12094,17 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 ---
 
 URL: https://rumosadv.com.br/artigos/pensao-filho-18-anos-exoneracao/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-13
 Resumo: A maioridade não encerra automaticamente a pensão. Confira a decisão, as necessidades atuais e os documentos antes de pedir revisão ou exoneração.
 
 Pensão alimentícia (https://rumosadv.com.br/alimentos/) · Artigos (https://rumosadv.com.br/artigos/)
 # Filho completou 18 anos: o que avaliar antes de alterar a pensão
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
+Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
 O aniversário de 18 anos, sozinho, não autoriza interromper a pensão fixada judicialmente. Antes de mudar valor, destinatário ou forma de pagamento, examine a sentença, decisão ou acordo homologado que estabeleceu a obrigação e a situação atual de quem paga e de quem recebe.
+
+A dúvida é sobre uma cobrança além da pensão mensal? Veja um exemplo de conferência das despesas com uniforme e material escolar (https://rumosadv.com.br/artigos/pensao-material-escolar-reembolso-ferias/).
 
 ## O que fazer primeiro
 
@@ -11749,6 +12157,61 @@ Não conclua isso isoladamente. A situação concreta e a forma adequada de pedi
 - Alimentos: cobrança, fixação e revisão (https://rumosadv.com.br/alimentos/)
 Informações sobre a atuação da Rumos nesta frente (https://rumosadv.com.br/alimentos/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/pensao-material-escolar-reembolso-ferias/
+Atualizado em: 2026-12-13
+Resumo: Confira o acordo de alimentos, veja como calcular o reembolso de uma compra com itens misturados e entenda o que acontece com a pensão nas férias.
+
+Pensão alimentícia (https://rumosadv.com.br/alimentos/) · Artigos (https://rumosadv.com.br/artigos/)
+# A pensão já saiu do salário e chegou a nota do material escolar. Tenho que pagar metade?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A resposta depende do que ficou definido para as despesas escolares. Procure no acordo homologado ou na decisão as palavras “material”, “uniforme”, “matrícula” e “despesas extraordinárias”. O contracheque mostra quanto a empresa descontou naquele mês. Para saber se existe outro valor a pagar, é preciso conferir a cláusula de rateio.
+
+## A decisão fala em escola. Isso inclui a lista de janeiro?
+
+Uma cláusula que menciona apenas a mensalidade do colégio pode deixar em aberto a compra de livros e uniformes. Outra pode prever que os pais dividam os gastos com material mediante apresentação de comprovantes. Leia a frase inteira, inclusive a parte que trata de prazos e de eventual consulta antes da compra.
+
+A contribuição para o sustento dos filhos leva em conta as necessidades deles e os recursos dos responsáveis. O Código Civil não fixa em 50% a parcela de cada um para toda lista escolar.
+
+Em um caso julgado pelo Tribunal de Justiça do Distrito Federal e dos Territórios, a turma considerou o material e o uniforme despesas extraordinárias e determinou a divisão entre os pais. Para saber o que pode ser exigido na sua família, confira o que a decisão do seu processo estabeleceu.
+
+## Recebi uma foto que só mostra o total. Como conferir?
+
+Imagine que o acordo prevê o reembolso de metade do material escolar comprovado. A nota soma R$ 800. Desse total, R$ 600 correspondem à lista do filho e R$ 200 são de outra compra feita no mesmo caixa. Nesse exemplo, a parcela a reembolsar é de R$ 300.
+
+Se a primeira foto mostra só o total, uma mensagem simples pode resolver. “Consegue mandar a parte da nota que mostra os itens e os descontos? Assim separo o que está na lista e confiro minha parte.”
+
+Guarde a lista da escola, a nota discriminada e o comprovante de pagamento. Ao transferir o reembolso, identifique a despesa e o ano letivo. Se houver divergência sobre um item, aponte qual é e confira desde já o prazo para pagar a parte sobre a qual vocês concordam.
+
+## Posso descontar o que comprei da pensão de janeiro?
+
+Se a decisão fixou um pagamento em dinheiro, mantenha a forma prevista. O STJ admite compensação de despesas diretas em situações excepcionais para evitar enriquecimento sem causa. Guardar a nota da papelaria não dá autorização automática para reduzir o depósito mensal.
+
+O mesmo cuidado vale se a criança passar parte de janeiro com quem paga a pensão. Consulte a regra aplicável às férias. Sem previsão de ajuste, a mudança temporária da convivência não suspende por si só o pagamento. Se houve mudança duradoura nas necessidades ou na renda, cabe avaliar uma revisão.
+
+## Perguntas frequentes
+
+**O acordo só menciona despesas extraordinárias. Como proceder?**
+Reúna o texto completo, a lista escolar e os comprovantes. Verifique se essas despesas já entraram no cálculo da pensão e procure esclarecer o alcance da cláusula antes de presumir um percentual.
+
+**Comprei os livros e o outro genitor comprou o uniforme. Como fechar a conta?**
+Separem os itens abrangidos pelo acordo, os descontos e o que cada um já pagou. Registrem por escrito o saldo do rateio, mantendo o controle da pensão mensal em separado.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 1.694, 1.699, 1.703 e 1.707 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- TJDFT · decisão sobre material escolar e uniforme (https://www.tjdft.jus.br/institucional/imprensa/noticias/2026/outubro/tjdft-define-que-pais-devem-dividir-despesas-com-material-escolar-e-uniforme)
+- STJ · AgInt no REsp 2.238.308/SP, compensação de alimentos (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=28%2F05%2F2026&num_registro=202503971273#page=1)
+
+## Leitura relacionada
+Quando os pais discordam sobre o calendário de férias (https://rumosadv.com.br/artigos/ferias-escolares-guarda-compartilhada-acordo-whatsapp/)
+Viagem ao exterior com apenas um dos pais (https://rumosadv.com.br/artigos/viagem-internacional-filho-autorizacao-outro-genitor/)
+Pensão alimentícia em Campinas (https://rumosadv.com.br/alimentos/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -12129,6 +12592,123 @@ Requisitos para a transação de pequeno valor (https://rumosadv.com.br/artigos/
 Recebi uma notificação sobre rescisão (https://rumosadv.com.br/artigos/acordo-tributario-risco-rescisao/)
 O protesto continua depois da negociação (https://rumosadv.com.br/artigos/protesto-pgfn-continua-apos-parcelamento/)
 Atendimento em dívida ativa da União (https://rumosadv.com.br/divida-ativa/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/procuracao-exterior-vender-imovel-brasil/
+Atualizado em: 2026-12-13
+Resumo: Confira os poderes para vender um imóvel específico, receber o sinal e dar quitação antes de assinar uma procuração no exterior.
+
+Imóvel no Brasil (https://rumosadv.com.br/due-diligence-imobiliaria/) · Artigos (https://rumosadv.com.br/artigos/)
+# Moro fora do Brasil. A procuração que deixei com minha irmã permite vender meu apartamento?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026English (https://rumosadv.com.br/en/sell-property-in-brazil-power-of-attorney/)
+
+Quando você se mudou, deixou uma procuração para sua irmã assinar contratos de aluguel, pagar o condomínio e resolver problemas com o inquilino. Agora apareceu um comprador. Antes de aceitar o sinal, procure na procuração duas coisas. Ela autoriza a venda e identifica o apartamento que está sendo negociado?
+
+## Está escrito que ela pode vender qualquer imóvel. Isso basta?
+
+No REsp 1.814.643/SP, o Superior Tribunal de Justiça examinou uma procuração que permitia alienar imóveis em todo o território nacional. Apesar da autorização expressa para vender, faltou individualizar o bem. O tribunal entendeu que a redação genérica daquele instrumento era insuficiente.
+
+O art. 661 do Código Civil distingue a administração ordinária dos atos que exigem poderes especiais e expressos. Coloque a procuração ao lado da matrícula atualizada. Confira o endereço, a unidade, a matrícula e o Registro de Imóveis responsável.
+
+A vaga de garagem entra no preço? Verifique se ela tem matrícula própria. Uma minuta que descreve apenas o apartamento pode deixar dúvida sobre a venda da outra unidade.
+
+## Minha irmã pode assinar a proposta e receber o sinal?
+
+Descreva como o negócio vai acontecer antes de definir os poderes. O comprador pretende pagar uma parte agora, financiar o saldo e receber as chaves depois da liberação do banco. Quem assinará cada documento?
+
+- Confira se a representante pode assumir compromissos na proposta ou no compromisso de compra e venda, inclusive quanto a preço e prazos.
+- Indique quem pode receber o sinal e o saldo, em qual conta o dinheiro deve entrar e em que momento poderá ser dada quitação.
+- Verifique quem assina a escritura ou o instrumento de financiamento e quem pode atender a exigências posteriores.
+- Confira se há outro proprietário ou se é necessária a participação do cônjuge, conforme o regime de bens e as exceções legais.
+Se o preço deve cair diretamente na conta do vendedor, informe isso na minuta e na comunicação com o comprador. Dar poderes para assinar um recibo de quitação é uma decisão que merece atenção especial quando o banco só libera os recursos depois do registro.
+
+## Preciso viajar ao Brasil para fazer uma nova procuração?
+
+Comece enviando a minuta ao tabelionato que cuidará da venda e ao banco, se houver financiamento. Pergunte qual forma aceitam para o ato e se exigem redação específica. O art. 657 do Código Civil relaciona a forma do mandato à exigida para o negócio a praticar.
+
+Se você puder usar o serviço consular brasileiro, consulte o posto da sua região. O serviço oficial prevê comparecimento perante a autoridade consular. Outra possibilidade é preparar o documento perante autoridade local, depois de confirmar as formalidades para uso no Brasil, como apostilamento ou legalização e tradução, conforme o país.
+
+Faça essa conferência antes de agendar a assinatura. Descobrir uma exigência na minuta pode poupar uma segunda ida ao consulado.
+
+## Perguntas frequentes
+
+**Uma procuração antiga perde validade só pela idade?**
+Confira o prazo escrito, eventual revogação, conclusão do negócio e outras causas de extinção do mandato. A exigência de uma certidão recente para conferir o instrumento também merece ser verificada com quem vai recebê-lo.
+
+**Posso limitar a venda a um preço mínimo?**
+As instruções podem delimitar o negócio. Defina se o mínimo se refere ao preço total ou ao valor líquido, considerando comissão, despesas e condições de pagamento. Confira a redação com quem lavrará o ato.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 108, 657, 661, 682 e 1.647 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- STJ · poderes especiais e expressos no REsp 1.814.643/SP (https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D017365)
+- Governo Federal · procuração em repartição consular (https://www.gov.br/pt-br/servicos/registrar-procuracao-ou-substabelecimento-no-exterior)
+
+## Leitura relacionada
+Conferir a matrícula, a escritura e o IPTU (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
+Herdeiros em países diferentes e documentos do inventário (https://rumosadv.com.br/artigos/herdeiros-cidades-diferentes-inventario/)
+Análise dos documentos antes da venda (https://rumosadv.com.br/due-diligence-imobiliaria/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/pronampe-primeira-parcela-renegociar-antes-atraso/
+Atualizado em: 2026-12-13
+Resumo: Veja como comparar duas propostas do banco, medir o custo da carência e conferir o aval e as garantias antes de assinar um aditivo.
+
+Crédito empresarial (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
+# A primeira parcela do Pronampe vence em janeiro e o caixa não fecha. Como negociar antes do atraso?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+As vendas de dezembro até foram boas. O problema é que o cartão vai pagar em fevereiro, a folha vence no começo de janeiro e a primeira prestação do Pronampe chega no meio disso. Antes de pedir “mais prazo”, calcule em qual dia falta dinheiro e por quanto tempo. Essa resposta muda a proposta que vale a pena discutir.
+
+## É um problema de data ou a prestação ficou alta demais?
+
+Imagine que a empresa tenha R$ 9 mil disponíveis na véspera de uma prestação de R$ 12 mil. Faltam R$ 3 mil. Uma semana depois, entram R$ 20 mil das vendas com cartão. Quanto desses R$ 20 mil já está comprometido com impostos e fornecedores?
+
+Ponha numa folha as saídas que vencem antes do repasse e as que vencem logo depois. Faça a mesma conta para os próximos dois meses. Se a diferença desaparece com o repasse, pergunte ao banco se existe a possibilidade de mudar o vencimento. Se faltar dinheiro todo mês, uma mudança de dia vai apenas transferir o aperto.
+
+Use o que efetivamente chega à conta. Se parte dos recebíveis já foi antecipada ou dada em garantia, confira o extrato da operação antes de contar com o dinheiro.
+
+## O gerente ofereceu carência. O que peço por escrito?
+
+Peça o saldo atualizado na mesma data para todas as opções. Depois solicite o cronograma completo, inclusive os pagamentos que possam existir durante a pausa e a data da última prestação.
+
+- A carência alcança só a amortização ou também os juros? Se os juros forem incorporados ao saldo, quanto a empresa passa a dever no fim da pausa?
+- A proposta altera o contrato atual ou abre outro financiamento para quitar o primeiro? Que tarifas, seguros ou despesas entram na operação?
+- Qual é o índice usado no cálculo? Se houver parcela variável, que hipótese o banco adotou para projetar os valores?
+- Quem terá de assinar e em qual condição? O banco pede nova garantia pessoal ou muda o alcance da que já existe?
+Num exemplo simplificado, 24 parcelas fixas de R$ 4 mil somam R$ 96 mil. Em 36 parcelas de R$ 3 mil, o desembolso mensal cai R$ 1 mil e a soma sobe para R$ 108 mil. É uma diferença nominal de R$ 12 mil, antes de considerar o tempo, os encargos adicionais e o risco de descumprir cada proposta.
+
+## Se o Pronampe tem cobertura do FGO, por que o banco pede a minha assinatura?
+
+O Fundo de Garantia de Operações participa da cobertura do risco de crédito. A Lei 13.999 prevê garantia pessoal e disciplina a cobrança em caso de inadimplência. O pagamento de uma garantia pelo fundo não extingue, por si só, a obrigação do devedor.
+
+Procure o trecho da cédula que identifica o representante da empresa e o que trata de quem assume obrigação pessoal. Em seguida, compare as mesmas cláusulas na minuta nova. Se houve saída de sócio, verifique se o banco formalizou a liberação.
+
+Enquanto a negociação estiver em análise, acompanhe o vencimento original. Se a instituição concordar com uma mudança, peça a confirmação da data em que ela começa a valer.
+
+## Perguntas frequentes
+
+**Tenho direito a uma nova carência só porque o contrato é do Pronampe?**
+A possibilidade depende da operação, das regras vigentes e da proposta da instituição. Confira as condições aplicáveis ao contrato antes de contar com a prorrogação.
+
+**Quais documentos levar para revisar a proposta?**
+Leve a cédula, os aditivos, a evolução do saldo, os dois cronogramas e a projeção das entradas e despesas. Inclua as páginas das assinaturas e das garantias.
+
+## Fontes oficiais e documentação
+
+- Lei 13.999/2020 · Pronampe, arts. 4º e 5º (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13999.htm)
+
+## Leitura relacionada
+O que revisar antes de assinar uma confissão de dívida (https://rumosadv.com.br/artigos/confissao-divida-bancaria-antes-assinar/)
+Em que condição o sócio assinou a dívida? (https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/)
+Execução de capital de giro e retenção de recebíveis (https://rumosadv.com.br/artigos/execucao-capital-de-giro-bloqueio-recebiveis-empresa/)
+Defesa da empresa em execução bancária (https://rumosadv.com.br/execucao/)
 Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
@@ -12700,7 +13280,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-13
 Resumo: Como funciona a retirada de sócio na sociedade limitada, o aviso prévio de 60 dias (CC art. 1.029), o cálculo de apuração de haveres (art. 1.031) e a responsabilidade por 2 anos.
 
 Direito societário (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -12709,9 +13289,11 @@ Direito societário (https://rumosadv.com.br/societario/) · Artigos (https://ru
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 7 de dezembro de 2026
+Publicado em 7 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Na sociedade limitada por prazo indeterminado, nenhum sócio é obrigado a permanecer associado contra a vontade: ele pode exercer o direito de retirada mediante notificação aos demais sócios com antecedência mínima de 60 dias (Código Civil, art. 1.029). O valor das suas quotas é liquidado pela apuração de haveres — seguindo primeiro o critério previsto no contrato social ou no acordo de sócios e, na omissão deles, um balanço especial de determinação na data da saída (Código Civil, art. 1.031; CPC, art. 606).
+
+Já enviou o aviso e continua no cadastro da empresa? Confira quais comprovantes levar à Junta Comercial quando o outro sócio não responde (https://rumosadv.com.br/artigos/retirada-socio-notificacao-junta-comercial/).
 
 O erro mais caro em saídas societárias é tratar a retirada apenas como uma "alteração de rotina na Junta Comercial", ignorando garantias bancárias, o prazo legal de 2 anos de responsabilidade por dívidas anteriores e a forma de pagamento dos haveres.
 
@@ -12721,7 +13303,7 @@ Existem dois caminhos principais quando um sócio decide deixar a empresa:
 
 - Saída consensual (distrato parcial / cessão de quotas): os sócios assinam um termo definindo o valor das quotas, eventual parcelamento, quitação mútua, não concorrência e o prazo de arquivamento da alteração contratual na Junta Comercial. É o caminho mais rápido e menos destrutivo para o caixa.
 
-- Retirada unilateral (sem acordo): o sócio envia notificação formal (art. 1.029 do Código Civil) dando ciência aos demais com 60 dias de antecedência. Decorridos os 60 dias, considera-se resolvida a sociedade em relação a ele (CPC, art. 605, II). Se os sócios remanescentes se recusarem a averbar a saída ou houver divergência sobre o valor, cabe ação de dissolução parcial cumulada com apuração de haveres (CPC, arts. 599 a 609).
+- Retirada sem acordo. Na limitada por prazo indeterminado, o sócio notifica os demais com antecedência mínima de 60 dias (art. 1.029 do Código Civil). Documente também o recebimento pela sociedade, relevante para o art. 605, II, do CPC. A falta de assinatura de outro sócio não impede por si só o pedido de arquivamento da notificação na Junta. Divergências sobre a saída ou os haveres podem exigir ação de dissolução parcial (CPC, arts. 599 a 609).
 
 ## Como se calcula a apuração de haveres
 
@@ -12788,6 +13370,62 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. Cada sa�
 - Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 1.003, 1.029, 1.031, 1.032 e 1.085.
 
 - Código de Processo Civil (Lei nº 13.105/2015) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm), arts. 599 a 609.
+
+---
+
+URL: https://rumosadv.com.br/artigos/retirada-socio-notificacao-junta-comercial/
+Atualizado em: 2026-12-13
+Resumo: Veja como comprovar o recebimento do aviso, distinguir os marcos dos 60 dias e conferir o registro da retirada de uma sociedade limitada.
+
+Saída de sócio (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
+# Avisei que vou sair da empresa e meu sócio sumiu. Posso registrar a retirada sozinho?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Em uma limitada por prazo indeterminado, o próprio sócio que se retira pode requerer o arquivamento da notificação na Junta Comercial, atendidos os requisitos do registro. Se o único documento que você tem é o recibo de postagem, ainda falta descobrir quem recebeu a comunicação e em qual dia.
+
+## O contrato permite usar esse caminho?
+
+Abra a última versão registrada do contrato social e localize o prazo de duração da sociedade. Se for indeterminado, o art. 1.029 do Código Civil prevê a retirada por notificação aos demais sócios com antecedência mínima de 60 dias. Para sociedade com prazo determinado, o artigo prevê prova judicial de justa causa nessa hipótese de retirada.
+
+Confira também a cláusula de comunicação, os endereços e a identificação de todos os sócios. Se alguém comprou suas quotas e não registrou o negócio, leve o instrumento de cessão para análise. A falta de registro de uma venda já assinada pode exigir providências diferentes.
+
+## Mandei o telegrama em dezembro. De quando conto os 60 dias?
+
+Guarde a íntegra do que foi enviado. Ao lado, coloque os comprovantes de recebimento de cada destinatário, incluindo a sociedade. Imagine que o primeiro sócio recebeu a carta em dezembro e o outro em janeiro. A data da postagem não resolve essa diferença.
+
+Para o procedimento de registro, o Manual de Registro de Sociedade Limitada do DREI considera a notificação do último sócio. Já o art. 605, II, do Código de Processo Civil, ao tratar da data da resolução na retirada imotivada, menciona o sexagésimo dia seguinte ao recebimento pela sociedade.
+
+Por isso vale manter uma linha para cada entrega. Se a correspondência voltou com “mudou-se” ou se um terceiro assinou o aviso, esclareça a situação antes de escolher a data de saída. A ausência de resposta de quem recebeu a comunicação é diferente da falta de prova de entrega.
+
+## O que acontece depois do prazo?
+
+Pelo manual do DREI, passado o prazo, o retirante, outro sócio ou administrador pode requerer o arquivamento da notificação com prova da ciência ou da entrega aos demais. Confirme o procedimento da Junta competente e guarde o protocolo.
+
+O manual prevê a atualização cadastral e a comunicação aos órgãos integrados. Prevê também um bloqueio no cadastro da sociedade na Junta até que os remanescentes apresentem a alteração contratual correspondente. Trata-se de uma pendência de registro. A empresa continua existindo.
+
+Peça uma certidão atualizada e confira separadamente o cadastro da Receita, os poderes de administração, as procurações e as garantias bancárias. O valor a receber pelas quotas ainda depende da apuração de haveres. No caso de aval, procure a manifestação do credor sobre eventual liberação.
+
+## Perguntas frequentes
+
+**O sócio precisa responder que aceita a retirada?**
+Na retirada imotivada da sociedade por prazo indeterminado, o ponto central é comprovar a comunicação regular e observar o prazo. A discussão sobre o valor das quotas pode continuar em separado.
+
+**O pagamento dos haveres vence ao final dos mesmos 60 dias?**
+O prazo de aviso e o pagamento da participação têm funções diferentes. A liquidação das quotas e o prazo para pagamento devem ser examinados à luz do contrato e do art. 1.031 do Código Civil.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 1.029, 1.031 e 1.032 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- DREI · Manual de Registro de Sociedade Limitada, item 4.4.3 (https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/anexo-iv-limitada_compilada.pdf#page=72)
+- Código de Processo Civil, art. 605, II (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Leitura relacionada
+Apuração de haveres e valor das quotas (https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/)
+O banco continua cobrando o avalista (https://rumosadv.com.br/artigos/banco-cobrando-avalista-documentos/)
+Acesso às redes sociais depois da saída do sócio (https://rumosadv.com.br/artigos/socio-saiu-empresa-controle-instagram/)
+Atuação em conflitos societários (https://rumosadv.com.br/societario/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -13134,6 +13772,65 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
 - Comprou uma empresa e ficou sem acesso às contas digitais? (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/socio-sem-acesso-extratos-aprovacao-contas/
+Atualizado em: 2026-12-13
+Resumo: Como conferir as contas de uma limitada, pedir os documentos que faltam e registrar uma divergência antes de votar o balanço.
+
+Contas da sociedade (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
+# Meu sócio quer que eu aprove o balanço, mas não mostra os extratos. O que posso pedir?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O administrador enviou o balanço para assinatura e disse que o contador já conferiu tudo. Você se lembra de uma venda grande que entrou em dezembro, mas não consegue localizar o dinheiro no relatório. Por onde começar? Escolha essa operação e peça os documentos que mostram o caminho dela até o balanço.
+
+## Como conferir uma venda sem revisar o ano inteiro?
+
+Imagine um contrato de R$ 48 mil com pagamento em duas etapas. A nota tem o valor integral. O banco mostra um crédito de R$ 24 mil. A outra metade venceu em janeiro, entrou por outra conta ou foi abatida por algum motivo?
+
+- No contrato e nos aditivos, identifique a condição de pagamento de cada etapa.
+- Compare a nota fiscal com a entrega e o aceite. Confirme se houve devolução ou desconto.
+- Confira o crédito no extrato da conta da sociedade e procure a baixa correspondente na contabilidade.
+- Se uma parte ficou para janeiro, verifique o saldo de clientes a receber na data do balanço.
+Uma diferença entre faturamento e dinheiro disponível pode ser normal. Saber onde está a parcela que falta transforma uma suspeita em uma pergunta que o administrador pode responder.
+
+## O sócio que não administra pode examinar os documentos?
+
+O Código Civil prevê a prestação de contas pelos administradores e o exame de livros, documentos e da situação de caixa pelo sócio. Salvo estipulação de época própria, o art. 1.021 admite o exame a qualquer tempo. Na sociedade limitada, confira o contrato social e o regime de regência aplicável.
+
+Fiscalizar as contas não dá ao sócio autorização para movimentar o dinheiro. É possível pedir acesso de leitura, cópia dos extratos empresariais ou uma data para examinar os documentos com o contador, preservando o sigilo.
+
+Um pedido objetivo poderia ser “Para conferir o saldo de clientes em 31 de dezembro, peço o relatório de contas a receber, os extratos de dezembro e janeiro e os documentos de baixa das duas parcelas do contrato com o cliente X. Podemos revisar juntos antes da deliberação?”
+
+## E se a reunião já estiver marcada?
+
+Na regra geral das limitadas, a assembleia anual ocorre nos quatro meses seguintes ao encerramento do exercício. O art. 1.078 prevê que os documentos relativos às contas e aos balanços sejam postos à disposição dos sócios não administradores até 30 dias antes da assembleia, por escrito e com prova de recebimento. Microempresas e empresas de pequeno porte têm regras próprias sobre a dispensa de reunião ou assembleia, com exceções.
+
+Leia o que vai assinar. Um recibo de entrega de documentos, uma lista de presença e uma aprovação sem ressalvas produzem efeitos diferentes. A aprovação dos balanços sem reserva pode exonerar os administradores de responsabilidade, ressalvados erro, dolo ou simulação.
+
+Se ficou uma dúvida relevante, identifique o documento faltante, peça que a questão seja registrada em ata e avalie o adiamento da votação. Preserve o pedido, a resposta e a versão efetivamente submetida à deliberação. Se a recusa continuar, avalie com o advogado se a questão é obter um documento específico ou exigir contas da gestão.
+
+## Perguntas frequentes
+
+**Posso pedir judicialmente um extrato específico?**
+A exibição de documento pode ser avaliada quando se sabe o que se procura, para que serve e por que o documento está com a outra parte. O pedido precisa ser justificado.
+
+**Quando faz sentido exigir contas?**
+Quando é preciso esclarecer uma gestão e apurar seu resultado, identifique o período, quem administrou e por que existe o dever de prestar contas. O art. 550 do CPC exige razões detalhadas e documentos comprobatórios, se existirem.
+
+## Fontes oficiais e documentação
+
+- Código Civil, arts. 1.020, 1.021, 1.053 e 1.078 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Lei Complementar 123/2006, art. 70 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm)
+- Código de Processo Civil, arts. 396 a 400 e 550 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Leitura relacionada
+Prever uma rotina de informações no acordo de sócios (https://rumosadv.com.br/artigos/acordo-de-socios-clausulas-essenciais-pme/)
+Como apurar o valor da participação na saída (https://rumosadv.com.br/artigos/retirada-socio-apuracao-haveres-contrato-social/)
+Direito societário para empresas (https://rumosadv.com.br/societario/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -13941,6 +14638,68 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
+URL: https://rumosadv.com.br/artigos/viagem-internacional-filho-autorizacao-outro-genitor/
+Atualizado em: 2026-12-13
+Resumo: Confira o que está impresso no passaporte, quais autorizações permitem o embarque e quando avaliar um pedido de suprimento judicial.
+
+Viagem com filhos (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
+# Meu filho tem passaporte, mas o outro genitor não autoriza a viagem ao exterior. E agora?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Abra o passaporte do seu filho e leia a autorização de viagem, se houver. Ela pode permitir que ele saia do Brasil com apenas um dos pais. Se o documento não trouxer essa permissão, a assinatura dada para emitir o passaporte, sozinha, não resolve o embarque.
+
+## Qual autorização está no passaporte?
+
+Imagine que você vai sair de Viracopos com seu filho para passar dez dias em Portugal. Os dois pais estiveram na Polícia Federal para tirar o passaporte. Agora, na hora de comprar as passagens, ninguém se lembra de qual opção marcou no formulário.
+
+A Polícia Federal prevê documentos com autorização para viajar com qualquer um dos genitores, com autorização que também permite viajar desacompanhado e sem autorização de viagem impressa. Confira os dizeres do documento em vigor e se existe alguma restrição posterior.
+
+Para uma criança brasileira residente no Brasil que viaja com apenas um dos pais, ambos com poder familiar, a regra é contar com a autorização do outro para a saída do país. A guarda unilateral, por si só, não dispensa esse cuidado.
+
+## O outro genitor concorda, mas mora longe. Como assinar?
+
+Quando a permissão necessária não está no passaporte, a autorização separada em papel deve ser apresentada em duas vias originais, com firma reconhecida. Uma via fica no controle migratório. Confira nomes, documentos, acompanhante e prazo de validade.
+
+Outra opção é a Autorização Eletrônica de Viagem, a AEV, pela plataforma e-Notariado. O Ministério da Justiça alerta que assinar um arquivo pelo Gov.br, por si só, não substitui o procedimento da AEV.
+
+Verifique também os requisitos de entrada no destino e nos países de conexão. Se a criança mora habitualmente fora do Brasil e está voltando ao país de residência, consulte as regras específicas antes de seguir este roteiro.
+
+## E se a outra pessoa se recusar ou não responder?
+
+Procure identificar a dúvida concreta sobre a viagem. Uma data de retorno que coincide com o período de convivência do outro genitor pode explicar a objeção. Se for seguro conversar, envie o roteiro completo e proponha como resolver a coincidência.
+
+Se a divergência persistir, um advogado pode avaliar o pedido judicial para suprir a autorização. Organize os documentos que permitem examinar o interesse da criança.
+
+- Passaporte, certidão de nascimento e decisão sobre guarda e convivência.
+- Datas de ida e volta, hospedagem, contatos, motivo da viagem e calendário escolar.
+- Comunicações sobre o roteiro, eventuais objeções e tentativas de contato.
+O STJ atribuiu à Justiça da Infância e da Juventude a competência para examinar o pedido de suprimento de autorização para emissão de passaporte e viagem internacional. A decisão sobre a viagem depende das circunstâncias de cada família. A compra antecipada da passagem não garante autorização a tempo.
+
+## Perguntas frequentes
+
+**O acordo garante as férias comigo. Isso basta para sair do Brasil?**
+Confira se há autorização internacional expressa e se ela cobre a viagem pretendida. A previsão do período de convivência, sozinha, não substitui a documentação de saída.
+
+**A autorização das férias permite ficar morando no exterior?**
+Segundo o art. 11 da Resolução 131 do CNJ, a permissão para viajar não autoriza fixar residência permanente no exterior, salvo se isso estiver expresso no documento.
+
+## Fontes oficiais e documentação
+
+- Polícia Federal · tipos de autorização no passaporte (https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro)
+- Estatuto da Criança e do Adolescente, arts. 84 e 85 (https://www.planalto.gov.br/ccivil_03/leis/l8069.htm)
+- CNJ · Resolução 131/2011, arts. 1º, 2º, 10 e 11 (https://atos.cnj.jus.br/files/resolucao_131_26052011_10102012221336.pdf)
+- Ministério da Justiça · documentação para o embarque (https://www.gov.br/mj/pt-br/assuntos/noticias/vai-viajar-com-criancas-para-o-exterior-saiba-quais-cuidados-adotar-antes-do-embarque)
+- STJ · competência para examinar o suprimento de autorização (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/04112025-Cabe-a-vara-de-infancia-e-juventude-decidir-sobre-autorizacao-para-viagem-ao-exterior.aspx)
+
+## Leitura relacionada
+Como acertar as datas de convivência nas férias (https://rumosadv.com.br/artigos/ferias-escolares-guarda-compartilhada-acordo-whatsapp/)
+Pensão nas férias e despesas de volta às aulas (https://rumosadv.com.br/artigos/pensao-material-escolar-reembolso-ferias/)
+Divórcio com filhos menores em cartório (https://rumosadv.com.br/artigos/divorcio-cartorio-com-filho-menor-resolucao-cnj-571/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/whatsapp-banido-restricao-temporaria-ou-banimento/
 Atualizado em: 2026-12-05
 Resumo: A mensagem na tela diz se o WhatsApp só restringiu sua conta por um tempo ou se baniu o número. Veja a diferença, como pedir análise e quando a Justiça manda reativar.
@@ -14312,6 +15071,8 @@ Quick Triage
 
 Select where you live and the situation of the heirs to open WhatsApp with your context ready.
 
+If the marriage record still lists a former spouse, check how to record a foreign divorce in Brazil (https://rumosadv.com.br/en/foreign-divorce-brazil-marriage-record/).
+
 1. Where do you currently live?
 
 United States
@@ -14402,6 +15163,60 @@ General information only. Individual advice depends on the facts and documents.
 
 ---
 
+URL: https://rumosadv.com.br/en/foreign-divorce-brazil-marriage-record/
+Atualizado em: 2026-12-13
+Resumo: Find out when a Brazilian civil registry can record a US divorce directly and what to check if the decree mentions custody, support or a property settlement.
+
+Divorce in Brazil (Portuguese) (https://rumosadv.com.br/divorcio/) · Articles (Portuguese) (https://rumosadv.com.br/artigos/)
+# I got divorced in the US. Why does my Brazilian marriage record still say I’m married?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Published on December 13, 2026Português (https://rumosadv.com.br/artigos/divorcio-estrangeiro-averbacao-cartorio-stj/) · Español (https://rumosadv.com.br/es/registrar-divorcio-extranjero-en-brasil/)
+
+A US court entered your divorce years ago. Now you need a Brazilian marriage certificate for a new marriage or a property sale, and the copy you just ordered shows no divorce. Start by finding the full judgment. Its wording will help you work out whether the registry can update the record directly.
+
+## What did the judge actually decide?
+
+Look at the final orders and any agreement the judge made part of the decree. A one-page divorce certificate may show the date the marriage ended without explaining how the court dealt with the family’s other arrangements.
+
+Brazil’s Code of Civil Procedure makes an exception for consensual divorce. Under the national civil registry rules, a consensual judgment that only ends the marriage can be recorded directly at the registry holding the Brazilian marriage entry. You can use this procedure without a lawyer.
+
+If the judgment also addresses child custody, support or division of property, the registry rules require prior recognition by Brazil’s Superior Court of Justice, known as the STJ. This can apply even when both spouses agreed to the terms.
+
+## Does “uncontested” mean we qualify?
+
+Check how each spouse took part. Suppose the decree says “uncontested” because one spouse never responded. The label alone tells the registrar very little about whether both spouses agreed to the divorce.
+
+Look for a joint petition, signed agreement or a finding that explains how the court established consent. If the court entered a default judgment, keep the proof of service and ask a Brazilian lawyer to assess the recognition procedure before ordering translations.
+
+## What should I ask the US court clerk for?
+
+For direct registration, the Brazilian rules call for the complete decision and proof that it is final. Ask the clerk which document establishes finality in that jurisdiction. If the decree refers to a settlement or parenting plan, obtain the referenced pages too.
+
+Check the requirements for an apostille or consular legalization, as applicable, and an official sworn translation into Portuguese. Compare both spouses’ names with the Brazilian record. If you want to resume a former surname, flag that request early so the registrar can check the supporting evidence.
+
+Once the office records the divorce, request an updated marriage certificate. Look for the annotation called an averbação and check the names before sending the certificate on.
+
+## Common questions
+
+**Our marriage took place abroad. Which registry should I contact?**
+First check whether the marriage was transcribed into a Brazilian civil register. If you only have a consular certificate, ask about completing the Brazilian registration before requesting the divorce annotation.
+
+**We have children. Does that alone require STJ recognition?**
+Check what the judgment actually orders. A provision settling custody or support matters for this procedure. The fact that you have children alone does not tell you what the court decided.
+
+## Official sources and documents
+
+- Brazilian Code of Civil Procedure, Article 961, paragraph 5 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- National Council of Justice · civil registry rules, Articles 464–466 (https://atos.cnj.jus.br/files/compilado1255232026031669b7fdbb2dbb1.pdf#page=267)
+- Superior Court of Justice · recognition of foreign judgments (https://www.stj.jus.br/sites/portalp/Paginas/Sob-medida/Advogado/sentenca-estrangeira.aspx)
+
+## Related guides
+Giving someone authority to sell a home in Brazil (https://rumosadv.com.br/en/sell-property-in-brazil-power-of-attorney/)
+Brazilian probate from abroad (https://rumosadv.com.br/en/brazil-probate-inheritance-lawyer/)
+General information about Brazilian law. Individual advice depends on the documents and applicable deadlines.
+
+---
+
 URL: https://rumosadv.com.br/en/real-estate-lawyer-brazil/
 Resumo: Independent Brazilian real estate lawyer for foreign buyers. Property due diligence (matrícula & seller debt checks), CPF, Power of Attorney, and Brazil real estate investment visa (VITEM IX). Dr. Rodrigo Moura Silva — OAB/SP 188.004.
 
@@ -14425,6 +15240,8 @@ How We Help
 ## Choose your current stage
 
 Click the card closest to your situation to open WhatsApp with a pre-filled message, or email rodrigo@rumosadv.com.br.
+
+Selling from abroad? Check which powers your representative needs to sign the deed and deal with the sale proceeds. (https://rumosadv.com.br/en/sell-property-in-brazil-power-of-attorney/)
 
 1. What stage are you in?
 
@@ -14557,6 +15374,62 @@ Share the city and stage of your purchase. You will receive an initial legal ori
 
 ---
 
+URL: https://rumosadv.com.br/en/sell-property-in-brazil-power-of-attorney/
+Atualizado em: 2026-12-13
+Resumo: How to identify the property, limit what your representative can sign and decide who can collect the sale proceeds before you sign a Brazilian power of attorney.
+
+Real estate in Brazil (https://rumosadv.com.br/en/real-estate-lawyer-brazil/) · Articles (Portuguese) (https://rumosadv.com.br/artigos/)
+# Can my sister sell my apartment in Brazil while I’m abroad?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Published on December 13, 2026Português (https://rumosadv.com.br/artigos/procuracao-exterior-vender-imovel-brasil/)
+
+You gave your sister a power of attorney to deal with the tenants. Now a buyer wants to close next month. Before booking a consular appointment, ask the Brazilian notary handling the sale to review the document you already have. Start with the clause that says what your sister can do.
+
+## Does the document identify the apartment?
+
+A general mandate covers ordinary administration. Selling real estate requires special, express authority under Article 661 of the Brazilian Civil Code.
+
+In REsp 1.814.643/SP, Brazil’s Superior Court of Justice examined a power of attorney that expressly allowed the sale of any property in Brazil. The court found that wording insufficient because it failed to identify the particular property being sold.
+
+Get a current copy of the property record, known as the matrícula. Compare the registry office, record number, unit and ownership details with the draft. Suppose you have agreed to sell apartment 42 with a parking space. If the space has its own record, check that the authority covers both.
+
+## Who can accept the deposit and sign a receipt?
+
+Imagine you agreed that the buyer would wire the money directly to you. The draft allows your sister to collect the price and acknowledge payment in full. Would you be comfortable with her signing that acknowledgment before the transfer clears?
+
+Walk through the payment schedule with the person drafting the document. Decide who can accept a deposit, agree to installments, sign the deed and acknowledge each payment. Look for the Portuguese words receber and dar quitação. Ask what they authorize in this particular draft.
+
+Consider setting a minimum price, an expiration date and limits on appointing a substitute. Ask the buyer’s lender to review those limits if financing is involved.
+
+## Where can I sign outside Brazil?
+
+Under Article 657, the form of the power of attorney follows the legal requirements for the underlying act. Where Brazilian law requires a public deed, check the requirements for a public power of attorney before using a local signature certification service.
+
+Ask the Brazilian consulate serving your address whether you qualify for its public power of attorney service. Send the proposed wording for review before your appointment.
+
+If you plan to sign before a foreign notary, ask the Brazilian office handling the sale to confirm the acceptable form, authentication, translation and registration requirements first. Keep its written reply with the final draft.
+
+## Common questions
+
+**Can my sister sign for everyone who inherited the property?**
+Check who holds title and who can act for the estate. Your own power of attorney cannot give her authority belonging to another heir.
+
+**What should I send for an initial review?**
+Start with the existing power of attorney, current property records, proposed sale terms and any written requirements from the notary or lender.
+
+## Official sources and documents
+
+- Brazilian Civil Code, Articles 108, 657 and 661 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Superior Court of Justice · REsp 1.814.643/SP (https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D017365)
+- Brazilian consular services · powers of attorney abroad (https://www.gov.br/pt-br/servicos/registrar-procuracao-ou-substabelecimento-no-exterior)
+
+## Related guides
+Real estate in Brazil (https://rumosadv.com.br/en/real-estate-lawyer-brazil/)
+Brazilian probate from abroad (https://rumosadv.com.br/en/brazil-probate-inheritance-lawyer/)
+General information about Brazilian law. Individual advice depends on the documents and applicable deadlines.
+
+---
+
 URL: https://rumosadv.com.br/en/tools/
 Resumo: Has your store stopped taking orders? Did your agency leave without handing over the Facebook Page? Pick the task you need help with.
 
@@ -14648,6 +15521,8 @@ Frentes de Atención
 ## Elige tu situación actual
 
 Haz clic en la tarjeta más cercana a tu caso para abrir WhatsApp con el contexto listo, o escribe a rodrigo@rumosadv.com.br.
+
+Si tu visita es para pasar las vacaciones, consulta qué hacer si pagaste una reserva de temporada y el anunciante desapareció (https://rumosadv.com.br/es/estafa-alquiler-temporada-brasil-pix/).
 
 Paso a Paso Legal
 
@@ -14755,6 +15630,59 @@ Cuéntanos la ciudad y la etapa de tu operación para recibir una orientación i
 
 ---
 
+URL: https://rumosadv.com.br/es/estafa-alquiler-temporada-brasil-pix/
+Atualizado em: 2026-12-13
+Resumo: Cómo reclamar desde Argentina, identificar si hubo un Pix, guardar las pruebas de la reserva y denunciar un alquiler falso en Santa Catarina.
+
+Inmuebles en Brasil (https://rumosadv.com.br/es/comprar-casa-en-brasil-siendo-extranjero/) · Artículos (portugués) (https://rumosadv.com.br/artigos/)
+# Pagué una seña por un alquiler de verano en Brasil y el supuesto dueño desapareció. ¿Qué hago?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado el 13 de diciembre de 2026Português (https://rumosadv.com.br/artigos/falso-aluguel-temporada-pix-reserva/)
+
+Reservaste un departamento en Florianópolis para enero. Después de recibir la seña, el supuesto dueño te pide el resto del alquiler para enviarte las llaves. Llamás al edificio y te dicen que nadie conoce a esa persona. Frená el segundo pago y avisá de inmediato al banco o a la billetera que usaste.
+
+## ¿Transferiste pesos o hiciste un Pix?
+
+Abrí el comprobante y fijate quién recibió el dinero. Una cosa es transferir pesos a una cuenta argentina y otra es pagar desde una aplicación que convierte los pesos y envía un Pix en Brasil. El precio en reales que figuraba en el anuncio no alcanza para saber cómo se hizo el pago.
+
+Pedile a la billetera el identificador de la operación, el nombre de la entidad que procesó el pago en Brasil y el número de reclamo. Si hubo un Pix, preguntá qué institución puede tramitar la denuncia de fraude.
+
+El Banco Central de Brasil indica que la solicitud de devolución por el mecanismo especial del Pix, conocido como MED, debe presentarse ante la institución correspondiente dentro de los 80 días desde el pago. Hacé el reclamo cuanto antes. La devolución depende del análisis y de los fondos disponibles.
+
+## ¿Qué diferencia hay entre una estafa y un problema con la reserva?
+
+Si la persona usó la identidad de un tercero y ofreció un departamento que nunca tuvo disponible, explicá cómo lo descubriste. Guardá la respuesta de la administración del edificio o de la inmobiliaria que verificó el anuncio.
+
+Si el alojamiento existe y la discusión es por un cambio de fechas o por la política de cancelación, el MED no cubre un simple desacuerdo comercial. Revisá las condiciones que aceptaste y abrí el reclamo en la plataforma donde reservaste.
+
+## ¿Qué pruebas sirven para hacer la denuncia en Santa Catarina?
+
+Guardá el enlace del anuncio, el perfil, los mensajes completos, el contrato, las fotos y los comprobantes de cada transferencia. Anotá qué día pagaste, cuánto y en qué moneda. Si al llegar tuviste que buscar otro alojamiento, conservá la factura y el comprobante del nuevo pago.
+
+La Policía Civil de Santa Catarina ofrece una opción para extranjeros en su Delegacia Virtual. Buscá “B.O. para Estrangeiros” y verificá si admite tu caso. Si estás en Brasil, también podés acudir a una comisaría. El boletim de ocorrência deja constancia de la denuncia. El reclamo del pago se tramita por separado.
+
+## Preguntas frecuentes
+
+**Ya estoy en Argentina. ¿Por dónde empiezo?**
+Pedí al banco o a la billetera que identifique la operación. Consultá el canal policial del lugar de los hechos y guardá los números de seguimiento de ambos trámites.
+
+**¿Puedo reclamarle a la plataforma que publicó el aviso?**
+Depende de cómo intervino. Conservá las condiciones de la reserva, las advertencias sobre pagos externos y el mensaje en el que te indicaron dónde transferir.
+
+## Fuentes oficiales y documentos
+
+- Banco Central de Brasil · mecanismo especial de devolución del Pix (https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med)
+- Banco Central de Brasil · fraude y desacuerdo comercial (https://www.bcb.gov.br/meubc/faqs/p/vitima-fez-um-pix-e-caiu-em-um-golpe)
+- Policía Civil de Santa Catarina · denuncias de alquileres falsos (https://pc.sc.gov.br/?p=3448)
+- Policía Civil de Santa Catarina · denuncias para extranjeros (https://pc.sc.gov.br/?p=21354)
+
+## Lecturas relacionadas
+Inmuebles en Brasil (https://rumosadv.com.br/es/comprar-casa-en-brasil-siendo-extranjero/)
+Herencias en Brasil (https://rumosadv.com.br/es/herencia-en-brasil-desde-el-exterior/)
+Información general sobre el derecho brasileño. La orientación individual depende de los documentos y los plazos aplicables.
+
+---
+
 URL: https://rumosadv.com.br/es/herencia-en-brasil-desde-el-exterior/
 Resumo: Cómo tramitar una herencia o inventario en Brasil desde España, Argentina, EE. UU. o el exterior sin viajar: escritura notarial, e-Notariado, poder consular, Apostilla de La Haya e ITCMD.
 
@@ -14795,6 +15723,8 @@ Contacto Rápido
 ## Describe tu caso en 2 clics
 
 Selecciona tu país y la situación de los herederos para abrir WhatsApp con el mensaje listo.
+
+Si el registro de matrimonio sigue sin reflejar un divorcio, consulta cómo presentar la sentencia extranjera en Brasil (https://rumosadv.com.br/es/registrar-divorcio-extranjero-en-brasil/).
 
 1. ¿Desde qué país escribes?
 
@@ -14872,6 +15802,58 @@ Abrir herramienta → (https://rumosadv.com.br/es/herramientas/cronologia-prueba
 Llegó la invitación. ¿Pudo entrar el nuevo equipo en la cuenta correcta? Reúnanse para comprobarlo y anotar qué falta y quién se encargará.
 Abrir herramienta → (https://rumosadv.com.br/es/herramientas/cambio-de-agencia/)
 Sin registro. Los datos se quedan en esta página y no se envían a Rumos. Guarda una copia antes de salir o cambiar de idioma. Evita incluir nombres de clientes, contraseñas y códigos de seguridad.
+
+---
+
+URL: https://rumosadv.com.br/es/registrar-divorcio-extranjero-en-brasil/
+Atualizado em: 2026-12-13
+Resumo: Qué revisar en la sentencia y en el convenio regulador para saber si puedes acudir al registro civil brasileño o necesitas la homologación del divorcio.
+
+Divorcio en Brasil (portugués) (https://rumosadv.com.br/divorcio/) · Artículos (portugués) (https://rumosadv.com.br/artigos/)
+# Me divorcié en España y en Brasil sigo figurando como casado. ¿Cómo actualizo la inscripción?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado el 13 de diciembre de 2026Português (https://rumosadv.com.br/artigos/divorcio-estrangeiro-averbacao-cartorio-stj/) · English (https://rumosadv.com.br/en/foreign-divorce-brazil-marriage-record/)
+
+Imagina que vas a vender un piso en Brasil. La notaría pide una certificación reciente del matrimonio y descubres que el divorcio inscrito en España todavía no figura en Brasil. Antes de encargar traducciones, busca la sentencia completa y el convenio regulador que aprobó el juzgado, si lo hubo.
+
+## ¿Qué parte de la sentencia conviene leer primero?
+
+Busca el fallo. Si el juez declara disuelto el matrimonio y aprueba un convenio, abre también ese documento. Puede que las decisiones sobre la vivienda, los hijos o la pensión estén en un anexo que no aparece en la primera copia que guardaste.
+
+La legislación brasileña prevé una excepción para el divorcio de mutuo acuerdo. Si la sentencia se limita a disolver el vínculo y cumple los requisitos del divorcio consensual simple, puedes solicitar la anotación directamente en el registro civil brasileño donde consta el matrimonio. Este trámite se llama averbação y puedes realizarlo sin abogado.
+
+Cuando la resolución también regula la guarda de los hijos, los alimentos o el reparto de bienes, se requiere la homologación previa del Superior Tribunal de Justiça de Brasil, conocido como STJ. Que ambos hayan firmado el convenio no elimina ese requisito.
+
+## ¿Qué documentos tengo que pedir en España?
+
+Para la anotación directa necesitas la resolución íntegra y la acreditación de su firmeza. Si solo tienes una certificación del registro civil español, comprueba si el juzgado puede facilitarte la resolución con la constancia de firmeza. Revisa la numeración de las páginas y los anexos antes de apostillar los documentos.
+
+Pregunta al registro brasileño qué documentos deben llevar apostilla o legalización consular, según corresponda. Para este trámite se exige traducción jurada al portugués. Si hay diferencias entre los apellidos de la sentencia y los del asiento brasileño, señálalas al pedir la revisión.
+
+## ¿Y si la escritura del piso ya tiene fecha?
+
+Pide a la notaría que indique por escrito qué necesita para autorizar la venta. Tal vez falte la anotación del divorcio. También puede haber una duda sobre quién tiene facultades para transmitir el inmueble.
+
+Si el convenio adjudicó el piso a uno de los cónyuges, reúne la matrícula brasileña del inmueble, el título de adquisición y el convenio completo. Conviene revisar por separado qué efectos puede tener esa adjudicación en Brasil antes de comprometer una fecha con el comprador.
+
+## Preguntas frecuentes
+
+**¿La apostilla actualiza automáticamente el estado civil en Brasil?**
+La apostilla acredita el origen del documento público. Para comprobar si se anotó el divorcio, solicita una certificación brasileña actualizada del matrimonio.
+
+**Mi expareja no compareció en el juicio. ¿Puedo usar el trámite directo?**
+La falta de oposición por sí sola no acredita el mutuo acuerdo. Conserva las notificaciones del procedimiento y solicita una revisión de la sentencia y de la vía de reconocimiento aplicable.
+
+## Fuentes oficiales y documentos
+
+- Código de Proceso Civil brasileño, artículo 961, apartado 5 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- Consejo Nacional de Justicia · normas del registro civil, artículos 464 a 466 (https://atos.cnj.jus.br/files/compilado1255232026031669b7fdbb2dbb1.pdf#page=267)
+- Superior Tribunal de Justiça · homologación de resoluciones extranjeras (https://www.stj.jus.br/sites/portalp/Paginas/Sob-medida/Advogado/sentenca-estrangeira.aspx)
+
+## Lecturas relacionadas
+Inmuebles en Brasil (https://rumosadv.com.br/es/comprar-casa-en-brasil-siendo-extranjero/)
+Herencias en Brasil (https://rumosadv.com.br/es/herencia-en-brasil-desde-el-exterior/)
+Información general sobre el derecho brasileño. La orientación individual depende de los documentos y los plazos aplicables.
 
 ---
 
