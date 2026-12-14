@@ -4019,17 +4019,19 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/acordo-tributario-risco-rescisao/
-Atualizado em: 2026-11-02
+Atualizado em: 2026-12-13
 Resumo: Recebeu aviso sobre perda de acordo tributário? Identifique a negociação, o prazo, a causa apontada e os documentos de regularização.
 
 Transação tributária (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # Acordo tributário em risco de rescisão: o que conferir no aviso?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 2 de novembro de 2026
+Publicado em 2 de novembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 ## Resposta curta
 
 Na transação da PGFN, a notificação abre prazo de 30 dias para impugnar ou regularizar conforme a regra do acordo. Se a defesa for rejeitada, há recurso em 10 dias da notificação da decisão. Confira a ciência no REGULARIZE e continue cumprindo a negociação durante a análise.
+
+Se o aviso menciona a primeira prestação ou uma parcela da entrada, confira a diferença entre indeferimento, cancelamento e rescisão da negociação (https://rumosadv.com.br/artigos/primeira-parcela-transacao-pgfn-regularize/).
 
 ## O que fazer hoje
 
@@ -5158,6 +5160,63 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/cancelar-opcao-simples-ibs-cbs-2027-contrato/
+Atualizado em: 2026-12-13
+Resumo: Entenda os dois pedidos, o prazo de 20 de dezembro de 2026 e o que conferir no contrato antes de responder ao comprador.
+
+Contratos empresariais (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
+# O cliente pediu desconto para 2027. O que muda se eu cancelar a opção pelo IBS e pela CBS?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+“Se você continuar no Simples, vou precisar de desconto em janeiro.” Antes de aceitar a proposta do cliente ou pedir ao contador que cancele uma opção, descubra qual foi o pedido protocolado. Uma empresa pode permanecer no Simples e escolher a apuração regular do IBS e da CBS. Os efeitos de cada escolha são diferentes.
+
+## Qual comprovante procurar primeiro?
+
+Imagine uma empresa de Campinas que presta suporte mensal a uma indústria. O comprador quer rever o preço porque fez uma projeção dos créditos tributários para 2027. A prestadora tem um recibo de outubro aberto na tela. A primeira pergunta é o que está escrito no alto da página.
+
+- Opção pelo Simples Nacional. O pedido anual trata do ingresso no regime em 2027. Uma empresa que já é optante e segue enquadrada pode nem ter precisado fazer uma nova solicitação.
+- Opção pelo regime regular do IBS e da CBS. Para o período discutido aqui, o recibo trata da forma de apuração desses dois tributos de janeiro a junho de 2027. A empresa pode continuar no Simples para os demais tributos abrangidos.
+Confira o CNPJ, o período e a situação do pedido. Um recibo de solicitação e uma consulta atualizada de deferimento respondem a perguntas diferentes.
+
+## O que pode ser cancelado até 20 de dezembro de 2026?
+
+Para as solicitações abrangidas pelo calendário de transição, a Receita fixou a janela de cancelamento de 3 de novembro a 20 de dezembro de 2026. O cancelamento é irretratável para o respectivo período. O prazo geral para fazer as opções terminou em outubro.
+
+O roteiro do Simples admite cancelar a solicitação anual aprovada ou não aprovada. Uma opção feita na abertura do CNPJ segue regras próprias. Se a empresa pretende continuar no Simples, peça à contabilidade que identifique por escrito o efeito de cada comando antes de confirmar qualquer um deles.
+
+No serviço do IBS e da CBS, confira o histórico em “Meu Regime de Apuração”. Guarde o comprovante do ato que efetivamente praticar. Se você lê este texto depois da janela, consulte o histórico e os próximos períodos disponíveis antes de negociar uma mudança.
+
+## Como responder ao cliente sem dar um desconto às cegas?
+
+Pegue a última nota e a cláusula de preço. O contrato fixa o total da fatura, um valor líquido para o fornecedor ou uma fórmula de revisão? Veja também se exige aviso, demonstração do impacto ou assinatura de aditivo.
+
+Numa mensalidade de R$ 10 mil, um desconto de 3% custa R$ 300 por mês. Se o cliente pede que o desconto dure um ano, são R$ 3.600. A opção tributária em discussão abrange seis meses. Essa diferença de períodos merece uma pergunta antes de fechar o preço.
+
+Uma resposta possível seria “Você consegue me enviar a memória de cálculo com o período e o regime usados na simulação? Vou comparar com a nossa apuração e com a cláusula de revisão do contrato antes de confirmar o valor de janeiro.”
+
+## Perguntas frequentes
+
+**Cancelar a opção pelo regime regular do IBS e da CBS equivale a sair do Simples?**
+São atos diferentes. Confira a opção relativa aos dois tributos e, em separado, o enquadramento da empresa no Simples.
+
+**O cliente pode reduzir a mensalidade só porque mudou a estimativa de crédito?**
+A estimativa, sozinha, não define o preço contratual. É preciso examinar a cláusula, a composição do preço, os documentos e eventuais condições de revisão.
+
+## Fontes oficiais e documentação
+
+- Receita Federal · calendário e efeitos das duas opções (https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade)
+- Manual da opção pelo regime regular do IBS e da CBS, item 4.2 (https://www8.receita.fazenda.gov.br/simplesnacional/Arquivos/manual/Manual%20op%C3%A7%C3%A3o%20regime%20regular%20IBS%20e%20CBS%20no%20Simples%20Nacional.pdf#page=13)
+- Roteiro da opção pelo Simples Nacional para 2027, itens 2.3.3 e 3.4 (https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/roteiro%20da%20op%C3%A7%C3%A3o%20pelo%20simles%20nacional%20para%20o%20ano%20de%202027.pdf#page=6)
+
+## Leitura relacionada
+Revisão de contratos empresariais na reforma tributária (https://rumosadv.com.br/artigos/reforma-tributaria-cbs-ibs-clausulas-contratos-empresas/)
+Conferir o documento recebido sobre o Simples (https://rumosadv.com.br/ferramentas/simples-nacional-exclusao-ou-indeferimento/)
+Contratos de prestação de serviços entre empresas (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/capag-pgfn-documentos-revisao/
 Atualizado em: 2026-11-02
 Resumo: Discorda da CAPAG da PGFN? Entenda o que a classificação estima e como organizar os documentos para avaliar um pedido de revisão.
@@ -5241,6 +5300,134 @@ A análise jurídica começa pelo documento recebido e pela cronologia. O trabal
 - Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/)
 - Execução fiscal (https://rumosadv.com.br/artigos/execucao-fiscal-prazos-garantia-prescricao/)
 Conteúdo informativo. A análise depende dos documentos e das circunstâncias do caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/certidao-municipal-cnpj-positiva-campinas/
+Atualizado em: 2026-12-13
+Resumo: Veja como separar débitos da empresa, pendências de imóvel e exigências de quem pediu a certidão municipal do CNPJ em Campinas.
+
+Regularidade fiscal (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
+# Paguei o ISS e a certidão da empresa continua positiva em Campinas. O que falta?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O setor de compras pediu uma certidão municipal para renovar o contrato. Você pagou o ISS, emitiu outra via e o resultado ainda veio positivo. Em Campinas, a Certidão de Qualquer Origem do CNPJ também abrange créditos municipais não tributários. O próximo passo é identificar o lançamento que ficou em aberto.
+
+## Qual documento o cliente pediu?
+
+Procure a frase exata no e-mail ou no edital. “Mandar a negativa” pode levar o financeiro a emitir um documento válido para uma finalidade diferente.
+
+- Para regularidade do CNPJ perante Campinas, confira a Certidão de Qualquer Origem do CPF ou CNPJ (https://campinas.sp.gov.br/servico/solicitar-certidao-de-qualquer-origem-do-cpf-ou-cnpj). Verifique o número consultado e a abrangência exigida.
+- Se o pedido menciona um imóvel, o código cartográfico, o IPTU ou as taxas imobiliárias, consulte a certidão do imóvel (https://portal-adm.campinas.sp.gov.br/servico/solicitar-certidao-negativa-do-imovel-iptu-e-taxas).
+- Se menciona tributos federais e dívida ativa da União, a emissão é federal. A certidão da Prefeitura cobre outra esfera.
+Uma empresa pode ter os tributos federais em ordem e um apontamento municipal. Peça ao contratante que identifique o documento recusado e o motivo, de preferência por escrito.
+
+## Aparece “negativa com débitos suspensos”. Preciso pagar tudo?
+
+Leia o documento inteiro. A Prefeitura distingue a certidão negativa, a negativa com débitos suspensos e a positiva. Na segunda hipótese, a existência de saldo pode ser compatível com uma cobrança temporariamente suspensa. Na terceira, a Prefeitura indica débito exigível.
+
+Para créditos tributários, o parcelamento é uma das hipóteses de suspensão da exigibilidade. O art. 206 do Código Tributário Nacional atribui efeitos de negativa à certidão nas situações que especifica. Se a pendência tiver origem não tributária, verifique o regime aplicável ao lançamento.
+
+Antes de antecipar parcelas para atender a um pedido de compras, confirme se o documento emitido já atende à exigência. Se o contratante mantiver a recusa, guarde a justificativa.
+
+## Como descobrir qual lançamento ficou para trás?
+
+Comece com uma linha para cada pendência indicada no extrato municipal. Anote a inscrição, a origem, o mês de referência, o valor, o vencimento e o número da guia. Depois procure o pagamento ou a negociação que corresponde àquela linha.
+
+Suponha que um prestador tenha parcelado o ISS até setembro e pago a guia de novembro. O documento que explica a recusa pode ser a guia de outubro. A data em que o dinheiro saiu do banco não identifica, sozinha, a competência paga.
+
+Se a guia e o comprovante coincidirem com o apontamento, separe a certidão, o detalhamento da pendência, a guia, a autenticação bancária e o extrato do acordo. Encaminhe a divergência à Secretaria de Finanças pelo canal indicado para aquele débito.
+
+## O prazo do contrato está terminando. O que aviso ao cliente?
+
+Informe qual certidão foi emitida, qual ponto está em conferência e quando você terá nova posição. Se precisar de prazo, peça uma resposta expressa. Um protocolo municipal documenta a providência, mas não altera por conta própria a data acordada.
+
+Em licitação, consulte também o edital, o porte da empresa e a etapa do procedimento. O tratamento de uma restrição fiscal de ME ou EPP em uma compra pública tem requisitos próprios.
+
+## Perguntas frequentes
+
+**O parcelamento federal resolve o ISS que Campinas está cobrando?**
+Confira quem administra aquele débito e quais períodos constam do acordo. A existência de uma negociação na PGFN não demonstra a inclusão do lançamento municipal.
+
+**Enviei uma certidão antiga que ainda estava salva. Como corrijo?**
+Confira o CNPJ, a data, a validade e o código de verificação da via atual. Encaminhe a versão correta pelo canal previsto e preserve a confirmação de recebimento.
+
+## Fontes oficiais e documentação
+
+- Prefeitura de Campinas · certidão de qualquer origem (https://campinas.sp.gov.br/servico/solicitar-certidao-de-qualquer-origem-do-cpf-ou-cnpj)
+- Prefeitura de Campinas · certidão do imóvel (https://portal-adm.campinas.sp.gov.br/servico/solicitar-certidao-negativa-do-imovel-iptu-e-taxas)
+- Código Tributário Nacional, arts. 151, 205 e 206 (https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm)
+- Secretaria de Finanças · serviços de certidões (https://portal-adm.campinas.sp.gov.br/servico/certidoes-secretaria-de-financas)
+
+## Leitura relacionada
+Quando a certidão federal da empresa não sai (https://rumosadv.com.br/artigos/empresa-certidao-negativa-impedimento/)
+ME e EPP com restrição fiscal em pregão (https://rumosadv.com.br/artigos/licitacao-me-epp-certidao-fiscal-prazo/)
+Opção pelo Simples indeferida em Campinas (https://rumosadv.com.br/artigos/simples-indeferido-iss-parcelado-campinas/)
+Atuação em dívida ativa e execução fiscal (https://rumosadv.com.br/divida-ativa/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/
+Atualizado em: 2026-12-13
+Resumo: O que enviar se o titular do cartão desconhece a compra, o presente foi para outro endereço ou a loja já devolveu o dinheiro.
+
+Comércio eletrônico (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
+# Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O rastreio mostra que a encomenda chegou. A contestação diz que o titular do cartão não fez a compra. Se a loja responder só com a foto da entrega, continuará faltando a informação que motivou a disputa. Abra o aviso completo e confira o motivo, a transação e o prazo indicado pela plataforma.
+
+## O presente foi entregue a outra pessoa. E agora?
+
+Imagine que Ana comprou um brinquedo para o sobrinho. O pedido saiu com o endereço da irmã, e a portaria recebeu a caixa. Dias depois, a loja recebe uma contestação. O nome diferente no comprovante pode ter uma explicação perfeitamente comum.
+
+Procure o endereço informado no fechamento da compra. Já era o da irmã? Ou alguém pediu a troca por mensagem depois da aprovação do cartão? Guarde a sequência, com data e canal da alteração. Se a entrega mudou, confira quais verificações a loja fez e o que o contrato da credenciadora previa.
+
+Evite pedir foto do cartão, código de segurança ou senha do cliente. Use os identificadores da transação e os registros autorizados da plataforma.
+
+## Que prova responde ao motivo indicado no painel?
+
+Monte um arquivo curto que permita seguir a venda do pedido até a entrega. Use o número da transação para evitar misturar duas compras do mesmo cliente. Confira o formato aceito pelo canal de defesa.
+
+- Compra não reconhecida. Relacione o pedido, os registros de autenticação disponibilizados pelo intermediador, a confirmação do comprador e o histórico de alterações de endereço.
+- Produto não recebido. Ligue o código de rastreio à nota e ao pedido. Inclua o destino informado, a confirmação da transportadora e o registro de recebimento disponível.
+- Produto diferente do anunciado. Guarde a oferta que valia no dia, a variação escolhida, o item enviado e a conversa sobre troca ou devolução.
+- Estorno já realizado. Informe o identificador do reembolso, o valor e a data. Se o pedido tinha vários itens, mostre exatamente qual deles foi reembolsado.
+
+## O cliente diz que retirou a contestação. Posso encerrar o chamado?
+
+Registre a mensagem e verifique a situação no painel. Enquanto a disputa aparecer aberta, observe o prazo e as instruções de resposta do intermediador. Guarde o protocolo de envio e a decisão.
+
+Numa compra de R$ 900 com reembolso de R$ 300, a contestação pode aparecer pelo total. Antes de fazer outra devolução, compare o reembolso, a retenção provisória e o débito efetivo no extrato. Confira se todos se referem à mesma venda.
+
+## Quem assume a perda se a plataforma negar a defesa?
+
+No REsp 2.151.735/SP, o STJ considerou abusiva a cláusula que permitia reter o recebível pela simples contestação do titular acolhida pelos participantes do arranjo. Em outro caso, o REsp 2.180.780, a Terceira Turma manteve a responsabilidade da loja diante da falta de cautela decisiva para a fraude.
+
+Para avaliar uma negativa, coloque lado a lado a justificativa, o contrato vigente na data da compra e o que a equipe fez naquele pedido. A pergunta prática é qual cuidado teria faltado e que relação essa omissão teve com o prejuízo.
+
+## Perguntas frequentes
+
+**Qual é o prazo para o lojista responder?**
+Confira a data e o horário na comunicação da disputa e as regras do intermediador. O prazo do titular para contestar a compra pode ser diferente do prazo da loja para apresentar documentos.
+
+**A aprovação da venda prova que o titular autorizou a compra?**
+A aprovação é um registro importante, mas pode haver uso indevido do cartão. Por isso também interessam o histórico do pedido e as medidas de autenticação e entrega.
+
+## Fontes oficiais e documentação
+
+- PagBank · guia de chargeback e documentação por motivo (https://assets-blog.pagbank.com.br/wp-content/2026/10/Guia-de-CBK-2026-Versao-Setembro_2026.pdf)
+- STJ · Informativo 831, REsp 2.151.735/SP (https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D021098)
+- STJ · dever de cautela do lojista no REsp 2.180.780 (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/28042025-Lojista-e-responsavel-por-contestacao-de-compra-se-realizar-transacoes-sem-cautela.aspx)
+
+## Leitura relacionada
+Quando a plataforma reteve o saldo de várias vendas (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+Reserva de saldo em contas de pagamento encerradas (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+Atuação da Rumos em retenção de valores (https://rumosadv.com.br/dinheiro-retido/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -6159,6 +6346,70 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/conta-bloqueada-recesso-tjsp-sisbajud/
+Atualizado em: 2026-12-13
+Resumo: O que conferir no processo cível, quais limites se aplicam ao plantão e como demonstrar o impacto de um bloqueio do SISBAJUD sobre a folha.
+
+Execução bancária (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
+# A conta da empresa foi bloqueada no recesso. Posso pedir o desbloqueio no plantão do TJSP?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se o aplicativo do banco mostra “bloqueio judicial” e a folha vence amanhã, procure o processo hoje. O plantão tem atribuições limitadas. A análise começa por duas informações que raramente aparecem juntas no extrato. Onde está o dinheiro agora e qual providência precisa ser tomada antes do próximo expediente?
+
+## O banco bloqueou, transferiu ou só restringiu a conta?
+
+Peça ao banco o número do processo, o tribunal, a data da ordem e o valor atingido. Consulte os autos para ver a resposta da instituição e se houve transferência para conta judicial. Uma restrição interna do banco tem encaminhamento diferente.
+
+Imagine que a empresa recebeu dois avisos de R$ 18 mil. Em um extrato aparece a indisponibilidade. No dia seguinte, aparece a transferência daqueles mesmos R$ 18 mil. Confira os identificadores antes de concluir que foram bloqueados R$ 36 mil.
+
+Se houver contas atingidas em bancos diferentes, compare a mesma ordem e o mesmo horário de referência. O CPC distingue a indisponibilidade, o cancelamento de excesso e a conversão em penhora.
+
+## O que o juiz de plantão pode examinar?
+
+A Resolução 71 do CNJ reserva o plantão a determinadas providências urgentes. Entre elas estão medidas cautelares que não possam aguardar o expediente regular sem risco de grave prejuízo ou de difícil reparação. O art. 1º, § 3º, exclui pedidos de levantamento de dinheiro ou valores e de liberação de bens apreendidos.
+
+Por isso importa saber se a empresa pretende discutir um excesso de indisponibilidade ainda no banco ou levantar dinheiro já depositado em juízo. Chamar ambos de “desbloqueio” pode esconder uma diferença decisiva. Mesmo na primeira situação, o cabimento de uma medida de plantão depende do caso e das regras do tribunal.
+
+O plantão também não serve para pedir nova análise da mesma solicitação já decidida. Em Campinas, confira as orientações do TJSP para o grau de jurisdição competente. Se o processo tramita na Justiça Federal ou do Trabalho, consulte o respectivo tribunal.
+
+## Que documentos ajudam quando a folha vence amanhã?
+
+Uma planilha com o total de salários ajuda pouco se ninguém consegue saber qual valor faltará na data do pagamento. Reúna os registros do mesmo dia.
+
+- Extratos com saldo disponível e indisponível, inclusive das outras contas da empresa.
+- Resumo da folha, data de vencimento e comprovante de rejeição do arquivo pelo banco, se houver.
+- Valor necessário para completar a folha, entradas previstas e documentos que expliquem por que a falta de caixa seria imediata.
+O destino pretendido para o dinheiro não torna todo o saldo da pessoa jurídica automaticamente impenhorável. Preserve os documentos originais e limite a exposição de dados dos empregados ao necessário para a análise.
+
+## A suspensão dos prazos resolve a urgência?
+
+No processo civil, o art. 220 do CPC suspende a contagem dos prazos processuais de 20 de dezembro a 20 de janeiro, inclusive. Isso não libera a conta nem significa que todo esse intervalo seja plantão. O TJSP divulga orientações próprias para o recesso e para o período de 7 a 20 de janeiro de 2027.
+
+O art. 854, § 3º, prevê cinco dias para demonstrar impenhorabilidade ou excesso. Confira a intimação processual, a forma de comunicação e o que já correu antes da suspensão. A data do aviso do banco, isoladamente, não permite calcular o dia final.
+
+## Perguntas frequentes
+
+**Posso esperar até 21 de janeiro para falar com o advogado?**
+Se há risco imediato ou intimação já recebida, procure o processo e confira os atos sem esperar. A suspensão preserva o tempo que restava de um prazo abrangido por ela e não reabre um prazo já encerrado.
+
+**A conta continuou bloqueada mesmo depois da decisão. O que verifico?**
+Confira o alcance da decisão, a expedição da ordem, o banco destinatário e a resposta registrada nos autos. Outra ordem pode atingir a mesma conta.
+
+## Fontes oficiais e documentação
+
+- Código de Processo Civil, arts. 214, 219, 220, 300 e 854 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+- CNJ · Resolução 71/2009, art. 1º (https://atos.cnj.jus.br/atos/detalhar/63)
+- TJSP · plantão de primeira instância e orientações para o recesso (https://www.tjsp.jus.br/CanaisComunicacao/PlantaoJudiciario/PrimeiraInstancia)
+
+## Leitura relacionada
+Conferir saldos do SISBAJUD em vários bancos (https://rumosadv.com.br/ferramentas/sisbajud-bloqueio-em-varios-bancos/)
+Conta da empresa bloqueada em execução (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
+Defesa da empresa em execução (https://rumosadv.com.br/execucao/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/
 Atualizado em: 2026-12-13
 Resumo: Bloqueio judicial na conta da empresa? Entenda o acordo do CNJ com os bancos, o prazo de 5 dias para reagir, a "teimosinha" e as alternativas ao dinheiro travado.
@@ -6172,6 +6423,8 @@ Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-mour
 Publicado em 16 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Na execução cível regida pelo CPC, a empresa intimada do bloqueio tem, em regra, 5 dias úteis para demonstrar excesso ou impenhorabilidade. O prazo é contado a partir da intimação, observados sua modalidade, a exclusão do dia inicial e o calendário do tribunal. Não espere a devolução espontânea pelo banco para conferir o processo.
+
+Se a folha vence durante o recesso, confira onde o dinheiro se encontra e qual medida ainda pode ser avaliada. Veja as regras do plantão do TJSP e os documentos que ajudam a demonstrar a urgência (https://rumosadv.com.br/artigos/conta-bloqueada-recesso-tjsp-sisbajud/).
 
 Recebeu avisos de dois bancos? Compare os saldos que continuam bloqueados (https://rumosadv.com.br/ferramentas/sisbajud-bloqueio-em-varios-bancos/) com o limite da ordem, sem repetir um valor que já foi transferido ao juízo.
 
@@ -6644,7 +6897,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/custos-inventario-sao-paulo/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-13
 Resumo: Entenda os custos do inventário em São Paulo: ITCMD, escritura, registro, certidões e honorários, com exemplo e perguntas para conferir o orçamento.
 
 Inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -6653,9 +6906,11 @@ Inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.c
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 30 de outubro de 2026
+Publicado em 30 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Em resumo: o imposto (ITCMD) é o primeiro custo a calcular. Em São Paulo, ele é de 4% sobre a parte transmitida como herança. A ele se somam a escritura (ou as custas do processo), o registro do imóvel, as certidões e os honorários do advogado. Abaixo você encontra um exemplo com números e o que perguntar antes de contratar.
+
+A família conta com o dinheiro da venda para pagar o imposto? Confira o que mudou na escritura sem comprovação prévia do ITCMD e o que a Fazenda paulista continua exigindo (https://rumosadv.com.br/artigos/inventario-sem-pagar-itcmd-sp-resolucao-695/) antes de fechar o orçamento.
 
 Já tem duas propostas? Compare os orçamentos de inventário e veja se ambos incluem o registro (https://rumosadv.com.br/ferramentas/comparar-orcamentos-inventario-sp/).
 
@@ -6999,15 +7254,17 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/dividas-do-mei-depois-do-desenquadramento/
-Atualizado em: 2026-12-06
+Atualizado em: 2026-12-13
 Resumo: Aprenda a separar os meses do MEI, conferir a data de saída e localizar débitos na Receita, na PGFN, no estado ou no município.
 
 Dívida ativa · Artigos (https://rumosadv.com.br/artigos/)
 # Deixei de ser MEI. Onde pago as guias que ficaram em aberto?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 6 de dezembro de 2026
+Publicado em 6 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-As guias atrasadas continuam em cobrança depois que você sai do MEI. Para um mês em que ainda era MEI, comece pelo Portal do Simples Nacional (https://www8.receita.fazenda.gov.br/SimplesNacional/). Entre em “MEI – Serviços”, procure o PGMEI (versão completa) e escolha “Consulta Extrato/Pendências”. Se o débito já foi inscrito na dívida ativa da União, consulte o Regularize (https://www.regularize.pgfn.gov.br/). A data de efeito no comprovante de saída mostra até quando você recolhia como MEI. [1–4]
+Sair do MEI, por si só, não elimina as pendências dos meses anteriores. Confira o período e a composição do débito, inclusive para avaliar a remissão prevista para 2027. Para um mês em que ainda era MEI, comece pelo Portal do Simples Nacional (https://www8.receita.fazenda.gov.br/SimplesNacional/). Entre em “MEI – Serviços”, procure o PGMEI (versão completa) e escolha “Consulta Extrato/Pendências”. Se o débito já foi inscrito na dívida ativa da União, consulte o Regularize (https://www.regularize.pgfn.gov.br/). A data de efeito no comprovante de saída mostra até quando você recolhia como MEI. [1–4]
+
+Há uma mudança importante para 2027. Entenda quais débitos do MEI podem ser perdoados e quando o parcelamento continua (https://rumosadv.com.br/artigos/perdao-mei-parcelamento-das-2027/). Para quem saiu do regime, a data de efeito do desenquadramento ajuda a separar as competências.
 
 ## Qual data separa os meses?
 
@@ -7598,6 +7855,8 @@ Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
 Você pagou o DARF, o débito sumiu da consulta e o banco continua esperando a certidão. Antes de emitir outra guia, abra o relatório fiscal atualizado e confira se o que bloqueia a emissão é mesmo o valor que acabou de pagar.
 
+Se o pedido veio com a expressão “certidão de qualquer origem” e foi dirigido à Prefeitura, confira a certidão municipal de Campinas (https://rumosadv.com.br/artigos/certidao-municipal-cnpj-positiva-campinas/). Se a certidão federal saiu e o banco encontrou um protesto da União, verifique a comunicação da PGFN ao cartório (https://rumosadv.com.br/artigos/protesto-pgfn-continua-apos-parcelamento/).
+
 Se ainda não tentou, peça a certidão federal no portal oficial (https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal). Se houve recusa, consulte as pendências fiscais (https://www.gov.br/pt-br/servicos/consultar-dividas-e-pendencias-fiscais) e guarde a mensagem com a data. Para conversar com o contador, monte sua lista de comprovantes (https://rumosadv.com.br/ferramentas/certidao-federal-empresa/).
 
 Este guia trata da certidão conjunta da Receita Federal e da Procuradoria-Geral da Fazenda Nacional (PGFN). Para FGTS, débitos trabalhistas, estaduais ou municipais, confirme o órgão indicado no pedido.
@@ -7886,6 +8145,8 @@ Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-mour
 Publicado em 5 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 A empresa pagou uma guia e o aviso de exclusão continua na caixa postal. Antes de concluir que vai mudar de regime, abra o termo e o relatório que veio com ele. Qual dívida foi paga? Havia outra cobrança na lista?
+
+O termo aponta ISS de Campinas mesmo depois de um parcelamento? Compare as competências e confira onde impugnar a decisão municipal (https://rumosadv.com.br/artigos/simples-indeferido-iss-parcelado-campinas/). Se a dúvida for sobre o cancelamento de uma opção para 2027, identifique qual dos dois pedidos foi feito (https://rumosadv.com.br/artigos/cancelar-opcao-simples-ibs-cbs-2027-contrato/).
 
 Se você recebeu um Termo de Exclusão da Receita por débitos em 2026, confira a ciência e a regularização de todas as pendências. Se tentou entrar novamente e houve indeferimento, guarde também a resposta ao novo pedido. Identifique o documento e monte a lista para o contador (https://rumosadv.com.br/ferramentas/simples-nacional-exclusao-ou-indeferimento/).
 
@@ -10086,6 +10347,131 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
+URL: https://rumosadv.com.br/artigos/inventario-sem-pagar-itcmd-sp-resolucao-695/
+Atualizado em: 2026-12-13
+Resumo: O CNJ alterou a regra da escritura. Entenda o que a Fazenda paulista continua exigindo e o que perguntar antes de prometer uma data ao comprador.
+
+Inventário em SP (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
+# Dá para assinar o inventário em cartório sem pagar o ITCMD antes, em São Paulo?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+A escritura pública de inventário e partilha pode ser lavrada sem a comprovação prévia do ITCMD, segundo a nova redação da Resolução 35 do CNJ. Em São Paulo, a Fazenda estadual mantém a orientação de recolher o imposto antes da escritura. Quem precisa vender a casa da família para pagar as despesas deve considerar as duas regras no orçamento.
+
+## O que o CNJ mudou em agosto de 2026?
+
+Imagine uma família que já tem a minuta do inventário pronta. O comprador pergunta se pode assinar em dezembro e receber a matrícula atualizada no começo de janeiro. Para responder, vale dividir a questão entre o tabelionato de notas, a Fazenda e o Registro de Imóveis.
+
+A Resolução CNJ 695/2026 alterou o art. 15 da Resolução 35. A comprovação do pagamento prévio deixou de ser condição para a lavratura da escritura pública de inventário e partilha. As partes, orientadas pelo advogado, declaram ciência das obrigações tributárias. A escritura também deve mencionar eventuais isenções ou hipóteses de não incidência.
+
+Quando não houve recolhimento prévio, cabe ao tabelião informar o ato ao Fisco em cinco dias ou conforme dispuser a legislação tributária. Esse intervalo diz respeito à comunicação pelo tabelião. A família não recebeu cinco dias adicionais para pagar o imposto.
+
+## Qual é a posição da Fazenda de São Paulo?
+
+A Secretaria da Fazenda abriu um serviço no SIPET para receber essas comunicações. Na mesma página, ressalvou que mantém a exigência do art. 31, I, “b”, do Decreto estadual 46.655/2002, que prevê o recolhimento antes da escritura na transmissão pela via administrativa.
+
+Na prática, uma escritura assinada sem o comprovante pode vir acompanhada de uma questão fiscal ainda pendente. Se a família depende desse intervalo para conseguir o dinheiro, peça uma análise sobre vencimento, acréscimos, eventual isenção e forma de recolhimento antes de assumir uma obrigação com o comprador.
+
+## A escritura basta para atualizar a matrícula?
+
+O Registro de Imóveis examina o título apresentado. A Lei de Registros Públicos atribui ao oficial a fiscalização dos impostos devidos pelos atos submetidos a registro. A nova regra sobre a lavratura, sozinha, não assegura o registro sem exigências.
+
+- Ao tabelionato de notas, pergunte quais declarações e anexos entrarão na escritura.
+- Com o advogado, confira a declaração do ITCMD e a documentação de pagamento, isenção ou não incidência.
+- No Registro de Imóveis, identifique a matrícula e apresente o título para qualificação. Se houver exigência, guarde a nota integral e a data do protocolo.
+
+## E se a família só tiver dinheiro depois de vender?
+
+Antes de aceitar um sinal na conta de um dos herdeiros, verifique quem tem poderes para vender e receber. Em situações que atendam ao art. 11-A da Resolução 35, é possível autorizar o inventariante por escritura pública a alienar bem do espólio para pagar despesas do inventário. A regra prevê, entre outros requisitos, vinculação do preço às despesas e garantia do inventariante.
+
+Leve a proposta do comprador, a matrícula e o orçamento discriminado do inventário. Assim é possível identificar quanto precisa ser pago, quem receberá cada parte do preço e qual ato deve ocorrer primeiro.
+
+## Perguntas frequentes
+
+**A Resolução 695 criou uma isenção de ITCMD?**
+A mudança trata da prova de pagamento para lavrar a escritura. A existência de isenção depende da legislação aplicável e dos fatos da transmissão.
+
+**O protocolo do SIPET vale como comprovante de quitação?**
+Ele registra o envio de uma comunicação à Fazenda. Para provar o pagamento, procure a guia e o comprovante correspondente ou a documentação fiscal específica do caso.
+
+## Fontes oficiais e documentação
+
+- CNJ · Resolução 695/2026 (https://atos.cnj.jus.br/atos/detalhar/7010)
+- Sefaz-SP · comunicação de escritura sem recolhimento do ITCMD (https://portal.fazenda.sp.gov.br/servicos/itcmd/Paginas/Partilha-Extrajudicial-sem-recolhimento-de-ITCMD.aspx)
+- Decreto paulista 46.655/2002, art. 31 (https://legislacao.fazenda.sp.gov.br/Paginas/dec46655.aspx)
+- Lei de Registros Públicos, art. 289 (https://www.planalto.gov.br/ccivil_03/leis/l6015consolidado.htm)
+- CNJ · Resolução 571/2024, inclusão do art. 11-A (https://atos.cnj.jus.br/files/original2309432024083066d251371bc21.pdf#page=2)
+
+## Leitura relacionada
+Comparar orçamentos de inventário em São Paulo (https://rumosadv.com.br/ferramentas/comparar-orcamentos-inventario-sp/)
+Venda de bem da herança para pagar as despesas (https://rumosadv.com.br/artigos/vender-imovel-heranca-antes-terminar-inventario/)
+Inventário em Campinas (https://rumosadv.com.br/inventario/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/iptu-parcelado-venda-imovel-heranca-campinas/
+Atualizado em: 2026-12-13
+Resumo: Como interpretar a certidão do imóvel, conferir as parcelas pendentes e combinar o pagamento antes de aceitar o sinal do comprador.
+
+Imóveis em Campinas (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
+# O IPTU está parcelado. Dá para vender a casa de herança em Campinas?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Um parcelamento de IPTU em dia, por si só, não permite concluir que a venda está impedida. Antes de marcar a assinatura, peça a certidão daquele imóvel e compare o resultado com o acordo. Depois confira em que fase está o inventário e quem tem poderes para assinar.
+
+## A certidão saiu em nome do meu pai. Pedi o documento certo?
+
+Se a família quer conferir os débitos de uma casa, comece pelo imóvel. Na página da Prefeitura de Campinas para IPTU e taxas (https://portal-adm.campinas.sp.gov.br/servico/solicitar-certidao-negativa-do-imovel-iptu-e-taxas), a referência é o código cartográfico. Ele aparece no carnê, inclusive nos antigos. Confira o endereço, o lote e a unidade, especialmente se houve desdobro do terreno.
+
+Uma certidão do CPF do falecido tem outro alcance. Já a matrícula do Registro de Imóveis ajuda a conferir a titularidade, a descrição e os atos registrados. Uma mudança no cadastro do IPTU, sozinha, não transfere a propriedade.
+
+Campinas descreve três resultados para a certidão do imóvel.
+
+- Negativa. A situação aparece em dia no âmbito consultado.
+- Negativa com débitos em suspensão. Existe débito, mas a cobrança está suspensa. Um parcelamento pode explicar o resultado. Confira os exercícios abrangidos.
+- Positiva. Identifique os períodos exigíveis. Pode ter ficado de fora do acordo uma parcela do exercício atual.
+
+## Se a certidão tem efeito de negativa, por que o comprador ainda pergunta pelo saldo?
+
+Porque a suspensão da exigibilidade e a quitação têm efeitos diferentes. O Código Tributário Nacional inclui o parcelamento entre as causas de suspensão e, nas situações do art. 206, atribui à certidão os efeitos da negativa.
+
+Numa compra e venda comum, o art. 130 do CTN prevê que determinados créditos ligados ao imóvel podem passar ao adquirente, ressalvada a prova de quitação no título. A arrematação em hasta pública tem regra própria. Por isso o comprador precisa saber quais parcelas restam e o que será feito com elas.
+
+Imagine que o acordo incluiu 2024 e 2025. O boleto vencido de novembro de 2026 não entrou na negociação. O comprovante da parcela paga em dezembro pode coexistir com a certidão positiva. Compare os exercícios antes de pagar uma segunda vez.
+
+## O que acertar antes de receber um sinal?
+
+Peça o saldo atualizado do acordo e confira as condições de eventual quitação. Se o financiamento exigir um documento específico, obtenha a exigência por escrito antes de fixar uma data no contrato.
+
+Conversem sobre quem vai pagar as parcelas até a entrega das chaves, como será comprovada a quitação e o que acontecerá se o banco recusar a documentação. Se parte do preço for usada para pagar o saldo, descrevam o destinatário, o documento de pagamento e a forma de conferência.
+
+No inventário em andamento, verifique se a venda será feita pelo espólio ou depois da partilha. A possibilidade de vender para custear despesas do inventário exige cuidados próprios. Combine a destinação do preço com quem estiver autorizado a praticar o ato.
+
+## Perguntas frequentes
+
+**O comprovante da última prestação substitui o extrato do parcelamento?**
+Ele demonstra um pagamento. O extrato ajuda a identificar o saldo, as competências abrangidas e a existência de parcelas vencidas.
+
+**A casa está no nome do falecido, mas sou eu quem paga o IPTU. Posso assinar sozinho?**
+O pagamento do imposto não demonstra poder para alienar o imóvel. Confira a matrícula, os documentos da sucessão e eventual autorização para venda.
+
+## Fontes oficiais e documentação
+
+- Prefeitura de Campinas · certidão de IPTU e taxas do imóvel (https://portal-adm.campinas.sp.gov.br/servico/solicitar-certidao-negativa-do-imovel-iptu-e-taxas)
+- Código Tributário Nacional, arts. 130, 151 e 206 (https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm)
+- CNJ · Resolução 571/2024, venda de bem do espólio (https://atos.cnj.jus.br/files/original2309432024083066d251371bc21.pdf#page=2)
+
+## Leitura relacionada
+O que consta na matrícula, na escritura e no IPTU (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
+Venda antes da conclusão do inventário (https://rumosadv.com.br/artigos/vender-imovel-heranca-antes-terminar-inventario/)
+Escritura de inventário e ITCMD em São Paulo (https://rumosadv.com.br/artigos/inventario-sem-pagar-itcmd-sp-resolucao-695/)
+Análise dos documentos do imóvel antes da compra (https://rumosadv.com.br/due-diligence-imobiliaria/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/isencao-imposto-renda-doenca-grave/
 Atualizado em: 2026-12-07
 Resumo: Aposentados e pensionistas com uma das doenças da lista legal não pagam IR sobre o benefício e podem recuperar o imposto descontado nos últimos 5 anos. Veja quem tem direito, o laudo exigido e como pedir.
@@ -10493,7 +10879,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/
-Atualizado em: 2026-10-18
+Atualizado em: 2026-12-13
 Resumo: Entenda a diferença entre matrícula, escritura e IPTU, o que cada documento informa e quais dados comparar antes de comprar, vender ou regularizar um imóvel.
 
 Imóveis (https://rumosadv.com.br/imoveis/) · Inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -10502,9 +10888,11 @@ Imóveis (https://rumosadv.com.br/imoveis/) · Inventário (https://rumosadv.com
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 18 de outubro de 2026
+Publicado em 18 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Matrícula, escritura e IPTU têm funções diferentes. A matrícula mostra quem consta como titular do imóvel e quais atos estão registrados; a escritura documenta um negócio, como a compra e venda; e o cadastro do IPTU serve à cobrança do imposto municipal. Ter escritura ou pagar IPTU não significa, por si só, que a compra foi registrada.
+
+Em Campinas, o documento da Prefeitura pode trazer débitos em suspensão. Veja o que conferir antes de vender uma casa de herança com IPTU parcelado (https://rumosadv.com.br/artigos/iptu-parcelado-venda-imovel-heranca-campinas/).
 
 ## Diferenças entre os três documentos
 
@@ -11364,6 +11752,68 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/perdao-mei-parcelamento-das-2027/
+Atualizado em: 2026-12-13
+Resumo: Veja qual parte do DAS pode ser perdoada, o que acontece com ISS e ICMS e por que alguns parcelamentos continuam em janeiro.
+
+Dívidas do MEI (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
+# O perdão das dívidas do MEI em 2027 cancela meu parcelamento inteiro?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Depende do que entrou no parcelamento. Segundo a Receita e a PGFN, se ele contiver apenas a contribuição previdenciária do próprio MEI alcançada pelo perdão, o acordo será encerrado. Se incluir outros débitos, o parcelamento será revisto e poderá continuar com saldo. A baixa automática começa em 1º de janeiro de 2027, com uma ressalva importante para quem discute a dívida na Justiça.
+
+## Por que ainda pode aparecer uma dívida no mesmo mês?
+
+Imagine uma cabeleireira que parcelou várias guias de 2026. Ao abrir o extrato, ela encontra uma contribuição previdenciária e um valor de ISS na mesma competência. A guia era única. O destino de cada parcela do dinheiro é diferente.
+
+A remissão da Lei Complementar 238/2026 abrange a contribuição previdenciária do próprio MEI com vencimento até 13 de outubro de 2026 e os acréscimos correspondentes. Segundo a Receita, em regra isso alcança as competências até agosto de 2026. O ISS municipal e o ICMS estadual continuam devidos.
+
+Compare o período de referência e o vencimento. Se o extrato reúne dívidas de quando a empresa já tinha outro enquadramento, procure a data de efeito da mudança. Uma saída retroativa do MEI pode alterar a análise.
+
+## Posso deixar de pagar o acordo agora em dezembro?
+
+A Receita orienta que as dívidas e os parcelamentos continuam válidos até 31 de dezembro de 2026. Guarde uma cópia do extrato antes da virada do ano. O perdão não gera devolução das quantias já pagas.
+
+Quem continuar como MEI deve, segundo a orientação operacional da Receita, pagar em dia o DAS-MEI das competências de janeiro a junho de 2027 para manter o benefício. A perda do perdão pode recompor a dívida e o acordo anterior extinto não volta automaticamente.
+
+## O que conferir quando o sistema atualizar?
+
+Compare o extrato guardado em dezembro com a consulta atualizada. Para cada competência, anote o valor da contribuição federal, o ISS ou ICMS, o que já foi pago e o saldo apresentado.
+
+- Se todas as parcelas eram de contribuição abrangida, confira o encerramento do acordo após o processamento.
+- Se havia outros tributos ou períodos, procure o novo saldo e confira a composição da próxima guia.
+- Se houve inscrição em dívida ativa, confira também o Regularize. Para valores locais, identifique o órgão que continua responsável pela cobrança.
+A baixa começa em janeiro. Uma diferença na primeira consulta merece conferência antes de concluir que o sistema negou o benefício.
+
+## E se eu já tiver uma ação judicial?
+
+Aqui há uma exceção ao procedimento automático. Para as ações abrangidas que estavam em curso quando a lei entrou em vigor, o art. 6º da Lei Complementar 238/2026 exige requerimento que comprove o protocolo em juízo da desistência e da renúncia às pretensões formuladas. As duas medidas ficam limitadas aos créditos alcançados pela remissão. A lei veda exigir renúncia genérica ao direito de ação.
+
+Se a ação também discute outros meses, tributos ou pedidos, leve ao advogado a petição, o extrato e a relação das inscrições. Delimite o que efetivamente está abrangido e as consequências da desistência antes de protocolar qualquer ato.
+
+## Perguntas frequentes
+
+**Dei baixa no CNPJ. Perdi o benefício?**
+A PGFN orienta que a baixa posterior, por si só, não afasta a remissão de débitos elegíveis do período em que a pessoa estava regularmente enquadrada como MEI. Confira os efeitos de eventual desenquadramento retroativo.
+
+**Posso contar os meses perdoados para me aposentar?**
+A baixa fiscal não resolve sozinha a contagem previdenciária. A PGFN e a Receita remetem essa avaliação ao INSS. Confira o histórico contributivo antes de fazer projeções.
+
+## Fontes oficiais e documentação
+
+- Lei Complementar 238/2026, arts. 5º, 6º e 10 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm)
+- Receita Federal · alcance, processamento e condições do perdão (https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido)
+- PGFN · parcelamentos, desenquadramento e ações judiciais (https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei)
+
+## Leitura relacionada
+Separar dívidas antes e depois do desenquadramento do MEI (https://rumosadv.com.br/artigos/dividas-do-mei-depois-do-desenquadramento/)
+Verificar débitos municipais em Campinas (https://rumosadv.com.br/artigos/certidao-municipal-cnpj-positiva-campinas/)
+Atendimento em dívida ativa (https://rumosadv.com.br/divida-ativa/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
 URL: https://rumosadv.com.br/artigos/perfil-empresa-google-antigo-dono-sem-acesso/
 Atualizado em: 2026-12-13
 Resumo: Como pedir a propriedade do perfil existente no Google Maps após a compra de uma loja e distinguir perda de acesso, recusa e duplicidade.
@@ -11615,6 +12065,127 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - A agência não devolve o acesso ao portfólio da Meta. O que pedir? (https://rumosadv.com.br/artigos/agencia-nao-devolve-acesso-portfolio-meta/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/primeira-parcela-transacao-pgfn-regularize/
+Atualizado em: 2026-12-13
+Resumo: Confira o vencimento da primeira prestação do Edital 6/2026, a diferença entre simulação e adesão e o que fazer se o pagamento ainda não aparecer.
+
+Transação na PGFN (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
+# Aderi à transação da PGFN em dezembro. Posso pagar a primeira parcela em janeiro?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Se a adesão em dezembro foi à transação por capacidade de pagamento ou de pequeno valor do Edital PGDAU 6/2026, a primeira parcela precisa ser paga até o último dia útil de dezembro. O prazo aberto em janeiro é para aderir. Quem já confirmou o acordo precisa observar também o vencimento da própria guia.
+
+## O contador fez uma simulação ou concluiu a adesão?
+
+No grupo da empresa, alguém escreve “já fiz a negociação” e manda uma foto com o valor da entrada. Peça o recibo da adesão e a guia. A mesma prestação pode aparecer na simulação e no acordo confirmado.
+
+No Regularize (https://www.regularize.pgfn.gov.br/), entre em “Negociar Dívida” e acesse o Sistema de Negociações, também chamado SISPAR. Confira o titular, o número da negociação, as inscrições incluídas, a modalidade e a data de adesão. A opção “Documento de Arrecadação” permite emitir a prestação da negociação.
+
+Se o CNPJ tem duas negociações, identifique a qual delas corresponde o pagamento. O valor, sozinho, pode coincidir.
+
+## Por que aparece a data de 29 de janeiro de 2027?
+
+O Edital 10/2026 prorrogou o período de adesão. Nas duas modalidades tratadas aqui, a adesão está prevista até 29 de janeiro de 2027, às 19h, no horário de Brasília. A primeira prestação vence no último dia útil do mês da adesão.
+
+Uma empresa que aderiu em dezembro precisa pagar em dezembro. Quem pretende aderir em janeiro terá de reservar caixa para o próprio mês de janeiro. Confira o horário de processamento do banco. Um agendamento com débito no mês seguinte merece revisão imediata.
+
+Se a entrada foi dividida, deixe as demais parcelas da entrada identificadas no calendário financeiro. A PGFN informa que a falta de pagamento pontual de uma delas também pode cancelar a negociação.
+
+## Paguei e a parcela continua em aberto. O que faço?
+
+Abra o comprovante bancário e procure a data de efetivação. Compare o identificador do documento com a guia emitida para aquela negociação. Depois verifique se houve estorno ou rejeição bancária.
+
+- Guarde o recibo da adesão, a guia completa e o comprovante de pagamento efetivo.
+- Salve o extrato da negociação e a situação exibida na consulta, com data e horário.
+- Se o pagamento estiver identificado no banco e continuar ausente da conta de negociação, apresente a divergência à PGFN pelo canal oficial. Acompanhe o protocolo e a caixa de mensagens.
+Se já existe uma notificação, confira o prazo indicado nela enquanto apura a divergência. O protocolo de atendimento não garante a suspensão desse prazo.
+
+## Perdi a primeira parcela. Estou impedido de negociar por dois anos?
+
+A PGFN diferencia o indeferimento por falta de pagamento da primeira prestação, o cancelamento na fase de entrada e a rescisão de um acordo já formalizado. A restrição de dois anos para nova transação aparece nas orientações sobre rescisão. Leia a situação exata registrada no sistema antes de concluir que ela se aplica.
+
+Se o edital ainda estiver aberto, confira as possibilidades disponíveis para as inscrições e a elegibilidade atual. Evite desistir de outro acordo em vigor sem conhecer as consequências.
+
+## Perguntas frequentes
+
+**O prazo do edital vale para qualquer dívida?**
+Cada modalidade tem requisitos próprios. Confira o tipo e a data de inscrição, o perfil do contribuinte, o valor e eventuais garantias.
+
+**O banco marcou a guia como agendada. Isso demonstra quitação?**
+O agendamento indica uma ordem futura. Procure a confirmação do débito efetivo e confira a data do pagamento no comprovante.
+
+## Fontes oficiais e documentação
+
+- PGFN · transação conforme a capacidade de pagamento (https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026/transacao-conforme-a-capacidade-de-pagamento-edital-ndeg-06-2026)
+- PGFN · transação de pequeno valor (https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026/transacao-de-pequeno-valor-edital-ndeg-06-2026)
+- Edital PGDAU 6/2026 e prorrogação pelo Edital 10/2026 (https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026/)
+
+## Leitura relacionada
+Requisitos para a transação de pequeno valor (https://rumosadv.com.br/artigos/transacao-pequeno-valor-pgfn-edital-6-2026/)
+Recebi uma notificação sobre rescisão (https://rumosadv.com.br/artigos/acordo-tributario-risco-rescisao/)
+O protesto continua depois da negociação (https://rumosadv.com.br/artigos/protesto-pgfn-continua-apos-parcelamento/)
+Atendimento em dívida ativa da União (https://rumosadv.com.br/divida-ativa/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/protesto-pgfn-continua-apos-parcelamento/
+Atualizado em: 2026-12-13
+Resumo: Descubra como conferir a inscrição, localizar a anuência da PGFN e tratar as custas quando o protesto permanece depois da negociação.
+
+Protesto de dívida ativa (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
+# Parcelei a dívida na PGFN. Por que o protesto continua no cartório?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+O banco consultou o CNPJ e encontrou um protesto. O contador abriu o Regularize e mostrou o parcelamento em dia. Os dois registros podem estar corretos. Confira se a inscrição protestada entrou no acordo. Depois, verifique o que chegou ao cartório.
+
+## Qual dívida aparece nos dois documentos?
+
+Peça ao tabelionato a identificação do credor, o número do título, o protocolo e a data do protesto. No Regularize, consulte a relação das inscrições incluídas na negociação. Procure o número da certidão de dívida ativa, a CDA.
+
+Uma empresa pode ter três inscrições de valor parecido e negociar só duas. Se o protesto for da terceira, pedir uma nova comunicação a respeito das outras não mudará a situação. Confira também se o credor é a União. Protestos estaduais, municipais ou de fornecedores seguem outros canais.
+
+Se a carta traz uma data futura para pagamento e o protesto ainda não foi lavrado, confirme a fase com o tabelionato. O procedimento de cancelamento descrito aqui é para protesto já efetivado.
+
+## O que perguntar ao tabelionato?
+
+Pergunte se o cartório recebeu a anuência da PGFN para cancelar aquele protesto. Essa autorização é enviada eletronicamente depois da regularização. O serviço federal específico informa envio automático em até 72 horas. Outras orientações da própria PGFN descrevem intervalos diferentes para comunicação de pagamento. Confirme o registro concreto, sobretudo se há prazo de financiamento.
+
+- Se a anuência chegou, peça o valor das custas e o procedimento para concluir o cancelamento. Segundo a PGFN, os emolumentos do tabelionato precisam ser pagos.
+- Se não chegou, confira se a negociação já foi aceita e se a inscrição aparece regularizada. Uma simulação ou uma guia ainda sem pagamento pode explicar a divergência.
+- Se o cartório já cancelou, obtenha a comprovação e verifique a data da consulta apresentada pelo banco. Pode haver outro apontamento ou um relatório anterior à baixa.
+
+## Como pedir a autorização quando a comunicação falha?
+
+Com a inscrição regularizada e a falta de anuência confirmada pelo tabelionato, acesse o portal Regularize (https://www.regularize.pgfn.gov.br/). Em “Outros Serviços”, procure “Protesto - autorização para cancelamento - inscrição regularizada”. O serviço permite pedir a correção da falha de comunicação.
+
+Tenha em mãos o número da inscrição, a identificação do tabelionato e o comprovante da regularização. Registre o que o cartório informou e em que dia. Depois acompanhe “Consultar Requerimento” e a caixa de mensagens.
+
+Se houver uma proposta de crédito prestes a vencer, peça ao banco a exigência por escrito. A resposta ajuda a distinguir se falta o cancelamento do protesto, uma certidão fiscal ou ambos.
+
+## Perguntas frequentes
+
+**Pagar os emolumentos quita as parcelas que ainda faltam?**
+As custas dizem respeito ao ato do cartório. Continue conferindo as parcelas da negociação no Regularize.
+
+**Uma certidão federal regular prova que o protesto foi cancelado?**
+A certidão informa a regularidade fiscal no seu âmbito. Para saber o que aconteceu com o título, consulte o tabelionato e peça o registro do cancelamento.
+
+## Fontes oficiais e documentação
+
+- PGFN · perguntas sobre protesto de dívida ativa (https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/protesto)
+- Portal de Serviços · autorização para cancelamento de protesto (https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-cancelamento-de-protesto)
+
+## Leitura relacionada
+Confirmar a primeira prestação do acordo (https://rumosadv.com.br/artigos/primeira-parcela-transacao-pgfn-regularize/)
+Quando a certidão federal do CNPJ não sai (https://rumosadv.com.br/artigos/empresa-certidao-negativa-impedimento/)
+Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -11946,7 +12517,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/reforma-tributaria-cbs-ibs-clausulas-contratos-empresas/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-13
 Resumo: Precisa revisar cláusulas de preço, reajuste e tributos nos contratos B2B por causa da CBS e do IBS? Veja os 6 pontos práticos para ajustar antes de 2027 (EC 132/2023 e LC 214/2025).
 
 Contratos B2B (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -11955,9 +12526,11 @@ Contratos B2B (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (http
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 7 de dezembro de 2026
+Publicado em 7 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Sim: empresas com contratos B2B de longo prazo precisam revisar as cláusulas de preço, tributos e reajuste já na virada de 2026 para 2027. Enquanto 2026 funcionou como ano-teste da Reforma Tributária (com destaque de alíquotas de referência compensáveis), em 2027 entra em vigor a cobrança efetiva da CBS com a extinção de PIS e Cofins (Emenda Constitucional nº 132/2023 e Lei Complementar nº 214/2025). Contratos antigos com preço fixo e redação genérica de "tributos inclusos" podem corroer a margem líquida de quem presta serviços ou fornece mercadorias — e gerar disputas sobre quem absorve a diferença.
+
+Se o comprador pediu desconto por causa dos créditos de janeiro, confira o recibo que a contabilidade guardou. A opção pelo Simples e a apuração regular do IBS e da CBS têm efeitos e períodos diferentes (https://rumosadv.com.br/artigos/cancelar-opcao-simples-ibs-cbs-2027-contrato/).
 
 A boa notícia é que, na maioria das pequenas e médias empresas, não é necessário reescrever todos os contratos do zero. O ponto está em identificar quais contratos atravessam 2027 e ajustar seis cláusulas-chave em sintonia com a contabilidade.
 
@@ -12219,7 +12792,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. Cada sa�
 ---
 
 URL: https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/
-Atualizado em: 2026-12-07
+Atualizado em: 2026-12-13
 Resumo: Dinheiro de vendas retido na plataforma? Veja os quatro motivos mais comuns, como saber qual é o seu caso, o que reunir e o que fazer se o prazo passou.
 
 Conta suspensa (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -12228,9 +12801,11 @@ Conta suspensa (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosa
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de outubro de 2026
+Publicado em 17 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Nem toda retenção de saldo é irregular. A disponibilidade dos valores depende das regras da plataforma, da conta e de cada venda. A confirmação do recebimento, a garantia da compra, as disputas e as verificações de segurança podem afetar a liberação. O problema começa quando o valor continua preso depois da data prevista, sem explicação, ou quando a retenção alcança vendas já concluídas e sem disputa.
+
+Se o desconto está ligado a uma venda específica e o painel menciona contestação do cartão, confira as provas para responder ao chargeback mesmo depois da entrega (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/).
 
 A seguir: como saber em qual situação o seu dinheiro está, o que reunir e o que fazer, em ordem, se o prazo passou e a plataforma não resolve.
 
@@ -12464,6 +13039,64 @@ Atendimento online no Brasil. Para a primeira conversa, descreva o que ocorreu e
 - Quando procurar um advogado para recuperar uma conta empresarial? (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/)
 Todos os guias de ativos digitais (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 Conteúdo informativo. A avaliação depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/simples-indeferido-iss-parcelado-campinas/
+Atualizado em: 2026-12-13
+Resumo: Como comparar a pendência com o acordo de ISS, identificar quem indeferiu a opção e reunir provas para uma impugnação municipal em Campinas.
+
+Simples Nacional (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
+# Parcelei o ISS em Campinas e o Simples de 2027 foi indeferido. O que conferir?
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+Publicado em 13 de dezembro de 2026
+
+Abra o termo de indeferimento ao lado da relação de débitos incluídos no parcelamento. Procure o mês que aparece nos dois documentos. Se o termo aponta o ISS de maio e o acordo termina em abril, o comprovante da primeira parcela ainda deixa uma pergunta em aberto.
+
+## Quem recusou a opção da empresa?
+
+Salve a consulta de acompanhamento do pedido para 2027 e abra os termos disponíveis. Anote o ente que apontou cada impedimento, a identificação do débito, o período e a data de ciência. Se houver apontamentos de mais de um ente, monte uma linha para cada um.
+
+Uma empresa sediada em Campinas pode encontrar pendência federal, estadual ou municipal. Confirme que a decisão em análise partiu do Município de Campinas antes de usar o procedimento local. O recibo de uma petição na Prefeitura não resolve uma pendência da Receita Federal.
+
+## O parcelamento alcançou a pendência a tempo?
+
+No calendário geral para empresas já em atividade, a opção para 2027 terminou em 15 de outubro de 2026 e a regularização das pendências desse pedido teve como limite 30 de outubro. A Receita informou que o processamento de pagamentos e parcelamentos poderia levar algum tempo.
+
+Separe quatro registros. Primeiro, o relatório que mostrava a pendência. Depois, a relação de débitos incluídos no acordo, a prova de que ele produziu efeitos e a consulta do resultado final. Anote a data de cada um.
+
+Se a empresa concluiu o acordo a tempo, mas o sistema só refletiu a baixa mais tarde, esses documentos ajudam a reconstruir a sequência. Se o débito foi negociado em dezembro, a questão passa a ser outra. A regularidade de hoje, por si só, não demonstra como a empresa estava em outubro.
+
+## Onde contestar um termo emitido por Campinas?
+
+A Prefeitura indica a Plataforma de Requerimentos (https://requerimentos.campinas.sp.gov.br/externo/login). Procure o serviço “Finanças-Simples Nacional-Impugnação Indeferimento Opção ou Exclusão do Regime”. Mesmo com a palavra “exclusão” no título da página de orientação, a ficha também trata do indeferimento da opção.
+
+- Identifique a pessoa que assina e comprove os poderes para representar a empresa.
+- Junte a notificação integral. Marque a competência e o número do débito questionado.
+- Indique a divergência em poucas linhas e diga qual anexo permite conferi-la.
+- Salve o protocolo e acompanhe a resposta. Se o sistema recusar o envio, registre o erro e procure o canal oficial do órgão.
+Confira de imediato o prazo aplicável ao ato recebido. A referência da Prefeitura ao prazo de exclusão não deve ser transposta automaticamente para um termo de indeferimento.
+
+## Perguntas frequentes
+
+**A certidão negativa emitida em dezembro basta?**
+Ela ajuda a demonstrar a situação na data da emissão. Para discutir a opção, procure também a relação das competências e a prova da regularização no período exigido.
+
+**O prazo de 20 de dezembro reabriu a opção para a empresa?**
+A janela de dezembro trata do cancelamento de opções específicas. Uma impugnação do indeferimento segue o procedimento e o prazo do ente responsável.
+
+## Fontes oficiais e documentação
+
+- Receita Federal · prazos para empresas em atividade (https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade)
+- Receita Federal · processamento de pagamentos e parcelamentos (https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/processamento-final-das-solicitacoes-de-opcao-pelo-simples-nacional-para-2027/)
+- Prefeitura de Campinas · impugnação de indeferimento ou exclusão (https://portal-adm.campinas.sp.gov.br/servico/solicitar-impugnacao-do-termo-de-exclusao-do-simples-nacional)
+
+## Leitura relacionada
+Identificar o ato recebido pela empresa (https://rumosadv.com.br/ferramentas/simples-nacional-exclusao-ou-indeferimento/)
+Certidão municipal de Campinas com pendências (https://rumosadv.com.br/artigos/certidao-municipal-cnpj-positiva-campinas/)
+Exclusão do Simples por dívidas (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
+Atuação em dívida ativa e defesa fiscal (https://rumosadv.com.br/divida-ativa/)
+Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
 
 ---
 
@@ -12707,15 +13340,17 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/transacao-pequeno-valor-pgfn-edital-6-2026/
-Atualizado em: 2026-12-06
+Atualizado em: 2026-12-13
 Resumo: Confira a data de inscrição, as condições por inscrição e o caminho para simular o Edital PGDAU 6/2026 no Regularize.
 
 Dívida ativa · Artigos (https://rumosadv.com.br/artigos/)
 # Dívida pequena na PGFN: quem pode negociar até 29 de janeiro de 2027?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 6 de dezembro de 2026
+Publicado em 6 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Pessoa física, MEI, microempresa e empresa de pequeno porte podem simular a transação de pequeno valor da PGFN se a dívida foi inscrita em dívida ativa da União até 1º de outubro de 2025 e o valor de cada inscrição é de até 60 salários mínimos (R$ 97.260 pelo mínimo de 2026). A adesão termina às 19h de 29 de janeiro de 2027, horário de Brasília. Procure a data de inscrição no Regularize, mesmo que o imposto tenha vencido muito antes. [1]
+
+Quem já fez a adesão precisa conferir o vencimento da primeira parcela no mês da negociação (https://rumosadv.com.br/artigos/primeira-parcela-transacao-pgfn-regularize/). Para débitos de MEI, verifique também quais componentes do DAS podem ser alcançados pelo perdão em 2027 (https://rumosadv.com.br/artigos/perdao-mei-parcelamento-das-2027/).
 
 ## Qual valor preciso conferir?
 
@@ -12760,7 +13395,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/transacao-pgfn-2026-descontos-parcelas/
-Atualizado em: 2026-10-16
+Atualizado em: 2026-12-13
 Resumo: Edital PGDAU 6/2026, reaberto até 29/01/2027: quem pode aderir, descontos de até 65% ou 70%, até 133 parcelas para ME e EPP, o papel da CAPAG e os cuidados antes de aderir.
 
 Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -12769,9 +13404,11 @@ Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/) · Artigos (https:/
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 16 de outubro de 2026
+Publicado em 16 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Empresas com dívida ativa da União podem negociar com a PGFN até 29 de janeiro de 2027, com desconto sobre juros, multas e encargos e parcelamento longo. O desconto pode reduzir a dívida total em até 65% para empresas em geral e em até 70% para microempresas e empresas de pequeno porte, que também podem parcelar em até 133 meses.
+
+Já confirmou a negociação? Confira quando vence a primeira prestação da transação (https://rumosadv.com.br/artigos/primeira-parcela-transacao-pgfn-regularize/). Se o banco ainda encontra uma restrição, verifique se a autorização de cancelamento do protesto chegou ao cartório (https://rumosadv.com.br/artigos/protesto-pgfn-continua-apos-parcelamento/).
 
 Mas o desconto não é igual para todos: ele depende de uma nota que a PGFN dá a cada empresa, a capacidade de pagamento (CAPAG), de A a D. Nas notas A e B, em regra, não há desconto — só parcelamento. Abaixo: o que é cada coisa, uma conta de exemplo em reais, como descobrir a situação da sua empresa e como aderir.
 
@@ -13225,18 +13862,20 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 ---
 
 URL: https://rumosadv.com.br/artigos/vender-imovel-heranca-antes-terminar-inventario/
-Atualizado em: 2026-12-10
+Atualizado em: 2026-12-13
 Resumo: Posso vender imóvel da herança antes de terminar o inventário? Entenda a regra do art. 11-A da Resolução CNJ 571/2024, o alvará judicial e a cessão de direitos hereditários.
 
 Inventário extrajudicial · Campinas e região
 
 # Posso vender o imóvel da herança antes de terminar o inventário?
 Por Dr. Rodrigo Moura Silva, OAB/SP 188.004
-Publicado em 10 de dezembro de 2026.
+Publicado em 10 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026.
 
 Sim, é possível vender um imóvel do espólio antes de concluir o inventário, mas o caminho jurídico muda conforme a finalidade da venda e a concordância da família. Desde a Resolução CNJ nº 571/2024 (art. 11-A da Resolução nº 35/2007), o inventariante nomeado em cartório pode ser autorizado por escritura pública a vender bens do espólio sem alvará judicial para pagar as despesas do próprio inventário. Quando a venda não tem essa finalidade, ou quando há menor ou desacordo, os caminhos são o alvará judicial ou a cessão de direitos hereditários.
 
-Uma das travas mais comuns nas famílias é ter um imóvel de valor elevado na herança, mas não ter dinheiro em caixa para pagar o ITCMD e as custas de cartório. Antes, a única saída era pedir um alvará ao juiz.
+Duas questões merecem conferência antes de aceitar o sinal. A escritura de inventário pode ser lavrada sem apresentar o comprovante do ITCMD em São Paulo? (https://rumosadv.com.br/artigos/inventario-sem-pagar-itcmd-sp-resolucao-695/) Como fica a venda se o IPTU da casa está parcelado em Campinas? (https://rumosadv.com.br/artigos/iptu-parcelado-venda-imovel-heranca-campinas/)
+
+Uma das travas mais comuns nas famílias é ter um imóvel de valor elevado na herança, mas não ter dinheiro em caixa para pagar o ITCMD e as custas de cartório. A solução depende da forma de inventário e das autorizações necessárias.
 
 ## Venda em cartório para pagar despesas do inventário (art. 11-A)
 A Resolução CNJ nº 571/2024 (https://atos.cnj.jus.br/atos/detalhar/5705) incluiu o art. 11-A na Resolução CNJ nº 35/2007. A regra permite que o inventariante, nomeado previamente por escritura pública, aliene bens móveis ou imóveis do espólio para quitar as despesas do próprio inventário e da partilha, sem precisar de autorização judicial prévia.
