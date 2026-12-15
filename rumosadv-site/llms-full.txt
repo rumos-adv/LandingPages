@@ -5539,6 +5539,55 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/busca-apreensao-caminhao-empresa-cinco-dias/
+Atualizado em: 2026-12-15
+Resumo: O prazo judicial para recuperar o veículo começa com a apreensão. Veja o que conferir na ordem, na planilha do banco e na proposta do gerente.
+
+Artigos (https://rumosadv.com.br/artigos/) · Busca e apreensão
+
+# O banco apreendeu o caminhão da empresa. Posso pagar só as parcelas atrasadas?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Na busca e apreensão judicial de veículo alienado fiduciariamente, pagar apenas as prestações vencidas, em regra, é insuficiente. Para recuperar o bem pela via do art. 3º do Decreto-Lei 911, o devedor tem cinco dias corridos a partir da execução da liminar para pagar a dívida integral apresentada e comprovada pelo credor na ação.
+
+O caminhão saiu do pátio da empresa na sexta-feira. Na segunda, o gerente manda um boleto de R$ 9 mil, correspondente às três parcelas em atraso. Na petição do banco, o valor exigido é de R$ 86 mil. Qual dos dois pagamentos traz o caminhão de volta?
+
+## O que o boleto de R$ 9 mil resolve?
+
+No exemplo, o boleto identifica apenas o atraso. Antes de usar o caixa da empresa, peça ao banco que confirme por escrito se existe acordo para devolver aquele veículo, quem autorizou o acordo e qual providência será tomada no processo. Confira placa, contrato, saldo restante e data de entrega. Uma proposta comercial pode ter condições próprias.
+
+Pelo procedimento judicial, o Tema 722 do STJ exige a integralidade da dívida nos valores apresentados e comprovados na inicial, para os contratos sujeitos à regra da Lei 10.931/2004. A conta pode incluir prestações vincendas. Confira se o banco descontou os pagamentos feitos entre o ajuizamento e a apreensão.
+
+## O que procurar no processo ainda hoje
+
+Peça a cópia da certidão de cumprimento da liminar. Se o caminhão estava com um motorista em outra cidade, o dia em que a diretoria recebeu a notícia pode ser diferente do dia em que a ordem foi cumprida. Guarde também o auto de apreensão e o inventário dos acessórios e da carga.
+
+O STJ fixou no Tema 1.279 que o marco é a execução da liminar. A contagem é em dias corridos. Não espere a juntada do mandado, o fim de semana passar ou o gerente retornar para conferir o vencimento com o advogado.
+
+## E se a planilha estiver errada?
+
+Separe a cédula de crédito, os aditivos, os comprovantes e a planilha da petição inicial. Marque cada pagamento ausente, com data e valor. O art. 3º, § 4º, permite apresentar resposta mesmo após o pagamento integral para discutir eventual cobrança a maior. O prazo de defesa é distinto do prazo para recuperar o bem.
+
+Se o documento veio de cartório e menciona procedimento extrajudicial, identifique o ato recebido antes de aplicar qualquer prazo deste guia. Se houve entrega voluntária, confira no termo se a empresa ainda responde por eventual saldo.
+
+## Fontes para consulta
+
+- Decreto-Lei 911/1969, art. 3º (https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0911compilado.htm)
+- STJ, Tema 1.279 (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/25082025-Prazo-de-cinco-dias-para-pagar-divida-fiduciaria-comeca-na-execucao-da-liminar-de-busca-e-apreensao.aspx)
+- STJ, Tema 722 (https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&num_processo_classe=1418593&sg_classe=REsp&tipo_pesquisa=T)
+- STJ, contagem em dias corridos (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/07072020-Prazo-para-devedor-fiduciante-quitar-divida-apos-apreensao-do-bem-deve-ser-contado-em-dias-corridos.aspx)
+
+## Guias relacionados
+
+- O banco cobrou uma tarifa para quitar o capital de giro da minha empresa. Pode? (https://rumosadv.com.br/artigos/tarifa-quitacao-antecipada-capital-giro-me-epp/)
+- Paguei a dívida da empresa e ela ainda aparece no SCR. Como corrigir? (https://rumosadv.com.br/artigos/divida-paga-scr-registrato-credito-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/
 Atualizado em: 2026-12-14
 Resumo: Como separar dados pessoais de registros empresariais e descrever ao fornecedor o que faltou na exportação do ERP.
@@ -8409,6 +8458,56 @@ Não basta, por si só, no regime civil e empresarial do art. 50 do Código Civi
 - Citação do banco: processo e prazos (https://rumosadv.com.br/artigos/citacao-execucao-banco-prazos/)
 Informações sobre a atuação da Rumos nesta frente (https://rumosadv.com.br/execucao/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/divida-paga-scr-registrato-credito-empresa/
+Atualizado em: 2026-12-15
+Resumo: Veja qual mês consultar no Registrato, como pedir a correção ao banco e o que apresentar se a análise de crédito estiver em andamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Crédito empresarial
+
+# Paguei a dívida da empresa e ela ainda aparece no SCR. Como corrigir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Confira o mês de referência do relatório do CNPJ. O pagamento não apaga um atraso verdadeiro de meses anteriores. Se a posição referente ao mês da quitação já estiver disponível e a operação continuar com saldo vencido incorreto, peça a correção à instituição que informou o dado.
+
+A empresa quitou a dívida em 8 de novembro. Em dezembro, o gerente de outro banco pediu uma explicação sobre R$ 42 mil em atraso. O PDF do Registrato tinha sido baixado naquela manhã. No alto da página, porém, a data-base era outubro.
+
+## Compare o mesmo contrato em dois meses
+
+Em outubro, a dívida ainda existia. A primeira conferência é abrir a posição de novembro, quando disponível. Segundo o Banco Central, o relatório é atualizado mensalmente. A emissão de um PDF novo com a mesma data-base reproduz a posição daquele mês.
+
+Confira a instituição, a modalidade, a coluna em que aparece o valor e o CNPJ consultado. Se houver mais de uma operação semelhante, peça ao banco a composição do total. Um limite disponível e um saldo vencido têm significados diferentes.
+
+Se a empresa renegociou, procure também a nova operação. A baixa de uma linha pode ter ocorrido junto com a abertura de outra. No caso de pagamento com desconto, confira se o acordo previa quitação plena ou apenas regularização das parcelas vencidas.
+
+## O pedido que permite ao banco localizar o erro
+
+“Na posição de novembro do SCR, a modalidade indicada no anexo ainda mostra R$ 42 mil vencidos. O contrato foi quitado no dia 8, conforme termo e comprovante. Peço a identificação das operações que compõem esse valor, a correção de eventual divergência e a confirmação da data de envio ao Banco Central.”
+
+Encaminhe a solicitação pelo canal oficial do banco que forneceu a informação. Guarde o protocolo, a resposta e as duas posições do relatório. Se o atendimento inicial não resolver, leve a documentação à ouvidoria.
+
+## Quanto tempo leva para a correção aparecer?
+
+O Banco Central informa que, detectado o erro e enviadas as informações corrigidas pela instituição, a atualização aparece no Registrato em até sete dias úteis. Esse prazo não começa automaticamente na data do pagamento ou da primeira reclamação.
+
+Se a empresa precisa do crédito antes disso, entregue ao banco que analisa a proposta o termo de quitação e o protocolo da correção. Peça que registre se há alguma outra pendência e até quando a oferta vale. Uma recusa de crédito, sozinha, não demonstra que o registro foi a causa. Guarde a comunicação da recusa e os custos comprovados de eventual alternativa.
+
+## Fontes para consulta
+
+- Banco Central, atualização do SCR (https://www.bcb.gov.br/meubc/faqs/p/prazo-de-atualizacao-do-relatorio6)
+- Banco Central, histórico de pagamentos (https://www.bcb.gov.br/meubc/faqs/p/paguei-a-divida-mas-ela-ainda-aparece-no-historico-do-relatorio1)
+- Banco Central, correção do SCR (https://www.bcb.gov.br/meubc/faqs/p/correcao-de-informacoes-do-relatorio)
+
+## Guias relacionados
+
+- O banco apreendeu o caminhão da empresa. Posso pagar só as parcelas atrasadas? (https://rumosadv.com.br/artigos/busca-apreensao-caminhao-empresa-cinco-dias/)
+- O banco cobrou uma tarifa para quitar o capital de giro da minha empresa. Pode? (https://rumosadv.com.br/artigos/tarifa-quitacao-antecipada-capital-giro-me-epp/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -17039,6 +17138,57 @@ Atendimento online no Brasil. Para a primeira conversa, descreva o que ocorreu e
 - Quando procurar um advogado para recuperar uma conta empresarial? (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/)
 Todos os guias de ativos digitais (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
 Conteúdo informativo. A avaliação depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/tarifa-quitacao-antecipada-capital-giro-me-epp/
+Atualizado em: 2026-12-15
+Resumo: Antes de trocar de banco, confira o porte da empresa, o desconto dos juros futuros e a origem de cada valor no boleto de quitação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Quitação antecipada
+
+# O banco cobrou uma tarifa para quitar o capital de giro da minha empresa. Pode?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Para MEI, microempresa e empresa de pequeno porte, o banco não pode repassar o custo da liquidação antecipada nas operações abrangidas pela Resolução CMN 3.516/2007. A vedação inclui a cobrança por tarifa. Para empresas médias e grandes, o Banco Central informa que não há a mesma proibição geral.
+
+O banco novo aprovou R$ 80 mil para quitar o capital de giro. A proposta vale até amanhã. No boleto do banco antigo aparecem R$ 79.400 de saldo e R$ 1.588 de “TLA”. Somados, dão R$ 80.988. A empresa precisa colocar mais R$ 988 para conseguir sair?
+
+## Primeiro, confira de onde saíram os 2%
+
+No exemplo, R$ 1.588 correspondem exatamente a 2% de R$ 79.400. Essa coincidência ajuda a formular a pergunta. Peça ao banco a descrição da rubrica, a base de cálculo, a cláusula invocada e uma segunda via sem a cobrança se ela for indevida.
+
+Separe o contrato, a data da contratação e a prova do enquadramento da empresa na época. A expressão “Ltda.” informa o tipo societário. Sozinha, ela não demonstra o porte. Se a empresa cresceu ou mudou de categoria, documente as duas datas para que a análise considere essa mudança.
+
+A vedação do art. 1º da Resolução 3.516 alcança contratos de concessão de crédito e arrendamento mercantil financeiro firmados a partir da entrada em vigor da norma por instituições financeiras e sociedades de arrendamento mercantil com os clientes protegidos. Verifique se o documento trata da quitação do empréstimo ou de outra operação, como uma cessão de recebíveis.
+
+## Mesmo sem tarifa, o saldo precisa fechar
+
+Peça o demonstrativo para a data em que o dinheiro estará disponível. Compare com as parcelas que faltam. Na operação prefixada abrangida pela Resolução CMN 5.004/2022, os pagamentos futuros são trazidos a valor presente pela taxa de juros remuneratórios pactuada. Somar os boletos que ainda vão vencer ignora esse ajuste.
+
+Uma simulação emitida na segunda e um boleto para sexta podem apresentar saldos diferentes. Para isolar a tarifa, peça os dois cálculos para a mesma data, com os mesmos pagamentos já reconhecidos.
+
+## Como registrar a divergência sem perder a proposta
+
+“Minha empresa precisa liquidar a operação até o dia indicado na proposta anexa. Peço o saldo discriminado para essa data, com memória de cálculo dos juros futuros, identificação da tarifa e revisão do enquadramento conforme os documentos enviados.”
+
+Guarde o protocolo e peça ao outro banco a confirmação da validade da oferta. Não reduza o boleto por conta própria. Se já pagou, guarde também o termo de quitação e o comprovante do débito para avaliar o pedido de restituição.
+
+## Fontes para consulta
+
+- Banco Central, tarifas na liquidação antecipada (https://www.bcb.gov.br/meubc/faqs/p/cobranca-de-tarifas-na-liquidacao-antecipada)
+- Resolução CMN 3.516/2007, art. 1º (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48006/Res_3516_v3_L.pdf#page=1)
+- Resolução CMN 5.004/2022 (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5004&tipo=Resolu%C3%A7%C3%A3o+CMN)
+- Banco Central, liquidação antecipada (https://www.bcb.gov.br/meubc/faqs/s/liquidacao-antecipada)
+
+## Guias relacionados
+
+- O banco apreendeu o caminhão da empresa. Posso pagar só as parcelas atrasadas? (https://rumosadv.com.br/artigos/busca-apreensao-caminhao-empresa-cinco-dias/)
+- Paguei a dívida da empresa e ela ainda aparece no SCR. Como corrigir? (https://rumosadv.com.br/artigos/divida-paga-scr-registrato-credito-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
