@@ -12090,6 +12090,66 @@ Material informativo. A orientação para um caso concreto depende dos documento
 
 ---
 
+URL: https://rumosadv.com.br/artigos/inventario-extrato-banco-vendas-online-antes-partilha/
+Atualizado em: 2026-12-15
+Resumo: Quem pode pedir o saldo do banco na data do óbito e o relatório de vendas da plataforma. Dois modelos de pedido e um exemplo de repasse posterior.
+
+Artigos (https://rumosadv.com.br/artigos/) · Inventário e vendas pela internet
+
+# Meu pai vendia pela internet. Como pedir os extratos para o inventário antes da partilha?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+No inventário em cartório, o meeiro, se houver, e os herdeiros podem nomear um inventariante por escritura pública antes da partilha. Com a escritura, ele pode pedir ao banco os dados necessários ao inventário. Para apurar as vendas pendentes, confira primeiro se o cadastro da loja estava em nome do falecido ou de uma sociedade. O pedido à plataforma depende dessa resposta.
+
+Um vendedor entregou as últimas encomendas da semana na sexta-feira. No domingo, faleceu. Na quarta, a plataforma depositou R$ 3.600 na conta dele. A filha encontrou uma planilha em que o pai tinha anotado R$ 3.600 em vendas a receber. Ela deve levar os dois valores para o inventário?
+
+Leve os dois documentos. Antes de somar os valores, confira quais pedidos entraram naquele repasse. Se o depósito quitou exatamente as vendas da planilha, somar os dois registros contaria o mesmo crédito duas vezes.
+
+## O banco pediu a partilha pronta. Quem pode pedir o extrato antes disso?
+
+Quando o banco pede a partilha, vale verificar se o atendente abriu um pedido de saque. A filha precisa, por enquanto, de uma informação. Quanto havia na conta no domingo? No inventário extrajudicial, a escritura pública de nomeação do inventariante pode vir primeiro. A nomeação marca o início do procedimento, conforme o art. 11, §§ 1º a 3º, da Resolução 35 do CNJ (https://atos.cnj.jus.br/atos/detalhar/179).
+
+O inventariante assim nomeado representa o espólio, que reúne os bens, direitos e obrigações deixados pela pessoa falecida. Pode buscar informações bancárias e fiscais necessárias ao inventário. A norma admite também levantar quantias para despesas do inventário. Isso não lhe dá liberdade para dividir o saldo entre os herdeiros por conta própria.
+
+Para solicitar os dados pelo canal oficial, separe a escritura de nomeação, a certidão de óbito e a identificação do inventariante. Confira se a instituição exige formulário próprio. Se já houver inventário judicial, use o documento que comprova a nomeação no processo judicial (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art617) e confira as determinações do juiz.
+
+## O que escrever no pedido ao banco?
+
+“Como inventariante, solicito o demonstrativo dos saldos das contas e aplicações de titularidade do falecido na data do óbito, em [data]. Peço também os lançamentos de [data] a [data] para identificar os repasses e resgates posteriores. Este pedido é apenas de informação. Não solicito transferência nem saque.”
+
+Para o inventário em cartório paulista, a Portaria CAT 15/2003, art. 12-A e Anexo VIII, item 11.3 (https://legislacao.fazenda.sp.gov.br/Paginas/pcat152003.aspx) prevê extratos ou demonstrativos dos depósitos e aplicações na data do falecimento. Na Consulta 30.033/2024 (https://legislacao.fazenda.sp.gov.br/Paginas/RC30033_2024.aspx), a Fazenda de São Paulo examinou uma conta que recebeu um resgate automático dias depois. A orientação foi apurar o valor bruto da aplicação na data do óbito. O caso ajuda a entender por que o extrato da conta pode vir incompleto. A consulta não definiu o tratamento tributário das vendas em plataforma.
+
+Se a família desconhece os bancos, o relatório de contas e relacionamentos do Banco Central (https://www.bcb.gov.br/meubc/relatoriocontasrelacionamentos) identifica as instituições e as datas de vínculo. Para obter os saldos, procure cada instituição. O BC informa como comprovar a condição de herdeiro ou inventariante (https://bcb.gov.br/meubc/faqs/p/quais-documentos-devo-apresentar-para-acessar-relatorios-com-dados-sigilosos-de-pessoa-falecida) em pedidos dirigidos ao Banco Central.
+
+## Qual relatório pedir à plataforma de vendas?
+
+Comece pelo cadastro de vendedor e pelas notas fiscais. Se a loja era de uma sociedade limitada, mesmo com sócio único, a conta da empresa pertence à sociedade. A pessoa nomeada para o inventário não assume automaticamente a administração da loja. Veja quem pode representar a empresa depois do falecimento do sócio (https://rumosadv.com.br/artigos/socio-unico-faleceu-procuracao-digital-administrador-ltda/) e confira os arts. 49-A e 1.060 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art49a).
+
+Se as vendas estavam no CPF do falecido ou no registro dele como empresário individual, informe à plataforma a condição de inventariante. Peça que indique o canal para comprovar a representação. Use o atendimento oficial, sem entrar na conta com a senha do falecido.
+
+“Preciso identificar as vendas realizadas até [data do óbito] que ainda aguardavam pagamento naquele dia. Solicito a relação por pedido, com data da venda, valor bruto, taxas, antecipações, cancelamentos, reservas e valor líquido. Para o que já foi pago, peço a data e o identificador de cada repasse.”
+
+Se o suporte encaminhar uma lista de documentos para saque, esclareça a finalidade do pedido. A Cakto, por exemplo (https://ajuda.cakto.com.br/pt-br/articles/179-como-sacar-o-saldo-de-um-cnpj-baixado), orienta o pagamento ao espólio mediante documentação do inventário ou autorização judicial. Essa orientação trata de liberar o dinheiro. A família pode precisar primeiro do relatório que permite identificar o crédito.
+
+## E se os valores coincidirem, mas os pedidos forem outros?
+
+Volte aos R$ 3.600. Imagine que o depósito de quarta incluiu R$ 3.100 das vendas da planilha e R$ 500 de uma reserva antiga que o pai não anotou. Ainda faltam R$ 500 daquelas vendas. Só a conferência por pedido revela que os dois totais iguais representam conjuntos diferentes.
+
+Se o banco ou a plataforma mantiver a recusa, guarde o protocolo, a relação dos documentos enviados e a resposta por escrito. Leve ao advogado do inventário o pedido que ficou sem resposta. Saber se falta provar a representação, localizar uma aplicação ou identificar um lote de vendas ajuda a decidir se cabe complementar o pedido ou buscar a exibição dos documentos em juízo (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art396).
+
+## Guias relacionados
+
+- Quais documentos reunir antes de abrir o inventário? (https://rumosadv.com.br/artigos/documentos-para-abrir-inventario/)
+
+- Pediram uma declaração de haveres no inventário. Como conferir o valor das quotas da empresa? (https://rumosadv.com.br/artigos/inventario-declaracao-apuracao-haveres-quotas-socio-falecido/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/inventario-sem-pagar-itcmd-sp-resolucao-695/
 Atualizado em: 2026-12-13
 Resumo: O CNJ alterou a regra da escritura. Entenda o que a Fazenda paulista continua exigindo e o que perguntar antes de prometer uma data ao comprador.
