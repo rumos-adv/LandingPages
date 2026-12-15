@@ -7752,7 +7752,7 @@ Contrato built to suit (construção sob medida)A multa pode alcançar até a so
 
 Um dos conflitos mais comuns ocorre quando a empresa desocupa a loja, sala ou galpão e a imobiliária envia um orçamento elevado de pintura, elétrica ou reforma estrutural condicionando o recebimento das chaves à conclusão da obra. Pela Lei do Inquilinato (art. 23, III), o locatário responde apenas por danos que extrapolem o uso normal e que sejam comprovados em confronto com o laudo de vistoria inicial.
 
-Se houver divergência técnica sobre reparos, o locador pode ressalvar os pontos no termo de entrega das chaves e cobrá-los à parte — mas não pode recusar a posse do imóvel para manter o relógio do aluguel correndo. Persistindo a recusa após notificação escrita, cabe ação de consignação das chaves para fixar a data de encerramento dos aluguéis.
+Se houver divergência técnica sobre reparos (https://rumosadv.com.br/artigos/imobiliaria-recusa-chaves-vistoria-aluguel/#reparos), o locador pode ressalvar os pontos no termo de entrega das chaves e cobrá-los à parte — mas não pode recusar a posse do imóvel para manter o relógio do aluguel correndo. Persistindo a recusa após notificação escrita, cabe ação de consignação das chaves para fixar a data de encerramento dos aluguéis.
 
 ## Passo a passo para encerrar a locação com segurança
 
@@ -9704,7 +9704,7 @@ O imóvel oferecido validamente em garantia pode ser usado para pagar a dívida,
 
 ## O que preciso conferir primeiro?
 
-Compare o contrato com uma certidão atualizada da matrícula. A matrícula é o registro jurídico do imóvel no Cartório de Registro de Imóveis; nela se verifica como a garantia foi formalizada.
+Compare o contrato com uma certidão atualizada da matrícula (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/#o-que-a-matricula-e-a-certidao-mostram). A matrícula é o registro jurídico do imóvel no Cartório de Registro de Imóveis; nela se verifica como a garantia foi formalizada.
 
 - Contrato principal e instrumento da garantia.
 - Aditivos, renegociações e termos de quitação.
@@ -10408,7 +10408,7 @@ Também é importante examinar como a ocupação começou. Morar em um imóvel p
 
 ## Um exemplo para entender o que precisa ser identificado
 
-Imagine uma pessoa que comprou uma casa por contrato particular, guardou recibos e passou a ocupá-la, mas morreu antes de concluir a documentação. A família encontra o contrato e descobre que o registro ainda está em nome do vendedor.
+Imagine uma pessoa que comprou uma casa por contrato particular (https://rumosadv.com.br/artigos/contrato-de-gaveta-regularizacao/#os-primeiros-documentos-para-conferir), guardou recibos e passou a ocupá-la, mas morreu antes de concluir a documentação. A família encontra o contrato e descobre que o registro ainda está em nome do vendedor.
 
 Nesse exemplo hipotético, é necessário conferir o negócio, os pagamentos e os direitos que o comprador adquiriu. Se forem reconhecidos direitos transmissíveis, o inventário deverá descrevê-los adequadamente. Depois, o caminho para obter o título e regularizar o registro dependerá dessa análise.
 
@@ -10680,7 +10680,7 @@ Evita inventário?Sim, quanto às quotas já doadas em vida com reserva de usufr
 
 Autonomia para vender imóvel em vidaAlta, se o contrato social der poderes de administração aos pais.Exige assinatura dos filhos (nu-proprietários) para venda plena.Total — o testamento só produz efeitos após o falecimento.
 
-Tributos principaisITBI (conforme atividade) + ITCMD na doação de quotas + contabilidade mensal.ITCMD em SP (confira como pagar em 2 etapas (https://rumosadv.com.br/artigos/doacao-imovel-reserva-usufruto-itcmd-sp/)) + escritura/registro.ITCMD no inventário + custas de abertura/registro do testamento.
+Tributos principaisITBI (conforme atividade) + ITCMD na doação de quotas + contabilidade mensal.ITCMD em SP (confira como pagar em 2 etapas (https://rumosadv.com.br/artigos/doacao-imovel-reserva-usufruto-itcmd-sp/)) + escritura/registro.ITCMD no inventário (https://rumosadv.com.br/artigos/custos-inventario-sao-paulo/#quanto-e-o-itcmd-em-sao-paulo) + custas de abertura/registro do testamento.
 
 ## Como decidir sem pagar imposto ou estrutura à toa
 
@@ -10740,7 +10740,7 @@ CenárioAvaliação prática
 
 Mais de 3 imóveis locados e receita acima de R$ 240 mil/ano na PFForte candidato ao estudo técnico: a PF já entra no radar de IBS/CBS e paga até 27,5% de IRPF, enquanto a PJ permite organizar tributação e sucessão.
 
-Imóveis comerciais locados para empresas (PJs)Merece análise cuidadosa do aproveitamento de créditos de IBS/CBS pelo inquilino PJ e da cláusula de repasse tributário no contrato de locação.
+Imóveis comerciais locados para empresas (PJs)Merece análise cuidadosa do aproveitamento de créditos de IBS/CBS pelo inquilino PJ e da cláusula de repasse tributário (https://rumosadv.com.br/artigos/reforma-tributaria-cbs-ibs-clausulas-contratos-empresas/#seis-clausulas) no contrato de locação.
 
 Imóvel único de moradia ou 1 a 2 imóveis com aluguel modestoEm regra não compensa: ITBI de integralização, emolumentos cartorários e contabilidade mensal costumam superar qualquer economia.
 
@@ -10866,7 +10866,7 @@ Pelo art. 37-A, o devedor que deu o imóvel em garantia deve ao credor ou a seu 
 
 ## O que fazer hoje
 
-- Peça a matrícula atualizada. Marque a data da consolidação e separe o título da sua compra.
+- Peça a matrícula atualizada (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/#o-que-a-matricula-e-a-certidao-mostram). Marque a data da consolidação e separe o título da sua compra.
 - Confira quem ocupa o imóvel e se apresentou contrato de aluguel. A locação tem regras próprias, inclusive no art. 27, § 7º. [1]
 - Guarde o edital, o comprovante de pagamento e eventuais conversas sobre entrega das chaves. Se não houver entrega voluntária, leve esses documentos para avaliar o pedido judicial.
 
@@ -14331,7 +14331,7 @@ Descreva como o negócio vai acontecer antes de definir os poderes. O comprador 
 - Indique quem pode receber o sinal e o saldo, em qual conta o dinheiro deve entrar e em que momento poderá ser dada quitação.
 - Verifique quem assina a escritura ou o instrumento de financiamento e quem pode atender a exigências posteriores.
 - Confira se há outro proprietário ou se é necessária a participação do cônjuge, conforme o regime de bens e as exceções legais.
-Se o preço deve cair diretamente na conta do vendedor, informe isso na minuta e na comunicação com o comprador. Dar poderes para assinar um recibo de quitação é uma decisão que merece atenção especial quando o banco só libera os recursos depois do registro.
+Se o preço deve cair diretamente na conta do vendedor, informe isso na minuta e na comunicação com o comprador. Dar poderes para assinar um recibo de quitação é uma decisão que merece atenção especial quando o banco só libera os recursos depois do registro (https://rumosadv.com.br/artigos/venda-imovel-financiado-saldo-vendedor/).
 
 ## Preciso viajar ao Brasil para fazer uma nova procuração?
 
@@ -16511,7 +16511,7 @@ A adjudicação compulsória pode ser examinada quando existe uma obrigação de
 
 Para essa análise, importam o conteúdo do negócio, a identificação do imóvel, a cadeia dos direitos e o cumprimento das obrigações. Na adjudicação extrajudicial, o art. 440-G do Código Nacional de Normas do CNJ (https://atos.cnj.jus.br/atos/detalhar/5243) exige que a ata notarial contemple, entre outros pontos, as provas do pagamento integral do preço ou do cumprimento da contraprestação e o inadimplemento da obrigação de transferir.
 
-Leve contratos, aditivos, cessões, recibos, comprovantes bancários e mensagens sobre quitação ou assinatura da escritura. Informe se o vendedor faleceu, não foi localizado ou se há discussão sobre parcelas, validade do contrato ou direitos de terceiros. Esses fatos influenciam a identificação dos participantes e a condução do caso.
+Leve contratos, aditivos, cessões, recibos, comprovantes bancários e mensagens sobre quitação ou assinatura da escritura. Informe se o vendedor faleceu (https://rumosadv.com.br/artigos/vendedor-faleceu-sem-escritura-campinas/), não foi localizado ou se há discussão sobre parcelas, validade do contrato ou direitos de terceiros. Esses fatos influenciam a identificação dos participantes e a condução do caso.
 
 A falta de registro prévio da promessa ou da cessão, por si só, não impede o deferimento da adjudicação, conforme o § 2º do art. 216-B. Isso não dispensa a conferência dos demais requisitos nem a prova dos direitos alegados.
 
@@ -16642,7 +16642,7 @@ O comprador pode pagar por uma casa ou terreno, receber as chaves, passar anos n
 
 ## Contrato de compra e venda é a mesma coisa que escritura?
 Não. Um contrato particular pode demonstrar a negociação e os direitos assumidos pelas partes. A escritura pública é, em muitos negócios imobiliários, o título necessário para formalizar a transmissão. E a transferência da propriedade imobiliária, como regra, ocorre com o registro do título no Cartório de Registro de Imóveis competente, não apenas com a assinatura do contrato ou com o pagamento do preço.
-Por isso, mesmo quem mora há muitos anos no imóvel deve verificar o que consta na matrícula. Se ela continua em nome do vendedor falecido, pode haver uma pendência registral a resolver. A distinção entre título e registro está no Código Civil, especialmente nos arts. 108 e 1.245 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm).
+Por isso, mesmo quem mora há muitos anos no imóvel deve verificar o que consta na matrícula (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/#o-que-a-matricula-e-a-certidao-mostram). Se ela continua em nome do vendedor falecido, pode haver uma pendência registral a resolver. A distinção entre título e registro está no Código Civil, especialmente nos arts. 108 e 1.245 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm).
 
 ## O comprador precisa fazer o inventário do vendedor?
 Nem sempre. A solução depende da documentação, da matrícula, da posição dos herdeiros e da possibilidade de comprovar o direito à transferência. Há, em linhas gerais, três caminhos a avaliar:
@@ -16756,7 +16756,7 @@ Antes de firmar promessa de compra e venda ou receber sinal, vale organizar quat
 
 - Matrícula atualizada do imóvel para confirmar a titularidade do falecido e checar ônus ou penhoras;
 - Certidão de óbito e identificação completa de todos os herdeiros, cônjuges e regimes de bens;
-- Levantamento das dívidas conhecidas do falecido, já que o patrimônio responde pelas obrigações do espólio antes da partilha;
+- Levantamento das dívidas conhecidas do falecido (https://rumosadv.com.br/artigos/dividas-falecido-heranca-documentos/#quem-responde-antes-e-depois-da-partilha), já que o patrimônio responde pelas obrigações do espólio antes da partilha;
 - Estimativa do ITCMD e das despesas de escritura e registro para verificar o enquadramento no art. 11-A.
 
 ## Perguntas frequentes
