@@ -5215,6 +5215,64 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/banco-usou-limite-conta-pj-parcela-capital-giro/
+Atualizado em: 2026-12-15
+Resumo: Onde conferir a autorização para usar o limite da conta PJ, como contestar o débito e o que pedir ao banco antes da próxima folha.
+
+Artigos (https://rumosadv.com.br/artigos/) · Conta PJ e capital de giro
+
+# O banco usou o limite da conta PJ para pagar uma parcela atrasada. Eu autorizei isso?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Autorizar o débito da parcela não basta, por si só, para autorizar o uso do limite. Confira no contrato as opções que a empresa marcou para usar crédito da conta e para cobrar prestações vencidas. Se a folha vence amanhã, peça também a lista dos débitos que o banco já processou para os próximos dias.
+
+Na véspera da folha, a gerente financeira abre o aplicativo. A parcela de R$ 12 mil do capital de giro, atrasada desde segunda, aparece como paga. A empresa tinha R$ 8 mil na conta. Agora o saldo está negativo em R$ 4 mil.
+
+Sem outros movimentos no período, a conta fecha. A dúvida é se a empresa concordou em tomar esses R$ 4 mil emprestados nas condições do limite para pagar a parcela vencida. Isso faz diferença até para calcular quanto do próximo depósito vai sobrar para os salários.
+
+## Onde procurar a autorização
+
+Pense numa pequena empresa limitada que contratou o capital de giro em 2025 no mesmo banco em que mantém a conta-corrente. Peça a versão do contrato que a empresa aceitou, os aditivos e o registro da autorização. Se a contratação foi pelo aplicativo, procure a data, o usuário que confirmou e as opções exibidas naquela ocasião.
+
+Os arts. 3º e 4º da Resolução CMN 4.790 (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50957/Res_4790_v6_L.pdf) exigem uma autorização vinculada a cada contrato de crédito. Para conferir este lançamento, procure duas escolhas que o banco deve apresentar em destaque.
+
+Uso do limite. A empresa aceitou que o banco utilizasse o limite de crédito da conta se faltasse saldo próprio? A simples existência de um limite contratado não responde a essa pergunta. A norma ainda veda débitos que gerem adiantamento a depositantes, uma operação diferente do uso do limite contratado.
+
+Parcela vencida. A autorização alcança a cobrança depois do vencimento, inclusive em lançamentos parciais? Essa parte importa também quando o banco retira R$ 8 mil hoje e tenta cobrar o restante na próxima entrada de dinheiro.
+
+Se o banco classificar a operação como compensação de dívidas ou retenção de vendas de cartão, peça a identificação do contrato e da cláusula que ele aplicou. A autorização de débito da parcela pode nem ser o fundamento invocado.
+
+## O que pedir antes de entrar o próximo depósito
+
+Baixe o extrato com o saldo próprio separado do crédito disponível. Consulte as autorizações ativas e os débitos já processados para lançamento futuro. O art. 12 abrange pelo menos os dois dias úteis seguintes à consulta e prevê extrato ou seção específica para microempresas e empresas de pequeno porte. Uma tela vazia hoje não exclui um processamento posterior.
+
+No protocolo, identifique o lançamento, a conta e o contrato. Um pedido possível, se a empresa reconhece só parte da autorização, é este.
+
+“Reconhecemos a contratação do capital de giro. Não localizamos o aceite para usar o limite na cobrança da parcela vencida. Solicitamos o registro dessas duas escolhas, a revisão do débito de R$ 12 mil e dos encargos do limite e a indicação dos lançamentos já programados.”
+
+Se a empresa também quiser cancelar a autorização para o futuro, faça esse pedido expressamente. Explique o motivo, proponha outra forma de pagamento e peça a data de efeito por escrito. Os arts. 6º e 8º tratam do cancelamento e dão ao banco da conta até dois dias úteis do recebimento para comunicar o acatamento. Guardar o protocolo é importante. Contar com o dinheiro livre amanhã só com base nele é arriscado.
+
+## E se a autorização estava correta?
+
+Em um caso de contratação regular, o STJ rejeitou o cancelamento unilateral sem justificativa (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=29%2F10%2F2026&num_registro=202602650887) que alterava a forma de pagamento ajustada. Em 15 de dezembro de 2026, o tribunal anunciou que vai examinar a questão no Tema de Relevância 1.477 (https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/15122026-relevancia-stj-definira-se-cliente-pode-cancelar-debito-automatico-de-emprestimo-em-conta-corrente-de-forma.aspx). O anúncio ainda não resolve o mérito nem define sozinho a situação de uma conta empresarial.
+
+Confira ainda se o contrato prevê perder um desconto nos juros ao cancelar o débito sem indicar outra autorização. Se houver essa cláusula, compare as taxas e o custo efetivo total das duas condições, previstos no art. 14. Cancelar a autorização não desfaz o pagamento já realizado nem quita as parcelas futuras. Antes de pagar de novo, confirme se houve estorno e qual é o saldo devedor.
+
+Para a folha, peça ao banco o saldo que de fato poderá ser usado no horário do processamento. Se o arquivo já foi enviado, confira o retorno por funcionário antes de repetir a remessa.
+
+## Guias relacionados
+
+- O banco bloqueou a conta PJ depois que enviei a folha. Preciso esperar 72 horas? (https://rumosadv.com.br/artigos/banco-bloqueou-conta-pj-folha-pagamento-72-horas/)
+
+- Banco executou capital de giro ou travou recebíveis da empresa: o que fazer (https://rumosadv.com.br/artigos/execucao-capital-de-giro-bloqueio-recebiveis-empresa/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/bem-de-familia-moradia-depois-da-penhora-stj/
 Atualizado em: 2026-12-06
 Resumo: O STJ examinou se a data da mudança impede a proteção do bem de família. Veja o que documentar e quando uma exceção pode permitir a cobrança.
@@ -14078,6 +14136,64 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/paguei-divida-empresa-cobrar-outro-avalista/
+Atualizado em: 2026-12-15
+Resumo: Dois sócios deram aval e só um pagou o banco. Veja como calcular o reembolso e se os juros do empréstimo pessoal entram na divisão.
+
+Artigos (https://rumosadv.com.br/artigos/) · Aval e dívidas da empresa
+
+# Paguei a dívida da empresa sozinho. Posso cobrar metade do outro avalista?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Em regra, sim, se vocês deram aval simultâneo pela dívida inteira da mesma empresa, em partes iguais entre si, e você a quitou sozinho. A metade se calcula sobre o que efetivamente saiu do seu bolso para quitar a dívida. Salvo acordo em contrário, ficam de fora os juros do empréstimo pessoal que você contratou sozinho para conseguir o dinheiro.
+
+O banco cobra R$ 100 mil da empresa e aceita R$ 80 mil para encerrar o contrato até sexta-feira. Um dos sócios consegue os R$ 80 mil em um empréstimo pessoal. Quando soma as prestações que vai pagar nos próximos anos, chega a R$ 104 mil.
+
+Qual é a metade que ele pode pedir ao outro avalista? R$ 50 mil, R$ 40 mil ou R$ 52 mil?
+
+## A primeira conta começa na cédula
+
+Antes de fazer a divisão, abra a Cédula de Crédito Bancário (CCB) e confira em que condição cada um assinou (https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/). É comum o nome do administrador aparecer na parte reservada à representação da empresa. Essa assinatura, sozinha, não demonstra que ele também prestou aval em nome próprio.
+
+Procure quem cada um garantiu, o alcance da garantia e os aditivos posteriores. No exemplo, os dois deram aval pela mesma empresa, cada um pela obrigação inteira, sem ajuste diferente sobre a divisão entre eles. É o chamado aval simultâneo. A participação de cada sócio no capital social, por si só, não define essa divisão.
+
+Se um garantiu a obrigação do outro avalista, se houve fiança ou se um deles só representou a empresa, a análise muda. O art. 44 da Lei 10.931 (https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931.htm) prevê a aplicação da legislação cambial à CCB no que for compatível com a lei especial.
+
+## Por que o resultado é R$ 40 mil
+
+Suponha que o banco tenha recebido os R$ 80 mil do primeiro avalista e dado quitação integral da dívida da empresa. O desconto de R$ 20 mil beneficiou os dois. O avalista que pagou pode pedir ao outro a parte dele no desembolso, aqui R$ 40 mil.
+
+Os R$ 24 mil a mais nas prestações pertencem a um segundo negócio. No REsp 2.060.973 (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2023/04082023-Avalista-que-tomou-emprestimo-para-saldar-divida-sozinho-nao-pode-cobrar-encargos-do-coavalista.aspx), o STJ examinou justamente o caso de um avalista que tomou um empréstimo sozinho para pagar a dívida garantida pelos dois. O tribunal afastou a cobrança de parte dos encargos desse novo contrato do outro avalista.
+
+Uma eventual discussão sobre juros por atraso no próprio reembolso é outra questão. Se os sócios quiserem dividir também o custo do financiamento pessoal, convém acertar os valores e vencimentos por escrito antes da contratação.
+
+## E se eu cobrar da empresa?
+
+Quem pagou como avalista pode, em princípio, pedir à empresa avalizada o total que desembolsou para liberá-la. O STJ reafirmou o direito de regresso contra o devedor principal (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=11%2F09%2F2026&num_registro=202303345862) no AREsp 2.486.568. Entre os dois avalistas do exemplo, vale a divisão interna por quotas.
+
+A diferença aparece nos arts. 283, 346, III, 349, 350 e 899 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), observadas as regras especiais do título. As duas possibilidades de cobrança não se somam livremente. Se a empresa já reembolsou os R$ 80 mil, não há outros R$ 40 mil a receber do sócio pelo mesmo pagamento.
+
+## O que eu preciso guardar se a proposta vence na sexta?
+
+Peça uma minuta que identifique a cédula e diga o que acontecerá depois do pagamento. Há uma diferença decisiva entre o banco liberar apenas o seu aval e dar quitação integral à dívida da empresa. Se o banco ainda puder cobrar um saldo, a conta do exemplo já não serve.
+
+Guarde a cédula, os aditivos, a proposta aceita, o extrato da sua conta, o comprovante da transferência ao credor e a quitação. Os arts. 319 e 320 do Código Civil ajudam a conferir o recibo. Se ele saiu só em nome da empresa, peça que o banco identifique também quem pagou por ela.
+
+Imagine agora que o dinheiro tenha passado pela conta da empresa antes de chegar ao banco. Seu extrato comprova a transferência à sociedade. Para explicar a que título ela recebeu o dinheiro, será preciso juntar a movimentação seguinte e o que ficou combinado entre vocês. Um empréstimo do sócio à empresa pode dar origem a uma cobrança diferente daquela que ele pretendia fazer como avalista.
+
+## Guias relacionados
+
+- O banco está cobrando o avalista: o que conferir antes de responder (https://rumosadv.com.br/artigos/banco-cobrando-avalista-documentos/)
+
+- A mesma dívida aparece em duas cobranças: como conferir? (https://rumosadv.com.br/artigos/mesma-divida-cobrancas-diferentes/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/paguei-fornecedor-antes-aviso-cessao-credito/
 Atualizado em: 2026-12-14
 Resumo: Como responder à cobrança de uma fatura já paga ao fornecedor quando o aviso de cessão do crédito chega depois do pagamento.
@@ -14930,6 +15046,64 @@ Conferir a matrícula, a escritura e o IPTU (https://rumosadv.com.br/artigos/mat
 Herdeiros em países diferentes e documentos do inventário (https://rumosadv.com.br/artigos/herdeiros-cidades-diferentes-inventario/)
 Análise dos documentos antes da venda (https://rumosadv.com.br/due-diligence-imobiliaria/)
 Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/pronampe-fgo-honrou-acordo-quitacao-aval/
+Atualizado em: 2026-12-15
+Resumo: Como conferir o saldo depois da honra do FGO, identificar quem pode receber e verificar se o acordo libera a empresa e o avalista.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pronampe e garantias
+
+# O FGO pagou o banco e recebi uma proposta do Pronampe. Esse acordo quita tudo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+A honra do FGO, por si só, não quita o Pronampe da empresa nem libera o avalista. Antes de aceitar a proposta, peça o saldo detalhado e uma minuta que diga quanto restará a pagar, por quem e a partir de quando. A expressão “regularização do contrato” pode significar apenas a saída do atraso.
+
+A empresária recebe duas mensagens do gerente. Na primeira, ele avisa que o fundo pagou R$ 60 mil ao banco. Na segunda, oferece um desconto para encerrar uma dívida de R$ 80 mil. Ela abre a calculadora. Se o banco já recebeu R$ 60 mil, por que a conversa ainda começa em R$ 80 mil?
+
+## A conta que o gerente precisa explicar
+
+O Fundo Garantidor de Operações (FGO) cobre o risco do crédito nas condições da garantia. Quando o fundo paga ao banco a parte coberta, ocorre a chamada honra. Pelo art. 5º da Lei do Pronampe (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13999compilado.htm), a instituição participante cobra em nome próprio e repassa ao fundo a parte recuperada que lhe cabe.
+
+Suponha que os R$ 80 mil sejam o saldo total da empresa na data da proposta, já incluída a parcela de R$ 60 mil coberta pelo fundo. Subtrair os R$ 60 mil como se fossem um pagamento da empresa deixaria a conta em R$ 20 mil. Somá-los faria a conta subir a R$ 140 mil. Com esses dados, o ponto de partida continua sendo R$ 80 mil.
+
+Agora entra um comprovante que muda a conversa. A empresa pagou R$ 10 mil depois da data usada na planilha. Sem novos encargos ou outros movimentos, o saldo passa a R$ 70 mil. Se a planilha já tiver computado o pagamento, descontá-lo outra vez também seria um erro.
+
+Peça o demonstrativo com a data de referência, o principal, os encargos, os pagamentos e a identificação da parcela honrada. Se o contrato for uma Cédula de Crédito Bancário (CCB), o art. 28, § 2º, da Lei 10.931 (https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931.htm) disciplina a apuração do saldo quando esse cálculo é necessário.
+
+## Quem pode dar a quitação?
+
+Comece pelo número da operação. Confira se coincide na cédula, na proposta e no documento de pagamento. Se uma assessoria entrou em contato, confirme pelo canal oficial do banco se ela representa o credor e pode negociar a quitação nos termos oferecidos.
+
+A lei admite a cessão ou o leilão de créditos honrados e não recuperados. Se houve transferência, peça a identificação do titular atual e da parte transferida. Uma proposta para encerrar só essa parcela pode deixar outro saldo em aberto. O § 9º do art. 5º prevê a possibilidade de desconto nas condições do estatuto do fundo. Não há um percentual garantido à empresa.
+
+## O que precisa ficar claro antes de aceitar
+
+Imagine que o gerente ofereça “quitação por R$ 45 mil”. A pergunta que vale mandar por escrito é curta.
+
+“Depois de compensado esse pagamento, qual será o saldo do contrato para a empresa e para cada garantidor? Se houver valor remanescente, a quem será devido e quando vencerá?”
+
+Compare a resposta com a minuta. Procure a identificação da dívida inteira, o nome de cada pessoa que assinou em nome próprio, a condição para a liberação e a data de entrega do comprovante de quitação. Se a oferta for parcelada, confira o que acontece com o desconto e as garantias em caso de atraso.
+
+Guarde a proposta aceita e peça o termo de quitação a quem tenha poderes para emiti-lo. Os arts. 308, 319 e 320 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) ajudam a conferir quem recebe, a dívida paga, o valor, a identificação de quem pagou, a data, o local e a assinatura.
+
+## O banco já entrou na Justiça
+
+Se a empresa recebeu uma citação em execução (https://rumosadv.com.br/execucao/), acompanhe os prazos mesmo durante as conversas. A troca de mensagens com o gerente não suspende o processo. Confira com o advogado como ficarão honorários, custas, bloqueios e o pedido de suspensão ou de extinção. Os arts. 922, 924 e 925 do CPC (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm) distinguem a espera pelo cumprimento do acordo da extinção declarada pelo juiz.
+
+Uma última conferência vale o tempo gasto. Se o dinheiro vai sair da conta pessoal de um dos sócios, deixe registrado desde já quem pagará a dívida e o que os demais combinaram sobre o reembolso entre avalistas (https://rumosadv.com.br/artigos/paguei-divida-empresa-cobrar-outro-avalista/).
+
+## Guias relacionados
+
+- A primeira parcela do Pronampe vence em janeiro e o caixa não fecha. Como negociar antes do atraso? (https://rumosadv.com.br/artigos/pronampe-primeira-parcela-renegociar-antes-atraso/)
+
+- Confissão de dívida bancária: o que revisar antes de assinar (https://rumosadv.com.br/artigos/confissao-divida-bancaria-antes-assinar/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
