@@ -4399,86 +4399,78 @@ Material informativo. A orientação para um caso concreto depende dos documento
 ---
 
 URL: https://rumosadv.com.br/artigos/aluguel-pessoa-fisica-ibs-cbs-reforma-tributaria/
-Atualizado em: 2026-11-19
-Resumo: Quem aluga mais de 3 imóveis e recebe mais de R$ 240 mil por ano em aluguéis passa a pagar IBS e CBS. Veja quem entra, quanto pesa, o que fazer com os contratos e o que muda a partir de 2027.
+Atualizado em: 2026-12-15
+Resumo: Quatro contratos podem se referir ao mesmo imóvel. Veja como contar as unidades e comparar a receita de aluguel com o limite corrigido para IBS e CBS.
 
 Imóveis · Artigos (https://rumosadv.com.br/artigos/)
 # Aluguel e reforma tributária: quando o proprietário pessoa física passa a pagar IBS e CBS
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 19 de novembro de 2026
+Publicado em 19 de novembro de 2026 · Atualizado em 15 de dezembro de 2026
 
-A regra nova só vale para a pessoa física que aluga imóveis e passa de um destes limites: recebeu mais de R$ 240 mil em aluguéis no ano anterior (R$ 20 mil por mês), somando mais de 3 imóveis; ou recebe mais de R$ 288 mil no próprio ano (R$ 24 mil por mês), com qualquer número de imóveis. Quem entra passa a pagar IBS e CBS, dois tributos novos, sobre o aluguel, além do imposto de renda. A cobrança começa em 2027, pequena, e cresce até 2033.
+Uma casa teve quatro inquilinos no ano. Outra pessoa alugou quatro apartamentos ao mesmo inquilino. Para a pessoa física que só explora locação, contam os imóveis distintos e a receita das operações. No primeiro caso há uma única unidade. No segundo, é preciso comparar o valor recebido com o limite atualizado.
 
 ## Eu entro na regra?
-São duas portas de entrada, independentes. Basta passar por uma.
+Para verificar a situação em 2027, separe os recebimentos por ano e por imóvel. Considere também as cessões onerosas e os arrendamentos imobiliários.
 
-- Porta 1, pelo ano anterior: no ano passado, você recebeu mais de R$ 240 mil em aluguéis (em média, R$ 20 mil por mês) e esses aluguéis vieram de mais de 3 imóveis. As duas condições juntas.
-- Porta 2, pelo ano em curso: neste ano, você passa de R$ 288 mil em aluguéis (em média, R$ 24 mil por mês). Aqui não importa quantos imóveis são.
-Na prática: quem tem 5 imóveis e recebe R$ 15 mil por mês somando todos (R$ 180 mil no ano) fica fora. Com R$ 22 mil por mês (R$ 264 mil no ano), entra pela porta 1 no ano seguinte.
-A conta usa o aluguel bruto, antes de descontar administração ou impostos. Os limites são corrigidos pela inflação (IPCA) desde janeiro de 2025, então hoje já estão um pouco acima de R$ 240 mil e R$ 288 mil. Se você estiver perto, confirme o valor atualizado com seu contador.
-O enquadramento não é uma escolha: passou do limite, a pessoa física vira contribuinte. Isso traz obrigações novas, como emitir documento fiscal dos aluguéis e apurar os tributos. Confira com o contador como cumprir essas obrigações.
+- Pelo ano anterior. Em 2026 as operações tinham de envolver pelo menos quatro imóveis distintos e gerar receita total superior ao limite anual atualizado.
+- No próprio ano. Se a pessoa ainda não estiver enquadrada, os regulamentos exigem pelo menos quatro imóveis distintos e receita superior a 120% do limite atualizado no próprio ano.
+O valor inicial de R$ 240 mil tem correção mensal pelo IPCA desde janeiro de 2025. A Receita Federal e o Comitê Gestor do IBS divulgam o limite aplicável em ato conjunto. Evite transformar essa referência anual em um teto mensal.
+Imagine que o limite aplicável ao período fosse R$ 260 mil, em números redondos. Nesse exemplo, a referência do próprio ano seria R$ 312 mil. Quem recebeu R$ 300 mil com quatro imóveis superou a primeira referência, mas ficou abaixo da segunda. Só essa receita não o enquadra no próprio ano, embora ela conte para o ano seguinte.
+Se o mesmo apartamento teve vários contratos sucessivos, conte uma vez. Confira cada unidade autônoma de uso privativo, com localização própria, mesmo que ela ainda não tenha matrícula individual. Na copropriedade, identifique a fração e a receita de cada titular.
+Confira também as obrigações de cadastro e de emissão de documentos fiscais. A inscrição da pessoa física no CNPJ para fins tributários não a transforma em uma sociedade.
 
 ## O que são o IBS e a CBS?
-São os dois tributos sobre consumo criados pela reforma tributária. A CBS é federal; o IBS é de estados e municípios. A lei passou a tratar o aluguel como uma operação sujeita a eles, como a venda de um produto ou serviço.
-Eles não substituem o imposto de renda sobre o aluguel. Quem recolhe pelo carnê-leão continua recolhendo.
+O Imposto sobre Bens e Serviços (IBS) é de competência compartilhada entre estados, municípios e Distrito Federal. A Contribuição sobre Bens e Serviços (CBS) é federal.
+O IBS e a CBS não substituem o imposto de renda. Identifique quem paga o aluguel para conferir com o contador a forma de recolhimento do IR.
 
 ## Quanto vou pagar?
-A lei dá dois descontos ao aluguel:
-
-- Taxa 70% menor: o aluguel, residencial ou comercial, paga só 30% da taxa normal dos dois tributos.
-- Desconto de R$ 600 por mês em cada imóvel residencial: o tributo é calculado sobre o aluguel menos R$ 600. Não vale para imóvel comercial.
-Condomínio e IPTU cobrados junto com o aluguel não entram no cálculo do tributo.
-A taxa normal só será fixada perto de 2033; as estimativas oficiais ficam entre 26,5% e 28%. Com a redução de 70%, o aluguel paga cerca de 8% (7,95%, se a taxa normal for 26,5%).
-Exemplo, depois de 2033:
-
-- Apartamento alugado por R$ 3.000: tira-se R$ 600 e sobram R$ 2.400. Com 7,95%, o tributo fica em cerca de R$ 191 por mês.
-- Sala comercial alugada por R$ 3.000: sem o desconto de R$ 600, o tributo fica em cerca de R$ 239 por mês.
-E antes de 2033? Em 2027 e 2028 só a CBS é cobrada. Pelas estimativas, ela corresponde a cerca de um terço da carga final: no exemplo do apartamento, algo como R$ 60 a R$ 70 por mês. O IBS entra aos poucos de 2029 a 2032.
+Na locação comum, as alíquotas de IBS e CBS ficam reduzidas em 70%. Isso significa aplicar 30% da alíquota de cada tributo. A locação residencial por até 90 dias ininterruptos segue a regra de hotelaria quando o locador está no regime regular.
+No aluguel residencial comum há ainda um redutor mensal por imóvel, limitado à base de cálculo. O valor original de R$ 600 é corrigido mensalmente pelo IPCA. A locação comercial não tem esse redutor. IPTU e condomínio ficam fora do valor da locação para esse cálculo.
+Considere um aluguel de R$ 3.000 e, apenas para ilustrar, um redutor de R$ 650. Na locação residencial comum, a base seria de R$ 2.350. Na sala comercial seria de R$ 3.000. Sobre cada base, aplique as alíquotas reduzidas do período e confira os créditos admitidos.
+Em 2027 e 2028 já há CBS e IBS. Para o IBS, a lei prevê 0,05% estadual e 0,05% municipal antes das reduções cabíveis. A elevação gradual do IBS ocorre de 2029 a 2032. O sistema estará integralmente implantado em 2033.
 
 ## O que fazer agora
-
-- Some quanto recebeu de aluguel em 2026, de todos os imóveis, e conte quantos estavam alugados. É essa conta que decide se você entra em 2027.
-- Separe os contratos em vigor e anote, para cada um, a data de assinatura, o prazo e se o imóvel é residencial ou comercial.
-- Se ficar perto dos limites, converse com um contador antes de janeiro.
+Some as receitas de 2026 por unidade e registre as de 2027 à medida que entrarem. Assim você consegue conferir as duas regras de enquadramento.
+Anote a data de assinatura, a finalidade e a duração de cada contrato. Um aluguel residencial de temporada pode seguir regras diferentes de uma locação de longo prazo.
 
 ## E os contratos assinados antes da reforma?
-Só interessa a quem tem contrato com prazo determinado, assinado até 16 de janeiro de 2025. Para esses, a lei permite pagar 3,65% sobre o aluguel recebido, no lugar das regras normais.
+Para o contrato firmado por prazo determinado até 16 de janeiro de 2025, o art. 487 da LC 214 prevê, sob condições, a opção de recolher IBS e CBS juntos sobre a receita bruta recebida, à alíquota de 3,65%.
 
-- Apartamento ou casa: vale até o fim do prazo do contrato ou até 31/12/2028, o que vier primeiro.
-- Imóvel comercial: o contrato precisava estar registrado em cartório até 31/12/2025, ou informado à Receita. Confira se há comprovante de registro ou de comunicação à Receita.
-A escolha não pode ser desfeita durante o contrato e tira o desconto de R$ 600. No apartamento de R$ 3.000 do exemplo, 3,65% dá cerca de R$ 110 por mês. Para imóveis residenciais, a opção só vale até 2028, período em que a regra normal cobra apenas a CBS (no exemplo, algo como R$ 60 a R$ 70). Nesse exemplo, a estimativa pela regra normal fica abaixo de R$ 110. Faça a conta com o contador antes de escolher.
+- Uso residencial. Vale o prazo original do contrato ou 31 de dezembro de 2028, o que terminar primeiro. A data pode ser comprovada por firma reconhecida, assinatura eletrônica ou pagamento do aluguel até o último dia do mês seguinte ao primeiro mês do contrato.
+- Uso não residencial. A opção vale pelo prazo original do contrato. A data precisa ser comprovada por firma reconhecida ou assinatura eletrônica. Confira se houve registro no cartório de imóveis ou de títulos e documentos até 31 de dezembro de 2025. Outra via é a disponibilização à Receita e ao Comitê Gestor do IBS conforme o regulamento. Nessa via, a opção é indicada no primeiro documento fiscal da locação com essa tributação. Guarde o contrato para eventual solicitação.
+A opção é irretratável e afasta os créditos relativos ao imóvel para o locador optante e o redutor social. Com receita bruta de R$ 3.000, o valor conjunto seria R$ 109,50. Compare as duas formas de apuração com os documentos do contrato antes de escolher.
 
 ## Posso repassar ao inquilino?
-O aluguel combinado não sobe sozinho por causa dos tributos novos. Se o contrato não diz nada, o custo fica com o proprietário até um novo acordo.
-
-- Contratos novos e renovações: já podem prever como os tributos da reforma entram no preço.
-- Contratos em vigor: qualquer mudança depende de acordo com o inquilino. Vale planejar a conversa para a próxima renovação.
-- Despesas com os imóveis: quem vira contribuinte pode abater os tributos pagos em alguns serviços e compras ligados aos imóveis, como reformas e administração, desde que tenha as notas fiscais.
-Passar os imóveis para uma empresa não é automaticamente vantajoso: a empresa também paga IBS e CBS sobre o aluguel, e a transferência tem custos, como ITBI e cartório. É uma decisão para fazer com números.
+O aluguel não aumenta automaticamente. Confira a cláusula de encargos e a regra de reajuste. Se houver interesse em mudar o valor por acordo, registrem em aditivo o novo preço e a partir de qual mês ele se aplica.
+A lei admite créditos por aquisições da atividade nos termos dos arts. 47 a 57 da LC 214. A nota fiscal, por si só, não assegura o crédito.
+Na comparação com uma empresa, inclua os gastos com registro e contabilidade. Para o ITBI, confira quanto do valor do imóvel será destinado à integralização do capital social. O STF reconheceu a imunidade mesmo quando a locação é a atividade principal, respeitado o limite do capital a integralizar e ressalvadas a simulação e a fraude à lei.
 Quer revisar seus contratos de locação antes de 2027?
 A Rumos confere quais contratos entram na regra nova e ajusta as cláusulas de preço e reajuste. Atendimento online.
 
 ## Perguntas frequentes
 
 **Tenho só um ou dois imóveis alugados. Muda alguma coisa?**
-Em regra, não. Com até 3 imóveis, você só entra se receber mais de R$ 288 mil de aluguel no ano (R$ 24 mil por mês).
+Se a sua única atividade imobiliária for a locação e as operações envolverem até três imóveis distintos, o valor recebido sozinho não basta para enquadrá-lo no regime regular de IBS e CBS por essa atividade. O imposto de renda continua sujeito às suas próprias regras.
 
 **O imposto de renda sobre o aluguel acaba?**
-Não. O IBS e a CBS se somam ao imposto de renda, que continua sendo recolhido como hoje.
+Não. O imposto de renda continua sujeito às suas próprias regras, inclusive para quem fica fora do regime regular de IBS e CBS.
 
 **Quando começo a pagar?**
-A CBS começa em 2027, com valor menor, e o IBS entra aos poucos entre 2029 e 2032. Quem passar dos limites em 2026 já entra na regra em 2027.
+Em 2026 há uma fase de testes com dispensa de recolhimento nas condições legais. Para 2027, verifique primeiro o número de imóveis e a receita de 2026. Quem ficar fora desse teste ainda pode se enquadrar no próprio ano. Em 2027 e 2028 a transição já inclui CBS e IBS.
 
 **Posso repassar o tributo ao inquilino?**
-Só se o contrato permitir ou se houver acordo. Contratos novos e renovações podem prever isso; nos contratos em vigor, a mudança depende do inquilino.
+Confira o que as partes combinaram sobre o preço e os encargos. A mudança tributária, sozinha, não aumenta o aluguel. Uma revisão por acordo pode ser documentada em aditivo.
 
 ## Fontes
 
-- Lei Complementar 214/2025, art. 251 (pessoa física contribuinte), com as alterações da LC 227/2026 (https://www.reformatributaria.com/wp-content/uploads/2026/01/Lcp-214.pdf)
-- Lei Complementar 214/2025, arts. 255, 260 e 261 (base de cálculo, redutor social e redução de 70%) (https://www.reformatributaria.com/wp-content/uploads/2026/01/Lcp-214.pdf)
-- Lei Complementar 214/2025, art. 487, e Decreto 12.955/2026, art. 463 (contratos anteriores à reforma) (https://www.legjur.com/legislacao/art/dec_00129552026-463)
-- Conjur — A pessoa física como contribuinte de IBS e CBS (jul/2026) (https://www.conjur.com.br/2026-jul-23/reforma-tributaria-a-pessoa-fisica-como-contribuinte-de-ibs-e-cbs//?print=1)
-- Demarest — Reforma tributária e locações: prazo de registro dos contratos (https://www.demarest.com.br/reforma-tributaria-e-locacoes-prazo-para-adesao-de-aliquotas-reduzida-se-esgota-em-31-de-dezembro/)
+- LC 214/2025, art. 251 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm) e Decreto 12.955/2026, arts. 382 e 383 (https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html)
+- LC 214/2025, arts. 253, 255, 260, 261, 344 e 347 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm)
+- LC 214/2025, art. 487 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm) e Decreto 12.955/2026, art. 463 (https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html)
+- Regulamento do IBS, art. 382, § 1º, III (https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf#page=128)
+- Receita Federal, cartilha sobre locação de imóveis, pp. 2 a 7 (https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/cartilhas/cartilha_receita_federal_locacao_imoveis.pdf#page=2)
+- STF, Tema 1.348, RE 1.495.108, julgamento do mérito em outubro de 2026 (https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=6929423&numeroProcesso=1495108&numeroTema=1348)
+- STF, Tema 796, RE 796.376, limite da imunidade de ITBI (https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=796)
+- Lei do Inquilinato, art. 18, acordo sobre novo valor do aluguel (https://www.planalto.gov.br/ccivil_03/leis/l8245.htm#art18)
 
 ## Leitura relacionada
 
@@ -7219,6 +7211,64 @@ Estimar a perda de vendas durante o bloqueio (https://rumosadv.com.br/ferramenta
 - Saldo retido no Mercado Livre ou na Shopee: por que acontece (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 - Anúncio removido por denúncia de marca no marketplace (https://rumosadv.com.br/artigos/anuncio-removido-denuncia-marca-marketplace/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/conta-pj-encerrada-saldo-nao-chegou/
+Atualizado em: 2026-12-15
+Resumo: Como localizar o saldo de uma conta PJ encerrada, conferir o destino da TED e entender o prazo de 30 dias para as providências de encerramento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Conta bancária da empresa
+
+# O banco encerrou a conta PJ e o saldo não chegou à outra conta. O que pedir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Peça à instituição que encerrou a conta o extrato final e o comprovante da transferência. Se ela só confirmou o recebimento dos dados da outra conta, pergunte se chegou a enviar o dinheiro. Se a transferência voltou, peça a data da devolução, o motivo e a confirmação de onde ficou o saldo.
+
+Na segunda-feira, uma gráfica indica outra conta da empresa para receber os R$ 12.400 que ficaram no banco antigo. Na quarta, recebe um e-mail de confirmação. Na sexta vence a fatura do fornecedor de papel. A gráfica abre o extrato do novo banco e não encontra o dinheiro.
+
+Nesse exemplo, o e-mail só confirma que o banco recebeu os dados da outra conta. Antes de negociar um prazo com o fornecedor, a gráfica precisa esclarecer outra questão. O banco chegou a enviar o dinheiro?
+
+## O banco diz que enviou uma TED. E agora?
+
+Veja se o documento que recebeu é um agendamento ou o comprovante de uma transferência efetivada. Confira a data e o valor. Compare banco, agência, número da conta, razão social e CNPJ com os dados que a empresa informou. O art. 5º da Resolução BCB 256/2022 (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=256&tipo=Resolu%C3%A7%C3%A3o+BCB) detalha as informações usadas na emissão de uma TED. Se o comprovante ocultar parte dos dados, peça ao banco que confira os campos com você pelo canal oficial.
+
+Se o banco confirmar o envio, apresente o comprovante e peça ao banco de destino que localize a operação. Se ele informar que devolveu o dinheiro, guarde o protocolo e leve a resposta ao banco de origem. Antes de reenviar os mesmos dados, descubra por que a primeira tentativa falhou.
+
+## A conta já foi encerrada. Ainda existe registro do saldo?
+
+Confira o contrato. A empresa tinha uma conta de depósitos, como a conta corrente, ou uma conta de pagamento pré-paga? A expressão “conta digital”, sozinha, deixa essa dúvida em aberto.
+
+Nos dois casos, se havia saldo disponível no encerramento, a instituição deve manter o controle individual da conta até quitar a obrigação. Para depósitos, a previsão está no art. 4º, II, da Circular 3.988/2020 (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50933/Circ_3988_v2_L.pdf#page=1). Para a conta de pagamento pré-paga, está no art. 15, II, da Resolução BCB 96/2021 (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=96&tipo=Resolu%C3%A7%C3%A3o+BCB).
+
+Mesmo sem acesso ao aplicativo, você pode pedir ao atendimento que localize o saldo pelo número da conta antiga e informe quanto ainda falta pagar. Se parte do saldo estiver sob bloqueio judicial da conta da empresa (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/), separe essa parcela do dinheiro disponível e confira a ordem no processo.
+
+## Tenho de esperar 30 dias para cobrar uma resposta?
+
+Pode pedir o comprovante assim que o banco informar o envio. O banco também deve comunicar quanto tempo levarão as providências para encerrar o contrato. O prazo máximo para essas providências é de 30 dias corridos a partir da comunicação da intenção de encerrar a conta. Para saber se a TED foi liquidada, confira o comprovante da operação.
+
+Confira o art. 5º da Resolução CMN 4.753/2019 (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf#page=3) e o art. 12 da Resolução BCB 96/2021. As duas normas preveem que o titular indique uma conta para a transferência do saldo disponível ou opte pela retirada em espécie.
+
+## Como a gráfica poderia cobrar uma posição?
+
+“Informamos na segunda-feira a conta de destino pelo protocolo 123. O último extrato mostrava R$ 12.400 disponíveis. Quanto foi transferido e em que data? Podem enviar o comprovante? Se o dinheiro voltou, pedimos o motivo e a orientação para receber o saldo. Se ainda não houve envio, o que falta?”
+
+Se a resposta continuar vaga, leve à ouvidoria os protocolos e os trechos dos extratos relativos à transferência, pelo canal oficial. O Banco Central recebe reclamações (https://www.bcb.gov.br/acessoinformacao/registrar_reclamacao), mas não resolve casos individuais. Se o vencimento do fornecedor estiver próximo, guarde a fatura e demonstre quanto falta no caixa para avaliar a urgência de uma medida jurídica.
+
+## Quando consultar um advogado sobre o saldo retido?
+
+Se o banco diz que a transferência saiu, mas não apresenta o comprovante, ou se as duas instituições dão respostas incompatíveis, organize os protocolos em ordem de data. Na consulta, um advogado que atue em direito bancário empresarial poderá examinar a destinação do saldo, a justificativa da retenção e o que ainda cabe exigir de cada instituição. Para essa análise, leve também o aviso de encerramento e a cláusula do contrato que trata da devolução dos recursos.
+
+## Guias relacionados
+
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+
+- Banco executou capital de giro ou travou recebíveis da empresa: o que fazer (https://rumosadv.com.br/artigos/execucao-capital-de-giro-bloqueio-recebiveis-empresa/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -10719,8 +10769,8 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ---
 
 URL: https://rumosadv.com.br/artigos/holding-imobiliaria-aluguel-reforma-tributaria-2027/
-Atualizado em: 2026-12-08
-Resumo: Com o IBS e a CBS sobre aluguéis a partir de 2027 (mais de 3 imóveis e R$ 240 mil/ano na pessoa física), quando vale abrir holding imobiliária? Veja ITBI, carga tributária e quando não compensa.
+Atualizado em: 2026-12-15
+Resumo: Antes de transferir imóveis para uma holding, compare os aluguéis da pessoa física, os custos da empresa e o alcance da imunidade de ITBI na integralização.
 
 Planejamento patrimonial (https://rumosadv.com.br/planejamento-patrimonial/) · Artigos (https://rumosadv.com.br/artigos/)
 
@@ -10728,9 +10778,11 @@ Planejamento patrimonial (https://rumosadv.com.br/planejamento-patrimonial/) · 
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 8 de dezembro de 2026
+Publicado em 8 de dezembro de 2026 · Atualizado em 15 de dezembro de 2026
 
-A decisão de abrir uma holding imobiliária na virada de 2026 para 2027 não pode mais ser tomada com base em promessas genéricas de internet: ela depende de uma conta objetiva entre IRPF (até 27,5%), IBS/CBS sobre aluguéis (LC 214/2025), ITBI municipal na integralização e necessidade real de governança sucessória. Para quem aluga mais de 3 imóveis e ultrapassa R$ 240 mil por ano na pessoa física, o estudo comparado entre PF e PJ deixou de ser opcional; já para quem tem apenas 1 ou 2 imóveis de baixo aluguel, a holding quase sempre gera mais custo do que economia.
+Uma família que aluga quatro apartamentos precisa transferi-los para uma holding em 2027? Só a quantidade de imóveis não responde à pergunta. Antes de pagar pela transferência, separe os contratos, some a receita anual e compare quanto sobra para a família nas duas situações.
+
+Para quem só explora locação, o primeiro teste de 2027 olha para 2026. É preciso ter alugado ao menos quatro imóveis distintos e ter recebido, no total, mais do que o limite anual corrigido. A lei partiu de R$ 240 mil e determinou atualização mensal pelo IPCA desde janeiro de 2025. Os regulamentos também preveem entrada no próprio ano se as operações envolverem ao menos quatro imóveis distintos e a receita superar 120% do limite atualizado. Confira o valor aplicável divulgado pela Receita Federal e pelo Comitê Gestor do IBS.
 
 ## Quando compensa vs. quando não compensa
 
@@ -10738,17 +10790,17 @@ Critérios objetivos de viabilidade da holding imobiliária
 
 CenárioAvaliação prática
 
-Mais de 3 imóveis locados e receita acima de R$ 240 mil/ano na PFForte candidato ao estudo técnico: a PF já entra no radar de IBS/CBS e paga até 27,5% de IRPF, enquanto a PJ permite organizar tributação e sucessão.
+Quatro ou mais imóveis distintos e receita de locação acima do limite atualizado no ano anteriorA pessoa física pode estar sujeita ao IBS e à CBS. A empresa no regime regular pode ter esses tributos mesmo com um único imóvel. Compare também IRPF, IRPJ, CSLL e custos de manutenção.
 
 Imóveis comerciais locados para empresas (PJs)Merece análise cuidadosa do aproveitamento de créditos de IBS/CBS pelo inquilino PJ e da cláusula de repasse tributário (https://rumosadv.com.br/artigos/reforma-tributaria-cbs-ibs-clausulas-contratos-empresas/#seis-clausulas) no contrato de locação.
 
-Imóvel único de moradia ou 1 a 2 imóveis com aluguel modestoEm regra não compensa: ITBI de integralização, emolumentos cartorários e contabilidade mensal costumam superar qualquer economia.
+Moradia da família ou um ou dois imóveis de aluguel modestoSome os emolumentos do registro e a contabilidade. Se a única finalidade for economizar tributos, o custo pode superar o benefício.
 
 ## 4 variáveis que definem a viabilidade real
 
 - Carga anual de aluguéis: compare a alíquota efetiva da pessoa física (confira também Aluguel na PF e IBS/CBS na Reforma Tributária (https://rumosadv.com.br/artigos/aluguel-pessoa-fisica-ibs-cbs-reforma-tributaria/)) com o regime da PJ imobiliária;
 
-- Custo de entrada (ITBI e registro): em holdings cuja atividade preponderante é locação imobiliária, em regra incide ITBI na transferência dos imóveis ao CNPJ (CF, art. 156, § 2º, I; Tema 796 do STF) — esse custo precisa se pagar em prazo razoável;
+- Custo de entrada (ITBI e registro): Confira o capital a integralizar. No Tema 1.348, o STF reconheceu a imunidade de ITBI na integralização de capital mesmo quando a atividade principal da empresa é alugar imóveis. A imunidade não alcança a parcela que exceder o capital a integralizar, conforme o Tema 796. O município pode demonstrar simulação ou fraude à lei. Para estimar o custo da entrada, confira o ato societário e os valores atribuídos aos bens e ao capital, além dos emolumentos de registro.
 
 - Horizonte de venda de algum imóvel: imóveis destinados à venda em curto prazo exigem cuidado especial com ganho de capital e classificação contábil antes da integralização;
 
@@ -10764,23 +10816,87 @@ Planejamento patrimonial (https://rumosadv.com.br/planejamento-patrimonial/)
 
 ### A Reforma Tributária acabou com a vantagem da holding imobiliária para aluguéis?
 
-Não acabou, mas estreitou a conta e tornou a simulação individual indispensável. A LC 214/2025 passou a tributar com IBS e CBS também a pessoa física que aluga mais de 3 imóveis com receita acima de R$ 240 mil/ano (ou mais de R$ 288 mil/ano no mesmo ano), com redutor de 70% na alíquota de locação. Assim, a comparação entre PF (IRPF até 27,5% + IBS/CBS) e PJ (Lucro Presumido + IBS/CBS) depende do faturamento, do ITBI na entrada e da estratégia sucessória.
+A resposta depende do regime da empresa e dos planos da família. Na locação comum pelo regime regular, a redução de 70% nas alíquotas de IBS e CBS também vale para a pessoa física enquadrada. Se a família já pretende vender um dos imóveis, simule os tributos da venda antes de transferi-lo.
 
-### Quando definitivamente NÃO vale a pena abrir uma holding imobiliária?
+### Quando os custos da holding podem superar a economia?
 
-Quando o patrimônio se resume ao imóvel de moradia da família ou a 1 ou 2 imóveis com aluguel baixo, sem intenção de expandir a carteira. Nesses casos, o ITBI de integralização, as custas de registro e a contabilidade mensal do CNPJ consomem anos de eventual economia.
+Se a única finalidade for reduzir impostos e a família tiver poucos aluguéis de valor modesto, a contabilidade e o registro podem consumir a economia esperada. A organização da sucessão merece uma avaliação própria.
 
-### Contratos de locação antigos com prazo determinado têm regime de transição na Reforma Tributária?
+### Contratos de locação antigos com prazo determinado têm regime de transição?
 
-Sim. A LC 214/2025 previu opção de tributação diferenciada (alíquota de 3,65% sobre a receita bruta) para contratos de locação por prazo determinado firmados até a data legal de corte e devidamente registrados/comprovados conforme as regras da lei complementar — ponto que deve ser conferido antes de alterar contratos ou transferir imóveis.
+O art. 487 da LC 214 permite, sob condições, optar pelo recolhimento conjunto de IBS e CBS de 3,65% da receita bruta recebida nos contratos por prazo determinado firmados até 16 de janeiro de 2025. A finalidade do imóvel muda o prazo e a prova exigida. Antes da transferência, confira se o contrato atende aos requisitos e considere a perda dos créditos vinculados ao imóvel e do redutor social, quando aplicável.
 
 Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 
 ## Fontes
 
-- Lei Complementar nº 214/2025 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) (IBS e CBS sobre operações com bens imóveis).
+- LC 214/2025 consolidada, arts. 21, 251, 253, 255, 260, 261, 344, 347 e 487 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm)
 
-- Constituição Federal, art. 156, § 2º, I, e STF — Tema 796 da Repercussão Geral.
+- Decreto 12.955/2026 atualizado, arts. 382, 383 e 463 (https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html)
+
+- Regulamento do IBS, art. 382, § 1º, III (https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf#page=128)
+
+- Receita Federal, cartilha sobre locação de imóveis, pp. 2 a 7 (https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/cartilhas/cartilha_receita_federal_locacao_imoveis.pdf#page=2)
+
+- STF, Tema 1.348, RE 1.495.108, julgamento do mérito em outubro de 2026 (https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=6929423&numeroProcesso=1495108&numeroTema=1348)
+
+- STF, Tema 796, RE 796.376, limite da imunidade de ITBI (https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=796)
+
+---
+
+URL: https://rumosadv.com.br/artigos/ifood-entrega-propria-pedido-cancelado-sem-contestacao/
+Atualizado em: 2026-12-15
+Resumo: Veja como verificar se o iFood validou o código na entrega própria e distinguir a devolução da comissão do pagamento da refeição.
+
+Artigos (https://rumosadv.com.br/artigos/) · Cancelamento no iFood
+
+# O restaurante entregou o pedido, mas o iFood registrou o cancelamento. E se não houver botão para contestar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Abra o pedido cancelado no Portal do Parceiro e guarde a tela com o motivo do cancelamento e a ausência da opção de contestar. Confira se o sistema validou a entrega e se há algum crédito para a loja. Se houver divergência, peça ao suporte, no mesmo dia, o histórico e a regra que impediu a contestação.
+
+Uma hamburgueria recebe um pedido de R$ 92, pago pelo aplicativo. Às 20h10, o entregador da casa sai com a sacola. Às 20h28, avisa à gerente que entregou. Mais tarde, ela vê no portal um cancelamento por falta de entrega. A única imagem que a equipe guardou mostra a sacola lacrada no balcão.
+
+A foto mostra que o lanche estava pronto. O sistema registrou o recebimento pelo cliente?
+
+## O pedido consta como concluído. Isso confirma que o código foi validado?
+
+Por si só, não. Na entrega própria, o guia técnico do iFood, itens 10, 14 e 17 (https://developer.ifood.com.br/en-US/docs/food/guides/modules/order/workflow) distingue a saída para entrega da validação do código. O sistema também pode marcar o pedido como concluído automaticamente após o tempo previsto.
+
+Se o entregador relata que validou o código, procure a confirmação no sistema da loja. Se apareceu uma mensagem de erro, guarde a imagem. Se ele chegou ao endereço e ninguém atendeu, registre a tentativa e preserve as conversas pelo chat do aplicativo.
+
+## O que pedir quando falta o botão de contestação?
+
+O guia do iFood sobre contestação (https://blog-parceiros.ifood.com.br/contestacao-cancelamento/) prevê até sete dias a partir do cancelamento para contestar os pedidos elegíveis. A opção pode faltar porque a loja aceitou o acordo de cancelamento, porque já houve reembolso automático à loja ou porque o motivo está fora da política.
+
+Confira a resposta da loja ao acordo, se houve proposta. Guarde a tela com data e hora. O guia prevê até 72 horas para analisar a contestação enviada. Não presuma que abrir um chamado de suporte substitua a contestação ou prorrogue o prazo.
+
+Se a loja usa um sistema integrado, peça a quem cuida dele os registros do cancelamento (https://developer.ifood.com.br/en-US/docs/food/guides/modules/order/events). O exemplo publicado pelo iFood separa a possibilidade de contestar, o reembolso automático e o efeito financeiro para cada parte. O estorno ao consumidor, sozinho, não esclarece quanto o restaurante vai receber.
+
+A gerente da hamburgueria poderia encaminhar uma mensagem como esta.
+
+“Segundo o entregador, o cliente recebeu o pedido 318 às 20h28. O portal mostra cancelamento por falta de entrega e não oferece a opção de contestar. Houve validação do código? A que horas o cancelamento foi solicitado e confirmado? Qual regra impediu a contestação? Se há crédito para a loja, qual é o valor e em qual repasse ele entra?”
+
+## Apareceu um reembolso. A loja recebeu pela refeição?
+
+Confira a descrição do lançamento. O glossário financeiro do iFood de 2023, páginas 27 e 28 (https://blog-parceiros.ifood.com.br/wp-content/uploads/2023/05/glossario-financeiro.pdf#page=27) distingue o reembolso das taxas e comissões do reembolso do pedido cancelado. Se a hamburgueria encontrou um crédito de R$ 11 identificado como devolução de comissão, ainda precisa localizar o lançamento referente aos lanches.
+
+Se o crédito já consta no demonstrativo e a dúvida é onde o dinheiro foi depositado, confira também como localizar um repasse do iFood depois da troca de conta bancária (https://rumosadv.com.br/artigos/repasse-ifood-troca-conta-bancaria-nao-caiu/).
+
+Para avaliar uma cobrança, reúna o contrato vigente na data da venda, os registros da entrega, o protocolo e o demonstrativo financeiro. Em regra, quem cobra judicialmente precisa provar os fatos que sustentam o pedido, conforme o art. 373, I, do Código de Processo Civil (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art373).
+
+Se só o iFood tiver o registro da validação, explique qual informação falta e por que a loja não consegue obtê-la. O juiz pode distribuir o dever de provar de outra forma, mediante decisão fundamentada e nas condições do § 1º do mesmo artigo.
+
+## Guias relacionados
+
+- Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -13246,6 +13362,54 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/numero-reciclado-whatsapp-business-sms-cadastro/
+Atualizado em: 2026-12-15
+Resumo: O chip recebe o código, mas o cadastro não termina. Veja como distinguir a espera, o pedido de senha e o banimento e o que pedir à operadora.
+
+Artigos (https://rumosadv.com.br/artigos/) · WhatsApp Business e telefonia
+
+# O SMS chega, mas o WhatsApp Business não ativa no chip novo da empresa. O número é reciclado?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+É possível que a operadora tenha reutilizado o número. Uma foto antiga, por si só, não explica por que o cadastro parou. Confira a tela seguinte ao SMS. Se houver um prazo de espera, aguarde até o fim. Um pedido de senha ou um aviso de banimento exige outra providência.
+
+Na véspera da inauguração de uma rotisseria, a gráfica manda a prova do cardápio. O código QR leva ao WhatsApp da nova linha da loja. Ao testá-lo, a dona vê a foto de uma pessoa desconhecida. O chip recebe ligações e o SMS chega, mas o WhatsApp Business não conclui o cadastro.
+
+Nesse exemplo, a gráfica precisa de uma resposta até as cinco. Se a loja ainda não consegue atender pelo aplicativo, faz sentido imprimir o telefone apenas para ligações e deixar o código QR para a próxima tiragem. Depois da ativação, a equipe pode testar o envio e a resposta antes de divulgar o link.
+
+## Qual aviso apareceu depois do código?
+
+“Acesso indisponível no momento” indica uma restrição temporária de registro (https://faq.whatsapp.com/1120385166078156/?locale=pt_BR). Tentar de novo antes da hora indicada pode reiniciar a espera. Anote quando o aviso apareceu e qual prazo a tela mostrou.
+
+Pedido de PIN ou senha. O código do SMS serve para confirmar o número. A verificação em duas etapas (https://faq.whatsapp.com/1920866721452534/?locale=pt_BR) é uma proteção adicional. Se o titular anterior a configurou, pode haver uma espera de alguns dias. Siga a orientação do aplicativo para a linha da empresa. Não peça a senha de outra pessoa nem compartilhe o código recebido (https://faq.whatsapp.com/479314433984258/?locale=pt_BR).
+
+Aviso de banimento. O WhatsApp aponta o uso anterior do número como uma das possíveis causas (https://faq.whatsapp.com/465883178708358/?locale=pt_BR). Se a empresa entende que houve engano, use a opção Pedir análise no aplicativo WhatsApp Business (https://faq.whatsapp.com/723378546580115/?locale=pt_BR), se disponível. Guarde a resposta. Se o bloqueio persistir, veja como documentar o banimento e o uso comercial do número (https://rumosadv.com.br/artigos/whatsapp-business-banido-provas-tutela-urgencia/).
+
+## É preciso esperar 45 dias?
+
+A Central de Ajuda do WhatsApp (https://faq.whatsapp.com/3347469605523961/?locale=pt_BR) explica que, quando uma conta fica inativa por 45 dias e volta a ser usada em outro aparelho, o aplicativo remove dados antigos, como a foto e o recado. A compra do chip não inicia uma contagem de 45 dias para liberar o cadastro.
+
+Já a operadora, ao destinar um número de celular comum a outro titular, deve observar a quarentena mínima de seis meses após a liberação do número. O item 22 do Ato nº 12.712/2024 da Anatel (https://informacoes.anatel.gov.br/legislacao/atos-de-numeracao/2140-ato-12712) permite dispensar o prazo se o número voltar ao último titular. A foto antiga, sozinha, não demonstra descumprimento.
+
+## O que pedir à operadora e o que guardar para o WhatsApp?
+
+Peça à operadora um comprovante com o número da linha, o nome da empresa e a data de ativação. Se houver dúvida sobre a reutilização da linha, peça que confirme o cumprimento da quarentena, sem solicitar os dados do titular anterior. Guarde o protocolo. Se a questão de telefonia continuar, a empresa pode registrar uma reclamação no Anatel Consumidor (https://www.gov.br/pt-br/servicos/atendimento-ao-consumidor).
+
+Para relatar a falha ao WhatsApp, reúna a data de ativação, o horário de chegada do SMS e uma captura do aviso, sem expor códigos ou dados de terceiros. Se o cardápio já foi impresso, guarde a nota da gráfica e o orçamento da reimpressão. São documentos que ajudam a dimensionar o custo de trocar o número.
+
+## Guias relacionados
+
+- Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+
+- WhatsApp Business via API falhou. A Meta restringiu a conta ou pausou um modelo? (https://rumosadv.com.br/artigos/whatsapp-business-api-modelo-pausado-conta-restrita/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/
 Atualizado em: 2026-12-13
 Resumo: Veja quando cabe abatimento do aluguel e como calcular os dias excedentes. Confira os documentos da obra e como registrar a perda de receita.
@@ -15152,6 +15316,62 @@ Se o impasse continuar e o restaurante precisar cobrar o valor, esses registros 
 - Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse? (https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/)
 
 - Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/repasse-maquininha-outro-banco-contrato-desconhecido/
+Atualizado em: 2026-12-15
+Resumo: Veja onde consultar quem aparece no contrato, como conferir o valor vinculado às vendas e por qual canal contestar o repasse que a loja desconhece.
+
+Artigos (https://rumosadv.com.br/artigos/) · Recebíveis de cartão
+
+# O repasse da maquininha foi para outro banco. Como identificar o contrato que a loja desconhece?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+No aplicativo ou site da credenciadora, abra a agenda de recebíveis da loja. Procure o repasse pela data prevista de pagamento. Veja se há um valor vinculado a contrato e quem aparece como a outra parte. Se desconhece a operação, a loja pode contestar o efeito do contrato nesse canal e pedir à instituição identificada uma cópia do documento e o registro do aceite.
+
+Imagine uma papelaria que esperava R$ 2.000 pelas vendas no cartão, já descontadas as taxas. Entraram R$ 1.500. O atendimento da maquininha informou que os outros R$ 500 foram para um banco no qual a dona da loja nunca abriu conta.
+
+O extrato informa quanto entrou. Para decidir a quem pedir o contrato, a dona da papelaria precisa de outro dado. Quem figura como credor dos R$ 500?
+
+## Onde procurar o nome da outra parte?
+
+A credenciadora é a instituição que habilita a loja a aceitar pagamentos com cartão. Na agenda de recebíveis, ela mostra os valores que a loja tem a receber. Confira o CNPJ, a empresa que processou as vendas, a bandeira, a modalidade do cartão e a data prevista para o pagamento. Vendas feitas em dias diferentes podem compor o mesmo repasse.
+
+O art. 13 da Resolução BCB 264 (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=264&tipo=Resolu%C3%A7%C3%A3o+BCB) exige que a credenciadora ofereça um canal eletrônico para consultar as agendas registradas sob sua responsabilidade e contestar os efeitos de contratos sobre elas.
+
+No detalhamento, procure a contraparte, que é o outro participante do contrato. Confira também a natureza da operação, quais recebíveis ela alcança, quanto ficou livre e quanto foi vinculado a cada contrato. O manual do Pagar.me (https://docs.pagar.me/v1.0.0/reference/res264-manual-de-integra%C3%A7%C3%A3o) mostra quais dados consultar na agenda e quais procurar nos detalhes do contrato.
+
+## São R$ 500 ou 25%?
+
+A diferença de R$ 500 equivale a 25% dos R$ 2.000. Na manhã seguinte, a papelaria espera mais R$ 3.000 pela mesma maquininha. Quanto pode entrar na conta?
+
+Suponha que o contrato alcance também o segundo repasse e que não haja outras deduções. Com R$ 500 fixos por repasse, ficariam livres R$ 2.500. Com 25%, sobrariam R$ 2.250. Procure na agenda qual é o critério aplicado. A credenciadora deve informar se o efeito é fixo ou percentual e indicar o valor.
+
+Confira também se os R$ 500 do primeiro dia já saíram ou se o painel mostra apenas uma previsão. A registradora TAG (https://docs.taginfraestrutura.com.br/docs/garantia) explica como uma garantia pode mudar a conta de destino do pagamento sem transferir a titularidade do recebível. O nome do banco de destino, sozinho, não esclarece quem contratou com a loja.
+
+## Como contestar o contrato desconhecido?
+
+A dona da papelaria pode salvar o detalhamento e escrever pelo canal de contestação da credenciadora.
+
+“Não reconheço o contrato que aparece na agenda da papelaria. Dos R$ 2.000 previstos para o dia 15, recebemos R$ 1.500. Contesto a vinculação dos R$ 500 restantes. Qual é a referência da operação? O pagamento já ocorreu? Peço o comprovante, se disponível, e a identificação dos próximos repasses afetados.”
+
+Guarde o protocolo. Solicite à instituição identificada como contraparte, pelo canal oficial, a cópia do contrato, a data e o registro de quem aceitou a operação pela empresa.
+
+O art. 12 da Resolução BCB 264 dá à credenciadora até três dias úteis para responder às contestações que o sistema de registro lhe encaminha. A contagem começa no recebimento pela credenciadora. Esse prazo não garante a devolução do dinheiro.
+
+E se os R$ 2.000 aparecerem como livres na agenda? Peça à credenciadora o comprovante do repasse e a confirmação da conta de destino. Se o desconto vier de um adiantamento das vendas, confira as condições para cancelar a antecipação automática (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/).
+
+## Guias relacionados
+
+- Banco executou capital de giro ou travou recebíveis da empresa: o que fazer (https://rumosadv.com.br/artigos/execucao-capital-de-giro-bloqueio-recebiveis-empresa/)
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
