@@ -5030,6 +5030,58 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/baixei-mei-saldo-banco-sem-outra-conta-pj/
+Atualizado em: 2026-12-15
+Resumo: Como comprovar o vínculo entre CPF e CNPJ, pedir a análise da conta pessoal e consultar a alternativa de retirada em espécie depois da baixa do MEI.
+
+Artigos (https://rumosadv.com.br/artigos/) · Conta bancária do MEI
+
+# Baixei o MEI e o banco pede outra conta PJ. Como retirar o saldo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Indique uma conta em seu nome e peça ao banco para conferir o vínculo do seu CPF com o MEI baixado. Se o aplicativo só aceita outra conta PJ, peça atendimento fora dessa tela. As normas de encerramento também preveem a retirada posterior do saldo disponível em espécie. A transferência para o CPF depende da identificação do titular e da situação do dinheiro.
+
+O mecânico encerrou o MEI e ficou com R$ 7.350 na conta da oficina. O banco pediu outra conta do mesmo CNPJ para devolver o dinheiro. No formulário havia espaço para 14 dígitos. O CPF tem 11.
+
+A saída para o mecânico começa com uma conferência que o formulário não faz. Os dados da antiga oficina e os da conta pessoal identificam o mesmo empresário?
+
+## O que liga o antigo MEI ao meu CPF?
+
+O MEI e o empresário individual exercem a atividade em nome próprio. O STJ explicou essa característica no REsp 1.899.342/SP (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/28042022-Gratuidade-de-justica-para-MEI-e-EI-exige-apenas-declaracao-de-falta-de-recursos--decide-Quarta-Turma.aspx). A decisão tratou da gratuidade da Justiça. Ela ajuda a entender por que os documentos do titular importam, mas não obriga o banco a fazer um Pix.
+
+Comece pela Certidão de Baixa da Receita Federal (https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cnpj/solicitacao-de-atos-perante-o-cnpj-por-meio-da-internet/baixa-de-inscricao-de-estabelecimento-matriz), pelo documento pessoal e pelo comprovante da conta que você quer indicar. Se guardou o certificado da condição de MEI, junte a cópia que identifica o titular. Guarde também o extrato do último dia e a mensagem em que o banco exige outra conta.
+
+Se no registro consta Ltda., mesmo com um sócio só, a análise muda. Confira quem pode receber valores depois da extinção da sociedade (https://rumosadv.com.br/artigos/credito-depois-distrato-ltda-quem-recebe/).
+
+## Preciso abrir outra empresa para receber?
+
+As regras de encerramento abaixo não exigem que você abra uma nova empresa. E uma empresa nova teria outro número de inscrição. Peça ao banco que explique qual dado falta para validar a conta de destino.
+
+Para uma conta de depósitos, o art. 5º, II, da Resolução CMN 4.753 (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf#page=3) prevê a indicação de outra conta ou a disponibilização dos recursos para retirada posterior em espécie. Os arts. 2º e 4º da Circular 3.988 (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50933/Circ_3988_v2_L.pdf#page=1) tratam do CNPJ baixado e dos registros que o banco mantém quando a conta é encerrada com saldo.
+
+Se o contrato identifica uma conta de pagamento, o art. 12, II, da Resolução BCB 96 (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=96&tipo=Resolu%C3%A7%C3%A3o+BCB) também prevê as duas alternativas. Pergunte em qual local e a partir de que data seria possível retirar o dinheiro, especialmente se a instituição só atende pelo aplicativo.
+
+## Como pedir a revisão se o formulário recusa o CPF?
+
+“O extrato final da conta do meu MEI mostra R$ 7.350. O CNPJ foi baixado e o formulário não aceita a conta no meu CPF. Peço que confiram os documentos do titular. Se a transferência não for possível, como e quando posso retirar o saldo disponível em espécie? Se parte dele estiver bloqueada, peço que informem o valor e o motivo.”
+
+Adapte os valores e envie pelo canal oficial. Guarde o protocolo. Se a resposta se limitar a repetir a exigência de outra conta PJ, apresente à ouvidoria a tela de recusa e a resposta recebida. Se houver ordem judicial, a troca da conta de destino não libera a quantia atingida.
+
+O último extrato é decisivo. Se o dinheiro da oficina aparece apenas no relatório de vendas e nunca entrou no banco, veja como pedir o saque na plataforma após a baixa do CNPJ (https://rumosadv.com.br/artigos/mei-baixado-saque-saldo-vendas-plataforma-cpf/).
+
+## Guias relacionados
+
+- O banco encerrou a conta PJ e o saldo não chegou à outra conta. O que pedir? (https://rumosadv.com.br/artigos/conta-pj-encerrada-saldo-nao-chegou/)
+
+- Conta da empresa bloqueada pelo SISBAJUD: o que mudou em 2026 e o que fazer nos primeiros 5 dias (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/banco-cobrando-avalista-documentos/
 Atualizado em: 2026-12-13
 Resumo: Cobrança contra avalista: veja quais documentos reunir e como distinguir aval, fiança e assinatura pela empresa antes de avaliar a defesa.
@@ -7526,6 +7578,58 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 - Lei do Software (Lei nº 9.609/1998) (https://www.planalto.gov.br/ccivil_03/leis/l9609.htm), art. 4º.
 
 - Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 421-A e 422.
+
+---
+
+URL: https://rumosadv.com.br/artigos/credito-depois-distrato-ltda-quem-recebe/
+Atualizado em: 2026-12-15
+Resumo: O que procurar no distrato, no balanço e no relatório de vendas quando um repasse aparece depois da extinção da sociedade limitada.
+
+Artigos (https://rumosadv.com.br/artigos/) · Encerramento da sociedade
+
+# Apareceu um crédito depois do distrato da Ltda. Qual ex-sócio pode receber?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Se a sociedade ainda está em liquidação, cabe ao liquidante receber e dar quitação em nome dela. Se já foi extinta, confira a partilha e a cláusula do distrato sobre os bens e créditos que restaram ou apareceram depois. O ex-sócio que ficou com os livros da empresa não ganha, só por isso, o direito de sacar o saldo inteiro.
+
+O distrato diz que não sobrou nada a repartir. Dois meses depois, chega o aviso de liberação de R$ 18 mil de uma venda parcelada. O e-mail foi para a antiga administradora. O outro sócio, que cuidava do caixa, diz que essa venda já entrou no acerto entre os dois.
+
+Pode ser que ambos estejam lendo os documentos corretamente. O dinheiro pode ter sido liberado hoje e o crédito já ter sido computado na partilha. Dividi-lo outra vez, na proporção das antigas quotas, mudaria o resultado do acerto.
+
+## Onde procurar os R$ 18 mil?
+
+Comece pelo número do pedido. Use esse número para localizar a venda no relatório da plataforma, conferir as parcelas e descobrir se alguma foi antecipada. Depois peça à contabilidade a composição da rubrica “contas a receber” no balanço de encerramento. Uma única linha no balanço pode reunir dezenas de pedidos.
+
+Por fim, procure no demonstrativo da partilha a quem coube aquele conjunto de créditos. Se o documento só trouxer totais, peça a memória de cálculo usada pelos sócios. As datas da venda, da partilha e da liberação ajudam a explicar a diferença.
+
+## Quem assina o recibo pela empresa?
+
+Se a liquidação ainda estiver em curso, confira o ato de nomeação do liquidante. O art. 1.105 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art1105) lhe dá poderes de representação, recebimento e quitação. Os arts. 1.106 a 1.109 tratam do pagamento dos credores, da partilha do que restar e do encerramento. O saldo que aparece no painel pode ter de pagar uma dívida social.
+
+Se a sociedade já foi extinta, leia o ato arquivado. No distrato com dissolução e liquidação no mesmo ato, o Manual de Registro de Sociedade Limitada do DREI, item 2.2 (https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/AnexoIVManualdeRegistrodeSociedadeLimitada.pdf#page=102) separa a indicação de quem assume ativos e passivos remanescentes ou supervenientes da indicação de quem guarda os livros. É possível encontrar nomes diferentes nessas duas cláusulas.
+
+Uma limitada com apenas um sócio também tem patrimônio próprio. Confira o documento de extinção e a destinação dos bens mesmo quando uma só pessoa assinou o ato. Essa distinção decorre dos arts. 49-A e 1.052, § 1º, do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art49a).
+
+## O distrato é omisso. Posso autorizar o depósito para um dos dois?
+
+Antes de assinar, identifique quem tem direito ao dinheiro e quem pode dar quitação. Pelo art. 308 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art308), o pagamento deve ser feito ao credor ou a quem o represente. Se outra pessoa receber, é preciso examinar eventual ratificação ou em que medida o valor beneficiou o credor.
+
+Se todos estiverem de acordo, documentem qual venda está em discussão, a quem cabe cada parcela e quem está autorizado a receber. Peçam à instituição que informe quais instrumentos aceita. Se houver divergência ou credores pendentes, procure orientação jurídica antes de assinar uma declaração de quitação total.
+
+Na situação dos R$ 18 mil, dá para encaminhar um pedido útil enquanto os sócios refazem as contas. “Precisamos identificar as vendas que compõem o saldo liberado. Podem enviar o detalhamento por pedido, com datas, descontos, antecipações e eventual pagamento anterior?”
+
+Há uma diferença importante se a loja continuou funcionando com outro dono. Nesse caso, verifique se a venda do negócio incluiu os repasses pendentes (https://rumosadv.com.br/artigos/vendi-restaurante-repasse-vendas-antigas/).
+
+## Guias relacionados
+
+- Meu sócio quer que eu aprove o balanço, mas não mostra os extratos. O que posso pedir? (https://rumosadv.com.br/artigos/socio-sem-acesso-extratos-aprovacao-contas/)
+
+- Meu pai era o único sócio da empresa e faleceu. Como regularizar a assinatura antes da partilha? (https://rumosadv.com.br/artigos/socio-unico-faleceu-procuracao-digital-administrador-ltda/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -12802,6 +12906,60 @@ Material informativo. A orientação para um caso concreto depende dos documento
 
 ---
 
+URL: https://rumosadv.com.br/artigos/mei-baixado-saque-saldo-vendas-plataforma-cpf/
+Atualizado em: 2026-12-15
+Resumo: Como pedir o saque depois da baixa do MEI, quais documentos apresentar e por que a reserva muda a data do pagamento na Kiwify e na Cakto.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas em plataformas
+
+# Baixei o MEI. Posso sacar no meu CPF o saldo de vendas da plataforma?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Na Kiwify e na Cakto, o titular do MEI baixado pode receber por Pix na chave CPF, após a conferência dos documentos. A diferença aparece quando ainda há dinheiro em reserva. A Kiwify pede que você espere. A Cakto prevê pagar a parte disponível assim que aprovar o pedido. Em outra plataforma, confirme se existe um procedimento específico para CNPJ baixado.
+
+Uma professora encerrou o MEI depois de vender a última turma de um curso. O painel ainda mostra R$ 4.800 disponíveis e R$ 600 em reserva. Ao tentar cadastrar a conta pessoal, ela recebe um aviso de que a conta precisa pertencer ao mesmo CNPJ. Como cumprir essa exigência se o banco já encerrou a conta?
+
+Antes de preencher o cadastro de novo, vale conferir qual pedido ela abriu. Trocar a conta bancária usada nas próximas vendas e receber as últimas vendas de um MEI baixado podem exigir caminhos diferentes no mesmo painel.
+
+## Na Kiwify, os R$ 600 impedem o saque dos R$ 4.800?
+
+Sim, nesse exemplo. Segundo o procedimento da Kiwify para CNPJ baixado (https://ajuda.kiwify.com.br/pt-br/article/como-sacar-o-saldo-de-um-cnpj-baixado-7lgnhl/), é preciso aguardar a liberação da reserva e dos demais valores pendentes. Também não pode haver bloqueio de saque. O pedido abrange todo o saldo disponível.
+
+No menu Financeiro, selecione o CNPJ antigo e escolha Efetuar saque. Para o MEI, anexe o certificado de baixa em um único PDF de até 10 MB. Confira se aparecem seu nome e CPF e se você consta como responsável pela conta. Antes de confirmar, confira o valor exibido e se a chave Pix CPF está ativa no seu banco.
+
+Quem abriu outra empresa pode se confundir ainda mais. A própria Kiwify explica que a troca de CNPJ no cadastro (https://ajuda.kiwify.com.br/pt-br/article/como-alterar-o-cnpj-da-minha-conta-1ae7tn2/) mantém as vendas anteriores vinculadas ao registro antigo.
+
+## E se o curso tiver sido vendido na Cakto?
+
+Pelo guia da Cakto de 14 de dezembro de 2026 (https://ajuda.cakto.com.br/pt-br/articles/179-como-sacar-o-saldo-de-um-cnpj-baixado), depois do encerramento da conta procure Sacar saldo de CNPJ baixado no Financeiro. Para o MEI, separe a certidão de baixa, um documento com foto e o termo assinado pelo titular. Leia o que o termo diz sobre quitação, reembolsos e contestações antes de assinar.
+
+Com o pedido aprovado, a professora receberia os R$ 4.800 disponíveis. A plataforma prevê um segundo Pix automático quando liberar todo o restante. Se houver um reembolso de R$ 150 descontado da reserva e nenhum outro ajuste, o segundo pagamento seria de R$ 450. Guarde os dois comprovantes.
+
+## A plataforma só aceita o CNPJ antigo. Como pedir uma alternativa?
+
+A orientação da 99Food sobre cadastro bancário (https://99app.com/99food/restaurantes/guias/como-vincular-seu-cnpj-e-conta-bancaria/), por exemplo, exige uma conta do mesmo CNPJ do restaurante. Essa página explica a vinculação normal. Fica em aberto como pagar vendas anteriores depois da baixa. Para pedir uma análise fora desse cadastro, explique o que aconteceu com a conta antiga.
+
+“Dei baixa no MEI e o banco encerrou a conta da empresa. Preciso receber as vendas indicadas no relatório anexo. Qual é o procedimento para conferir minha titularidade e pagar no meu CPF? Se ainda houver restrição, peço que identifiquem o valor, o motivo e a previsão de liberação de cada parcela.”
+
+Anexe pelo canal oficial o relatório das vendas e o aviso que impediu o cadastro. Tenha à mão o comprovante da baixa e o documento de identificação. Se o suporte insistir na mesma tela, guarde a resposta e o protocolo. Para avaliar uma cobrança, um advogado precisará distinguir o saldo já vencido da reserva e identificar quem assumiu o pagamento.
+
+Se o dinheiro já tinha entrado no extrato do banco, veja como pedir o saldo da conta do MEI sem ter outra conta PJ (https://rumosadv.com.br/artigos/baixei-mei-saldo-banco-sem-outra-conta-pj/). Se a empresa era uma limitada, ainda que de uma pessoa só, confira quem pode receber o crédito depois do distrato (https://rumosadv.com.br/artigos/credito-depois-distrato-ltda-quem-recebe/).
+
+Procedimentos das plataformas consultados em 15 de dezembro de 2026. Confira a versão disponível no dia do pedido.
+
+## Guias relacionados
+
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+
+- Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/mercado-livre-contas-vinculadas-migracao-erp/
 Atualizado em: 2026-12-13
 Resumo: Como explicar a relação entre vendedores, mudança de CNPJ e migração de catálogo sem confundir operação compartilhada com erro de cadastro.
@@ -17009,6 +17167,58 @@ Conteúdo informativo, sem substituição de orientação jurídica individual. 
 Inventário em cartório com herdeiro menor ou testamento: quando é possível? (https://rumosadv.com.br/artigos/inventario-cartorio-herdeiro-menor-campinas/)
 Herdei um imóvel sem escritura: ele pode entrar no inventário? (https://rumosadv.com.br/artigos/herdei-imovel-sem-escritura-inventario/)
 Ver todos os artigos (https://rumosadv.com.br/artigos/)
+
+---
+
+URL: https://rumosadv.com.br/artigos/vendi-restaurante-repasse-vendas-antigas/
+Atualizado em: 2026-12-15
+Resumo: Como conferir o repasse que mistura pedidos de duas gestões, distinguir a venda de quotas da venda da operação e acertar os valores com o comprador.
+
+Artigos (https://rumosadv.com.br/artigos/) · Compra e venda de empresa
+
+# Vendi o restaurante. Quem fica com o repasse das vendas feitas antes da entrega das chaves?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Se foram vendidas as quotas, a mesma sociedade continua titular dos créditos que já eram dela, salvo outra operação que os tenha transferido. Se houve venda do estabelecimento para outra empresa, examine quais créditos acompanharam o negócio. A data em que o dinheiro caiu na conta, sozinha, não decide a quem ele cabe.
+
+O antigo dono serviu o jantar de domingo. Na segunda de manhã, a nova equipe assumiu a cozinha. Na quarta, a plataforma depositou R$ 9.200 na conta antiga. Nesse valor há pedidos dos dois períodos e um desconto por uma entrega da semana passada.
+
+Nesse exemplo, duas empresas negociaram a venda do estabelecimento. As partes concordaram que as vendas feitas até domingo ficariam com o vendedor. A primeira dificuldade é saber quanto elas representam. A segunda é descobrir se a plataforma ainda deve alguma coisa ou se o acerto cabe a quem recebeu o depósito.
+
+## Como separar os pedidos de um único repasse?
+
+Baixe o demonstrativo antes de perder o acesso de administrador. Anote para cada pedido a data usada no contrato como corte, o CNPJ que vendeu, a taxa, o desconto, o valor líquido e a conta que recebeu. Se a entrega foi depois da meia-noite, confira se as partes escolheram a hora do pedido, do pagamento ou da entrega.
+
+Suponha que o contrato atribua ao vendedor as devoluções da gestão anterior. Os pedidos de domingo somam R$ 6.500 já descontadas as taxas. Os de segunda, R$ 3.000. Uma devolução de R$ 300 corresponde a uma venda antiga. Nesse exemplo, o acerto é de R$ 6.200 para a operação anterior e R$ 3.000 para a nova. O desconto acompanha o pedido que o gerou.
+
+## O comprador ficou com as quotas ou com o estabelecimento?
+
+Na compra de quotas, mudam os sócios. A sociedade continua sendo a mesma. O art. 49-A do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art49a) distingue o patrimônio da sociedade do patrimônio dos sócios. Se o preço das quotas foi calculado sem as vendas pendentes, procure a cláusula de ajuste do preço antes de retirar dinheiro da conta da empresa.
+
+Na venda do estabelecimento, também chamada trespasse, confira o contrato e a relação de valores a receber. Procure as vendas parceladas, os repasses ainda sem data e as reservas para cancelamentos. Se o documento só menciona equipamentos e estoque, há uma dúvida anterior. O comprador adquiriu o negócio organizado ou apenas alguns bens?
+
+## A plataforma pagou ao vendedor. Posso cobrar dela de novo?
+
+Depende de como o crédito foi transferido e do que a plataforma sabia. No trespasse, os arts. 1.144 e 1.149 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art1144) tratam do registro, da publicidade do negócio e da eficácia da cessão dos créditos perante os devedores. O art. 1.149 protege o devedor que paga de boa-fé ao antigo credor. Confira ainda se incide a dispensa de publicação de atos societários do art. 71 da LC 123 (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm#art71) e seu alcance no caso.
+
+Se houve apenas cessão de créditos específicos, veja quando o pagador tomou ciência da cessão (https://rumosadv.com.br/artigos/paguei-fornecedor-antes-aviso-cessao-credito/). Os arts. 290 e 292 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art290) tratam da comunicação ao devedor e do pagamento feito antes de conhecer a cessão. Guarde a comunicação, a confirmação de recebimento e o comprovante do depósito. O pedido de troca da conta bancária pode não dizer nada sobre a transferência das vendas antigas.
+
+## O que pedir antes de fechar o acerto?
+
+“O depósito de quarta inclui pedidos de antes e depois da troca de gestão. Precisamos do relatório por pedido, com os estornos vinculados à venda original, a data em que entrou em vigor a alteração do cadastro e o comprovante de cada transferência.”
+
+Se a plataforma for o iFood, veja quais registros ajudam a localizar a conta que recebeu o repasse (https://rumosadv.com.br/artigos/repasse-ifood-troca-conta-bancaria-nao-caiu/). Se o contrato omitiu os créditos ou se já houve antecipação das vendas, leve o contrato e o relatório de vendas e o extrato à análise jurídica antes de cobrar o mesmo valor de duas pessoas.
+
+## Guias relacionados
+
+- Compra e venda de empresa PME ou ponto comercial (trespasse): como evitar passivos ocultos (https://rumosadv.com.br/artigos/compra-venda-empresa-pme-trespasse-passivos-contrato/)
+
+- Comprou uma empresa e ficou sem acesso às contas digitais? (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
