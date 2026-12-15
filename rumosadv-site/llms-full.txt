@@ -7425,19 +7425,19 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/conta-mercado-livre-suspensa-inabilitada-o-que-fazer/
-Atualizado em: 2026-12-05
+Atualizado em: 2026-12-15
 Resumo: O Mercado Livre inabilitou sua conta de vendedor com uma mensagem genérica? Veja o que pedir à plataforma, as provas que contam e o que o TJSP tem decidido sobre reativação, saldo retido e vendas perdidas.
 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Conta do Mercado Livre suspensa ou inabilitada sem explicação: o que fazer
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 5 de dezembro de 2026
+Publicado em 5 de dezembro de 2026 · Atualizado em 15 de dezembro de 2026
 
 Quando o Mercado Livre inabilita uma conta de vendedor, a mensagem pode trazer um motivo genérico: violação de políticas, vínculo com outras contas ou denúncias de marca. O primeiro passo é pedir por escrito quais vendas ou anúncios motivaram a suspensão e guardar tudo. Se a plataforma não mostrar a infração concreta, há decisões recentes do Tribunal de Justiça de São Paulo mandando reativar a conta, liberar o saldo retido e, quando o vendedor prova o prejuízo, pagar o lucro das vendas que deixaram de ser feitas.
 
 ## Os motivos mais alegados
 
-- Vínculo com outras contas: a plataforma diz que sua conta está ligada a cadastros que violaram regras, por exemplo pelo mesmo endereço, aparelho ou dados bancários.
+- Vínculo com outras contas. A plataforma pode apontar uma relação com outro cadastro. Se o aviso chegou depois da troca de sistema, confira como documentar a migração do ERP e os acessos da equipe (https://rumosadv.com.br/artigos/mercado-livre-contas-vinculadas-migracao-erp/). A coincidência de datas, sozinha, não identifica a causa.
 - Denúncias de marca: titulares de marca denunciam anúncios pelo programa de proteção de marcas, e as denúncias acumuladas levam à inabilitação.
 - Violação genérica de políticas: a mensagem não diz qual regra nem qual venda.
 Em todos os casos, a pergunta que importa é a mesma: a plataforma consegue mostrar, de forma concreta, o que você fez de errado?
@@ -7450,11 +7450,15 @@ Em todos os casos, a pergunta que importa é a mesma: a plataforma consegue most
 - Se foi denúncia de marca, reúna as notas de origem dos produtos denunciados.
 - Não abra outra conta para continuar vendendo. A plataforma pode vincular a nova conta à antiga e restringir as duas.
 
+## A loja foi suspensa. E o dinheiro dos pedidos já entregues?
+Guarde o aviso de suspensão e confira o extrato do Mercado Pago por pedido. Se a fatura do fornecedor vence amanhã, separe o valor já disponível do que ainda tem data futura de liberação. Quando uma venda aparece como entregue e o valor não consta no saldo, veja como cruzar os números da venda e do pagamento (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/#venda-sem-repasse).
+Ao pedir a revisão da conta, indique os anúncios ou as vendas que a plataforma mencionou. Para cada repasse em atraso, informe a data prevista e o valor líquido e anexe o comprovante de entrega. Se perdeu acesso ao painel, peça ao suporte o extrato do período e a identificação dos pagamentos que continuam retidos.
+
 ## O que o TJSP tem decidido
 
 - A plataforma pode suspender, mas precisa provar o motivo. Mesmo quando o tribunal não aplica o Código de Defesa do Consumidor ao vendedor, exige que a plataforma aponte quais vendas ou anúncios foram irregulares. Uma classificação interna do sistema, sozinha, não basta.
 - Telas do próprio sistema não são prova suficiente. Em outubro de 2026, o TJSP mandou desbloquear uma conta suspensa por suposto vínculo com cadastros infratores, porque a plataforma só apresentou telas produzidas por ela mesma.
-- Saldo retido volta junto. Sem justa causa demonstrada, o tribunal tem determinado o restabelecimento da conta e a liberação do saldo efetivamente retido.
+- Liberação do saldo. No caso citado, a decisão tratou da reativação e da liberação do saldo retido. Para saber o que foi determinado em cada processo, confira quais valores a decisão abrange.
 - Vendas perdidas podem ser indenizadas, se provadas. É o que o Direito chama de lucros cessantes: o lucro que você deixou de ganhar com a loja parada. O histórico de vendas que mostra atividade habitual sustenta esse pedido. Mas atenção: o que se indeniza é o lucro que deixou de entrar, não o faturamento bruto.
 
 ## Onde e como entrar com a ação
@@ -7469,7 +7473,7 @@ A Rumos analisa a suspensão, o saldo retido e as vendas perdidas e indica o cam
 Não há um prazo fixo em lei. O que se discute é se a suspensão tem motivo demonstrado; sem isso, a Justiça tem mandado reativar.
 
 **A suspensão da conta trava o dinheiro no Mercado Pago?**
-Confira o extrato do Mercado Pago. Se houver saldo retido, guarde o extrato e avalie incluir o pedido de liberação na mesma ação.
+A suspensão, por si só, não informa quais pagamentos ficaram retidos. Confira a data prevista, o valor líquido e eventuais disputas de cada venda no Mercado Pago. Se o painel estiver inacessível, solicite o extrato do período ao suporte.
 
 **Sou MEI. Posso entrar no Juizado?**
 Sim. O MEI é tratado como microempresário e pode usar o Juizado Especial Cível, respeitado o limite de 40 salários mínimos.
@@ -7493,6 +7497,7 @@ Pode, mas precisa provar com histórico de vendas, notas e extratos. O valor con
 - TJSP, Apelação 1019926-83.2025.8.26.0224, 14ª Câmara de Direito Privado, j. 18/11/2026 (reativação, liberação do saldo e lucros cessantes) (https://eproc1g.tjsp.jus.br/eproc/externo_controlador.php?acao=jurisprudencia@jurisprudencia/download_inteiro_teor&id_jurisprudencia=611795091717322158330812718538)
 - TJSP, Apelação 1005735-05.2025.8.26.0007, 32ª Câmara de Direito Privado, j. 19/11/2026 (faturamento não se confunde com lucro) (https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=21172249&cdForo=0)
 - Lei 9.099/1995, arts. 3º, 8º e 54 (Juizados Especiais Cíveis) (https://www.planalto.gov.br/ccivil_03/leis/l9099.htm)
+- Mercado Pago · Como conferir os recebimentos das vendas do Mercado Livre (https://www.mercadopago.com.br/blog/conciliacao-vendas-mercado-livre-saldo).
 Estimar a perda de vendas durante o bloqueio (https://rumosadv.com.br/ferramentas/prejuizo-conta-bloqueada/) · Biblioteca de documentos para gestão de ativos digitais (https://rumosadv.com.br/biblioteca/) · Observatório Rumos de Ativos Digitais (https://rumosadv.com.br/observatorio/)
 
 ## Leitura relacionada
@@ -16347,8 +16352,8 @@ Material informativo. A orientação para um caso concreto depende dos documento
 ---
 
 URL: https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/
-Atualizado em: 2026-12-13
-Resumo: Dinheiro de vendas retido na plataforma? Veja os quatro motivos mais comuns, como saber qual é o seu caso, o que reunir e o que fazer se o prazo passou.
+Atualizado em: 2026-12-15
+Resumo: Saldo retido no Mercado Livre ou na Shopee? Confira a data prevista, localize o pagamento de cada venda e veja o que perguntar ao suporte se o prazo passou.
 
 Conta suspensa (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
 
@@ -16356,7 +16361,7 @@ Conta suspensa (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosa
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
+Publicado em 17 de outubro de 2026 · Atualizado em 15 de dezembro de 2026
 
 Nem toda retenção de saldo é irregular. A disponibilidade dos valores depende das regras da plataforma, da conta e de cada venda. A confirmação do recebimento, a garantia da compra, as disputas e as verificações de segurança podem afetar a liberação. O problema começa quando o valor continua preso depois da data prevista, sem explicação, ou quando a retenção alcança vendas já concluídas e sem disputa.
 
@@ -16394,9 +16399,21 @@ Se a resposta for "não" para as três — ou se a data já passou e nada foi re
 
 Shopee. O pagamento fica retido pela Garantia Shopee até o pedido chegar como esperado. O período soma o prazo de envio, o tempo estimado de entrega e o prazo para o comprador confirmar o recebimento; se ele não confirmar nem pedir reembolso, o valor é liberado automaticamente ao fim desse período. A data aparece nos detalhes de cada pedido.
 
-Mercado Livre. O dinheiro das vendas fica na conta do Mercado Pago, que é a conta de pagamentos ligada ao Mercado Livre. Cada venda tem uma data prevista de liberação, que varia conforme a forma de envio, a reputação e outras condições da conta. Reclamações ou devoluções em aberto seguram o valor até a solução.
+Mercado Livre. O dinheiro das vendas fica na conta do Mercado Pago, que é a conta de pagamentos ligada ao Mercado Livre. Cada venda tem uma data prevista de liberação, que varia conforme a forma de envio, a reputação e outras condições da conta. Uma reclamação ou devolução em aberto pode afetar o pagamento daquela venda.
 
 Não existe um prazo único que valha para todos os vendedores: as regras variam por plataforma, por conta e por venda, e mudam com o tempo. Antes de concluir que há atraso, confira a data mostrada em cada venda e salve uma cópia dos termos de uso vigentes — os links oficiais estão nas fontes, no fim do artigo.
+
+## Como achar o pagamento de uma venda do Mercado Livre?
+
+O pedido aparece como entregue, mas o dinheiro ainda não entrou no caixa? Se você tem acesso à conta, abra Vendas no Mercado Livre e anote o número da venda. No relatório de faturamento, localize o número do pagamento correspondente. Use esse segundo número para buscar o lançamento em Atividade, no Mercado Pago.
+
+Compare o valor líquido do relatório Todas as transações com o valor e a data do relatório Liberações. Uma venda pode estar dentro do prazo, enquanto outra tem uma reclamação em aberto. Se a data passou e o extrato não explica a diferença, faça uma pergunta que o suporte consiga verificar.
+
+Exemplo de mensagem ao suporte
+
+“A venda [número] foi entregue em [data]. O pagamento [número], de [valor líquido], tinha liberação prevista para [data]. O que impediu a liberação? Preciso enviar algum documento? Qual é a previsão para a próxima análise?”
+
+Guarde a resposta e o protocolo. Se você perdeu o acesso, comece pelas notificações e pelos relatórios que já baixou. Se também recebeu um aviso de suspensão, veja o que pedir na revisão da conta de vendedor (https://rumosadv.com.br/artigos/conta-mercado-livre-suspensa-inabilitada-o-que-fazer/#o-que-fazer).
 
 ## O que reunir antes de qualquer pedido
 
@@ -16482,6 +16499,10 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ## Fontes
 
 - Shopee: Termos de Serviço (https://help.shopee.com.br/portal/4/article/77113-Termos-de-Servi%C3%A7o-da-Shopee), Termos e Condições de Serviços de Pagamento para Vendedores (https://help.shopee.com.br/portal/4/article/76318-TERMOS-E-CONDI%C3%87%C3%95ES-DE-ABERTURA-DE-CONTA-DE-PAGAMENTO-SHPP) e O que é a Garantia Shopee (https://shopee.com.br/blog/o-que-e-a-garantia-shopee/) (atualizado em 24/09/2024).
+
+- Mercado Livre · Como identificar a venda e o pagamento no relatório de faturamento (https://vendedores.mercadolivre.com.br/nota/o-que-compoe-o-relatorio-faturamento-do-mercado-livre).
+
+- Mercado Pago · Como conferir o valor líquido e a liberação de cada venda (https://www.mercadopago.com.br/blog/conciliacao-vendas-mercado-livre-saldo).
 
 - Mercado Livre e Mercado Pago: Termos e Condições de Uso do Mercado Pago (https://www.mercadopago.com.br/ajuda/termos-e-condicoes_300) e Se eu receber o pagamento de uma venda, quanto tempo preciso esperar para usar o dinheiro? (https://www.mercadopago.com.br/ajuda/quando-poderei-usar-o-dinheiro_452) (central de ajuda).
 
