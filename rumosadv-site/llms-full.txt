@@ -16516,6 +16516,60 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/seguro-prestamista-renegociacao-divida-empresa/
+Atualizado em: 2026-12-15
+Resumo: Confira qual dívida ficou coberta, quem está segurado e se a devolução do seguro anterior reduziu o valor financiado.
+
+Artigos (https://rumosadv.com.br/artigos/) · Seguro prestamista
+
+# Renegociei a dívida da empresa e o banco cobrou outro seguro. O que aconteceu com o anterior?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Peça à seguradora que identifique a dívida coberta pelo seguro antigo e a data em que a cobertura termina. Ao banco, peça a composição do saldo refinanciado. Esses dois documentos ajudam a descobrir se houve troca de seguro, cobrança simultânea ou um período sem proteção.
+
+A empresa ainda tinha dezoito parcelas de capital de giro. O banco ofereceu trinta e seis meses para pagar. Na proposta aparece um novo seguro prestamista de R$ 1.800. Dois dias depois, entram R$ 1.200 na conta com a descrição “estorno de seguro”.
+
+O novo seguro custou R$ 600? Depende do que o banco fez com os R$ 1.200 e de como a empresa vai pagar os R$ 1.800.
+
+## O estorno caiu na conta ou abateu a dívida?
+
+Imagine que a empresa devia R$ 50 mil. Se o banco acrescentou o seguro de R$ 1.800 e depositou a devolução na conta corrente, o contrato pode ter começado em R$ 51.800. A empresa recebeu dinheiro disponível, mas paga juros sobre todo o prêmio financiado.
+
+Se o banco aplicou a devolução na própria operação antes de financiar o saldo, a conta muda. R$ 50 mil menos R$ 1.200, mais R$ 1.800, resultam em R$ 50.600. O exemplo desconsidera tributos, tarifas e outros ajustes. Confira a primeira linha da planilha de evolução da dívida e o extrato do mesmo dia. Conte o estorno uma única vez.
+
+## O seguro anterior acompanha as 36 parcelas?
+
+Uma mudança no prazo do empréstimo exige conferir o que as condições do seguro preveem para a repactuação. Se houve apenas um aditivo, peça a confirmação da nova data final e, se houver, o endosso que registra a alteração. Um certificado com a data antiga deixa uma dúvida importante sobre a segunda metade do contrato.
+
+Se o banco quitou a operação anterior e abriu outra, peça a baixa da primeira e a data de início da nova cobertura. A Susep (https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/seguros/seguro-prestamista) orienta que, na quitação antecipada, cabe devolver o prêmio pago antecipadamente referente ao período restante. Quando se aplica o art. 6º da Lei 15.040/2024 (https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm), a extinção do interesse segurado implica redução proporcional do prêmio, com ressalva proporcional das despesas de contratação da seguradora. Peça o cálculo discriminado antes de estimar a devolução pelo número de parcelas.
+
+## Qual dos sócios está segurado?
+
+O CNPJ identifica quem tomou o crédito. A apólice pode cobrir a vida de apenas um dos sócios ou administradores. Se quem cuidava da operação saiu da sociedade, confira os nomes nos dois documentos. Verifique também os eventos cobertos, a carência e o limite de indenização.
+
+Pelos arts. 31 e 32 da Resolução CNSP 439/2022 (https://www2.susep.gov.br/safe/scripts/bnweb/bnmapi.exe?router=upload%2F26166), o risco coberto deve ter relação direta com a capacidade de pagamento da empresa. O credor é o primeiro beneficiário, até o limite da dívida coberta e do capital segurado. Uma queda nas vendas, por si só, não demonstra que ocorreu um sinistro.
+
+## Dois pedidos para fazer por escrito
+
+Ao banco. “Quais operações foram liquidadas e qual foi apenas prorrogada? Peço a composição do novo saldo, o destino do estorno de R$ 1.200 e as simulações com e sem o novo seguro, mantendo o mesmo prazo.”
+
+À seguradora. “Peço os documentos de contratação dos dois seguros, a identificação das obrigações e pessoas cobertas, as datas de vigência, eventuais endossos e a memória de cálculo da devolução. Houve alguma interrupção de cobertura?”
+
+Os arts. 78 a 81 da Circular Susep 667/2022 (https://www.legisweb.com.br/legislacao/?id=433604) tratam do capital segurado, da contratação em documento separado, da identificação da obrigação e das regras para mudança de prazo, extinção antecipada e cancelamento. Se os dois certificados apontarem para a mesma dívida e o mesmo período, compare os riscos antes de pedir o cancelamento. Guarde os protocolos e confirme por escrito qual proteção permanecerá em vigor.
+
+## Guias relacionados
+
+- O FGO pagou o banco e recebi uma proposta do Pronampe. Esse acordo quita tudo? (https://rumosadv.com.br/artigos/pronampe-fgo-honrou-acordo-quitacao-aval/)
+
+- Confissão de dívida bancária: o que revisar antes de assinar (https://rumosadv.com.br/artigos/confissao-divida-bancaria-antes-assinar/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/separacao-fato-despesas-imovel-registros/
 Atualizado em: 2026-10-28
 Resumo: Após a separação, quem paga o imóvel? Veja como organizar financiamento, condomínio, tributos e despesas sem presumir reembolso ou alterar a partilha.
