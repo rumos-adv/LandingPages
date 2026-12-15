@@ -2088,7 +2088,7 @@ Resumo: Instagram suspenso, desativado ou preso num portfólio empresarial restr
 
 Perfil desativado, suspenso, invadido ou travado porque a Meta restringiu o portfólio empresarial (o Gerenciador de Negócios) a que ele está ligado. O advogado analisa o caso e indica o caminho, da revisão na própria Meta à ação judicial.
 
-Quer entender antes o que dá para tentar sozinho? Leia o passo a passo (https://rumosadv.com.br/artigos/instagram-whatsapp-business-suspenso-empresa/). Veja também: posso processar a Meta? (https://rumosadv.com.br/artigos/instagram-desativado-posso-processar-a-meta/), Instagram invadido (https://rumosadv.com.br/artigos/instagram-invadido-meta-nao-responde/) e portfólio restrito (https://rumosadv.com.br/artigos/instagram-preso-portfolio-empresarial-restrito-meta/).
+Prefiro escrever por e-mailQuer entender antes o que dá para tentar sozinho? Leia o passo a passo (https://rumosadv.com.br/artigos/instagram-whatsapp-business-suspenso-empresa/). Veja também: posso processar a Meta? (https://rumosadv.com.br/artigos/instagram-desativado-posso-processar-a-meta/), Instagram invadido (https://rumosadv.com.br/artigos/instagram-invadido-meta-nao-responde/) e portfólio restrito (https://rumosadv.com.br/artigos/instagram-preso-portfolio-empresarial-restrito-meta/).
 
 ## Qual é o seu caso?
 
@@ -12731,6 +12731,72 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/mercado-livre-full-descarte-estoque-inscricao-estadual-suspensa/
+Atualizado em: 2026-12-14
+Resumo: A nota fiscal travou e o descarte do estoque do Full tem data marcada. O que pedir ao Mercado Livre e como verificar a inscrição estadual em SP.
+
+Artigos (https://rumosadv.com.br/artigos/) · Mercado Livre Full e inscrição estadual
+
+# O Mercado Livre avisou que vai descartar meu estoque do Full. E se a inscrição estadual estiver suspensa em SP?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Antes da data do aviso, peça ao Mercado Livre que preserve os produtos e confirme por escrito se o descarte foi suspenso. Anexe a mensagem de erro da nota fiscal. No mesmo dia, confira com o contador o motivo da suspensão da inscrição estadual em São Paulo. O protocolo de atendimento, sozinho, não garante que o estoque ficará guardado.
+
+Imagine que o aviso marque o descarte para sexta-feira. Na quarta, a loja recebe uma resposta do suporte pedindo que aguarde a análise até segunda. O que acontece com as caixas na sexta?
+
+Peça uma resposta específica sobre o lote. Saber que o chamado ficará aberto até segunda não esclarece se o estoque estará lá.
+
+## A retirada chegou a ser criada?
+
+No guia do Full (https://vendedores.mercadolivre.com.br/aprender/nota/como-retirar-meu-estoque-do-full), o Mercado Livre explica como escolher entre retirar e descartar os produtos em “Controle de estoque”. Se a intenção é receber as caixas de volta, cuidado ao confirmar a opção. Segundo o guia, o descarte escolhido e confirmado pelo vendedor não pode ser cancelado.
+
+Um aviso de descarte enviado pela plataforma é outra situação. Guarde a mensagem inteira, com a data, o motivo e os itens atingidos. Confira se o prazo indicado é para pedir a retirada ou se já existe uma data prevista para dar destino aos produtos.
+
+Abra “Retiradas criadas” (https://vendedores.mercadolivre.com.br/aprender/nota/como-fazer-o-rastreamento-das-suas-retiradas-ou-descartes). Se houver um pedido, confira o número, as unidades incluídas e a situação de cada volume. Se a emissão da nota falhou antes de aparecer um número, salve a tela do erro com o horário da tentativa. Compare o relatório de estoque com o aviso para saber quantas unidades estão em risco.
+
+## O que escrever ao Mercado Livre?
+
+Adapte este exemplo ao que aparece na sua conta.
+
+“Recebi o aviso de descarte para [data]. Quero retirar as [quantidade] unidades do produto [código]. A tentativa de retirada em [data e hora] parou na emissão da nota fiscal, conforme a tela anexa. Peço que preservem essas unidades enquanto regularizo a inscrição estadual. Podem confirmar por escrito se o descarte foi suspenso, até quando e como retomar a retirada?”
+
+Se a resposta só trouxer um número de protocolo, retome a pergunta sobre a data. Guarde a conversa e acompanhe também o painel do Full.
+
+## Por que a loja pode precisar emitir uma nota para receber os próprios produtos?
+
+Peça ao contador que confira a nota da remessa original, o estabelecimento que enviou os produtos e o centro de distribuição que os recebeu. Quando a operação segue a Portaria CAT 31/2019 de São Paulo (https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-CAT-31-de-2019.aspx), o artigo 6º atribui ao estabelecimento que depositou a mercadoria a emissão da nota fiscal eletrônica de entrada no retorno físico ao próprio estabelecimento.
+
+A Fazenda paulista (https://legislacao.fazenda.sp.gov.br/Paginas/RC34302_2026.aspx) esclarece que essa disciplina exige um operador logístico credenciado. Só o nome Full na tela não identifica o regime fiscal da operação. Confira o código da rejeição antes de atribuir a falha à inscrição suspensa.
+
+## O que aparece no cadastro de São Paulo?
+
+Consulte a inscrição estadual do estabelecimento envolvido no Cadesp (https://portal.fazenda.sp.gov.br/servicos/cadesp/). Compare a situação cadastral com a comunicação da Fazenda. Duas causas de suspensão levam a providências bem diferentes.
+
+Na suspensão por não localização (https://portal.fazenda.sp.gov.br/servicos/cadesp/Paginas/Restabelecimento-de-IE-suspensa-por-n%C3%A3o-localiza%C3%A7%C3%A3o.aspx), se a empresa continua no mesmo endereço, a orientação geral é pedir a reativação pelo sistema eletrônico da Fazenda, o SIPET. Se houve mudança ainda não comunicada, atualize o endereço pela Redesim antes de fazer o pedido no SIPET. Há instruções próprias para MEI e Inova Simples.
+
+Na suspensão por inatividade presumida (https://portal.fazenda.sp.gov.br/servicos/cadesp/Paginas/Reativa%C3%A7%C3%A3o-de-inscri%C3%A7%C3%A3o-SUSPENSA-por-inatividade-presumida.aspx), confira com o contador quais declarações ficaram pendentes e os períodos a regularizar. Para omissões de GIA ou EFD, a Fazenda informa que os três dias para reativação contam após o processamento das entregas. Para optantes do Simples, o guia orienta entregar o PGDAS dos períodos omitidos.
+
+Se a inscrição já aparece como inapta ou se a comunicação indica outro motivo, consulte o procedimento específico. Evite prometer ao Mercado Livre uma data de emissão que ainda depende da Fazenda.
+
+## E se a sexta-feira chegar antes da resposta?
+
+Se o prazo estiver próximo e a guarda das caixas continuar sem confirmação, procure orientação jurídica antes da data do aviso. Leve as notas da remessa, o relatório das unidades em risco, a rejeição da nota, os protocolos e o comprovante das providências fiscais já tomadas.
+
+Uma medida urgente pode ter como objetivo preservar aquele lote enquanto se resolve a retirada. O artigo 300 do Código de Processo Civil (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art300) exige elementos que indiquem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo. No exemplo, é importante mostrar ao mesmo tempo a data prevista para o descarte e a resposta que só chegaria depois dela.
+
+## Guias relacionados
+
+- Conta do Mercado Livre suspensa ou inabilitada sem explicação: o que fazer (https://rumosadv.com.br/artigos/conta-mercado-livre-suspensa-inabilitada-o-que-fazer/)
+
+- Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/mercado-livre-suspensao-integracao-bling/
 Atualizado em: 2026-12-13
 Resumo: Como cruzar a loja selecionada no Bling, os anúncios e o aviso do Mercado Livre para apurar uma suspensão próxima à integração.
@@ -14032,6 +14098,62 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A estrat
 
 ---
 
+URL: https://rumosadv.com.br/artigos/pix-contestado-med-loja-pagador-diferente/
+Atualizado em: 2026-12-14
+Resumo: Como ligar o Pix ao pedido quando uma pessoa paga e outra retira a mercadoria. Veja um exemplo de resposta ao banco e quando cabe contestar a devolução.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pix e vendas no comércio
+
+# O Pix veio em outro nome e foi contestado depois da retirada. Como a loja responde ao banco?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Confira no extrato se o banco bloqueou o valor ou se já devolveu o dinheiro. Pelo canal oficial, confirme o motivo, o prazo para responder e como enviar os documentos. Mostre qual pedido aquele Pix pagou, quem autorizou a retirada e o que a loja sabe sobre o pagador. Guarde o protocolo.
+
+Às 9h10, uma oficina aprova pelo WhatsApp o orçamento de um alternador. Às 9h18, a loja de autopeças recebe um Pix de R$ 860 em nome de uma pessoa física. Às 10h, um motoboy assina o recibo e leva a peça. Na manhã seguinte, o banco avisa que o Pix foi contestado e bloqueia o valor.
+
+Nesse exemplo fictício, a nota fiscal está em nome da oficina e o recibo tem a assinatura do motoboy. Onde aparece a pessoa que pagou?
+
+## Qual registro liga o Pix à encomenda?
+
+Volte à conversa entre a aprovação do orçamento e a retirada. Se a oficina enviou o comprovante, procure nele o ID da transação. Abra o comprovante do Pix recebido pelo aplicativo do banco da loja e compare os dois códigos. Se a loja vendeu duas peças de R$ 860 naquela manhã, o valor sozinho deixa dúvida sobre qual venda foi contestada.
+
+Guarde a mensagem em que a oficina indicou quem buscaria a peça e, se houver, a explicação sobre o pagamento em outro nome. Preserve as datas e os horários. O Itaú Empresas (https://www.itau.com.br/empresas/med) inclui pedidos, notas fiscais, conversas e comprovantes de entrega entre os registros que podem ajudar na análise.
+
+A assinatura do motoboy ajuda a demonstrar a retirada. Sozinha, ela não esclarece se o titular da conta autorizou o Pix.
+
+## Como explicar ao banco que o pagador é outra pessoa?
+
+A oficina enviou o comprovante e indicou o motoboy, mas não explicou de quem era a conta. Uma resposta possível seria a seguinte.
+
+“O Pix de R$ 860 recebido às 9h18 corresponde ao pedido 47. O ID da transação é o mesmo nos comprovantes da oficina e da loja. A oficina indicou o motoboy que retirou o alternador às 10h. A loja desconhece a relação entre o pagador e a oficina. Seguem o pedido, a conversa, os dois comprovantes do Pix, a nota e o recibo de retirada. Favor confirmar o recebimento dos documentos e informar o protocolo da análise.”
+
+## A entrega impede a devolução pelo MED?
+
+Depende do motivo da contestação. Se a oficina recebeu a peça com atraso e a discussão se resume a isso, há um desacordo comercial. Se o titular da conta diz que nunca autorizou o Pix, é preciso investigar como o pagamento ocorreu.
+
+Segundo o Banco Central (https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf#page=13), o mero desacordo comercial fica fora do Mecanismo Especial de Devolução do Pix (MED). O guia também exclui os recursos recebidos por terceiro de boa-fé. Imagine que alguém tenha enganado o pagador para que ele quitasse uma compra na loja. Nesse caso, é importante esclarecer se a loja participou do golpe ou se apenas vendeu a peça de boa-fé.
+
+## E se o dinheiro já saiu da conta?
+
+Localize no extrato a data da devolução. Se houver indícios de fraude do pagador para obter o dinheiro de volta, a loja pode contestar a devolução junto ao banco em até 80 dias contados da devolução (https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf#page=33). Essa forma de contestação exclui as devoluções por falha operacional.
+
+Se o dinheiro ainda está bloqueado, o prazo de 80 dias não se aplica à resposta da loja nessa etapa. Apresente os documentos desde já e observe o prazo informado pelo banco.
+
+Se o bloqueio alcançou outras vendas, identifique cada lançamento. Para avaliar a urgência de uma medida jurídica, leve também as faturas dos fornecedores que vencem primeiro e o cálculo de quanto faltará no caixa.
+
+## Guias relacionados
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+- Conta da empresa bloqueada pelo SISBAJUD: o que mudou em 2026 e o que fazer nos primeiros 5 dias (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/portfolio-meta-invadido-administradores-removidos/
 Atualizado em: 2026-12-13
 Resumo: Como reagir a cobranças desconhecidas, preservar registros de alterações e avaliar se dados de clientes foram atingidos.
@@ -14982,6 +15104,56 @@ Como ler a Circular de Oferta de Franquia (https://rumosadv.com.br/artigos/anali
 Devolução de imóvel comercial e prova da entrega (https://rumosadv.com.br/artigos/devolucao-imovel-comercial-multa-rescisoria-vistoria/)
 Assessoria jurídica empresarial (https://rumosadv.com.br/assessoria-empresarial/)
 Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/repasse-ifood-troca-conta-bancaria-nao-caiu/
+Atualizado em: 2026-12-14
+Resumo: O iFood já mostra a conta nova, mas o dinheiro não entrou. Veja como conferir o destino do repasse e o que pedir se o banco recusou o depósito.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasse do iFood a restaurantes
+
+# Troquei a conta bancária e o repasse do iFood não caiu. Qual registro pedir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Peça o detalhamento dos depósitos daquele repasse. Confira quando a troca de conta foi validada e quando o pagamento foi enviado ao banco. Se o iFood já tinha agendado o repasse antes da troca, o dinheiro pode ter seguido para a conta antiga. Se o banco recusou o depósito, peça o motivo e a nova previsão de pagamento.
+
+Na segunda-feira, o dono de uma pizzaria pede a troca de conta bancária na plataforma. Na terça, ele já vê o nome do banco novo no Portal do Parceiro. Chega a quarta-feira, data prevista para o repasse de R$ 2.400, e o extrato da conta nova continua zerado.
+
+Ele abre um chamado e recebe a confirmação de que o cadastro está atualizado. Ainda falta saber o que aconteceu com aqueles R$ 2.400.
+
+## Para qual conta foi o dinheiro daquela semana?
+
+Na área financeira do Portal do Parceiro, localize o período de vendas. Anote o valor líquido previsto e a data de pagamento do plano de recebimento da loja (https://parceiros.ifood.com.br/restaurante/como-funciona/pagamento). Um repasse pode chegar em mais de um depósito. Se a pizzaria encontrar um crédito de R$ 1.500 e outro de R$ 900, a soma bate. Falta conferir se os dois pertencem ao mesmo período.
+
+Segundo o guia financeiro do iFood para restaurantes, publicado em 2023 (https://blog-parceiros.ifood.com.br/wp-content/uploads/2023/05/faq-financeiro.pdf#page=5), um repasse que já constava como agendado quando a troca foi concluída segue para a conta anterior. Nesse estágio, o banco de destino pode ainda não aparecer na consulta do repasse. Guarde a confirmação da mudança e confira a data em que a plataforma terminou de validar a conta.
+
+## O portal mostra pagamento ou falha no depósito?
+
+Se consta como pago, abra o detalhe de cada depósito. Confira o banco e o final da conta. Peça o comprovante ou o identificador da transferência para que o banco de destino possa localizar o crédito. Se a conta antiga já estava encerrada, guarde também o comprovante de encerramento e peça ao banco que confirme se devolveu o valor e em que data.
+
+Se o depósito falhou, confira a titularidade, a agência, a conta e o dígito. O guia do iFood sobre depósitos (https://blog-parceiros.ifood.com.br/wp-content/uploads/2023/05/faq-financeiro.pdf#page=13) prevê nova tentativa após a falha. Peça a razão da recusa e confirme o destino e a data da nova tentativa no seu caso.
+
+## Como pedir uma resposta sobre o pagamento certo?
+
+Na situação da pizzaria, o dono poderia escrever pelo Portal do Parceiro.
+
+“O repasse de R$ 2.400 pelas vendas de 2 a 8 de novembro estava previsto para 2 de dezembro. A troca de conta foi confirmada em 1º de dezembro. Quando vocês enviaram o pagamento? Qual foi o banco de destino e qual o final da conta? Se houve devolução, qual foi o motivo e para quando ficou o novo depósito?”
+
+Guarde o protocolo e a resposta junto com o demonstrativo do período, a confirmação da troca e os extratos das datas envolvidas. Se precisar anexar uma imagem, oculte os dados de clientes e os lançamentos alheios ao pedido.
+
+Se o impasse continuar e o restaurante precisar cobrar o valor, esses registros ajudam a separar o que ainda falta pagar do que já entrou em outra conta. Se o atraso comprometeu o pagamento de um fornecedor, guarde a fatura com o vencimento e o comprovante de eventuais encargos.
+
+## Guias relacionados
+
+- Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse? (https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/)
+
+- Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -16871,6 +17043,58 @@ Sim. As mesmas regras e o mesmo caminho valem para o WhatsApp Business, e a Just
 - WhatsApp Business banido: atendimento (https://rumosadv.com.br/whatsapp-business-banido/)
 - Instagram ou WhatsApp Business do negócio suspenso: o que fazer (https://rumosadv.com.br/artigos/instagram-whatsapp-business-suspenso-empresa/)
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/whatsapp-business-api-modelo-pausado-conta-restrita/
+Atualizado em: 2026-12-14
+Resumo: Como distinguir um modelo pausado de uma conta restrita na API do WhatsApp Business, o que pedir ao provedor e onde conferir a decisão da Meta.
+
+Artigos (https://rumosadv.com.br/artigos/) · WhatsApp Business
+
+# WhatsApp Business via API falhou. A Meta restringiu a conta ou pausou um modelo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 14 de dezembro de 2026.
+
+Peça ao provedor o código e o texto completo do erro. Na API da Meta, o código 132015 indica que um modelo de mensagem foi pausado. Isso, por si só, não significa que a empresa perdeu o número. Se o aviso mencionar a conta, confira no painel da Meta quais envios foram restringidos e se há opção de pedir revisão.
+
+Imagine uma loja de móveis com doze entregas marcadas para amanhã. Às quatro da tarde, o sistema de atendimento avisa que nenhuma das confirmações saiu pelo WhatsApp. Cinco minutos depois, uma cliente pergunta se o caminhão chega antes do almoço. A vendedora responde pelo mesmo número e a cliente agradece.
+
+Se a vendedora conseguiu responder, por que as confirmações das entregas ficaram paradas?
+
+## Responder a uma mensagem e iniciar uma conversa
+
+A cliente acabou de escrever. Pelas regras do WhatsApp Business (https://whatsappbusiness.com/pt-br/policy/), cada mensagem do cliente abre uma janela de 24 horas em que a empresa pode responder pela plataforma sem usar um texto previamente aprovado. Fora dessa janela, o envio exige um modelo aprovado.
+
+Se as doze confirmações dependiam de um único modelo, vale começar por ele. Confira o nome e o idioma no Gerenciador do WhatsApp. Um modelo recusado na análise ou pausado depois da aprovação (https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview) fica indisponível para envio. Uma resposta manual entregue, porém, não descarta uma restrição que afete todos os modelos da empresa.
+
+## O provedor disse que a Meta bloqueou a conta. O que pedir por escrito?
+
+“As confirmações de entrega falharam às 16h, mas uma resposta manual chegou às 16h05. Vocês podem informar o código e a descrição do erro, o modelo usado e se receberam algum aviso de restrição da Meta? Se houver aviso, qual conta ele identifica e quais envios foram afetados?”
+
+Confira quem emitiu o código. Na tabela da Meta (https://developers.facebook.com/documentation/business-messaging/whatsapp/support/error-codes), 132015 indica modelo pausado. Já 131031 pode indicar restrição ou desativação da conta, mas também que a Meta não conseguiu conferir os dados da solicitação com os da conta. Se o código veio do provedor, consulte a documentação dele. A Twilio (https://www.twilio.com/docs/api/errors/63112), por exemplo, inclui entre as causas do erro 63112 uma pendência na verificação da empresa.
+
+## Onde contestar uma restrição da conta empresarial?
+
+A conta empresarial do WhatsApp pode aparecer nos registros do provedor pela sigla WABA. Peça o identificador e confira se é a mesma conta que aparece na central de suporte empresarial da Meta (https://business.facebook.com/business-support-home). Abra a infração indicada e guarde o aviso com a data, a regra citada e o alcance da restrição.
+
+Se a empresa discorda da decisão e a opção de revisão estiver disponível, apresente os documentos que respondem ao motivo indicado. A Meta esclarece (https://developers.facebook.com/documentation/business-messaging/whatsapp/policy-enforcement) que algumas restrições por spam não admitem recurso. Esse caminho é para a plataforma integrada ao sistema da empresa. O aviso de banimento exibido no aplicativo do celular exige uma análise própria.
+
+## E as entregas de amanhã?
+
+Use outro canal de contato combinado com os compradores para confirmar os horários. Anote quais entregas foram mantidas, quais precisaram ser remarcadas e quanto custou cada remarcação. Doze mensagens que falharam não equivalem a doze vendas perdidas.
+
+Para avaliar uma medida judicial urgente, reúna também o contrato com o provedor, os protocolos e a resposta da Meta, se houver. O art. 300 do Código de Processo Civil (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art300) exige elementos que indiquem a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo. Um erro de envio isolado não esclarece quem poderia corrigir o problema nem o que a empresa ainda corre o risco de perder.
+
+## Guias relacionados
+
+- WhatsApp Business banido: quais provas guardar e quando cabe liminar (https://rumosadv.com.br/artigos/whatsapp-business-banido-provas-tutela-urgencia/)
+
+- O suporte da Meta encerrou o chamado. O que ainda falta demonstrar? (https://rumosadv.com.br/artigos/meta-recurso-negado-suporte-encerrou-chamado/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
