@@ -5082,6 +5082,70 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/banco-bloqueou-conta-pj-folha-pagamento-72-horas/
+Atualizado em: 2026-12-15
+Resumo: O banco recebeu o arquivo, mas a empresa perdeu o acesso. Como verificar quais salários saíram e o que fazer antes de reenviar a folha.
+
+Artigos (https://rumosadv.com.br/artigos/) · Conta PJ e folha de pagamento
+
+# O banco bloqueou a conta PJ depois que enviei a folha. Preciso esperar 72 horas?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Peça agora a situação de cada pagamento. O prazo de até 72 horas do bloqueio cautelar do Pix se refere ao dinheiro recebido sob suspeita de fraude. Só a menção a esse prazo não explica por que a empresa perdeu o acesso à conta nem diz se os salários foram pagos. Reenviar a folha inteira pode duplicar uma parte dos pagamentos.
+
+Às quatro da tarde o financeiro mandou a folha. Às quatro e dez o aplicativo passou a exibir um aviso de bloqueio. O gerente disse que a conta estava em análise e pediu três dias. No grupo da equipe, um funcionário avisou que recebeu. Outro perguntou se o salário ainda cairia hoje.
+
+Antes que alguém mande o arquivo outra vez, vale abrir o comprovante que ficou salvo. Ele confirma o recebimento da remessa, o agendamento ou o pagamento? Essa diferença muda a decisão do financeiro.
+
+## O que as 72 horas têm a ver com a folha?
+
+O art. 39-B do Regulamento do Pix (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=1&tipo=Resolu%C3%A7%C3%A3o+BCB) prevê o bloqueio cautelar de recursos na conta de quem recebeu um Pix suspeito. A instituição avalia a operação por até 72 horas. O Banco Central, na página 11 do relatório de gestão do Pix (https://www.bcb.gov.br/content/estabilidadefinanceira/pix/relatorio_de_gestao_pix/relatorio_gestao_pix_2026.pdf#page=11), explica que, desde setembro de 2025, a medida também pode atingir pessoas jurídicas.
+
+Na folha, a empresa está tentando pagar. Pergunte ao banco se há um Pix recebido sob análise, se a restrição atinge um valor determinado ou se o problema está na autorização das saídas. O Banco Central distingue restrições administrativas de ordens judiciais (https://www.bcb.gov.br/meubc/faqs/p/motivo-de-bloqueio-de-contas). Se o banco mencionar um processo, peça o número e a identificação do juízo.
+
+## Qual arquivo confirma que o funcionário recebeu?
+
+Para quem envia a folha por arquivo, o banco pode devolver mais de uma resposta. No manual do Banco do Brasil para o padrão CNAB 240, página 36 (https://bb.com.br/docs/pub/emp/empl/dwn/PgtVer03BB.pdf#page=36), a prévia indica o que foi registrado ou rejeitado. O retorno de processamento informa os pagamentos efetivados. Até o começo do nome dos arquivos pode ser igual.
+
+Essa é uma referência do BB. Em outro banco, procure no contrato do serviço ou peça ao suporte o relatório equivalente. Se a empresa usa pagamentos avulsos, confira os comprovantes de execução e os lançamentos no extrato. Veja se ficou alguma etapa de autorização pendente.
+
+## Uma folha de R$ 30 mil com três respostas diferentes
+
+R$ 18 mil pagos. O retorno individual confirma a execução. Guarde os comprovantes e retire esses lançamentos de qualquer nova remessa.
+
+R$ 8 mil rejeitados em definitivo. Descubra a razão da recusa. Confirme que não haverá nova tentativa automática, corrija os dados e combine com o banco um meio autorizado para pagar essas pessoas.
+
+R$ 4 mil pendentes. Peça uma posição urgente sobre a execução ou o cancelamento de cada ordem. Se a tela só mostra “em processamento”, ainda existe risco de a ordem original ser cumprida.
+
+Ainda não há confirmação de pagamento para R$ 12 mil da folha. Desse total, só R$ 8 mil têm rejeição definitiva. É por isso que emitir um novo lote de R$ 12 mil pode pagar R$ 4 mil duas vezes.
+
+## O que pedir por escrito ao banco?
+
+“A empresa enviou a remessa de folha nº ___ em ___, às ___. Precisamos do retorno por lançamento e da confirmação de quais ordens ainda podem ser executadas. A restrição atingiu o acesso, o saldo ou a autorização de pagamentos? Qual canal a empresa pode usar hoje para consultar o lote e pagar as ordens recusadas? Peço o protocolo e o horário previsto para a próxima resposta.”
+
+Use o atendimento oficial da instituição. Reserve a relação nominal e os dados bancários dos empregados para o canal seguro indicado pelo banco. Registre o horário do bloqueio, a resposta do gerente e a última hora em que ainda é possível enviar pagamentos naquele dia.
+
+## A folha vence amanhã. Quando procurar ajuda?
+
+Confira a data efetiva de vencimento com o responsável pela folha. Para salário mensal, o art. 459, § 1º, da CLT (https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm) fixa como limite o quinto dia útil do mês seguinte ao trabalhado. Verifique também se existe prazo anterior aplicável à empresa. A análise de segurança do banco não concede automaticamente mais três dias ao empregador.
+
+Se o horário de pagamento está se esgotando, leve para análise o protocolo, a prova do saldo disponível antes da restrição, o vencimento, os retornos e o total ainda sem confirmação. O art. 300 do Código de Processo Civil (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm) exige elementos que mostrem a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo. A possibilidade de uma medida urgente depende dessas provas e do motivo da restrição.
+
+No exemplo, um pedido que se limitasse a liberar o saldo ainda deixaria a empresa sem saber o destino dos R$ 4 mil pendentes. Para fechar a folha, o financeiro também precisa da resposta sobre essas ordens.
+
+## Guias relacionados
+
+- Conta da empresa bloqueada pelo SISBAJUD: o que mudou em 2026 e o que fazer nos primeiros 5 dias (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
+
+- O Pix veio em outro nome e foi contestado depois da retirada. Como a loja responde ao banco? (https://rumosadv.com.br/artigos/pix-contestado-med-loja-pagador-diferente/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/banco-cobrando-avalista-documentos/
 Atualizado em: 2026-12-13
 Resumo: Cobrança contra avalista: veja quais documentos reunir e como distinguir aval, fiança e assinatura pela empresa antes de avaliar a defesa.
@@ -12782,6 +12846,72 @@ Material informativo. A orientação para um caso concreto depende dos documento
 
 ---
 
+URL: https://rumosadv.com.br/artigos/lucros-aprovados-antes-morte-socio-desconto-haveres/
+Atualizado em: 2026-12-15
+Resumo: Como conferir se os lucros aprovados antes da morte já entraram na conta dos haveres. Dois exemplos com o mesmo pagamento de R$ 12 mil.
+
+Artigos (https://rumosadv.com.br/artigos/) · Inventário de quotas e distribuição de lucros
+
+# A empresa pagou os lucros depois que meu pai morreu. Pode descontar dos haveres?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Peça a composição do valor oferecido pela empresa. Se a conta final já inclui o crédito de lucros e a empresa o pagou validamente ao espólio, esse pagamento pode ser abatido do total. Se o valor apresentado corresponde apenas às quotas, descontar dele os mesmos lucros pode reduzir indevidamente o que a família tem a receber.
+
+A família recebeu uma planilha de uma página. Na primeira linha, “haveres do sócio falecido, R$ 90 mil”. Na segunda, “valor já pago, R$ 12 mil”. Na última, “saldo para quitação, R$ 78 mil”. A subtração está certa. A dúvida é o que entrou na primeira linha.
+
+Antes de assinar o recibo, recupere a ata que aprovou a distribuição de lucros. Anote a data da decisão, o valor individual atribuído ao seu pai e a data prevista para o pagamento. Separe também o documento que mostra quando o dinheiro chegou e quem o recebeu.
+
+## O que aconteceu com as quotas depois da morte?
+
+Pelo art. 1.028 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), em regra, a morte do sócio leva à liquidação da quota. O contrato pode prever outra solução, os demais sócios podem optar pela dissolução da sociedade ou os herdeiros podem combinar com eles a substituição do falecido. Se os sucessores entraram na empresa, é preciso examinar os direitos que passaram a ter como sócios.
+
+Vamos considerar uma limitada em que a empresa continua com os demais sócios e a participação do falecido é liquidada. A família receberá o valor apurado por essa participação, os chamados haveres. O critério depende do contrato social e das regras aplicáveis, entre elas o art. 1.031 do Código Civil e o art. 606 do Código de Processo Civil (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm).
+
+## Três datas que mudam a leitura do extrato
+
+10 de março. Os sócios aprovaram em definitivo a distribuição. A ata destinou R$ 12 mil ao pai, com vencimento no fim do mês.
+
+20 de março. O pai faleceu. Na hipótese do exemplo, essa é a data de referência para apurar o que lhe era devido.
+
+30 de março. A empresa pagou os R$ 12 mil ao espólio. O recibo identifica a distribuição aprovada no dia 10.
+
+Na apuração judicial por morte, os arts. 605, I, e 608 do CPC (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm) tratam da data de resolução e da participação nos lucros declarados até então. Aqui a empresa tomou a decisão antes do falecimento. O dinheiro chegou dez dias depois. Olhar apenas a data do depósito levaria a família a confundir esse crédito com o resultado da atividade posterior à morte.
+
+## Quando ainda faltam R$ 90 mil?
+
+Na primeira hipótese, o cálculo das quotas já considerou, entre as dívidas da empresa, os lucros a pagar. Feita a avaliação, a participação do pai valeu R$ 90 mil. O crédito individual de R$ 12 mil estava em uma linha separada.
+
+Somando a participação e o crédito, o acerto era de R$ 102 mil. Como a empresa já pagou os R$ 12 mil, restam R$ 90 mil. Descontar outra vez esse pagamento do valor das quotas deixaria a família com R$ 12 mil a menos.
+
+## Quando os R$ 78 mil da planilha estão certos?
+
+Na segunda hipótese, a memória de cálculo mostra R$ 78 mil pelas quotas e R$ 12 mil pelos lucros. Os R$ 90 mil da primeira linha já eram a soma das duas verbas. Pagos os R$ 12 mil, restam R$ 78 mil. Nos dois exemplos, os valores são ilustrativos, sem atualização, juros ou efeitos tributários.
+
+Se a contabilidade não registrou a obrigação, peça ao contador que examine o efeito sobre a avaliação antes de somar ou descontar qualquer quantia. Para uma empresa que adote o CPC PME (R1), itens 2.39, 22.17 e 32.8 (https://www.cpc.org.br/Arquivos/Documentos/392_CPC_PMEeGlossario_R1_rev_25.pdf), importam a existência de obrigação na data de referência, o efeito da distribuição no patrimônio líquido e o momento da declaração. Uma proposta de distribuição ainda sujeita a aprovação exige outra análise.
+
+## E os lucros dos meses seguintes?
+
+No AREsp 2.882.565/SP, a Terceira Turma do STJ (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202500802683) examinou a pretensão de receber lucros posteriores à morte. Nas circunstâncias do julgamento, sem previsão contratual em sentido contrário, o tribunal afastou essa participação. O simples fato de a empresa levar meses para pagar os haveres não torna os sucessores participantes dos resultados de todo esse período. A correção monetária e os juros cabíveis são outra questão.
+
+## O que pedir antes de dar quitação?
+
+“Na proposta de R$ 90 mil, qual é o valor das quotas e qual é o valor dos lucros? Peço a decisão que aprovou a distribuição, a memória da avaliação na data do óbito e o trecho da contabilidade que mostra como foram registrados os lucros a pagar. Em qual dessas linhas vocês incluíram os R$ 12 mil já depositados?”
+
+Leve a resposta, o contrato social, o balanço usado na avaliação, o comprovante e a minuta de quitação para a análise do inventário. Se a empresa só enviou o extrato, ainda falta o documento que explica o cálculo. Para organizar essa etapa, consulte as orientações da Rumos sobre inventário em cartório em Campinas (https://rumosadv.com.br/inventario/).
+
+## Guias relacionados
+
+- Pediram uma declaração de haveres no inventário. Como conferir o valor das quotas da empresa? (https://rumosadv.com.br/artigos/inventario-declaracao-apuracao-haveres-quotas-socio-falecido/)
+
+- Meu pai vendia pela internet. Como pedir os extratos para o inventário antes da partilha? (https://rumosadv.com.br/artigos/inventario-extrato-banco-vendas-online-antes-partilha/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/marca-oposicao-inpi-manifestacao/
 Atualizado em: 2026-12-13
 Resumo: Recebeu oposição ao pedido de marca no INPI? Confira a publicação na RPI, o prazo de manifestação e os documentos para analisar os argumentos.
@@ -16172,6 +16302,68 @@ Certidão municipal de Campinas com pendências (https://rumosadv.com.br/artigos
 Exclusão do Simples por dívidas (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
 Atuação em dívida ativa e defesa fiscal (https://rumosadv.com.br/divida-ativa/)
 Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/socio-faleceu-banco-aprovacao-acesso-conta-pj/
+Atualizado em: 2026-12-15
+Resumo: O contrato permite que cada administrador assine sozinho, mas o aplicativo exige a aprovação do sócio falecido. Veja como pedir a troca do acesso.
+
+Artigos (https://rumosadv.com.br/artigos/) · Sociedade limitada e conta PJ
+
+# Meu sócio morreu e o banco ainda pede a aprovação dele. Como pagar a folha?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 15 de dezembro de 2026.
+
+Se você já era administrador e podia assinar sozinho, peça ao banco a revisão de seus poderes e a troca do usuário que aprova pagamentos. Apresente o ato registrado e informe quando a folha vence. A empresa precisa saber se o impedimento está no perfil de acesso, na regra de autorização do pagamento ou na própria conta.
+
+Você consegue entrar no aplicativo, consultar o saldo e preparar a folha. Na última tela, aparece uma instrução que era parte da rotina da empresa até a semana passada. Para concluir a operação, o outro sócio precisa aprová-la no celular dele.
+
+No contrato social, cada um dos dois administradores podia representar a empresa sozinho. No banco, um cadastrava as despesas e o outro liberava o dinheiro. Depois da morte do segundo sócio, a diferença entre essas duas regras passou a ameaçar o pagamento dos funcionários.
+
+## Quem assina pela empresa hoje?
+
+Comece pela cláusula de administração do contrato social e confira as alterações posteriores. Procure também um eventual ato de nomeação em separado. Os arts. 47, 49-A e 1.060 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) ajudam a distinguir o patrimônio da empresa e os poderes das pessoas que a representam.
+
+Procure as expressões “isoladamente” e “em conjunto”. Em seguida, leia até o fim da cláusula. Pode haver uma exceção para movimentação bancária, operações acima de certo valor ou atos que exigem duas assinaturas. Verifique também o prazo do mandato e o que o contrato prevê para a morte de um sócio.
+
+Para uma limitada registrada na Junta Comercial de São Paulo, é possível pedir a certidão de inteiro teor do ato arquivado na Jucesp (https://servicos.sp.gov.br/fcarta/b8ab1425-bd9b-442f-aad3-0d404473ad1a). Se a nomeação foi feita em documento separado, identifique esse arquivamento. A cópia da primeira versão do contrato pode deixar de fora justamente a mudança que interessa.
+
+## Consigo preparar um Pix. Por que não consigo concluir?
+
+O banco pode ter níveis de acesso diferentes para os usuários da mesma empresa. O PagBank, por exemplo, descreve a função de solicitante (https://faq.pagbank.com.br/duvida/o-que-e-um-usuario-adicional/1050). Quem tem essa permissão prepara a transação e a encaminha para aprovação. Por isso, ver o saldo e preencher a ordem ainda deixa uma pergunta em aberto. Quem ficou habilitado a liberar o dinheiro?
+
+Peça ao banco que confira o cadastro dos representantes, o perfil de cada usuário ativo, os limites de valor e a regra de aprovação da folha. Pergunte se existe alguma restrição adicional sobre o saldo. Não tente entrar com a senha, o telefone ou o código de autenticação do falecido.
+
+## O banco pode pedir documentos do inventário?
+
+Confira o procedimento específico da instituição. No C6 Empresas, a orientação para a morte do usuário principal (https://www.c6bank.com.br/blog/troca-de-master-c6-empresas) prevê que um sócio administrador ou familiar pode solicitar a atualização. Entre os documentos indicados estão ordem judicial ou inventário, certidão de óbito, contrato social atualizado e identificação do solicitante. Poder encaminhar o pedido é diferente de receber autorização para movimentar a conta.
+
+Tanto na Resolução 4.753 sobre contas de depósitos, art. 2º, § 4º (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_P.pdf) quanto na Resolução BCB 96 sobre contas de pagamento, art. 4º, § 4º (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=96&tipo=Resolu%C3%A7%C3%A3o+BCB), a instituição tem o dever de manter atualizadas as informações do titular e dos representantes. A conferência depende dos documentos. Não há nesses dispositivos uma garantia de liberação no mesmo dia.
+
+## O que pedir ao gerente se o vencimento é amanhã?
+
+“Sou administrador da empresa e a cláusula ___ do ato registrado em ___ prevê assinatura individual. O sistema encaminha a aprovação ao outro administrador, que faleceu. A folha de R$ ___ vence em ___. Peço que confirmem se meu cadastro está atualizado, qual regra impede a aprovação e como habilitar um novo acesso em meu nome. Existe outro canal autorizado para pagar a folha a tempo? Se falta algum documento, peço a indicação por escrito e o protocolo.”
+
+Se o arquivo já foi transmitido, anote o número da remessa e confirme quais pagamentos ainda podem sair. Um lote que ficou à espera de autorização pode continuar na fila depois da troca de perfil. Antes de mandar outro, confira o destino do primeiro.
+
+## Também preciso mudar o responsável pelo CNPJ?
+
+Confira quem consta na Receita. Para uma limitada ativa em que o falecido era o responsável perante o CNPJ e havia mais de um sócio administrador no último ato registrado, a Receita Federal orienta usar o evento 202 (https://www.gov.br/receitafederal/pt-br/canais_atendimento/atendimento-virtual/ecac-falecidos/pj) para indicar o novo representante. Se o falecido era o único administrador, a orientação é designar outro perante o órgão de registro. A atualização na Receita não habilita, por si só, o aplicativo bancário.
+
+Se o contrato exigia duas assinaturas ou você era sócio sem poderes de administração, o caminho muda. Leve o ato registrado, a cláusula de sucessão e a resposta do banco para avaliar quem pode deliberar e como regularizar a representação da empresa. Havendo risco imediato para a folha, reúna também a prova do prazo e do impedimento.
+
+Se o problema está em saber quem pode assinar pela sociedade, veja como funciona o atendimento em direito societário da Rumos em Campinas (https://rumosadv.com.br/societario/). Para o primeiro contato, descreva a regra de assinatura e a mensagem exibida pelo banco. Preserve os dados dos empregados.
+
+## Guias relacionados
+
+- Meu pai era o único sócio da empresa e faleceu. Como regularizar a assinatura antes da partilha? (https://rumosadv.com.br/artigos/socio-unico-faleceu-procuracao-digital-administrador-ltda/)
+
+- Pediram uma declaração de haveres no inventário. Como conferir o valor das quotas da empresa? (https://rumosadv.com.br/artigos/inventario-declaracao-apuracao-haveres-quotas-socio-falecido/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
