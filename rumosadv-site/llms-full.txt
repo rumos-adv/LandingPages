@@ -14749,6 +14749,81 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/pagbank-saldo-bloqueado-venda-maquininha-ou-transferencia/
+Atualizado em: 2026-12-16
+Resumo: Aprenda a conferir se o bloqueio surgiu antes ou depois do crédito da venda, localizar um pedido de documentos e cobrar uma resposta sobre o valor que falta.
+
+Artigos (https://rumosadv.com.br/artigos/) · Recebíveis de cartão
+
+# O PagBank mostra saldo bloqueado. Foi a venda na maquininha ou a transferência?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026.
+
+Abra o extrato financeiro da venda e o extrato da conta. Se o valor líquido entrou e só ficou indisponível depois do pedido de transferência, comece pela saída do dinheiro. Se a venda nem chegou ao saldo disponível, confira a data prevista para receber e se há uma solicitação de documentos para aquela operação.
+
+Às cinco da tarde, a gerente da loja manda uma foto da tela para o dono. Aparecem R$ 4.800 bloqueados. De manhã, ele tinha pedido a transferência de R$ 4.800 para pagar um fornecedor. Antes de ligar para o cliente que passou o cartão, vale descobrir em que momento o dinheiro parou.
+
+## O que mostram os dois extratos?
+
+No extrato financeiro do PagBank, procure a transação pelo código da venda. Em A receber, confira o valor bruto, o desconto e o líquido previsto. Em Disponível, verifique se houve liquidação. No extrato da conta, procure o crédito e, depois dele, a movimentação de saída.
+
+O PagBank informa que o bloco Bloqueado pode incluir uma venda em análise, um valor solicitado para saque que aguarda transferência ou até uma taxa em processo de liquidação. A palavra sozinha deixa aberta a dúvida sobre qual operação está pendente.
+
+## Duas linhas de R$ 4.800 significam dois bloqueios?
+
+Considere uma venda de R$ 5.000 com R$ 200 de desconto, em um exemplo hipotético. O recebimento líquido foi de R$ 4.800. No dia previsto, a conta mostra o crédito às 9h e uma solicitação de transferência de R$ 4.800 às 9h15. O banco de destino ainda não registrou a entrada.
+
+Se o histórico confirmar que o valor bloqueado corresponde à saída das 9h15, a diferença a esclarecer é de R$ 4.800. Somar a venda do primeiro extrato ao bloqueio do segundo duplicaria o valor em discussão.
+
+Dois lançamentos de mesmo valor também podem pertencer a operações diferentes. Confira os códigos, a sequência dos horários e o saldo antes e depois de cada movimento. Quando vários pedidos chegam juntos em um crédito, guarde a composição do lote.
+
+## E se a conta de destino for de outra pessoa?
+
+Confira a titularidade do destino e se era a primeira transferência para aquela conta. O PagBank distingue a compensação de uma transferência da verificação de dados que pode ocorrer no primeiro envio para outra titularidade. Se a empresa costuma transferir da conta PJ para a conta pessoal do sócio, registre qual delas foi indicada naquele dia.
+
+Antes de mandar o dinheiro de novo, confira se a primeira ordem está pendente, foi devolvida ou foi concluída. Se constar como concluída, obtenha o comprovante com o identificador e peça a conferência no destino. Se ninguém da empresa reconhece a saída, procure imediatamente o canal de segurança da instituição.
+
+## Onde vejo se falta comprovar a venda?
+
+Para uma transação pendente de documentação, o PagBank orienta entrar no site oficial, validar o acesso pelo aplicativo e abrir Configurações → Documentos → Documentos para verificação de transações → Ver solicitações de documentos. Leia qual venda está indicada e quais informações foram solicitadas.
+
+Confira se o recibo está legível e se a descrição dos itens, a quantidade e o total batem com a operação. Use o ambiente autenticado para encaminhar os documentos solicitados e salve a confirmação. Se o recibo original não contém algum dado exigido, peça orientação sobre uma alternativa. Preserve o original.
+
+O prazo de até três dias úteis informado nessa página de ajuda diz respeito à análise documental daquele procedimento. Uma disputa aberta pelo titular do cartão segue outro caminho. Veja como conferir a contestação de uma compra já entregue (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/).
+
+## Como perguntar sem receber de volta apenas “saldo em análise”?
+
+“A venda de R$ 5.000 gerou um crédito líquido de R$ 4.800 às 9h. Às 9h15 solicitei a transferência. O extrato ainda mostra R$ 4.800 bloqueados. O bloqueio está vinculado ao código da venda ou à ordem de transferência? Qual é a pendência, qual o prazo para a próxima resposta e onde acompanho o pedido?”
+
+Adapte os valores ao extrato e informe os códigos pelo canal oficial. Se o atendimento mencionar uma ordem judicial, peça os dados do processo e do juízo. Se a explicação for uma retenção contratual, solicite a cláusula, a data da ocorrência e o cálculo do valor abrangido.
+
+## O fornecedor pode parar as entregas amanhã. O que guardar hoje?
+
+Além dos dois extratos e do protocolo, separe a cobrança com o vencimento, a mensagem que condiciona o próximo carregamento ao pagamento e os pedidos que dependem desse material. Se só uma parte do saldo está indisponível, apure quanto falta para pagar o fornecedor.
+
+Esses documentos ajudam a avaliar a urgência e o alcance de uma eventual medida. O art. 300 do Código de Processo Civil exige elementos que indiquem a probabilidade do direito e o perigo de dano ou risco ao resultado útil do processo. Uma tela com o saldo, isoladamente, deixa boa parte dessa história de fora.
+
+Para entender o atendimento sobre dinheiro retido (https://rumosadv.com.br/dinheiro-retido/), basta situar a operação, a data e a resposta recebida. No primeiro contato, preserve os dados do comprador e não envie senhas nem códigos de acesso.
+
+## Fontes para consulta
+
+- PagBank, os três blocos do extrato financeiro (https://faq.pagbank.com.br/duvida/o-que-significam-os-blocos-a-receber-disponivel-e-bloqueado-em-meu-extrato-financeiro/1821)
+- PagBank, motivos de bloqueio de saldo na conta (https://faq.pagbank.com.br/duvida/o-que-e-saldo-bloqueado-na-minha-conta-do-pagseguro/361)
+- PagBank, documentos e análise de uma transação (https://faq.pagbank.com.br/duvida/como-enviar-documento-para-desbloqueio-de-saldo/867)
+- Código de Processo Civil, art. 300 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Guias relacionados
+
+- O repasse da maquininha foi para outro banco (https://rumosadv.com.br/artigos/repasse-maquininha-outro-banco-contrato-desconhecido/)
+- A antecipação foi cancelada e os descontos continuam (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/)
+- Quando as vendas novas cobrem uma dívida anterior (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/paguei-divida-empresa-cobrar-outro-avalista/
 Atualizado em: 2026-12-15
 Resumo: Dois sócios deram aval e só um pagou o banco. Veja como calcular o reembolso e se os juros do empréstimo pessoal entram na divisão.
