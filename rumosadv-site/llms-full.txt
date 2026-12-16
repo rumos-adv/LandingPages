@@ -4901,6 +4901,8 @@ Antes de colher votos, confira o que falta decidir.
 
 No exemplo dos R$ 96 mil, usar R$ 24 mil de uma reserva autorizada deixa R$ 72 mil para arrecadar. Em seis parcelas, são R$ 12 mil por mês para o condomínio inteiro. Para chegar ao boleto de uma unidade, é preciso conferir a regra de rateio. Dividir pelo número de apartamentos pode dar uma resposta errada.
 
+Uma dúvida diferente surge quando a obra já foi aprovada e o fornecedor aumenta o preço depois de começar. Veja o que o síndico pode autorizar se o aditivo ultrapassar o limite da ata (https://rumosadv.com.br/artigos/sindico-aditivo-obra-acima-orcamento-assembleia-campinas/).
+
 ## A infiltração permite contratar imediatamente?
 
 Um relatório técnico pode indicar desde uma manutenção programável até uma intervenção que não admite espera. Peça que ele separe as medidas urgentes do serviço completo e indique o risco de adiar cada etapa.
@@ -5070,6 +5072,84 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. O escopo
 - Código Civil (Lei nº 10.406/2002) (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), arts. 421 e 422.
 
 - Lei Geral de Proteção de Dados (Lei nº 13.709/2018) (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm).
+
+---
+
+URL: https://rumosadv.com.br/artigos/avalista-banco-recebeu-vendas-maquininha-abatimento-divida/
+Atualizado em: 2026-12-16
+Resumo: Compare a agenda de recebíveis, a liquidação e a planilha do empréstimo para saber quanto das vendas foi usado na dívida cobrada da empresa e do avalista.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito bancário empresarial em Campinas
+
+# O banco recebeu as vendas da maquininha e ainda cobra o avalista. Onde está o abatimento?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+Procure o lançamento de amortização na evolução da dívida. A agenda da maquininha mostra quais vendas ficaram vinculadas. O extrato de liquidação mostra para onde o dinheiro foi. A planilha do empréstimo deve permitir conferir quanto o banco aplicou naquela operação e qual saldo ficou por pagar.
+
+O banco pede R$ 70 mil ao avalista. O financeiro abre a agenda de cartão e encontra R$ 18 mil em garantia. O sócio faz a conta de cabeça e diz que só pode estar devendo R$ 52 mil. Para saber se ele tem razão, é preciso acompanhar o caminho desses R$ 18 mil.
+
+## Quanto dos R$ 18 mil já poderia ter reduzido a dívida?
+
+Considere que os R$ 70 mil eram o saldo antes das vendas. Para acompanhar só o efeito dos repasses, deixe os juros e os demais lançamentos de lado por um instante.
+
+- R$ 7 mil são vendas que ainda vão vencer. Estão vinculadas, mas o dinheiro ainda não foi pago.
+- R$ 11 mil chegaram à instituição indicada no contrato. Desse total, R$ 3 mil foram liberados para a conta da loja.
+- R$ 8 mil aparecem como amortização daquele empréstimo.
+
+Nesse cenário, o saldo cai para R$ 62 mil. Se o documento de cobrança ainda mostra R$ 70 mil, confira quando foi elaborado. Pode ser uma posição anterior ao abatimento. Se a planilha de R$ 70 mil já incluía o pagamento, descontar R$ 8 mil outra vez também seria um erro.
+
+## Qual data comparar quando os extratos não fecham?
+
+Escolha uma data de corte e anote, para cada valor, o vencimento da venda, o dia em que a credenciadora liquidou o recebível, a instituição de destino e o dia em que houve lançamento no empréstimo. O valor bruto das vendas pode incluir taxas e ajustes. Faça a comparação pelos valores líquidos identificados.
+
+Se a planilha consolida mais de um contrato, localize o número da operação garantida pelo avalista. Pode haver uma parcela debitada em conta, uma antecipação de cartão e um pagamento voluntário na mesma semana. A proximidade das datas não mostra a qual dívida cada um foi destinado.
+
+## O banco tem dois dias úteis para abater tudo?
+
+Há uma regra específica para os recursos de antecipação pós-contratada previstos no art. 4º, V e § 4º, da Resolução CMN 4.734. Até o limite do saldo devedor, a instituição financeira pode retê-los por até dois dias úteis. Depois, deve liberá-los ao recebedor ou usá-los para amortizar o saldo devedor.
+
+Essa regra tem duas saídas possíveis e um campo de aplicação definido. Não conte dois dias da compra do consumidor para exigir o abatimento de todas as vendas futuras. Na liquidação normal, confira as condições contratuais de liberação e a natureza do lançamento.
+
+Se a loja já pagou parte do empréstimo e o problema é o montante que ainda aparece vinculado, há outra conta a conferir. Veja como apurar eventual excesso na garantia de recebíveis (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-recebiveis-apos-amortizacao/).
+
+## O que pedir se o banco só enviou o total para quitar?
+
+Se a cobrança tem por base uma Cédula de Crédito Bancário, identifique a cédula, os aditivos e a data-base. O art. 28 da Lei 10.931 prevê a demonstração do saldo por planilha de cálculo ou extratos, conforme o caso. Nos créditos em conta corrente descritos no § 2º, II, a discriminação abrange, entre outros itens, utilização do limite, amortizações e encargos por período.
+
+Uma solicitação possível, pelo canal oficial da empresa, é a seguinte.
+
+“O extrato registra R$ 11 mil liquidados, dos quais R$ 3 mil voltaram à conta. Em que data e em qual contrato entraram os R$ 8 mil restantes? Peço a evolução da operação, com o saldo antes e depois do lançamento, a parcela destinada a encargos e o valor da dívida na data da cobrança.”
+
+## O avalista ainda pode ser cobrado se a empresa já transferiu as vendas ao banco?
+
+A entrega de recebíveis em garantia, por si só, não comprova a quitação. Se houve amortização, o valor aplicado deve ser considerado ao apurar o saldo da obrigação. Para avaliar o que o avalista garantiu, confronte o título que ele assinou com aquele que o banco está cobrando. Verifique também se houve liberação expressa, substituição ou nova operação.
+
+Se o sócio deixou a empresa e outra pessoa assinou o acordo, veja como comparar o aval original e o aditivo posterior à saída (https://rumosadv.com.br/artigos/ex-socio-aval-renegociacao-banco-aditivo-sem-assinatura/). A empresa e o ex-sócio podem ter interesses diferentes ao discutir a conta.
+
+## Recebi uma citação. Posso esperar a resposta da agência?
+
+A solicitação ao gerente, por si só, não suspende o prazo de defesa. Preserve a citação e os autos recebidos, inclusive a planilha juntada pelo banco. A resposta que importa pode estar em uma data diferente daquela da proposta de quitação.
+
+Nos embargos à execução, se o fundamento for a cobrança de quantia superior à do título, o art. 917, §§ 3º e 4º, do CPC exige indicar o valor entendido como correto e apresentar cálculo discriminado e atualizado. A falta desses elementos pode levar à rejeição dos embargos quando esse for o único fundamento ou impedir o exame do excesso quando houver outros fundamentos.
+
+Para uma análise bancária e empresarial em Campinas (https://rumosadv.com.br/contato/), identifique quem recebeu a cobrança, a data e se já existe processo. O primeiro trabalho é localizar a diferença e preservar o prazo aplicável, mesmo que algum extrato ainda esteja pendente.
+
+## Fontes para consulta
+
+- Resolução CMN 4.734/2019, arts. 2º, 4º e 7º, texto consolidado (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
+- Lei 10.931/2004, arts. 28, 29 e 44, Cédula de Crédito Bancário (https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931compilado.htm)
+- Código de Processo Civil, arts. 915 e 917, especialmente §§ 3º e 4º do art. 917 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+## Guias relacionados
+
+- Como identificar o contrato que levou os repasses a outra instituição (https://rumosadv.com.br/artigos/repasse-maquininha-outro-banco-contrato-desconhecido/)
+- Um avalista pagou a dívida sozinho. O que pode cobrar do outro? (https://rumosadv.com.br/artigos/paguei-divida-empresa-cobrar-outro-avalista/)
+- Citação do banco e prazos de defesa (https://rumosadv.com.br/artigos/citacao-execucao-banco-prazos/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -6052,13 +6132,13 @@ Material informativo. A orientação para um caso concreto depende dos documento
 ---
 
 URL: https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/
-Atualizado em: 2026-12-13
+Atualizado em: 2026-12-16
 Resumo: O que enviar se o titular do cartão desconhece a compra, o presente foi para outro endereço ou a loja já devolveu o dinheiro.
 
 Comércio eletrônico (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
 # Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 13 de dezembro de 2026
+Publicado em 13 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 O rastreio mostra que a encomenda chegou. A contestação diz que o titular do cartão não fez a compra. Se a loja responder só com a foto da entrega, continuará faltando a informação que motivou a disputa. Abra o aviso completo e confira o motivo, a transação e o prazo indicado pela plataforma.
 
@@ -6078,6 +6158,8 @@ Monte um arquivo curto que permita seguir a venda do pedido até a entrega. Use 
 - Produto não recebido. Ligue o código de rastreio à nota e ao pedido. Inclua o destino informado, a confirmação da transportadora e o registro de recebimento disponível.
 - Produto diferente do anunciado. Guarde a oferta que valia no dia, a variação escolhida, o item enviado e a conversa sobre troca ou devolução.
 - Estorno já realizado. Informe o identificador do reembolso, o valor e a data. Se o pedido tinha vários itens, mostre exatamente qual deles foi reembolsado.
+
+Se o rastreio nem chegou a mostrar a saída do depósito, comece pelo primeiro registro. No Mercado Livre, veja como comparar o romaneio da coleta com a etiqueta do pedido (https://rumosadv.com.br/artigos/mercado-livre-coleta-pacote-fora-romaneio-atraso/). A prova da saída ainda precisa ser ligada à entrega no destino.
 
 ## O cliente diz que retirou a contestação. Posso encerrar o chamado?
 
@@ -9886,6 +9968,8 @@ A diferença de R$ 110 mil pode incluir encargos, dinheiro novo ou outras opera�
 
 No exemplo, o documento decisivo pode ser um demonstrativo que separe o saldo do empréstimo antigo de uma quantia adicional que entrou no caixa da empresa depois da venda das quotas.
 
+Se o banco também ficou com as vendas no cartão, peça a movimentação da dívida no período. É possível conferir se os repasses reduziram o valor cobrado do avalista (https://rumosadv.com.br/artigos/avalista-banco-recebeu-vendas-maquininha-abatimento-divida/) antes de discutir o novo acordo.
+
 ## Não assinei o aditivo. Posso desconsiderar a cobrança?
 
 Não é prudente. O banco pode estar cobrando a obrigação original, ainda que a empresa tenha negociado novas condições. Também pode estar incluindo valores que precisam ser examinados separadamente. Peça a identificação do documento que, segundo o banco, vincula sua assinatura ao saldo exigido.
@@ -13373,7 +13457,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/maquininha-garantia-excesso-recebiveis-apos-amortizacao/
-Atualizado em: 2026-12-15
+Atualizado em: 2026-12-16
 Resumo: Aprenda a conferir o teto da garantia depois de uma amortização, calcular o excesso e pedir a liberação das vendas de cartão ao banco.
 
 Artigos (https://rumosadv.com.br/artigos/) · Recebíveis de cartão
@@ -13382,7 +13466,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Recebíveis de cartão
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 15 de dezembro de 2026.
+Publicado em 15 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Compare três valores da mesma data. Quanto custa quitar o empréstimo hoje, qual é o teto da garantia sobre vendas já feitas e quanto dessas vendas continua vinculado ao contrato? A empresa pode pedir a liberação do excesso antes de terminar de pagar a dívida.
 
@@ -13397,6 +13481,8 @@ Um contrato pode alcançar vendas que a loja ainda vai fazer. Aqui, o que intere
 Peça a posição por data de pagamento à instituição financeira autorizada a consultar os recebíveis. O art. 7º prevê a separação entre os valores já negociados ou dados em garantia e os que ainda estão livres para negociação. Dentro do primeiro grupo, identifique o banco, o contrato e as vendas comprometidas com aquela operação.
 
 É possível que parte dos R$ 46 mil já tenha sido antecipada ou garanta outra dívida. Separe essas parcelas antes de comparar o que ficou preso ao capital de giro.
+
+A venda pela internet também merece conferência. Se o lojista deixou de conseguir adiantar os pagamentos no cartão, veja como relacionar a antecipação da Shopee ao contrato de capital de giro (https://rumosadv.com.br/artigos/shopee-antecipacao-venda-cartao-emprestimo-garantia/).
 
 ## Quando há R$ 6 mil a liberar
 
@@ -13421,6 +13507,8 @@ Já no empréstimo parcelado, o contrato pode fixar um teto inferior ao saldo. C
 Anexe o comprovante, o saldo para quitação e a posição da agenda com data e hora. Depois, confira os vencimentos mais próximos. A liberação da garantia deixa a venda livre desse vínculo. O crédito na conta continua seguindo a data de pagamento da venda, salvo outra operação.
 
 Se o dinheiro já saiu da agenda para pagar o banco, a pergunta muda. Use a conferência dos repasses de cartão (https://rumosadv.com.br/ferramentas/capital-giro-recebiveis-cartao/) para verificar quanto entrou no caixa e quanto abateu a dívida. Valores que ainda estão só em garantia ficam fora dessa soma.
+
+Quando parte do dinheiro já chegou ao banco, a pergunta passa a ser outra. Onde o abatimento aparece na dívida cobrada do avalista? (https://rumosadv.com.br/artigos/avalista-banco-recebeu-vendas-maquininha-abatimento-divida/)
 
 ## Guias relacionados
 
@@ -13538,6 +13626,8 @@ O Mercado Pago descreve uma situação específica para vendas antecipadas na ma
 A política da Hotmart traz outro exemplo. No procedimento de reembolso do item 3.6, se o criador ou coprodutor não se manifestar no prazo de cinco dias corridos após a comunicação da reclamação, a plataforma pode reembolsar o comprador e deduzir a quantia do saldo existente ou futuro. Confira a data da comunicação, o tipo de produto e se a resposta ficou registrada.
 
 Guarde a versão dos termos aplicável à venda. Uma explicação sobre a maquininha não esclarece, sozinha, as regras de uma loja virtual.
+
+Se o dinheiro nem chegou a entrar e a loja só perdeu a possibilidade de adiantar uma venda, a conferência começa em outro lugar. Veja como verificar se uma garantia bancária afetou a antecipação na Shopee (https://rumosadv.com.br/artigos/shopee-antecipacao-venda-cartao-emprestimo-garantia/).
 
 ## A dívida é de uma loja e o desconto apareceu em outra. O que conferir?
 
@@ -13806,6 +13896,83 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/mercado-livre-coleta-pacote-fora-romaneio-atraso/
+Atualizado em: 2026-12-16
+Resumo: O que comparar no romaneio, na etiqueta e no histórico da venda se o motorista levou os volumes e um pedido ficou sem registro ou afetou a reputação da loja.
+
+Artigos (https://rumosadv.com.br/artigos/) · Mercado Livre e logística
+
+# A coleta do Mercado Livre levou os pacotes, mas uma venda aparece atrasada. Como provar o despacho?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+Localize o comprovante enviado ao administrador da conta e compare os volumes do romaneio com as etiquetas dos pedidos que saíram. A quantidade total ajuda a conferir a coleta. Para discutir o atraso de uma venda específica, procure também o registro de leitura da etiqueta daquele envio.
+
+Às 15h40, a expedição separou 40 caixas. O motorista passou, o espaço ficou vazio e o comprovante chegou por e-mail. No fim do dia, a loja viu uma venda marcada como atrasada. Na manhã seguinte, o gerente precisava descobrir qual das 40 caixas era a daquele comprador.
+
+## O romaneio mostra 39 pacotes. Como identificar o que falta?
+
+O romaneio é o comprovante do lote entregue à coleta. Na modalidade Envios Coleta, o Mercado Livre informa que o administrador recebe o comprovante por e-mail e que o documento também indica os pacotes que ficaram de fora e o motivo informado.
+
+Confira se as 40 caixas estavam previstas para a mesma viagem. Separe a lista da expedição, o documento recebido e o detalhe da venda. Se o envio aparece como recusado, registre o motivo e confira onde está a mercadoria antes de mandar outra unidade.
+
+Uma etiqueta gerada mostra que a loja preparou um envio. A leitura da etiqueta no momento da coleta ajuda a demonstrar a passagem do volume à etapa seguinte.
+
+## E se o comprovante também mostrar 40?
+
+Quarenta volumes podem incluir uma caixa da coleta seguinte e deixar de fora uma das previstas para hoje. Compare os identificadores de envio, sobretudo quando houve troca de turno, reimpressão de etiqueta ou mais de uma passagem pelo depósito.
+
+Peça ao suporte o horário de leitura da etiqueta do pedido questionado. Se a empresa usa um sistema de gestão, guarde a exportação original da expedição. Imagens do depósito podem ajudar a conferir o horário, mas uma gravação que só mostra caixas iguais dificilmente identifica o pedido sozinha.
+
+## Foi atraso da loja ou da transportadora?
+
+Monte a sequência com quatro horários. Primeiro, o limite de despacho indicado para aquela venda. Depois, a chegada do motorista, a leitura da etiqueta e o primeiro registro posterior no rastreio.
+
+Se a etiqueta foi lida antes do limite e a atualização seguinte só apareceu no outro dia, a pergunta é qual evento serviu para calcular o atraso. Se o motorista chegou depois da janela indicada, guarde a programação prevista e a confirmação efetiva. Se não houve leitura, peça que verifiquem a divergência entre a expedição e a coleta.
+
+Esse roteiro considera a coleta que passa no estabelecimento. A entrega em agência e a operação em que o estoque já está no centro de distribuição têm registros próprios. Confira a modalidade atribuída à venda antes de trocar o local de despacho.
+
+## O que escrever para pedir a revisão da reputação?
+
+Se a coleta não levou todos os pacotes, a orientação oficial é entrar em Vendas, selecionar uma venda afetada e procurar em Preciso de ajuda a opção sobre pacotes que a coleta não levou. Se a caixa saiu fisicamente e falta a leitura, informe essa diferença no atendimento da venda.
+
+“O limite de despacho era 16h. O comprovante registra a coleta às 15h40. O pacote saiu com o lote, mas o pedido continua marcado como atrasado. Podem verificar se a etiqueta deste envio foi lida, em qual horário e qual evento afetou minha reputação? Preciso também da orientação sobre a localização do pacote.”
+
+Substitua os horários pelos registros da loja. Se a saída física também estiver em dúvida, diga isso. Salve o protocolo e confira no detalhe do pedido se houve correção. Uma reclamação registrada e uma revisão concluída são etapas distintas.
+
+## A reputação voltou ao normal. O dinheiro da venda também voltou?
+
+Abra o extrato da venda e procure a data prevista para liberação, eventual cancelamento ou reembolso e o valor líquido. A correção do indicador de atraso não comprova que o pedido foi pago.
+
+Se a plataforma informou reembolso, confira se a reserva anterior foi baixada ou se houve um segundo desconto (https://rumosadv.com.br/artigos/mercado-pago-saldo-bloqueado-reembolso-desconto-duplo/). Se o problema for uma contestação no cartão, o comprador pode estar discutindo a entrega ou a autorização da compra. O romaneio da coleta não identifica quem recebeu a encomenda no destino.
+
+## O que a expedição pode mudar na próxima coleta?
+
+Antes de confirmar o resumo apresentado no encerramento da coleta, confira a quantidade, veja se algum pacote ficou de fora e peça a correção ao motorista quando necessário. Assim que o comprovante chegar, a pessoa responsável pela conta deve garantir que a expedição tenha acesso ao documento, sem dividir senhas.
+
+Se o problema se repetir, guarde uma linha por envio com a data, o prazo, o registro da coleta, o protocolo e o efeito financeiro. Preserve os arquivos originais e evite publicar etiquetas que exponham os compradores. Os arts. 369 e 373 do CPC ajudam a entender por que uma sequência de documentos sobre o fato discutido costuma ser mais útil que um recorte isolado.
+
+Se também houver saldo de vendas retido (https://rumosadv.com.br/dinheiro-retido/), separe as ocorrências que já tiveram consequência financeira daquelas que ainda estão em conferência.
+
+## Fontes para consulta
+
+- Mercado Livre, conferência de volumes antes de confirmar a coleta (https://vendedores.mercadolivre.com.br/nota/como-confirmar-as-coletas-com-o-codigo-de-autorizacao)
+- Mercado Livre, comprovantes dos envios e pacotes não entregues à coleta (https://vendedores.mercadolivre.com.br/nota/como-enviar-suas-vendas-usando-o-envios-coleta)
+- Mercado Livre, registro de problemas com a coleta na venda afetada (https://vendedores.mercadolivre.com.br/aprender/nota/como-despachar-suas-vendas-na-coleta-dentro-do-prazo)
+- Código de Processo Civil, arts. 369 e 373, prova dos fatos (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+## Guias relacionados
+
+- Como responder quando a compra foi contestada no cartão (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+- Como localizar o pagamento de uma venda no Mercado Livre (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+- O alerta se refere a estoque no Full e a loja precisa providenciar a retirada (https://rumosadv.com.br/artigos/mercado-livre-full-descarte-estoque-inscricao-estadual-suspensa/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/mercado-livre-contas-vinculadas-migracao-erp/
 Atualizado em: 2026-12-13
 Resumo: Como explicar a relação entre vendedores, mudança de CNPJ e migração de catálogo sem confundir operação compartilhada com erro de cadastro.
@@ -14001,6 +14168,8 @@ Guarde o arquivo original. Trabalhe em uma cópia e marque, para cada linha, a d
 ## E se o bloqueio ficou no mês passado?
 
 Uma venda reclamada em 30 de novembro e reembolsada em 2 de dezembro pode aparecer em dois fechamentos. O saldo inicial de dezembro talvez já reflita o bloqueio. Recomece a conferência no último saldo anterior à primeira retenção. O valor que caiu na conta bancária pode reunir dezenas de pedidos e, sozinho, não resolve essa dúvida.
+
+Se faltou saldo para o reembolso, confira também os dias seguintes. Parte do débito pode aparecer como desconto em vendas que a loja fez depois (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/).
 
 ## O comprador devolveu só um item. Posso comparar com o total do carrinho?
 
@@ -15552,7 +15721,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/pix-contestado-med-loja-pagador-diferente/
-Atualizado em: 2026-12-14
+Atualizado em: 2026-12-16
 Resumo: Como ligar o Pix ao pedido quando uma pessoa paga e outra retira a mercadoria. Veja um exemplo de resposta ao banco e quando cabe contestar a devolução.
 
 Artigos (https://rumosadv.com.br/artigos/) · Pix e vendas no comércio
@@ -15561,7 +15730,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Pix e vendas no comércio
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 14 de dezembro de 2026.
+Publicado em 14 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Confira no extrato se o banco bloqueou o valor ou se já devolveu o dinheiro. Pelo canal oficial, confirme o motivo, o prazo para responder e como enviar os documentos. Mostre qual pedido aquele Pix pagou, quem autorizou a retirada e o que a loja sabe sobre o pagador. Guarde o protocolo.
 
@@ -15596,6 +15765,8 @@ Localize no extrato a data da devolução. Se houver indícios de fraude do paga
 Se o dinheiro ainda está bloqueado, o prazo de 80 dias não se aplica à resposta da loja nessa etapa. Apresente os documentos desde já e observe o prazo informado pelo banco.
 
 Se o bloqueio alcançou outras vendas, identifique cada lançamento. Para avaliar a urgência de uma medida jurídica, leve também as faturas dos fornecedores que vencem primeiro e o cálculo de quanto faltará no caixa.
+
+Se outros compradores passaram a receber avisos de risco ao tentar pagar a loja, confira como perguntar ao banco sobre uma possível marcação de fraude no CNPJ (https://rumosadv.com.br/artigos/pix-cnpj-marcacao-suspeita-fraude-pedido-revisao/). A apuração desse alerta é diferente da conferência do dinheiro devolvido.
 
 ## Guias relacionados
 
@@ -16497,7 +16668,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A redaç
 ---
 
 URL: https://rumosadv.com.br/artigos/renegociar-capital-giro-parcela-menor-novo-aval-socio/
-Atualizado em: 2026-12-15
+Atualizado em: 2026-12-16
 Resumo: Compare duas propostas para a mesma dívida. Veja como a parcela e o CET podem cair enquanto o total pago aumenta e o sócio assume um risco novo.
 
 Artigos (https://rumosadv.com.br/artigos/) · Crédito empresarial e aval
@@ -16506,7 +16677,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Crédito empresarial e aval
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 15 de dezembro de 2026.
+Publicado em 15 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Peça uma terceira simulação, com o mesmo prazo da oferta mais longa e sem o seu aval. Se o banco mudou o prazo e a garantia ao mesmo tempo, a queda da parcela não mostra quanto a empresa ganhou por você ter colocado o CPF na operação.
 
@@ -16536,6 +16707,8 @@ Pode ser que o banco só aceite o prazo maior com aval. Nesse caso, o que está 
 
 Para uma microempresa ou empresa de pequeno porte que contrata novo crédito bancário como o deste exemplo, a Resolução CMN 4.881 (https://www.bcb.gov.br/content/estabilidadefinanceira/especialnor/Resolu%C3%A7%C3%A3o4881.pdf) prevê a apresentação do CET e do demonstrativo antes da contratação. Confira as datas reais, tributos, tarifas, seguros e valores cobrados à parte. Se houver índice de preços ou taxa flutuante, esse referencial fica fora do cálculo do CET e deve constar do demonstrativo.
 
+Confira também os itens que o gerente acrescentou à proposta. Se já havia cobertura no contrato antigo, veja o que acontece com o seguro anterior quando o banco cobra outro (https://rumosadv.com.br/artigos/seguro-prestamista-renegociacao-divida-empresa/). Se o prazo depende de aderir a um grupo, confira como documentar a exigência de consórcio na renegociação (https://rumosadv.com.br/artigos/banco-exigiu-consorcio-renegociar-capital-giro-empresa/).
+
 ## O que muda para quem assina
 
 Compare a Cédula de Crédito Bancário atual com a nova e seus anexos. A Lei 10.931 (https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931.htm) admite cédula com ou sem garantia. Confira os arts. 27, 29 e 44. Verifique em que condição seu nome aparece (https://rumosadv.com.br/ferramentas/divida-empresa-assinatura-do-socio/), qual obrigação você garante, o valor abrangido e o que foi acertado sobre as garantias anteriores.
@@ -16543,6 +16716,8 @@ Compare a Cédula de Crédito Bancário atual com a nova e seus anexos. A Lei 10
 Se você der aval pela dívida inteira e ela se tornar exigível, o banco poderá cobrar de você sem ter de esgotar primeiro os bens da empresa. O STJ explica essa característica do aval (https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D020088). A porcentagem que você tem na sociedade, por si só, não limita o que o banco pode cobrar pelo título.
 
 Antes de confirmar a operação no aplicativo, guarde a minuta completa. Ao final, você deve conseguir apontar no documento qual dívida será liquidada, quanto a empresa vai pagar até o fim e qual obrigação passará a ser sua também.
+
+Se a participação na sociedade já terminou, confira qual dívida o aval pode alcançar quando a empresa renegocia sem o ex-sócio (https://rumosadv.com.br/artigos/ex-socio-aval-renegociacao-banco-aditivo-sem-assinatura/).
 
 ## Guias relacionados
 
@@ -16727,7 +16902,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/repasse-maquininha-outro-banco-contrato-desconhecido/
-Atualizado em: 2026-12-15
+Atualizado em: 2026-12-16
 Resumo: Veja onde consultar quem aparece no contrato, como conferir o valor vinculado às vendas e por qual canal contestar o repasse que a loja desconhece.
 
 Artigos (https://rumosadv.com.br/artigos/) · Recebíveis de cartão
@@ -16736,7 +16911,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Recebíveis de cartão
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 15 de dezembro de 2026.
+Publicado em 15 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 No aplicativo ou site da credenciadora, abra a agenda de recebíveis da loja. Procure o repasse pela data prevista de pagamento. Veja se há um valor vinculado a contrato e quem aparece como a outra parte. Se desconhece a operação, a loja pode contestar o efeito do contrato nesse canal e pedir à instituição identificada uma cópia do documento e o registro do aceite.
 
@@ -16771,6 +16946,8 @@ Guarde o protocolo. Solicite à instituição identificada como contraparte, pel
 O art. 12 da Resolução BCB 264 dá à credenciadora até três dias úteis para responder às contestações que o sistema de registro lhe encaminha. A contagem começa no recebimento pela credenciadora. Esse prazo não garante a devolução do dinheiro.
 
 E se os R$ 2.000 aparecerem como livres na agenda? Peça à credenciadora o comprovante do repasse e a confirmação da conta de destino. Se o desconto vier de um adiantamento das vendas, confira as condições para cancelar a antecipação automática (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/).
+
+No PagBank, um crédito pode ter entrado antes de surgir a indicação de bloqueio. Compare o extrato da venda e o da transferência (https://rumosadv.com.br/artigos/pagbank-saldo-bloqueado-venda-maquininha-ou-transferencia/) para identificar a etapa em que isso ocorreu.
 
 ## Guias relacionados
 
@@ -17276,6 +17453,80 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/shopee-antecipacao-venda-cartao-emprestimo-garantia/
+Atualizado em: 2026-12-16
+Resumo: Confira se a venda venceu ou se faltou um adiantamento, como localizar a garantia do banco e o que pedir quando a Shopee aponta um vínculo com terceiros.
+
+Artigos (https://rumosadv.com.br/artigos/) · Marketplace e crédito empresarial
+
+# Uma venda na Shopee ficou fora da antecipação. Pode ser o empréstimo da loja?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+Pode, se o contrato alcançar aquele recebível de cartão. A primeira conferência é a data. Se o pagamento já venceu, procure o comprovante do repasse. Se a loja queria receber antes, verifique quem pode adiantar o dinheiro e para qual conta ele iria.
+
+Na quinta, a loja separou R$ 12 mil em vendas líquidas para pagar um fornecedor na sexta. Só R$ 8 mil apareceram na tela de antecipação. As entregas constavam como concluídas. Ao procurar os R$ 4 mil que faltavam, a gerente percebeu que o problema começou na semana em que a empresa contratou capital de giro.
+
+## Como saber se os R$ 4 mil estão mesmo atrasados?
+
+No exemplo, o financeiro abre a lista de pedidos. Descobre que R$ 3 mil vencem na semana que vem e que R$ 1.000 já estavam previstos para ontem. A falta no caixa é de R$ 4 mil, mas a pergunta muda de um grupo para o outro.
+
+Para os R$ 3 mil, a loja quer saber por que perdeu a opção de antecipar. Para os R$ 1.000, precisa localizar um pagamento vencido. Se a resposta do suporte for “venda inelegível para antecipação”, a segunda questão continua aberta.
+
+## A Garantia Shopee é a mesma garantia que dei ao banco?
+
+São duas relações diferentes. A Garantia Shopee protege a compra. Para entender em que etapa o pedido está, confira a confirmação de recebimento, eventual confirmação automática, a situação do reembolso e o período de garantia. O registro de entrega da transportadora é uma parte dessa conferência.
+
+A garantia do empréstimo liga certos valores que a empresa tem a receber ao pagamento da dívida. O item 12.2.3 dos Termos de Serviço da Shopee trata do pré-pagamento de recebíveis de cartão de crédito que já tenham sido cedidos, transferidos, onerados, vendidos ou dados em garantia a terceiro. Segundo essa cláusula, a Shopee não autoriza o pré-pagamento nessas condições.
+
+Um Pix, um saldo já creditado e uma venda no cartão ainda a vencer pedem análises diferentes. Separe os pedidos por forma de pagamento e guarde os termos aplicáveis na época da venda.
+
+## Assinei o empréstimo pensando só nas vendas da maquininha. Como conferir se ele alcançou a loja virtual?
+
+Peça o contrato completo e seus anexos. Procure a identificação da empresa, as credenciadoras ou subcredenciadoras abrangidas, os arranjos de cartão, o período e a regra de distribuição. Compare esses dados com os de quem processou a venda na Shopee. O nome que aparece no site pode ser diferente do nome no extrato.
+
+Nas operações abrangidas pela Resolução CMN 4.734, a especificação pode ser agregada. A ausência do nome da vitrine no contrato deixa uma pergunta para o banco. Quais grupos de recebíveis ficaram efetivamente vinculados? Peça o detalhamento por data de liquidação. Se a loja desconhece o vínculo, veja como identificar o contrato que mudou o destino do repasse (https://rumosadv.com.br/artigos/repasse-maquininha-outro-banco-contrato-desconhecido/).
+
+## O banco diz que posso antecipar e a Shopee diz que não. Quem está falando de qual operação?
+
+Pergunte quem faria o adiantamento e em qual conta o dinheiro entraria. O pré-pagamento mencionado nos termos da plataforma e a antecipação solicitada à credenciadora depois das vendas podem envolver serviços e destinos diferentes.
+
+Em operação de crédito coberta pela Resolução CMN 4.734, o art. 4º, V, prevê que o contrato deve garantir a possibilidade de antecipação pós-contratada dos recebíveis já constituídos e dados em garantia, respeitada a instituição indicada para liquidação. É a antecipação pedida depois de feitas as vendas. Isso não assegura que determinado botão da plataforma esteja disponível nem que o dinheiro vá livre para a conta que a loja escolher.
+
+Também importa saber se houve uma cessão definitiva ou se os recebíveis foram oferecidos em garantia. Peça a identificação da modalidade antes de concluir que as respostas se contradizem.
+
+## Que pedido enviar para cada lado?
+
+À plataforma ou ao serviço de pagamento — “Para os pedidos ainda a vencer, qual condição impediu o pré-pagamento e quem processa essas vendas? Para os que venceram ontem, peço o valor líquido, a data e a referência do repasse ou a justificativa da retenção.”
+
+Ao banco — “Quais recebíveis deste CNPJ ficaram vinculados à operação nas datas indicadas? Peço a identificação do contrato, da instituição de liquidação e dos valores livres e bloqueados em cada data.”
+
+Use o canal oficial e guarde os dois protocolos. Compare a mesma data e o mesmo conjunto de vendas. Se a resposta trouxer valores agrupados, mantenha a lista dos pedidos que compõem cada total.
+
+## O banco recebeu o dinheiro. A dívida já diminuiu?
+
+Confira se a instituição apenas recebeu os recursos, se os liberou para a empresa ou se os usou para amortizar a dívida. A diferença aparece quando se comparam o extrato de liquidação e a evolução do empréstimo. Veja como conferir o abatimento quando o banco também cobra o avalista (https://rumosadv.com.br/artigos/avalista-banco-recebeu-vendas-maquininha-abatimento-divida/).
+
+Para avaliar uma divergência que continua sem resposta, separe as duas listas de pedidos, o contrato e as respostas recebidas. Ao consultar o atendimento sobre saldo retido em marketplace (https://rumosadv.com.br/dinheiro-retido/), indique quanto já venceu e quanto a loja pretendia adiantar. No primeiro contato, preserve os dados dos compradores.
+
+## Fontes para consulta
+
+- Shopee, Termos de Serviço, itens 12.1 a 12.3, inclusive 12.2.3 (https://help.shopee.com.br/portal/4/article/77113-%5BPol%C3%ADticas%5D-Termos-de-Servi%C3%A7o-da-Shopee)
+- Resolução CMN 4.734/2019, arts. 2º, 4º e 7º, texto consolidado (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
+- Banco Central, registro dos recebíveis objeto de desconto ou de garantia (https://www.bcb.gov.br/meubc/faqs/p/quais-os-deveres-das-instituicoes-financeiras-em-relacao-ao-registro-de-recebiveis-objeto-de-desconto-ou-de-garantia)
+
+## Guias relacionados
+
+- A liberação de vendas no Mercado Livre e na Shopee (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+- A garantia continua alta mesmo depois de pagar parte do empréstimo (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-recebiveis-apos-amortizacao/)
+- Vendas novas sendo usadas para cobrir uma dívida antiga (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/shopify-loja-indisponivel-pedidos-pendentes/
 Atualizado em: 2026-12-13
 Resumo: Como separar análise da loja, acesso ao painel e pagamentos quando há clientes esperando entregas.
@@ -17374,6 +17625,78 @@ Material informativo. A orientação para um caso concreto depende dos documento
 
 ---
 
+URL: https://rumosadv.com.br/artigos/sindico-aditivo-obra-acima-orcamento-assembleia-campinas/
+Atualizado em: 2026-12-16
+Resumo: O que fazer quando a empreiteira pede um extra acima do valor aprovado. Veja como separar urgência, autorização da assembleia e direito ao pagamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Parecer jurídico condominial em Campinas
+
+# A obra do condomínio ficou mais cara. O síndico pode assinar o aditivo sem nova assembleia?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+Se a assembleia fixou um teto e o aditivo o ultrapassa, confira a autorização dada ao síndico antes de assinar. Sem autorização suficiente, leve a diferença à assembleia. Se surgir um reparo necessário e urgente, a providência imediata pode ser cabível. A cobrança da empreiteira precisa ser examinada em separado.
+
+A assembleia aprovou a impermeabilização da garagem por até R$ 96 mil. Depois de abrir o piso, a empresa apresentou mais R$ 18 mil. Diz que a equipe precisa de uma resposta até o almoço. O condomínio tem dinheiro no fundo de reserva. A existência desse saldo resolve a decisão do síndico?
+
+## A ata aprovou o preço, a obra ou uma margem para imprevistos?
+
+Leia a frase votada e procure a proposta citada na ata. Se o limite era de R$ 96 mil e o contrato consumiu todo o valor, o novo total chegaria a R$ 114 mil. O saldo do fundo mostra uma possível fonte de pagamento. A autorização para assumir a despesa depende do que foi deliberado e do que a convenção permite.
+
+Imagine outra redação, com autorização expressa para usar até 10% adicionais sobre os R$ 96 mil, nas condições descritas na ata. A margem seria de R$ 9.600. Mesmo que toda ela estivesse disponível, faltaria autorização para R$ 8.400. Esses 10% são apenas uma hipótese de votação. O Código Civil não dá ao síndico uma margem automática para aumentar o preço da obra.
+
+## O que pedir à empreiteira antes de discutir os R$ 18 mil?
+
+Peça uma relação por serviço, quantidade e preço. Ao lado de cada linha, coloque o trecho correspondente do orçamento original. O responsável técnico deve esclarecer o que mudou depois da abertura do piso e o que pode esperar.
+
+- Serviço previsto. Se a remoção já estava incluída, peça a razão da nova cobrança e a medição utilizada.
+- Condição encontrada na execução. Registre o achado, a necessidade de intervenção e o risco de aguardar a votação.
+- Melhoria sugerida agora. Separe o custo da alteração que pode ser decidida depois, sem prejudicar a segurança.
+
+Uma data para desmobilizar a equipe pode ter efeito no custo. O risco técnico e a urgência exigem avaliação própria.
+
+## Uma parte é urgente. Isso libera o aditivo inteiro?
+
+O art. 1.341 do Código Civil permite a realização de obras ou reparos necessários pelo síndico independentemente de autorização. Se forem urgentes e implicarem despesa excessiva, a assembleia deve ser convocada imediatamente para tomar ciência. Se forem necessários, sem urgência e com despesa excessiva, exige-se autorização prévia em assembleia especialmente convocada.
+
+Se a orientação técnica distinguir uma contenção imediata de uma alteração de acabamento, registre os dois itens separadamente. Documente a providência necessária, seu custo e a razão de eventual contratação imediata. A classificação e o quórum para decidir as demais intervenções dependem da natureza de cada uma.
+
+## O conselho concordou por mensagem. A empreiteira já pode começar?
+
+Verifique se a convenção e a deliberação deram ao conselho algum papel na aprovação daquele gasto. O art. 1.348, IV, do Código Civil atribui ao síndico o dever de cumprir a convenção, o regimento e as determinações da assembleia. Uma concordância informal pode documentar uma conversa sem suprir a decisão exigida.
+
+Se ainda não houve autorização e a parte discutida pode aguardar com segurança, deixe o alcance da resposta claro por escrito. Por exemplo, “Recebemos a proposta adicional para análise. Pedimos a discriminação dos itens, das medições e da justificativa técnica. O recebimento deste orçamento não autoriza a execução dos acréscimos. Informem imediatamente qualquer risco que exija providência de segurança.”
+
+## O serviço já foi feito sem aditivo assinado. O condomínio pode recusar a cobrança?
+
+Primeiro examine o contrato. Na empreitada por plano aceito, salvo ajuste em contrário, o art. 619 do Código Civil restringe a cobrança de acréscimos por modificações do projeto sem instruções escritas de quem encomendou a obra.
+
+O parágrafo único prevê uma exceção. Pode haver pagamento por valor arbitrado quando o dono acompanhava a obra em visitas continuadas, não podia ignorar os acréscimos e nunca protestou. Em condomínio, importa saber quem acompanhava os trabalhos, com que poderes, o que viu e quais ressalvas fez. Uma visita isolada de um morador não resolve esses pontos.
+
+Preserve o diário da obra, as mensagens, as medições e os registros de objeções. A autorização interna para o síndico gastar e a existência de uma obrigação perante a empreiteira são questões distintas. Uma pode continuar em discussão depois de resolvida a outra.
+
+## O que levar à votação ou pedir em parecer jurídico condominial em Campinas?
+
+Uma pauta possível é “Deliberação sobre acréscimos na impermeabilização da garagem, conforme proposta anexa de R$ 18 mil, revisão do teto de R$ 96 mil para R$ 114 mil, fonte de custeio e autorização para assinar o aditivo”. Se uma parte já foi executada, identifique o que precisa ser informado e o que ainda depende de decisão. Confira como evitar uma convocação genérica para aprovar obra e taxa extra (https://rumosadv.com.br/artigos/assembleia-condominio-assuntos-gerais-obra-taxa-extra-campinas/).
+
+Para delimitar um parecer sobre o aditivo (https://rumosadv.com.br/contato/), reúna a convenção, o edital, a ata, o contrato, os dois orçamentos e o relatório técnico. Indique se o objetivo é saber o que pode ser autorizado hoje, responder à cobrança já apresentada ou preparar uma nova assembleia. A resposta jurídica depende dos documentos e da avaliação técnica da obra.
+
+## Fontes para consulta
+
+- Código Civil, arts. 619, 1.341, 1.348 e 1.354 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+## Guias relacionados
+
+- Reparo urgente e comunicação à assembleia no caso do elevador (https://rumosadv.com.br/artigos/sindico-conserto-urgente-elevador-assembleia-campinas/)
+- Serviços extras e paralisação vistos pelo lado da empreiteira (https://rumosadv.com.br/artigos/empreiteiro-cliente-mandou-parar-obra-servicos-extras/)
+- Efeito de uma obra do prédio sobre a sala comercial alugada (https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/sindico-conserto-urgente-elevador-assembleia-campinas/
 Atualizado em: 2026-12-16
 Resumo: O orçamento inclui reparo e modernização da cabine. Veja o que separar, quando convocar os condôminos e como formular a pergunta para um parecer.
@@ -17417,6 +17740,8 @@ Ainda que o reparo seja inadiável, a forma de custeio merece exame próprio. A 
 A conversa ajuda a registrar o que os conselheiros sabiam quando a decisão foi tomada. Quando a lei exige assembleia, a troca de mensagens só entre conselheiros é insuficiente. A convenção disciplina a convocação e todos os condôminos devem ser convocados para que a assembleia possa deliberar.
 
 No exemplo, uma pauta mais precisa separa a comunicação do reparo urgente de R$ 14 mil, a deliberação sobre a fonte dos recursos, quando cabível, e a eventual votação dos R$ 24 mil de acabamento. Registre em ata o que já foi contratado e o que ainda estava em discussão.
+
+Na hora de convocar a reunião, indique o reparo e como será custeado. Se o edital já saiu, confira o risco de votar uma taxa extra em assuntos gerais (https://rumosadv.com.br/artigos/assembleia-condominio-assuntos-gerais-obra-taxa-extra-campinas/).
 
 ## E se o síndico não responder?
 
@@ -17759,7 +18084,7 @@ Conteúdo informativo. A avaliação depende dos documentos e das circunstância
 ---
 
 URL: https://rumosadv.com.br/artigos/tarifa-quitacao-antecipada-capital-giro-me-epp/
-Atualizado em: 2026-12-15
+Atualizado em: 2026-12-16
 Resumo: Antes de trocar de banco, confira o porte da empresa, o desconto dos juros futuros e a origem de cada valor no boleto de quitação.
 
 Artigos (https://rumosadv.com.br/artigos/) · Quitação antecipada
@@ -17768,7 +18093,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Quitação antecipada
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 15 de dezembro de 2026.
+Publicado em 15 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Para MEI, microempresa e empresa de pequeno porte, o banco não pode repassar o custo da liquidação antecipada nas operações abrangidas pela Resolução CMN 3.516/2007. A vedação inclui a cobrança por tarifa. Para empresas médias e grandes, o Banco Central informa que não há a mesma proibição geral.
 
@@ -17793,6 +18118,8 @@ Uma simulação emitida na segunda e um boleto para sexta podem apresentar saldo
 “Minha empresa precisa liquidar a operação até o dia indicado na proposta anexa. Peço o saldo discriminado para essa data, com memória de cálculo dos juros futuros, identificação da tarifa e revisão do enquadramento conforme os documentos enviados.”
 
 Guarde o protocolo e peça ao outro banco a confirmação da validade da oferta. Não reduza o boleto por conta própria. Se já pagou, guarde também o termo de quitação e o comprovante do débito para avaliar o pedido de restituição.
+
+Quando a operação tinha um imóvel em garantia, a última conferência ocorre fora do extrato. Veja como verificar a baixa da garantia na matrícula depois da quitação (https://rumosadv.com.br/artigos/empresa-quitou-emprestimo-baixa-alienacao-fiduciaria-imovel/).
 
 ## Fontes para consulta
 
