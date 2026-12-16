@@ -9415,6 +9415,75 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/empresa-quitou-emprestimo-baixa-alienacao-fiduciaria-imovel/
+Atualizado em: 2026-12-16
+Resumo: Entenda o prazo para o banco entregar o termo de quitação e o que muda se o imóvel do sócio garante mais de uma dívida da empresa.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito Bancário e Empresarial
+
+# A empresa quitou o empréstimo. Por que o imóvel ainda aparece em garantia?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026.
+
+Se o imóvel foi alienado fiduciariamente só para garantir esse empréstimo, a garantia se extingue com o pagamento da dívida e dos encargos. Para cancelar o registro, o cartório precisa do termo de quitação. O prazo legal de 30 dias, contado da liquidação da dívida, é para o credor fornecer o termo. A matrícula ainda precisa ser atualizada.
+
+Imagine que uma empresa em Campinas tenha quitado o capital de giro. Dois meses depois, um dos sócios encontra comprador para o galpão que deu em garantia. O banco mostra saldo zero no aplicativo, mas o comprador pede a matrícula. Nela, o último ato ainda é a alienação fiduciária em favor do banco.
+
+## O que procurar na matrícula antes de cobrar o banco?
+
+Localize o número do registro da garantia, o nome do credor, a identificação do contrato e as averbações que vieram depois. Compare com o contrato quitado e seus aditivos. A matrícula guarda o histórico do imóvel. É possível que o registro antigo continue escrito nela e uma averbação posterior já tenha cancelado a garantia.
+
+Este roteiro trata de alienação fiduciária de imóvel. Se o documento mencionar hipoteca, penhora ou indisponibilidade, identifique o ato que precisa ser desfeito. Um termo que permite baixar a garantia do banco não elimina uma restrição judicial independente.
+
+## O galpão é do sócio. Quem deve receber o termo?
+
+A empresa pode ser a devedora e o sócio, o proprietário que ofereceu o bem. Nesse caso, ele é o terceiro fiduciante. O art. 25, § 1º, da Lei 9.514/1997 prevê a entrega do termo ao devedor e, quando houver, também ao terceiro fiduciante.
+
+Se a agência disser que o documento está disponível na conta da empresa, o sócio pode pedir a identificação do termo destinado a ele e a data em que foi disponibilizado. A simples assinatura de um aval, por sua vez, não transforma o avalista em proprietário que deu um imóvel em garantia.
+
+## O banco tem 30 dias para tirar a garantia da matrícula?
+
+Esse é o prazo de fornecimento do termo, contado da liquidação da dívida. Se a última parcela foi paga na sexta e o banco alega que restou um encargo, peça o demonstrativo final e a data em que considera a operação liquidada. Guarde a resposta e o comprovante.
+
+Com o termo, confirme quem vai apresentá-lo ao Registro de Imóveis competente. Se o banco disser que o enviou eletronicamente, peça o número do protocolo e a identificação da serventia. Ao final, confira a averbação na matrícula atualizada. Protocolo de atendimento do banco e protocolo do cartório são documentos diferentes.
+
+## Se o termo atrasar, existe multa?
+
+O art. 25, § 1º-A, prevê multa de 0,5% ao mês ou fração sobre o valor do contrato, em favor de quem ficou sem o termo no prazo legal. Em um contrato de R$ 400 mil, uma incidência de 0,5% corresponde a R$ 2 mil.
+
+Antes de fazer a conta, verifique a data da liquidação e se o termo foi disponibilizado a cada destinatário. A demora do registro, por si só, não prova atraso do credor. Se o cartório devolveu o documento, peça a exigência por escrito para identificar o que falta e quem pode corrigir.
+
+## E se o mesmo imóvel também garantir outra operação?
+
+Considere que a empresa tenha usado a garantia do capital de giro também para financiar uma máquina. Se houve extensão formal da alienação fiduciária, procure a averbação correspondente. A lei prevê a averbação da liquidação de cada operação com base no termo específico do credor.
+
+Pode ser correto registrar a quitação do capital de giro e manter a garantia da operação ainda aberta. Peça ao banco que identifique o instrumento e o ato da matrícula que vinculam a outra dívida ao galpão. A mera existência de outro empréstimo no mesmo banco não esclarece esse vínculo.
+
+## Tenho uma proposta de compra com data para vencer. O que peço hoje?
+
+Uma solicitação possível é “A empresa liquidou a operação em 5 de maio. Solicito o termo relativo ao contrato e ao registro indicados, a data de disponibilização ao devedor e ao terceiro fiduciante e, se já apresentado ao Registro de Imóveis, o número do protocolo. Se alguma garantia permanecer, peço a identificação da operação coberta e da averbação correspondente.”
+
+Antes de assumir uma data de entrega do imóvel livre da garantia, confira as condições de pagamento e as penalidades da proposta de venda. No caso do galpão em Campinas, o sócio precisa saber se falta um termo do banco, uma correção exigida pelo cartório ou a quitação de outra operação. Cada resposta muda o que ele pode combinar com o comprador.
+
+Para uma consulta de Direito Bancário e Empresarial em Campinas (https://rumosadv.com.br/contato/), informe a data prevista para a venda e se o termo já foi entregue. Espere a orientação sobre o canal adequado antes de enviar os documentos da empresa ou do sócio.
+
+## Fontes para consulta
+
+- Lei 9.514/1997, arts. 22 e 25, inclusive §§ 1º, 1º-A e 2º (https://www.planalto.gov.br/ccivil_03/leis/l9514.htm)
+- Lei 13.476/2017, arts. 9º-A a 9º-C, extensão da alienação fiduciária (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13476.htm)
+- Lei de Registros Públicos, art. 198, exigência formulada pelo oficial (https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm)
+
+## Guias relacionados
+
+- O banco cobrou uma tarifa para quitar o capital de giro da empresa. Pode? (https://rumosadv.com.br/artigos/tarifa-quitacao-antecipada-capital-giro-me-epp/)
+- A dívida paga ainda aparece no SCR. O que conferir? (https://rumosadv.com.br/artigos/divida-paga-scr-registrato-credito-empresa/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/escola-desistencia-antes-aulas-devolver-matricula-campinas/
 Atualizado em: 2026-12-13
 Resumo: Veja como a escola pode responder à desistência em Campinas, conferir a reserva de vaga e calcular o reembolso quando a matrícula foi parcelada no cartão.
@@ -13651,6 +13720,79 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/mercado-pago-saldo-bloqueado-reembolso-desconto-duplo/
+Atualizado em: 2026-12-16
+Resumo: Veja como conferir uma venda do Mercado Livre no extrato, procurar o crédito que desfaz o bloqueio e pedir explicação se a conta não fechar.
+
+Artigos (https://rumosadv.com.br/artigos/) · Saldo retido em marketplace
+
+# O Mercado Pago bloqueou o saldo e depois descontou o reembolso. Paguei duas vezes?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026.
+
+Pode ter havido um único desconto. Se R$ 480 ficaram bloqueados e depois saíram outros R$ 480 como reembolso, procure também o crédito que desfez o bloqueio. A pergunta é quanto saiu, ao todo, do saldo disponível por causa daquele pedido.
+
+O comprador recebeu o dinheiro de volta. O atendimento confirmou a devolução e encerrou o chamado. Para a loja, ficou uma dúvida que essa resposta não resolve. Onde foram parar os R$ 480 que já estavam separados para pagar o comprador?
+
+## Como conferir a diferença sem somar o mesmo valor duas vezes?
+
+Imagine uma conta com R$ 2.000 disponíveis, já incluído o recebimento da venda. Para enxergar o efeito de cada movimento, vamos deixar de fora tarifas, frete, retiradas e outros pedidos. Neste exemplo, a sequência foi a seguinte.
+
+- Na segunda, o valor ficou bloqueado. A loja perdeu o acesso a R$ 480 e passou a ter R$ 1.520 disponíveis.
+- Na quarta, houve um desbloqueio. O crédito de R$ 480 recompôs os R$ 2.000.
+- Ainda na quarta, saiu o reembolso. O saldo voltou a R$ 1.520.
+
+Quem filtrar só os débitos vai encontrar R$ 960. A queda efetiva foi de R$ 480. Se, nas mesmas condições, restarem R$ 1.040, há outros R$ 480 a explicar. Vale apurar se o bloqueio continua ativo ou se houve um segundo débito definitivo.
+
+Essa é uma conta ilustrativa. A plataforma pode usar o valor bloqueado diretamente no reembolso. Nesse caso, pode não existir um crédito separado. Confira o efeito sobre o saldo antes de concluir que falta um lançamento.
+
+## Onde encontro a venda se o número do pedido é diferente?
+
+No detalhe do pedido no Mercado Livre, procure o identificador do pagamento. No relatório de dinheiro liberado do Mercado Pago, o campo SOURCE_ID identifica a operação. A referência externa (EXTERNAL_REFERENCE) pode ajudar a ligar o pagamento à venda ou ao envio. Ela pode vir vazia.
+
+Escolha um período que comece antes da reclamação e termine depois do desfecho. Confira os valores líquidos creditados e debitados, nas colunas NET_CREDIT_AMOUNT e NET_DEBIT_AMOUNT. O relatório distingue bloqueios por disputa e desbloqueios. Uma linha com a descrição “refund” identifica uma devolução associada ao pagamento.
+
+Guarde o arquivo original. Trabalhe em uma cópia e marque, para cada linha, a data, o identificador, o motivo e o efeito no saldo. Evite somar os subtotais às próprias linhas que lhes deram origem.
+
+## E se o bloqueio ficou no mês passado?
+
+Uma venda reclamada em 30 de novembro e reembolsada em 2 de dezembro pode aparecer em dois fechamentos. O saldo inicial de dezembro talvez já reflita o bloqueio. Recomece a conferência no último saldo anterior à primeira retenção. O valor que caiu na conta bancária pode reunir dezenas de pedidos e, sozinho, não resolve essa dúvida.
+
+## O comprador devolveu só um item. Posso comparar com o total do carrinho?
+
+Separe o item devolvido, a quantia reembolsada e eventuais ajustes de frete e tarifas. Se a compra de R$ 480 incluía um produto de R$ 90 que voltou para a loja, confira a devolução desse item e o destino do restante do bloqueio. Não presuma que o total da compra seja o valor líquido que o vendedor deveria receber.
+
+## Como pedir a conferência quando o suporte só confirma o reembolso?
+
+Uma mensagem curta pode mudar a resposta do atendimento.
+
+“O reembolso do pedido já consta como concluído. Preciso conciliar o saldo da loja. No dia 8 houve um bloqueio de R$ 480 e, no dia 10, um débito de R$ 480. Qual lançamento liberou ou consumiu a reserva inicial? Se algum valor segue retido, qual é o motivo e quando haverá nova análise?”
+
+Substitua as datas e quantias pelas reais no canal oficial. Se houver prazo para apresentar defesa na disputa, responda dentro dele. Pedir a conferência financeira não garante a prorrogação desse prazo.
+
+## Quando a divergência merece análise jurídica?
+
+Se a resposta não identificar o destino da reserva, reúna o detalhe da venda, o extrato dos dois períodos, o encerramento da reclamação, as regras aplicáveis e os protocolos. Indique o valor que ainda não conseguiu conciliar. O Código de Processo Civil trata dos meios de prova e de quem precisa demonstrar os fatos. Um recorte da tela com dois valores iguais deixa de fora justamente o que pode decidir a questão.
+
+Para entender o atendimento da Rumos em casos de saldo retido em marketplace (https://rumosadv.com.br/dinheiro-retido/), comece pela data do repasse e pela resposta recebida. No primeiro contato, evite enviar senhas, códigos de acesso ou dados do comprador.
+
+## Fontes para consulta
+
+- Mercado Pago, leitura dos bloqueios, desbloqueios e subtotais (https://www.mercadopago.com.br/developers/pt/docs/reports/released-money/how-to-use?scope=prod)
+- Mercado Pago, identificadores e campos do relatório (https://www.mercadopago.com.br/developers/pt/docs/reports/released-money/report-fields)
+- Código de Processo Civil, arts. 369 e 373 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Guias relacionados
+
+- Como diferenciar retenção, disputa e prazo de liberação no Mercado Livre e na Shopee (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+- O produto foi entregue e o comprador contestou a venda no cartão (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/mercadoria-falsificada-notas-origem-marketplace/
 Atualizado em: 2026-10-28
 Resumo: Recebeu uma denúncia de falsificação no marketplace? Saiba reunir nota fiscal, dados do fornecedor e identificação do produto para analisar a contestação.
@@ -16833,6 +16975,78 @@ Certidão municipal de Campinas com pendências (https://rumosadv.com.br/artigos
 Exclusão do Simples por dívidas (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
 Atuação em dívida ativa e defesa fiscal (https://rumosadv.com.br/divida-ativa/)
 Material informativo. A orientação para um caso concreto depende dos documentos e dos prazos aplicáveis.
+
+---
+
+URL: https://rumosadv.com.br/artigos/sindico-conserto-urgente-elevador-assembleia-campinas/
+Atualizado em: 2026-12-16
+Resumo: O orçamento inclui reparo e modernização da cabine. Veja o que separar, quando convocar os condôminos e como formular a pergunta para um parecer.
+
+Artigos (https://rumosadv.com.br/artigos/) · Parecer jurídico condominial em Campinas
+
+# O síndico pode autorizar o conserto urgente do elevador antes da assembleia?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026.
+
+Pode, se o reparo for necessário e urgente. Se a despesa também for excessiva, o síndico deve convocar imediatamente a assembleia para dar ciência da medida. Quando o reparo necessário pode esperar e envolve despesa excessiva, a autorização da assembleia vem antes da obra.
+
+Às 8h, a empresa de manutenção recomenda manter parado o único elevador de um edifício em Campinas. Às 11h, chega um orçamento de R$ 38 mil. A proposta inclui a peça que impede o funcionamento, a troca do revestimento da cabine e um espelho novo. O conselho quer saber se o síndico pode assinar naquele dia.
+
+## Quanto custa colocar o elevador de volta em serviço com segurança?
+
+Essa é a primeira pergunta a fazer à empresa de manutenção. No exemplo, ela responde que R$ 14 mil cobrem o reparo indispensável e que os outros R$ 24 mil são para renovar o acabamento. A resposta permite discutir duas decisões diferentes.
+
+Peça que o responsável técnico registre o defeito, a restrição de uso, o risco da espera, os itens indispensáveis e as condições para a liberação do equipamento. Confira também se o contrato mensal cobre alguma das peças ou a mão de obra. Uma votação não substitui a avaliação técnica de segurança.
+
+## Quando a obra precisa esperar a votação?
+
+O art. 1.341 do Código Civil permite ao síndico realizar reparações necessárias independentemente de autorização, com uma ressalva importante para as despesas excessivas.
+
+- Reparo necessário, urgente e de custo excessivo. Determinada a execução, quem tomou a iniciativa deve dar ciência à assembleia, que precisa ser convocada imediatamente.
+- Reparo necessário, sem urgência. Se a despesa for excessiva, é preciso obter autorização em assembleia convocada especialmente para esse fim.
+- Melhoria que pode ser contratada à parte. Identifique a finalidade e o quórum aplicável antes da contratação. A urgência do defeito não se estende automaticamente à reforma da cabine.
+
+Um espelho pode ter função de acessibilidade ou de segurança em determinada instalação. Antes de tratá-lo como decoração, confira o motivo técnico da substituição. Pelo art. 1.341, obras úteis exigem o voto da maioria dos condôminos. As voltadas a mero deleite, chamadas de voluptuárias, exigem dois terços dos condôminos. Se houver acréscimo em área comum para ampliar ou facilitar o uso, examine também o art. 1.342.
+
+## R$ 14 mil já são uma despesa excessiva?
+
+O artigo não estabelece um valor fixo nem um percentual da arrecadação. Pense em dois prédios. Um tem verba aprovada para o reparo. No outro, pagar a mesma conta compromete a folha daquele mês. Leve ao conselho o orçamento anual, o saldo disponível, a destinação do fundo de reserva e as regras da convenção.
+
+Ainda que o reparo seja inadiável, a forma de custeio merece exame próprio. A possibilidade de contratar uma intervenção urgente não resolve, por si só, como lançar uma cobrança extra no próximo boleto.
+
+## O conselho concordou no WhatsApp. Isso resolve?
+
+A conversa ajuda a registrar o que os conselheiros sabiam quando a decisão foi tomada. Quando a lei exige assembleia, a troca de mensagens só entre conselheiros é insuficiente. A convenção disciplina a convocação e todos os condôminos devem ser convocados para que a assembleia possa deliberar.
+
+No exemplo, uma pauta mais precisa separa a comunicação do reparo urgente de R$ 14 mil, a deliberação sobre a fonte dos recursos, quando cabível, e a eventual votação dos R$ 24 mil de acabamento. Registre em ata o que já foi contratado e o que ainda estava em discussão.
+
+## E se o síndico não responder?
+
+Na omissão ou no impedimento do síndico, o Código admite a iniciativa de qualquer condômino para reparações necessárias. Se forem urgentes e excessivas, quem tomou a iniciativa também deve providenciar a convocação imediata. Se forem excessivas e puderem esperar, o caminho é convocar a assembleia específica antes da obra.
+
+Documente o aviso ao síndico e a recomendação técnica. O § 4º do art. 1.341 distingue o reembolso de despesas necessárias dos gastos com obras de outra natureza. Antes de pagar do próprio bolso, é importante conseguir demonstrar exatamente o que foi feito e por quê.
+
+## Que pergunta levar a um parecer jurídico condominial em Campinas?
+
+Em lugar de pedir apenas uma opinião sobre o orçamento, formule a dúvida que vai mudar a decisão. “Podemos contratar hoje o reparo de R$ 14 mil, deixar a renovação da cabine para votação e usar o fundo de reserva? O que precisa constar da convocação?”
+
+No primeiro contato com o escritório (https://rumosadv.com.br/contato/), indique a data da decisão e quem solicita o parecer. Pode ser o condomínio, um proprietário ou o síndico em nome próprio. Os interesses podem divergir. Após a verificação de conflitos, são úteis a convenção, as atas sobre o fundo, o contrato de manutenção, o relatório técnico e o orçamento separado por serviço.
+
+Um parecer escrito pode indicar, para cada item, o que pode ser autorizado, o que depende de votação, o quórum e os documentos que ainda faltam. A definição do risco físico e a liberação do equipamento cabem ao profissional técnico habilitado.
+
+## Fontes para consulta
+
+- Código Civil, arts. 96, 1.334, 1.341, 1.342, 1.348 e 1.354, texto compilado (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Câmara dos Deputados, texto atualizado do Código Civil (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+## Guias relacionados
+
+- Uma loja com entrada independente paga despesas de elevador? (https://rumosadv.com.br/artigos/loja-terrea-entrada-independente-rateio-condominio-elevador/)
+- A obra no condomínio vai fechar uma loja. O que fazer com o aluguel? (https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
