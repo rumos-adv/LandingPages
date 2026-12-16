@@ -4864,6 +4864,91 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/assembleia-condominio-assuntos-gerais-obra-taxa-extra-campinas/
+Atualizado em: 2026-12-16
+Resumo: Confira o que o edital anunciou, quais decisões exigem votação e o que fazer se a ata já autorizou a obra e os boletos foram emitidos.
+
+Artigos (https://rumosadv.com.br/artigos/) · Parecer jurídico condominial em Campinas
+
+# A assembleia pode aprovar uma obra e cobrar taxa extra em “assuntos gerais”?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026.
+
+Se a convocação menciona apenas “assuntos gerais”, o caminho mais seguro é discutir a proposta e convocar os condôminos expressamente para decidir sobre a obra e o custeio. Há uma exigência legal específica para reparos necessários, de despesa excessiva e sem urgência. Nesse caso, a assembleia deve ser convocada para essa finalidade antes da execução.
+
+Na quarta-feira, o síndico envia ao grupo três orçamentos para substituir a impermeabilização da garagem. O mais barato custa R$ 96 mil. O edital da reunião de sexta traz prestação de contas, eleição do conselho e assuntos gerais. Quem recebeu o arquivo no celular deveria ter entendido que, dois dias depois, a assembleia poderia escolher uma empresa e aprovar seis parcelas extras?
+
+## O orçamento no grupo de mensagens vale como convocação?
+
+Comece pela convenção. Ela deve indicar a forma de convocar a assembleia, suas atribuições e os quóruns. O Código Civil também exige que todos os condôminos sejam convocados. Compare o meio usado, a antecedência, os destinatários e o conteúdo do aviso.
+
+Uma proposta comercial enviada ao grupo pode demonstrar que o preço era conhecido por alguns moradores. Para saber se o assunto foi anunciado para votação, procure a mensagem que acompanhou o anexo. “Seguem os orçamentos para conhecimento” transmite uma informação diferente de “na sexta, votaremos a contratação e o rateio”.
+
+Confira se a mensagem complementava formalmente o edital conforme a convenção. Nem todo morador do grupo é proprietário, e um proprietário que aluga o apartamento pode estar fora dele.
+
+## A aprovação da obra inclui a escolha do fornecedor e a taxa?
+
+Abra a ata anterior. Na reunião de março, o condomínio pode ter autorizado apenas a contratação de um laudo. Também pode ter aprovado a execução da obra até certo limite e delegado ao síndico a escolha de um fornecedor. São autorizações diferentes.
+
+Antes de colher votos, confira o que falta decidir.
+
+- Qual serviço será executado e até que valor?
+- Quem poderá contratar a empresa e em quais condições?
+- Haverá uso do fundo de reserva, cobrança extraordinária ou ambos?
+- Qual será o critério de divisão e quando vencerá a primeira parcela?
+
+No exemplo dos R$ 96 mil, usar R$ 24 mil de uma reserva autorizada deixa R$ 72 mil para arrecadar. Em seis parcelas, são R$ 12 mil por mês para o condomínio inteiro. Para chegar ao boleto de uma unidade, é preciso conferir a regra de rateio. Dividir pelo número de apartamentos pode dar uma resposta errada.
+
+## A infiltração permite contratar imediatamente?
+
+Um relatório técnico pode indicar desde uma manutenção programável até uma intervenção que não admite espera. Peça que ele separe as medidas urgentes do serviço completo e indique o risco de adiar cada etapa.
+
+Para reparação necessária, sem urgência e com despesa excessiva, o art. 1.341, § 3º, exige autorização prévia de assembleia especialmente convocada. Se o reparo necessário for urgente e a despesa excessiva, os §§ 1º e 2º permitem iniciar a medida e exigem convocação imediata da assembleia para dar ciência da decisão.
+
+Para melhorias ou acréscimos, verifique a categoria da intervenção e o quórum antes de votar. A segunda convocação não dispensa um quórum especial previsto em lei ou na convenção. E um bom número de votos não esclarece se os ausentes foram avisados do que se decidiria.
+
+## Como escrever a pauta de uma nova assembleia?
+
+Uma redação possível para o exemplo da garagem seria a seguinte.
+
+“Deliberação sobre a substituição da impermeabilização da garagem, conforme relatório e propostas anexos. Votação do limite de R$ 96 mil e da escolha da prestadora. Deliberação sobre uso de até R$ 24 mil do fundo de reserva e cobrança do saldo em seis parcelas, com definição do critério de rateio e do primeiro vencimento.”
+
+É um exemplo de ordem do dia. Complete a convocação com as demais informações exigidas pela convenção e respeite a antecedência. Se a reunião já estiver próxima, avalie se ainda é possível complementar o aviso ou se convém reservar a data para discussão e marcar a votação em outra oportunidade.
+
+## O que muda se a ata já foi assinada e o boleto chegou?
+
+Reúna o edital original, as retificações, os anexos, os comprovantes de convocação, a lista de presença e a ata. Compare o texto que anunciou a reunião com a decisão registrada. Verifique se a obra já foi contratada, se houve pagamento e a data da primeira cobrança.
+
+Quem questiona a decisão pode pedir esclarecimentos por escrito e registrar a divergência. Evite suspender o pagamento por conta própria com base apenas no título “assuntos gerais”. Para o síndico, uma nova votação com pauta expressa pode reduzir incertezas sobre os próximos atos. Os compromissos já assumidos com terceiros precisam de análise separada.
+
+Em um caso julgado pelo Tribunal de Justiça do Rio de Janeiro, o edital incluía a aprovação da empresa e a taxa da obra em itens próprios, além de “assuntos gerais”. Ao examinar o pedido urgente, o tribunal considerou o objeto efetivamente votado e a necessidade dos reparos. É um exemplo de leitura dos documentos. O julgamento não autoriza deduzir que uma pauta genérica seria suficiente em outro prédio.
+
+## O que pedir em um parecer jurídico condominial em Campinas?
+
+Uma pergunta que delimita o trabalho é “O edital e a ata autorizam o síndico a assinar este orçamento e emitir a primeira parcela ou alguma dessas decisões precisa voltar à assembleia?”
+
+O parecer pode confrontar, item por item, a convocação, a decisão, o quórum e os poderes de contratação. Se o prédio estiver com uma obra em andamento, convém separar o que não pode esperar por razões técnicas do que ainda pode ser levado a voto.
+
+No primeiro contato com o escritório (https://rumosadv.com.br/contato/), indique se a consulta é do condomínio, do síndico em nome próprio ou de um condômino. Informe a data da assembleia ou do vencimento e aguarde a verificação de possíveis conflitos antes de encaminhar documentos com dados de moradores.
+
+## Fontes para consulta
+
+- Código Civil, arts. 1.334, 1.336, 1.341, 1.342 e 1.352 a 1.355 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Lei 4.591/1964, arts. 24 e 25, assembleias e ordem do dia (https://www.planalto.gov.br/ccivil_03/leis/l4591.htm)
+- TJRJ, Agravo de Instrumento 0103698-80.2024.8.19.0000, julgado em 20 de fevereiro de 2025 (https://www3.tjrj.jus.br/gedcacheweb/default.aspx?GEDID=000440DFCF8216B425E10A3348539AAECB7BC518382F383B&UZIP=1#page=9)
+
+## Guias relacionados
+
+- Quando o síndico pode autorizar um conserto urgente do elevador? (https://rumosadv.com.br/artigos/sindico-conserto-urgente-elevador-assembleia-campinas/)
+- Uma loja térrea deve participar do rateio do elevador? (https://rumosadv.com.br/artigos/loja-terrea-entrada-independente-rateio-condominio-elevador/)
+- A reforma do prédio vai fechar uma loja. Como fica o aluguel? (https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/assessoria-juridica-mensal-pme-quando-vale-a-pena/
 Atualizado em: 2026-12-07
 Resumo: Quando vale a pena contratar assessoria jurídica mensal (partido jurídico) para PME? Entenda o que costuma entrar no escopo, o que fica à parte e 5 critérios para escolher.
@@ -9774,6 +9859,85 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/ex-socio-aval-renegociacao-banco-aditivo-sem-assinatura/
+Atualizado em: 2026-12-16
+Resumo: Compare a cédula, os aditivos e a liberação pelo banco para distinguir o aval original de uma dívida assumida depois da venda das quotas.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito Bancário e Empresarial em Campinas
+
+# Saí da empresa e o banco renegociou a dívida sem mim. Meu aval cobre o novo acordo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026.
+
+A saída da sociedade, sozinha, não cancela o aval já prestado. Isso também não significa que toda dívida posterior da empresa esteja garantida por você. Identifique o título que o banco está cobrando, o que mudou na renegociação e se houve liberação ou substituição da garantia.
+
+Dois anos e meio depois de vender sua parte numa empresa de Campinas, a antiga sócia recebe uma cobrança de R$ 310 mil. Ela se lembra de ter dado aval num empréstimo de R$ 200 mil. O comprador das quotas manda uma foto da primeira página do acordo novo e diz que resolveu tudo com o gerente. O nome dela não aparece na foto.
+
+## Como saber se o banco está cobrando o título antigo ou o novo?
+
+A diferença de R$ 110 mil pode incluir encargos, dinheiro novo ou outras operações reunidas no acordo. A primeira página da renegociação raramente basta para conferir isso. Organize os documentos em ordem de data e anote quatro informações de cada um.
+
+- Qual é o número da operação? Procure referências cruzadas à cédula original e aos contratos que entraram no acordo.
+- Quem assinou e em qual posição? Confira a assinatura da empresa e eventuais assinaturas pessoais de avalista, fiador ou devedor solidário.
+- O que aconteceu com o saldo anterior? Procure o valor incorporado, a destinação dos recursos e eventual declaração de quitação.
+- O que diz o trecho sobre garantias? Marque as referências a manutenção, substituição ou liberação e confira quem concordou com cada uma.
+
+No exemplo, o documento decisivo pode ser um demonstrativo que separe o saldo do empréstimo antigo de uma quantia adicional que entrou no caixa da empresa depois da venda das quotas.
+
+## Não assinei o aditivo. Posso desconsiderar a cobrança?
+
+Não é prudente. O banco pode estar cobrando a obrigação original, ainda que a empresa tenha negociado novas condições. Também pode estar incluindo valores que precisam ser examinados separadamente. Peça a identificação do documento que, segundo o banco, vincula sua assinatura ao saldo exigido.
+
+Na Cédula de Crédito Bancário, a Lei 10.931/2004 prevê a assinatura do emitente e, se houver, do terceiro garantidor ou de seus mandatários. O art. 29 também disciplina o aditamento por documento escrito e datado e admite assinatura eletrônica se o signatário puder ser identificado de forma inequívoca.
+
+Se a contratação foi digital, peça o instrumento assinado e o comprovante de assinatura. Confira a versão do arquivo e a qualidade em que a pessoa assinou. Uma assinatura feita para representar a empresa e uma garantia prestada em nome próprio têm funções distintas.
+
+## O contrato ganhou outro número. A dívida anterior acabou?
+
+O número novo é uma pista. Para saber se houve novação, isto é, se uma obrigação substituiu e extinguiu a antiga, examine a intenção das partes e o conteúdo dos documentos. Pelo art. 361 do Código Civil, sem intenção inequívoca de novar, a segunda obrigação pode simplesmente confirmar a anterior.
+
+Compare duas situações. Na primeira, o banco alonga o vencimento do saldo existente. Na segunda, a empresa recebe crédito adicional, quita operações identificadas e oferece novas garantias. Em cada uma, procure o destino do título anterior e a extensão da garantia pessoal. A palavra “renegociação” pode aparecer nas duas.
+
+## Depois de dois anos da saída, o banco ainda pode cobrar?
+
+O prazo de dois anos do art. 1.032 do Código Civil diz respeito à responsabilidade por obrigações sociais nas condições previstas na lei. Em maio de 2026, no REsp 2.204.208/PI, a Quarta Turma do STJ afastou a aplicação desse limite ao aval dado pelo sócio que se retirou. O fundamento foi a autonomia da garantia pessoal.
+
+Esse julgamento não decide se o aval cobre dinheiro novo liberado depois da saída. Também não elimina a análise de prescrição. Para essa análise, importam o título, os vencimentos, a modalidade de cobrança e os atos que possam interferir no prazo.
+
+## O comprador prometeu substituir o aval. Que documento está faltando?
+
+A promessa na venda de quotas pode gerar direitos entre vendedor e comprador. Para saber se o banco liberou o antigo garantidor, procure a manifestação do credor relativa àquela operação. Confira se a troca dependia de condição, se o novo garantidor chegou a assinar e a partir de quando a substituição produziria efeitos.
+
+Uma minuta intitulada “substituição de garantia” merece atenção. Em junho de 2026, no AgInt no AREsp 2.758.188/DF, discutiram-se correspondência e minuta sem assinatura em uma cédula de crédito comercial. O STJ não reexaminou as provas e as cláusulas naquela via recursal. O caso mostra por que é importante preservar o documento final e a sequência das negociações. Não estabeleceu uma regra geral sobre toda troca de mensagens com o gerente.
+
+## O que pedir ao banco antes de responder à proposta?
+
+“Peço a identificação do título que fundamenta a cobrança em meu nome, cópia da cédula que assinei e dos aditivos usados para calcular o valor exigido. Solicito o histórico do saldo, com indicação de valores novos, pagamentos, garantias substituídas e eventual documento de liberação.”
+
+Junte à resposta a alteração contratual averbada, o contrato de venda de quotas e as comunicações com o banco. Antes de assinar uma confissão de dívida ou aceitar uma nova garantia, identifique em que condição você passa a constar no documento.
+
+Se recebeu uma citação, preserve o documento e a data de recebimento. A espera pelo banco não suspende, por si só, o prazo judicial. No primeiro contato para análise bancária e empresarial (https://rumosadv.com.br/contato/), informe se a cobrança é dirigida à empresa, ao ex-sócio ou a ambos. Pode haver interesses diferentes.
+
+## Fontes para consulta
+
+- STJ, REsp 2.204.208/PI, prazo societário e autonomia do aval (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202500982070)
+- STJ, AgInt no AREsp 2.758.188/DF, limites do reexame de uma minuta e das provas (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202403680713)
+- Código Civil, arts. 360, 361, 899 e 1.032 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- Lei 10.931/2004, arts. 28, 29 e 44, Cédula de Crédito Bancário (https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931.htm)
+- Código de Processo Civil, arts. 231, 915, 921 e 922 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Guias relacionados
+
+- O que conferir nos documentos quando o banco cobra o avalista (https://rumosadv.com.br/artigos/banco-cobrando-avalista-documentos/)
+- A parcela caiu, mas o banco pediu um novo aval (https://rumosadv.com.br/artigos/renegociar-capital-giro-parcela-menor-novo-aval-socio/)
+- A empresa recebeu uma citação em execução bancária. Quais prazos conferir? (https://rumosadv.com.br/artigos/citacao-execucao-banco-prazos/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/
 Atualizado em: 2026-12-13
 Resumo: Entenda o que conferir no Termo de Exclusão por débitos, no indeferimento da opção para 2027 e no pedido de retorno ao SIMEI em janeiro.
@@ -13333,6 +13497,84 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/
+Atualizado em: 2026-12-16
+Resumo: Veja como rastrear o pedido que deixou a loja com saldo negativo, conferir o desconto nos repasses seguintes e separar uma dívida de uma reserva.
+
+Artigos (https://rumosadv.com.br/artigos/) · Saldo retido em marketplace
+
+# O marketplace pode usar o dinheiro de vendas novas para cobrir uma dívida antiga?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026.
+
+Em certas operações, sim. Se um reembolso ou uma contestação deixou a conta negativa, os próximos créditos podem cobrir a diferença. Antes de aceitar a cobrança, confira de onde veio a dívida, qual regra permite o desconto e quanto ainda falta pagar.
+
+A loja vendeu três vezes na terça. Os pedidos foram entregues. Na sexta, dia do repasse, o financeiro esperava R$ 2.100 líquidos e só encontrou R$ 840 disponíveis. Os três pedidos constam como pagos. Onde procurar os R$ 1.260 que faltam?
+
+## E se o desconto tiver começado antes dessas três vendas?
+
+Volte ao último dia em que o saldo da conta bateu com o controle da loja. Suponha que, na segunda, o saldo disponível fosse de R$ 240. Uma venda antiga de R$ 1.500, que a empresa já havia recebido, sofreu uma contestação no cartão e veio o débito integral.
+
+- Segunda. Os R$ 240 disponíveis cobrem parte do débito. A conta fecha em menos R$ 1.260.
+- Sexta. Entram os R$ 2.100 líquidos dos três pedidos. Desse valor, R$ 1.260 cobrem o saldo negativo.
+- Depois do acerto. Restam R$ 840 disponíveis, sem considerar outros movimentos.
+
+Nesse exemplo, a conta fecha. Resta apurar se a loja deveria suportar os R$ 1.500 da primeira venda. Se o financeiro contestar só os pedidos de terça, pode receber três respostas corretas e continuar sem esclarecer o prejuízo.
+
+## Qual linha do extrato mostra a origem da diferença?
+
+No relatório de dinheiro liberado do Mercado Pago, localize o identificador da operação (SOURCE_ID) e, quando preenchida, a referência externa (EXTERNAL_REFERENCE). Compare as datas e os valores líquidos creditados e debitados. Uma referência da venda pode ser diferente do número que o banco mostra na transferência.
+
+Há um detalhe útil para decidir o que perguntar. A descrição reserve_for_debt_payment corresponde a uma reserva para pagar dívida. Já reserve_for_refund indica reserva para uma devolução aprovada. Procure o lançamento que consumiu ou liberou a reserva antes de lançar uma perda no controle da loja.
+
+Se o que aparece é um bloqueio e um reembolso do mesmo pedido, há outra conferência a fazer. Veja como verificar se houve desconto em dobro (https://rumosadv.com.br/artigos/mercado-pago-saldo-bloqueado-reembolso-desconto-duplo/).
+
+## O que muda entre Mercado Pago e Hotmart?
+
+O Mercado Pago descreve uma situação específica para vendas antecipadas na maquininha. Quando há contestação no cartão e falta saldo, o débito pode ser coberto pelas vendas seguintes. Para uma venda dentro de um marketplace, confira qual produto de pagamento foi usado e os termos daquela operação.
+
+A política da Hotmart traz outro exemplo. No procedimento de reembolso do item 3.6, se o criador ou coprodutor não se manifestar no prazo de cinco dias corridos após a comunicação da reclamação, a plataforma pode reembolsar o comprador e deduzir a quantia do saldo existente ou futuro. Confira a data da comunicação, o tipo de produto e se a resposta ficou registrada.
+
+Guarde a versão dos termos aplicável à venda. Uma explicação sobre a maquininha não esclarece, sozinha, as regras de uma loja virtual.
+
+## A dívida é de uma loja e o desconto apareceu em outra. O que conferir?
+
+Compare o titular da conta, o CNPJ de cada operação, quem deve o repasse e quem cobra a dívida. Duas vitrines podem pertencer à mesma empresa. Já duas empresas do mesmo sócio podem ter contratos e credores distintos.
+
+O Código Civil, nos arts. 368 e 369, trata da compensação legal entre pessoas que devem uma à outra, com dívidas líquidas, vencidas e de coisas fungíveis, como dinheiro. Uma reserva, um ajuste previsto no contrato ou uma cobrança por outra empresa exigem identificar qual mecanismo foi usado.
+
+Se o relatório mencionar uma contestação em conta vinculada, peça a identificação do vínculo e a cláusula invocada. O nome do lançamento, por si só, não demonstra que uma empresa assumiu a obrigação de outra.
+
+## Como pedir uma resposta que permita fechar a conta?
+
+“O demonstrativo registra R$ 2.100 em vendas líquidas e ficaram disponíveis R$ 840. Podem identificar a operação que gerou a diferença de R$ 1.260, o saldo anterior, a regra aplicada, quanto já foi abatido e se há algum valor reservado para os próximos repasses?”
+
+No canal oficial, informe as referências dos pedidos. Se houver contestação aberta, confira também a data limite para apresentar os comprovantes da entrega. A solicitação ao financeiro e a defesa da venda podem tramitar separadamente.
+
+## O que guardar se a contestação for decidida a favor da loja?
+
+Guarde a decisão e procure o crédito correspondente. Se a conta ainda estava negativa, parte do crédito pode ter reduzido o débito remanescente. Compare o saldo antes e depois desse ajuste. Um depósito de valor menor no banco pode esconder uma conta que já fechou ou uma diferença que ainda precisa ser corrigida.
+
+Se a divergência persistir, separe os extratos dos dois períodos, o comprovante da venda original, a decisão, os protocolos e o cálculo do valor ainda em discussão. Para entender o atendimento sobre saldo retido (https://rumosadv.com.br/dinheiro-retido/), identifique primeiro a plataforma e o repasse afetado. Não compartilhe senhas nem dados do comprador no primeiro contato.
+
+## Fontes para consulta
+
+- Mercado Pago, campos do relatório de dinheiro liberado (https://www.mercadopago.com.br/developers/pt/docs/reports/released-money/report-fields)
+- Mercado Pago, contestação de venda antecipada na maquininha (https://www.mercadopago.com.br/blog/fluxo-caixa-antecipacao-de-recebiveis-maquininha)
+- Hotmart, Política de Pagamento, itens 3.3 e 3.6 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Código Civil, arts. 368, 369 e 422 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+
+## Guias relacionados
+
+- Como distinguir saldo retido e prazo de repasse no Mercado Livre e na Shopee (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
+- O produto foi entregue e o comprador contestou a venda (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/
 Atualizado em: 2026-12-13
 Resumo: Entenda a diferença entre matrícula, escritura e IPTU, o que cada documento informa e quais dados comparar antes de comprar, vender ou regularizar um imóvel.
@@ -15152,6 +15394,85 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A estrat
 - Edital PGDAU nº 10/2026 (https://www.legisweb.com.br/legislacao/?id=502387) (reabertura do Edital PGDAU nº 6/2026 até 29/01/2027).
 
 - Portal Regularize — PGFN (https://www.regularize.pgfn.gov.br/) e Portaria PGFN nº 6.757/2022 (revisão de CAPAG).
+
+---
+
+URL: https://rumosadv.com.br/artigos/pix-cnpj-marcacao-suspeita-fraude-pedido-revisao/
+Atualizado em: 2026-12-16
+Resumo: Um aviso na tela do cliente pode ter várias causas. Saiba a quem pedir a verificação, como registrar a revisão e de quando contar o prazo de sete dias.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pix e conta empresarial
+
+# Clientes recebem alerta de fraude ao pagar a loja por Pix. Como verificar o CNPJ?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026.
+
+Peça à instituição que atende a loja que verifique se existe uma marcação de fundada suspeita de fraude associada ao CNPJ ou à chave Pix. O alerta que aparece no celular de um comprador, sozinho, não confirma a marcação. Se houver registro indevido, peça a revisão e guarde o protocolo de recebimento.
+
+Uma cliente desiste da compra depois de ler um aviso de risco no aplicativo do banco. Minutos depois, outra pessoa paga normalmente. A loja faz um Pix de teste, vê o dinheiro entrar e conclui que está tudo resolvido. No dia seguinte, o aviso volta a aparecer.
+
+## Um Pix que entrou normalmente afasta a suspeita?
+
+Esse pagamento mostra que aquela transferência funcionou. Para entender o restante, registre o texto exato do aviso, o horário, a instituição do pagador e a forma de cobrança utilizada. Era um alerta que permitia prosseguir ou o banco impediu a transferência?
+
+O Banco Central informa que as instituições usam dados do Diretório de Identificadores de Contas Transacionais, o DICT, na análise de risco. Um banco pode avaliar uma operação de forma diferente de outro. A instituição que fez a marcação ativa deve impedir envios e recebimentos por Pix na situação abrangida pela restrição, ressalvadas as devoluções.
+
+Antes de procurar a causa no cadastro, confira se o nome e o CNPJ exibidos ao comprador correspondem ao recebedor esperado. Se aparecer um destinatário desconhecido, interrompa o uso daquela cobrança e acione a instituição pelo canal oficial.
+
+## É o mesmo problema de um Pix bloqueado por 72 horas?
+
+Há pelo menos três perguntas diferentes.
+
+- O dinheiro entrou e ficou indisponível? Pode haver bloqueio cautelar de uma transferência recebida. Nesse mecanismo do Pix, a instituição do recebedor tem até 72 horas para analisar a operação.
+- Uma venda anterior foi contestada? Peça a identificação da transação e do procedimento de devolução. Confira se há prazo para apresentar a prova da venda.
+- Novos pagamentos estão sendo recusados? Pergunte se há restrição à conta, problema com a chave ou marcação de fundada suspeita de fraude.
+
+As situações podem se sobrepor. O fim da retenção de uma quantia não responde se existe uma marcação vinculada ao CNPJ.
+
+## Quem pode rever a marcação e qual é o papel do Banco Central?
+
+Comece pelo banco ou instituição de pagamento da loja. Peça que informe se é responsável pelo registro ou que oriente como identificar o canal apropriado. Participantes do Pix têm acesso a informações estatísticas, mas, segundo o Banco Central, somente a instituição responsável pela marcação tem acesso aos detalhes dela.
+
+É essa instituição que analisa o pedido de cancelamento. O Banco Central mantém a infraestrutura do Pix e explica as regras. Ele não decide o mérito da suspeita sobre a venda da loja. Trocar o e-mail usado como chave também não elimina, por si só, um registro vinculado ao CNPJ.
+
+## O que escrever para que o atendimento registre um pedido de revisão?
+
+“Desde o dia 12, clientes relatam um alerta ao tentar pagar a loja por Pix. Solicito a verificação de eventual marcação de fundada suspeita de fraude no CNPJ ou na chave da empresa. Caso a instituição seja a responsável pelo registro, peço formalmente a revisão e o cancelamento da marcação indevida. Solicito a data de recebimento deste pedido, o protocolo e o canal seguro para apresentar os documentos.”
+
+Adapte a data e a descrição ao que aconteceu. Se o banco identificar uma venda, organize o pedido, a nota fiscal, o identificador do Pix, o comprovante de entrega e a conversa comercial pertinente. Se o pagador e o comprador forem pessoas diferentes, explique a relação entre eles com os registros de que a empresa dispõe.
+
+## De quando começam a contar os sete dias?
+
+O art. 78-HC, § 2º, do Regulamento do Pix dá à instituição responsável até sete dias a partir do recebimento do pedido de cancelamento para decidir se mantém ou cancela a marcação. Por isso, guarde a íntegra do pedido e a confirmação de recebimento. O primeiro relato de um cliente e uma conversa genérica no atendimento podem ter ocorrido bem antes.
+
+Se a análise não encontrar mais elementos que justifiquem a suspeita, a instituição deve cancelar a marcação. O prazo é para a decisão. Não há garantia de que o alerta desapareça ao completar sete dias.
+
+Há uma diferença de datas que importa para a loja. A Resolução BCB 587 entrou em vigor, nessa parte da revisão, em 21 de setembro de 2026. Para a comunicação ao usuário prevista no parágrafo único do art. 78-HB, a data de início é 1º de fevereiro de 2027. Essa comunicação deverá indicar, no mínimo, a data da marcação, a possibilidade de revisão e o canal para esclarecimentos e pedidos.
+
+## E se a resposta for apenas “sua conta está normal”?
+
+Confira se a resposta trata do cadastro geral da conta ou do pedido específico sobre o Pix. Se a questão continuar em aberto, encaminhe o protocolo à ouvidoria e peça uma resposta que identifique a solicitação examinada. Uma reclamação ao Banco Central pode ser registrada, mas o BC não resolve individualmente a disputa.
+
+Registre à parte as tentativas de pagamento frustradas, as vendas concluídas por outro meio e as efetivamente canceladas. Uma compra de R$ 800 paga depois no cartão é diferente de uma venda perdida. Guarde somente os dados necessários e oculte informações de clientes que não ajudem a esclarecer a ocorrência.
+
+Para uma análise jurídica da conta empresarial em Campinas (https://rumosadv.com.br/contato/), comece pela data do primeiro alerta, pelo pedido de revisão e pela resposta recebida. Combine antes como encaminhar documentos da empresa.
+
+## Fontes para consulta
+
+- Banco Central, Resolução BCB 587/2026, arts. 2º e 5º, com os arts. 78-HB e 78-HC do Regulamento do Pix (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=587&tipo=Resolu%C3%A7%C3%A3o+BCB)
+- Banco Central, mudanças nas marcações e início de vigência, item 6 (https://www.bcb.gov.br/detalhenoticia/21262/nota)
+- Banco Central, marcação no CPF, CNPJ ou na chave Pix (https://bcb.gov.br/meubc/faqs/p/marcacaode-chave-pix)
+- Banco Central, bloqueio cautelar (https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-bloqueio-cautelar)
+- Banco Central, reclamações contra instituições (https://www.bcb.gov.br/meubc/registrar_reclamacao)
+
+## Guias relacionados
+
+- O Pix veio em outro nome e a venda foi contestada depois da retirada (https://rumosadv.com.br/artigos/pix-contestado-med-loja-pagador-diferente/)
+- O banco bloqueou a conta da empresa depois do envio da folha (https://rumosadv.com.br/artigos/banco-bloqueou-conta-pj-folha-pagamento-72-horas/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
