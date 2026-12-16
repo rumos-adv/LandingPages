@@ -4485,14 +4485,162 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/amazon-fba-conta-desativada-retirar-estoque/
+Atualizado em: 2026-12-16
+Resumo: Veja como conferir cada lote, localizar o pedido de remoção e agir se a nota fiscal for rejeitada ou houver aviso de descarte no FBA Brasil.
+
+Artigos (https://rumosadv.com.br/artigos/) · Amazon e logística
+
+# A Amazon desativou minha conta. Como retiro o estoque que ficou no FBA?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+Se ainda tiver acesso ao Seller Central, confira a situação de cada produto e veja quais unidades permitem pedir devolução. Se a conta impedir a retirada, documente a tela e peça uma resposta sobre o estoque em separado. Acompanhe os avisos de remoção mesmo enquanto discute a reativação da loja.
+
+O vendedor recebeu a mensagem de desativação na segunda. Na sexta, o contador encontrou outro e-mail, desta vez sobre a nota fiscal de retirada de um lote. A equipe tinha enviado o recurso contra a suspensão e esperava uma resposta. Naquele intervalo havia uma pendência fiscal que também precisava de providência.
+
+## Meu anúncio sumiu. A Amazon considera o produto sem condições de venda?
+
+Há duas informações a conferir. Uma é se existe uma oferta ativa para a mercadoria. Outra é a condição física ou comercial atribuída às unidades guardadas. O FBA é o programa em que a Amazon armazena produtos dos vendedores e opera a logística.
+
+Uma oferta pode ficar indisponível por falta de informação no catálogo. Já uma unidade devolvida por um comprador pode ter sido classificada como não comercializável. Na mesma loja pode haver produtos nas duas situações. Procure a ferramenta de correção de inventário sem ofertas ativas e consulte a posição das unidades não aptas para venda.
+
+Exporte a posição por código do produto. O ASIN identifica o item no catálogo da Amazon. O SKU é o código usado pela loja para identificar sua oferta. Registre quantidade, classificação, data e aviso associado a cada grupo.
+
+## Qual aviso exige providência primeiro?
+
+A ajuda brasileira do Seller Central descreve duas hipóteses de descarte que merecem conferência imediata. Compare as regras com o aviso do lote e as configurações da sua conta.
+
+- Produto não comercializável. A ajuda prevê descarte quando o vendedor está fora do programa de remoção automática desses produtos e deixa de solicitar a remoção em até 30 dias da classificação. Verifique as duas condições.
+- NF-e de remoção rejeitada. Há previsão de descarte sem reembolso se o problema continuar sem solução por 30 dias depois da notificação da rejeição. Procure a mensagem fiscal e encaminhe o motivo ao contador.
+
+São contagens com pontos de partida diferentes. A data da suspensão da loja não serve, por si só, para iniciar qualquer uma delas. Se o painel indicar data anterior, trate o aviso como urgente e peça esclarecimento sem esperar o último dia.
+
+## A opção de pedir a devolução ainda está disponível. O que confiro?
+
+Na tela de remoção, confira se a opção selecionada envia a mercadoria de volta, se as quantidades correspondem aos códigos desejados e se o endereço é capaz de receber os volumes. Verifique a situação da documentação fiscal antes de contar com a chegada das caixas.
+
+Guarde o número do pedido e baixe o relatório de detalhes de remoção. Para saber o que efetivamente saiu, use também o relatório dos envios. Ele traz dados de transporte e rastreamento. Um único pedido pode exigir a conferência de várias remessas.
+
+## E se a conta não deixar criar o pedido?
+
+Registre a tentativa com data, mensagem de erro e lote selecionado. Se a tela estiver inacessível, recupere os relatórios anteriores e os comprovantes de entrada no centro de distribuição. Use o canal indicado no aviso e peça uma alternativa para retirar os produtos.
+
+“Preciso devolver ao endereço cadastrado as 40 unidades do SKU indicado. O painel impede a criação do pedido e há um aviso de remoção em aberto. Qual é a classificação atual dessas unidades, que documento está pendente e como posso solicitar a devolução durante a análise da conta?”
+
+Se houver risco concreto de descarte, peça por escrito a preservação do lote e a confirmação da providência. Abrir um chamado não garante que o prazo parou de correr.
+
+## Pedi a devolução de 40 unidades e chegaram 28. As outras 12 foram perdidas?
+
+Compare as quantidades solicitadas, remetidas, canceladas e pendentes. Se o relatório indicar duas remessas de 28 e 12 unidades, procure o segundo rastreamento. Se indicar uma única remessa de 40, preserve a etiqueta, o peso, a identificação dos volumes e a conferência na chegada.
+
+Se a plataforma registrar descarte, peça os códigos atingidos, o evento que deu origem à medida e os avisos correspondentes. Um e-mail genérico dificilmente indica, sozinho, a quantidade e o custo de cada item.
+
+## Quando procurar orientação antes de terminar o recurso da loja?
+
+Uma data próxima de descarte, uma nota fiscal rejeitada sem caminho de correção ou uma retirada impedida justificam examinar o estoque em separado. Organize a prova de propriedade, o custo das unidades, as tentativas e a resposta recebida. O preço anunciado ao consumidor não corresponde automaticamente ao prejuízo.
+
+Se houver também pagamentos pendentes, mantenha outro demonstrativo para o repasse das vendas depois da reativação (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/). Ao solicitar uma análise da situação da loja (https://rumosadv.com.br/contato/), indique qual prazo vence primeiro e se a prioridade é retirar as mercadorias, corrigir a pendência fiscal ou discutir uma baixa já registrada.
+
+## Fontes para consulta
+
+- Amazon Brasil, gerenciamento do inventário FBA, remoção e produtos não aptos (https://venda.amazon.com.br/central-de-treinamento-fba/gerenciamento-de-inventario)
+- Seller Central, inventário sem ofertas ativas (https://sellercentral.amazon.com.br/gp/help/external/201436600?locale=pt-BR)
+- Seller Central Brasil, remoção, rejeição da NF-e e hipóteses de descarte (https://sellercentral.amazon.com.br/help/hub/reference/external/201436560?locale=pt-BR)
+- Seller Central, detalhes dos pedidos de remoção (https://sellercentral.amazon.com.br/gp/help/external/200989110)
+- Seller Central, detalhes de envio de pedidos de remoção (https://sellercentral.amazon.com.br/help/hub/reference/external/G200989100)
+
+## Guias relacionados
+
+- Nota fiscal recusada pela Amazon em análise de autenticidade (https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/)
+- Como acompanhar a retirada no Mercado Livre Full quando a inscrição estadual está suspensa (https://rumosadv.com.br/artigos/mercado-livre-full-descarte-estoque-inscricao-estadual-suspensa/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/
+Atualizado em: 2026-12-16
+Resumo: Localize a venda no Seller Central e descubra se o valor está adiado, em reserva ou em uma transferência que o banco ainda não identificou.
+
+Artigos (https://rumosadv.com.br/artigos/) · Amazon e pagamentos
+
+# A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+A reativação permite que o pagamento volte a seguir o calendário da conta. Para descobrir onde o dinheiro parou, procure um pedido entregue antes da suspensão e identifique a liquidação que deveria incluí-lo. Se a Amazon já registra o envio, a referência da transferência pode ser mais útil que a resposta ao recurso.
+
+Na segunda-feira, a loja recebeu a confirmação de que podia voltar a vender. Na terça, saíram os primeiros pedidos novos. O dono abriu o banco, viu que os R$ 8 mil das vendas antigas ainda não tinham entrado e respondeu ao mesmo chamado que havia recuperado a conta. O suporte confirmou que a loja estava ativa. A dúvida sobre o dinheiro continuou inteira.
+
+## O que exatamente a Amazon liberou?
+
+Releia a mensagem que encerrou a análise. Ela pode tratar de um anúncio específico, da volta da conta de vendedor ou de uma pendência bancária. Guarde a versão integral, com data e identificação da loja.
+
+A política brasileira de retenção de fundos da Amazon prevê que, quando a conta é restabelecida após recurso, o desembolso segue a programação de pagamentos para a conta cadastrada. Se a próxima liquidação acontece na sexta, talvez o extrato da terça ainda não mostre o crédito. Verifique qual data aparece para as vendas anteriores.
+
+## Como acompanho uma venda até o depósito?
+
+No Seller Central, abra os pagamentos e pesquise pelo identificador do pedido. Escolha um intervalo que alcance a entrega e a primeira liquidação depois da reativação. A liquidação é o acerto financeiro de um conjunto de transações. O depósito pode reunir dezenas de vendas.
+
+- Venda adiada. Anote a justificativa e a previsão de liberação exibidas para aquele pedido. Se a previsão tiver passado, salve o registro atual e o comprovante da entrega.
+- Reserva na conta. Veja o saldo reservado no início e no fim do período. A Amazon pode separar valores para reembolsos, reclamações e estornos. A reserva pode reunir operações de vários compradores.
+- Venda liberada. Pesquise pelo identificador da liquidação. Veja se o pagamento já foi emitido, qual foi o valor líquido e em que conta deveria entrar.
+
+## Vendi R$ 12 mil e entraram R$ 8 mil. Faltam mesmo R$ 4 mil?
+
+Imagine um período que começou sem saldo. Dos R$ 12 mil em vendas, saíram R$ 1.500 em tarifas, R$ 500 em reembolsos e R$ 2 mil para a reserva. Sem outros lançamentos, o crédito de R$ 8 mil fecha a conta. O que ainda precisa de explicação é a composição da reserva de R$ 2 mil e quando haverá nova avaliação.
+
+Se os R$ 2 mil já estavam reservados no extrato anterior e continuam iguais, a conta muda. Entre os dois fechamentos, a reserva não aumentou. Descontá-la inteira pela segunda vez pode esconder uma diferença real no repasse.
+
+## E se o relatório disser que a transferência já saiu?
+
+Compare o valor líquido, a data e os últimos dígitos da conta de destino. Se a loja mudou de banco, confira o cadastro usado naquele pagamento. Veja também se o painel informa rejeição, devolução ou mais de uma transferência para a mesma liquidação.
+
+Passado o prazo indicado para o crédito, peça a referência de rastreamento ao suporte e leve-a ao banco. Se aparecer uma instituição diferente da esperada, confira se houve mudança do destino dos recebíveis por contrato de crédito (https://rumosadv.com.br/artigos/repasse-maquininha-outro-banco-contrato-desconhecido/). Essa hipótese exige documento que vincule o pagamento à operação.
+
+## O que escrever se o suporte só responder que a loja está ativa?
+
+Use o identificador real no canal autenticado. Para uma diferença no depósito, a mensagem poderia ser assim.
+
+“Minha conta voltou a operar. Na liquidação encerrada na sexta-feira, o relatório aponta R$ 8 mil enviados e localizei R$ 6 mil no banco. Quais transferências compõem essa liquidação? Podem informar as referências e se algum valor foi devolvido pelo banco?”
+
+Se o problema estiver na reserva, peça o motivo, a composição e a condição de revisão. Se também houver mercadoria no centro de distribuição, acompanhe em separado a retirada do estoque no FBA (https://rumosadv.com.br/artigos/amazon-fba-conta-desativada-retirar-estoque/). Um acerto financeiro pode incluir tarifa de remoção sem esclarecer quais caixas saíram.
+
+## Quando a divergência merece análise jurídica?
+
+Uma data de pagamento vencida, uma reserva sem explicação ou respostas incompatíveis entre o banco e a plataforma justificam organizar os registros. O art. 422 do Código Civil orienta a execução de boa-fé do contrato. Para examinar o cumprimento, importa identificar o valor exigível, o motivo informado e o que cada parte registrou.
+
+Separe o aviso de reativação, dois extratos de pagamentos, a movimentação bancária do intervalo e os protocolos. Se a loja depende do repasse para pagar a folha, indique quanto falta e a data do compromisso. No atendimento sobre saldo retido (https://rumosadv.com.br/dinheiro-retido/), descreva o pedido ou a liquidação em dúvida sem divulgar dados dos compradores.
+
+## Fontes para consulta
+
+- Amazon Brasil, política de retenção de fundos (https://sellercentral.amazon.com.br/gp/help/external/G9RA9LYBJ3QP27M6)
+- Amazon Brasil, reserva no nível da conta (https://sellercentral.amazon.com.br/gp/help/external/G200136810)
+- Amazon Brasil, consulta por pedido, liquidação e situação da transação (https://sellercentral.amazon.com.br/help/hub/reference/external/GS5VG5WKWTUB7PP8?locale=pt-BR)
+- Código Civil, art. 422, boa-fé na execução dos contratos (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+
+## Guias relacionados
+
+- Quando a Amazon recusa a nota fiscal usada para comprovar a origem do produto (https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/)
+- O que conferir se a Amazon apontou vínculo com outra loja (https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/
-Atualizado em: 2026-12-13
+Atualizado em: 2026-12-16
 Resumo: Como reconstruir o histórico das operações, identificar relações antigas e organizar documentos sobre contas relacionadas no Seller Central.
 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 13 de dezembro de 2026
+Publicado em 13 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Se o comunicado menciona outra operação, separe três possibilidades. A empresa controla as duas lojas, teve uma relação que terminou ou desconhece a conta indicada. Cada hipótese pede uma explicação diferente. Não atribua a decisão a um prestador ou a um dado cadastral sem evidência.
 
@@ -4526,18 +4674,20 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - Amazon recusou a nota fiscal na análise de autenticidade. Como conferir o ASIN? (https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/)
 - Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- A conta foi reativada, mas o repasse da Amazon ainda não chegou (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Como conferir o estoque do FBA enquanto a loja está desativada (https://rumosadv.com.br/artigos/amazon-fba-conta-desativada-retirar-estoque/)
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
 URL: https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/
-Atualizado em: 2026-12-13
+Atualizado em: 2026-12-16
 Resumo: Como ligar o produto anunciado na Amazon à nota de aquisição, explicar diferenças de descrição e revisar quantidades por variante.
 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Amazon recusou a nota fiscal na análise de autenticidade. Como conferir o ASIN?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 13 de dezembro de 2026
+Publicado em 13 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Antes de reenviar uma nota recusada, tente responder à pergunta que o documento precisa esclarecer. Uma pessoa que nunca viu seu estoque conseguiria identificar, na nota de compra, o produto específico indicado pela Amazon? O ASIN é o identificador do item no catálogo da plataforma.
 
@@ -4571,6 +4721,8 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer? (https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/)
 - Mercadoria apontada como falsificada: como organizar a prova de origem (https://rumosadv.com.br/artigos/mercadoria-falsificada-notas-origem-marketplace/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+- Como pedir a retirada dos produtos do FBA e conferir a nota de remoção (https://rumosadv.com.br/artigos/amazon-fba-conta-desativada-retirar-estoque/)
+- Como localizar o pagamento das vendas após a reativação (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
@@ -6948,7 +7100,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/condominio-atrasado-antigo-dono-comprador-reembolso/
-Atualizado em: 2026-12-14
+Atualizado em: 2026-12-16
 Resumo: Saiba como conferir cotas, juros, multas e honorários de uma ação antiga antes de pagar o condomínio e pedir reembolso ao vendedor do apartamento.
 
 Artigos (https://rumosadv.com.br/artigos/) · Direito imobiliário
@@ -6957,7 +7109,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Direito imobiliário
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 14 de dezembro de 2026.
+Publicado em 14 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Em regra, sim. O condomínio pode cobrar do comprador as cotas antigas, com multas e juros. Se a dívida já existia quando o vendedor entregou o imóvel e o contrato não mudou essa responsabilidade, o comprador que pagar pode pedir reembolso.
 
@@ -6986,6 +7138,82 @@ Caso você pague, peça um recibo que identifique o apartamento e os meses quita
 - Como não cair em golpe na compra de um imóvel: checklist antes do sinal (https://rumosadv.com.br/artigos/como-nao-cair-em-golpe-compra-imovel/)
 
 - Matrícula, escritura e IPTU: o que cada documento esclarece? (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
+
+- E se a obra foi aprovada antes da compra e as parcelas vencem depois da entrega das chaves? (https://rumosadv.com.br/artigos/condominio-taxa-extra-obra-aprovada-antes-compra-chaves/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/condominio-taxa-extra-obra-aprovada-antes-compra-chaves/
+Atualizado em: 2026-12-16
+Resumo: A primeira parcela da obra venceu depois da venda. Veja como ler a ata e o contrato e separar a cobrança do condomínio do acerto entre comprador e vendedor.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito condominial em Campinas
+
+# A obra foi aprovada antes da compra do apartamento. Quem paga a taxa extra depois das chaves?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+A data do primeiro boleto não resolve sozinha quem arca com a despesa. Confira se a assembleia já fixou o valor devido por unidade ou se apenas autorizou uma obra que ainda seria orçada. Depois, compare a ata com o contrato de compra e venda e a entrega da posse. Quem pode ser cobrado pelo condomínio e quem deve suportar a despesa entre as partes são questões diferentes.
+
+Em março, o condomínio aprovou a reforma da fachada. Em abril, o vendedor entregou as chaves. Em maio, chegou a primeira de doze parcelas de R$ 500. O comprador abriu a certidão que recebera na escritura. Estava em dia. O vendedor lembrou que, na entrega das chaves, nenhum boleto da obra havia vencido.
+
+Os dois podem estar descrevendo os fatos corretamente. Falta saber o que a assembleia decidiu sobre os R$ 6 mil daquela unidade.
+
+## A ata aprovou a obra ou já definiu a dívida de cada apartamento?
+
+Compare duas deliberações possíveis. Na primeira, a assembleia escolhe a empresa, fixa R$ 6 mil para aquela unidade e permite pagar em doze vezes. Existe um argumento para tratar as parcelas como forma de pagamento de uma obrigação que já estava definida antes da venda.
+
+Na segunda, a assembleia autoriza o síndico a colher propostas e exige nova votação para definir o orçamento e o rateio. Se essa votação ocorreu depois da entrega das chaves, a ata de março, isoladamente, dificilmente demonstrará que aquele vendedor já devia R$ 6 mil.
+
+Peça a ata completa, o anexo de rateio e as deliberações seguintes. Confira também a convenção. Uma alteração posterior de custo pode ter gerado uma despesa adicional que exige análise própria (https://rumosadv.com.br/artigos/sindico-aditivo-obra-acima-orcamento-assembleia-campinas/).
+
+## O contrato diz que o vendedor paga até a entrega das chaves. Isso basta?
+
+Procure o verbo e a data usados pelas partes. Uma cláusula que atribui ao vendedor as despesas aprovadas até a posse pode produzir resultado diferente de outra que mencione apenas parcelas vencidas até essa data. Verifique se há uma previsão específica para obras em andamento.
+
+O art. 502 do Código Civil estabelece, salvo ajuste em contrário, a responsabilidade do vendedor pelos débitos que gravem o bem até a tradição. Para aplicar a regra à venda concreta, é preciso identificar quando houve a entrega e se o débito já existia. A emissão posterior de um boleto não responde a essas duas perguntas.
+
+## Posso pedir à administradora que cobre só do antigo proprietário?
+
+Apresente o contrato e peça a composição da cobrança. Ainda assim, o ajuste particular entre comprador e vendedor não retira, por si só, os direitos do condomínio. O art. 1.345 do Código Civil prevê que o adquirente responde perante o condomínio pelos débitos do alienante ligados à unidade, inclusive multas e juros de mora.
+
+Se havia uma cota já vencida antes da compra (https://rumosadv.com.br/artigos/condominio-atrasado-antigo-dono-comprador-reembolso/), é possível conferir imediatamente o período do atraso. Na obra com vencimentos futuros, a discussão inclui o momento em que o rateio se tornou uma obrigação determinada.
+
+## E se o comprador já mora no imóvel, mas a matrícula ainda está em nome do vendedor?
+
+Guarde o compromisso de compra e venda, a prova da imissão na posse e a comunicação ao condomínio. Esses elementos aparecem no Tema 886 do Superior Tribunal de Justiça. Há uma cautela adicional para quem continua proprietário no registro.
+
+No REsp 1.910.280/PR, a Segunda Seção admitiu que o proprietário vendedor e o promissário comprador fossem demandados por cotas posteriores à posse do comprador, independentemente de ciência inequívoca do condomínio. A revisão do Tema 886 é objeto do Tema 1.349. O andamento merece conferência antes de aplicar uma tese ao caso.
+
+Essa discussão trata de quem pode responder à cobrança. O acerto final entre as partes ainda depende da despesa e do contrato firmado.
+
+## A declaração de quitação não deveria ter mostrado a obra?
+
+Veja a data de referência e o alcance do documento. Uma declaração de que não havia cotas vencidas em abril pode conviver com um rateio já aprovado cuja primeira parcela vence em maio. Se o documento abranger expressamente obras aprovadas e parcelas futuras, a análise muda.
+
+Antes de concluir a compra, pergunte por escrito se existem despesas extraordinárias aprovadas que ainda não foram lançadas. Peça o saldo por unidade e combine no instrumento quem vai suportar cada parcela.
+
+## O que o síndico ou o comprador pode pedir em um parecer condominial em Campinas?
+
+O síndico pode precisar definir a base do rateio, a unidade responsável e os documentos para responder à impugnação. O comprador pode precisar avaliar se há fundamento para cobrar reembolso do vendedor. Os interesses podem divergir e cada análise precisa identificar a quem se destina.
+
+Para solicitar um parecer jurídico condominial (https://rumosadv.com.br/contato/), reúna convenção, atas, planilha por unidade, contrato, comprovante da posse, matrícula e boletos. Se a parcela estiver próxima de vencer, registre a divergência por escrito. O simples pedido de revisão não assegura suspensão do vencimento.
+
+## Fontes para consulta
+
+- Código Civil, arts. 502, 1.336, 1.345 e 1.350 (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+- STJ, Tema 886, promessa de compra e venda e cotas condominiais (https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=886&cod_tema_inicial=886&novaConsulta=true&tipo_pesquisa=T)
+- STJ, REsp 1.910.280/PR, Informativo 858, responsabilidade na cobrança (https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D021732)
+- STJ, Tema 1.349, proposta de revisão do Tema 886 (https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=1349&cod_tema_inicial=1349&novaConsulta=true&tipo_pesquisa=T)
+
+## Guias relacionados
+
+- A assembleia pode aprovar uma taxa extra em assuntos gerais? (https://rumosadv.com.br/artigos/assembleia-condominio-assuntos-gerais-obra-taxa-extra-campinas/)
+- Loja térrea com entrada independente participa do rateio do elevador? (https://rumosadv.com.br/artigos/loja-terrea-entrada-independente-rateio-condominio-elevador/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -10017,6 +10245,84 @@ Se recebeu uma citação, preserve o documento e a data de recebimento. A espera
 - O que conferir nos documentos quando o banco cobra o avalista (https://rumosadv.com.br/artigos/banco-cobrando-avalista-documentos/)
 - A parcela caiu, mas o banco pediu um novo aval (https://rumosadv.com.br/artigos/renegociar-capital-giro-parcela-menor-novo-aval-socio/)
 - A empresa recebeu uma citação em execução bancária. Quais prazos conferir? (https://rumosadv.com.br/artigos/citacao-execucao-banco-prazos/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/ex-socio-stone-troca-titularidade-conta-repasse-cnpj/
+Atualizado em: 2026-12-16
+Resumo: Confira os poderes do administrador, a troca de titularidade na Stone e o destino das vendas já programadas quando o CNPJ continua o mesmo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Sociedades e meios de pagamento
+
+# O sócio saiu da empresa, mas a Stone ainda pede a confirmação dele. Como trocar o acesso?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+Se o CNPJ continua o mesmo, confira quem representa a empresa no contrato social, quem controla a conta Stone e para onde as vendas estão sendo pagas. A Stone prevê uma etapa de confirmação pelo antigo titular. Se ele não responde, registre o impedimento e peça ao atendimento uma forma de validação para o administrador atual.
+
+A empresa registrou a saída de um sócio. O novo administrador já assina os contratos com fornecedores, mas não consegue alterar a conta em que a loja recebe as vendas. A mensagem de confirmação vai para o antigo titular. Na sexta-feira vence a folha.
+
+A primeira providência é descobrir se a empresa está sem acesso ao painel, sem acesso ao dinheiro ou com os dois problemas ao mesmo tempo.
+
+## A alteração na Junta Comercial não basta?
+
+A alteração registrada demonstra o que mudou na sociedade. Leia também a cláusula de administração. O novo sócio pode ter adquirido quotas sem receber poderes para representar a empresa sozinho. Na limitada, os arts. 1.060 e 1.064 do Código Civil ajudam a identificar quem exerce a administração e possui os poderes necessários.
+
+Confira se os dados da Receita Federal refletem o ato registrado, inclusive o quadro de sócios e administradores. Se houver divergência, localize o protocolo da atualização do CNPJ e verifique a pendência. Mesmo com o cadastro público em ordem, a pessoa habilitada no aplicativo pode continuar sendo a anterior.
+
+## Qual troca a Stone orienta pedir?
+
+Para a situação tratada aqui, o CNPJ permanece o mesmo e muda quem responde pela conta. A central de ajuda da Stone orienta conferir o contrato social atualizado, sua correspondência com a Receita e o registro na Junta. Também informa que a conta deve estar ativa e sem restrições para o procedimento comum.
+
+O novo responsável deve criar e ativar seu acesso conforme o procedimento da Stone e solicitar a troca ao atendimento, apresentando o contrato social e o novo e-mail. A instituição verifica os cadastros e prevê o envio de uma mensagem ao antigo titular para confirmar o pedido.
+
+A própria orientação distingue a troca de titularidade de um convite para integrar a equipe. Se o escritório contábil precisa consultar extratos, o acesso por função pode atender à necessidade. Se a finalidade é assumir a responsabilidade pela conta, confira os requisitos de administrador ou presidente previstos para a operação.
+
+## E se o ex-sócio se recusar a confirmar?
+
+Guarde a mensagem que indica a etapa pendente e registre desde quando a pessoa deixou de administrar a sociedade. Se ainda houver comunicação, peça que ela trate a confirmação pelo canal oficial. Nunca solicite senha, código de segurança ou acesso ao e-mail pessoal do antigo titular.
+
+Para o suporte, uma mensagem possível seria a seguinte.
+
+“O CNPJ permanece o mesmo. A alteração registrada e a consulta cadastral indicam a administração atual. O pedido de troca ficou pendente de confirmação do antigo titular, que deixou a sociedade. Qual procedimento de validação a instituição oferece nessa situação? Como a empresa pode consultar e preservar os repasses já agendados até a conclusão da análise?”
+
+A orientação pública descreve o fluxo comum. Ela não garante uma dispensa automática da confirmação. Peça a decisão por escrito e identifique se falta um documento, se existe restrição de segurança ou se há uma disputa de representação.
+
+## Onde vão cair as vendas que já passaram na máquina?
+
+A Stone informa que, na troca regular, os recebimentos são mantidos e o saldo é transferido para a nova conta. A alteração da conta de recebimento fica disponível depois da liberação do acesso. Peça confirmação específica sobre o lote que vence antes da troca.
+
+Separe uma venda já depositada, uma prevista para esta semana e uma feita depois do registro societário. Para cada uma, compare data, valor líquido, situação e conta de destino. Quando o depósito continua chegando à conta da empresa, a urgência pode estar em obter poderes de movimentação.
+
+Se o pagamento seguiu para uma instituição que a empresa não reconhece, confira também se existe contrato direcionando os recebíveis a outro banco (https://rumosadv.com.br/artigos/repasse-maquininha-outro-banco-contrato-desconhecido/). A saída do sócio pode ter coincidido com uma mudança financeira de outra origem.
+
+## A conta está bloqueada. O pedido de troca resolve tudo?
+
+O procedimento divulgado pela Stone pressupõe conta ativa e sem restrições. Se houver bloqueio, peça dois registros. Um para a comprovação de quem representa a empresa e outro para identificar o alcance da restrição financeira, os valores e a condição de revisão.
+
+Se só uma parte das vendas estiver indisponível, verifique a diferença entre reserva da credenciadora e garantia de crédito (https://rumosadv.com.br/artigos/maquininha-reserva-financeira-stone-cielo-rede-getnet/). Se a operação passou a outro CNPJ, confira o contrato de venda do negócio e o procedimento de credenciamento aplicável à outra pessoa jurídica.
+
+## O que levar ao advogado se a folha vencer antes da resposta?
+
+Reúna o último ato registrado, o contrato consolidado, as regras de assinatura, a situação cadastral, os protocolos e o demonstrativo dos repasses. Acrescente a data e o total da folha, a quantia acessível à empresa e a diferença que falta, sem circular os dados individuais dos empregados.
+
+Em uma análise empresarial em Campinas (https://rumosadv.com.br/contato/), a pergunta pode ser se é preciso obter documentos do ex-sócio, demonstrar os poderes do novo administrador ou questionar a restrição de uma quantia identificada. Cada providência depende de fatos diferentes. O vencimento próximo ajuda a demonstrar o impacto, sem assegurar uma decisão favorável.
+
+## Fontes para consulta
+
+- Stone, requisitos e procedimento para troca de titularidade (https://ajuda.stone.com.br/troca-titularidade)
+- Receita Federal, atualização do CNPJ e acompanhamento do pedido (https://www.gov.br/pt-br/servicos/inscrever-ou-atualizar-cadastro-nacional-de-pessoas-juridicas)
+- Código Civil, arts. 1.060 e 1.064, administração da sociedade limitada (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+
+## Guias relacionados
+
+- Como documentar a retirada do sócio e o registro na Junta Comercial (https://rumosadv.com.br/artigos/retirada-socio-notificacao-junta-comercial/)
+- Quem recebe as vendas antigas depois da venda do restaurante (https://rumosadv.com.br/artigos/vendi-restaurante-repasse-vendas-antigas/)
+- O banco ainda exige a aprovação do sócio que faleceu (https://rumosadv.com.br/artigos/socio-faleceu-banco-aprovacao-acesso-conta-pj/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -13516,6 +13822,89 @@ Quando parte do dinheiro já chegou ao banco, a pergunta passa a ser outra. Onde
 
 - Cancelei a antecipação automática da maquininha. Por que as vendas ainda chegam com desconto? (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/)
 
+- Como distinguir a reserva da credenciadora da garantia do empréstimo (https://rumosadv.com.br/artigos/maquininha-reserva-financeira-stone-cielo-rede-getnet/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/maquininha-reserva-financeira-stone-cielo-rede-getnet/
+Atualizado em: 2026-12-16
+Resumo: Compare dois extratos da Stone, Cielo, Rede ou Getnet. Veja como separar reserva financeira, recebíveis vinculados ao banco e desconto de antecipação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito bancário empresarial
+
+# A maquininha reteve parte das vendas. É reserva da operadora ou garantia do empréstimo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+Confira se o dinheiro foi separado pela operadora para cobrir riscos, pago antecipadamente com desconto ou direcionado ao banco de um empréstimo. Comece pela venda, pela data em que ela venceria e pelo destino do crédito. A diferença entre o que a loja vendeu e o que entrou no banco, sozinha, não identifica o motivo.
+
+O gerente da loja olha o relatório de segunda e vê R$ 4 mil em reserva. Na outra segunda, lê R$ 5 mil na mesma linha. “Já prenderam R$ 9 mil”, diz ao contador. O contador pede o extrato completo das duas semanas. Se os relatórios mostram a posição acumulada, a reserva cresceu R$ 1 mil entre os fechamentos.
+
+## Quanto ficou indisponível nesta semana?
+
+Suponha que a loja comece o segundo período com R$ 4 mil reservados. Ao longo da semana, a credenciadora separa mais R$ 1.600 e libera R$ 600. O saldo final da reserva é de R$ 5 mil. Há três números úteis para o financeiro.
+
+- R$ 1.600 é quanto entrou na reserva nessa semana.
+- R$ 600 é quanto saiu dela. Confira se voltou para a loja ou foi usado para pagar uma obrigação.
+- R$ 5 mil é o que permanece reservado no encerramento.
+
+Se os R$ 600 tiverem sido consumidos por uma contestação, peça a identificação da venda. Se tiverem sido liberados para o estabelecimento, localize o crédito. Em ambos os casos o saldo da reserva diminui, mas o efeito no dinheiro disponível é diferente.
+
+## Onde procurar no contrato da Stone, Cielo, Rede ou Getnet?
+
+As versões públicas consultadas usam termos diferentes. Compare o contrato aceito pelo seu estabelecimento, os anexos e as comunicações posteriores. Estes são os pontos de partida.
+
+- Stone. As cláusulas 7.7 e 7.8 do trecho sobre credenciamento tratam da retenção de recebíveis e créditos em situações previstas no contrato. Pergunte qual evento foi aplicado à loja e qual parte do fluxo foi atingida.
+- Cielo. A cláusula 4ª das condições de registro trata da reserva financeira. O texto prevê que o bloqueio recaia sobre recebíveis com liquidação mais distante. Confira também os vencimentos futuros que deixaram de aparecer para antecipação.
+- Rede. Nas cláusulas 4.11 a 4.13, procure a distinção entre bloqueio e retenção. O contrato relaciona a medida ao risco que a Rede efetivamente assumiu e informou à loja. Peça a comunicação desse risco e a memória de cálculo.
+- Getnet. O item 3 do Anexo de Garantias prevê atualização diária da reserva com base na agenda futura. Para explicar uma alteração durante a semana, guarde posições de dias diferentes.
+
+Uma cláusula de retenção merece ser lida junto com o fato alegado pela operadora. O nome da empresa na máquina não determina um percentual único nem um prazo comum de liberação.
+
+## O botão de antecipar sumiu. O repasse está atrasado?
+
+Veja primeiro a data original de pagamento. Uma venda que vence no mês seguinte pode estar indisponível para antecipação. Para uma venda que já venceu, a pergunta é outra. Quem recebeu e quando?
+
+Se a loja recebeu antes, localize o crédito antecipado e a taxa cobrada. Compare o líquido que já entrou com o valor que sairia da agenda futura. Uma venda da Shopee dada em garantia (https://rumosadv.com.br/artigos/shopee-antecipacao-venda-cartao-emprestimo-garantia/) ilustra como uma operação de crédito também pode afetar a possibilidade de antecipar.
+
+## Como descubro se o banco usou as vendas para pagar a dívida?
+
+Peça ao banco a identificação da operação, quais recebíveis estão vinculados a ela e a evolução do saldo devedor. À credenciadora, peça o demonstrativo de liquidação com a instituição de destino. Use o mesmo CNPJ, período e conjunto de vendas nos dois pedidos.
+
+Uma garantia pode alcançar pagamentos futuros sem que o valor inteiro tenha sido transferido. Se houve transferência, confira o lançamento correspondente no empréstimo. Essa conferência é decisiva quando o banco continua cobrando o avalista (https://rumosadv.com.br/artigos/avalista-banco-recebeu-vendas-maquininha-abatimento-divida/).
+
+## Que explicação pedir quando a resposta é apenas “análise de risco”?
+
+“Na abertura de segunda-feira havia R$ 4 mil em reserva. No fechamento seguinte havia R$ 5 mil. Quais vendas entraram no cálculo, quais valores foram liberados ou usados e qual evento do contrato justifica a diferença? Qual é a condição para a próxima revisão?”
+
+Se a informação vier consolidada, peça um exemplo de venda identificada. A resposta permite conferir se o problema está no risco de estorno, numa obrigação já descontada ou em crédito que seguiu para outra instituição.
+
+## O que levar para uma análise bancária da empresa em Campinas?
+
+Separe os dois extratos, o contrato da maquininha e seus anexos, o aviso de retenção e, se houver vínculo bancário, a cédula de crédito e a evolução da dívida. Registre cada vencimento que a empresa já não conseguiu honrar e quais recursos estavam previstos para aquele dia.
+
+Para delimitar a análise do contrato e dos repasses (https://rumosadv.com.br/contato/), indique qual lançamento continua sem explicação depois da conferência. Isso evita tratar toda a reserva como perda definitiva ou somar saldos de semanas consecutivas.
+
+## Fontes para consulta
+
+- Stone, contrato de credenciamento, itens 7.7 a 7.8 sobre retenção de recebíveis (https://docs.stone.com.br/wp-content/uploads/2025/02/Stone-Termos-Gerais-de-Contratacao.pdf)
+- Cielo, Condições Gerais de Registro de Recebíveis, cláusula 4ª (https://www.cielo.com.br/docs/contrato-de-credenciamento/registro-de-recebiveis-29.04.2025.pdf)
+- Rede, contrato de credenciamento, cláusulas 4.11 a 4.13 e glossário (https://www.itau.com.br/media/dam/m/6c873f10b6f0fd23/original/Contrato_Credenciamento_REDE.pdf)
+- Getnet, contrato de credenciamento, cláusula 12.7 e Anexo de Garantias, item 3 (https://site.getnet.com.br/wp-content/uploads/2026/09/20260813_contrato_consolidado_versaosite.pdf)
+- Banco Central, operações com recebíveis de cartão (https://www.bcb.gov.br/meubc/faqs/s/operacao-com-recebiveis)
+- Banco Central, registro de operações de desconto e de garantia (https://www.bcb.gov.br/meubc/faqs/p/quais-os-deveres-das-instituicoes-financeiras-em-relacao-ao-registro-de-recebiveis-objeto-de-desconto-ou-de-garantia)
+
+## Guias relacionados
+
+- Como verificar e cancelar uma antecipação automática (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/)
+- A garantia continua alta mesmo depois de a empresa pagar parte do capital de giro (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-recebiveis-apos-amortizacao/)
+- O banco usou o limite da empresa para pagar uma parcela atrasada (https://rumosadv.com.br/artigos/banco-usou-limite-conta-pj-parcela-capital-giro/)
+- PagBank bloqueou uma venda ou uma transferência? (https://rumosadv.com.br/artigos/pagbank-saldo-bloqueado-venda-maquininha-ou-transferencia/)
+
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
@@ -13968,6 +14357,7 @@ Se também houver saldo de vendas retido (https://rumosadv.com.br/dinheiro-retid
 - Como responder quando a compra foi contestada no cartão (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
 - Como localizar o pagamento de uma venda no Mercado Livre (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 - O alerta se refere a estoque no Full e a loja precisa providenciar a retirada (https://rumosadv.com.br/artigos/mercado-livre-full-descarte-estoque-inscricao-estadual-suspensa/)
+- Como identificar o pacote quando volta um produto diferente (https://rumosadv.com.br/artigos/mercado-livre-devolucao-produto-diferente-reembolso/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -14014,6 +14404,82 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - Mercado Livre suspenso após integrar o Bling. O que verificar? (https://rumosadv.com.br/artigos/mercado-livre-suspensao-integracao-bling/)
 - Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/mercado-livre-devolucao-produto-diferente-reembolso/
+Atualizado em: 2026-12-16
+Resumo: Ligue a etiqueta da devolução ao pedido, compare os números de série e confira quem revisou o pacote e qual prazo aparece no pós-venda.
+
+Artigos (https://rumosadv.com.br/artigos/) · Mercado Livre e devoluções
+
+# O Mercado Livre reembolsou o comprador, mas voltou outro produto. Como contestar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 16 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+
+Identifique a venda pela etiqueta de devolução, guarde a embalagem e registre o que chegou. Compare o item recebido com o que a loja consegue demonstrar que enviou. Abra a contestação dentro do prazo exibido para aquela operação, mesmo que o comprador já tenha recebido o dinheiro.
+
+A caixa voltou com um fone de ouvido da mesma marca, da mesma cor e em perfeito estado. A diferença apareceu quando a funcionária conferiu a série gravada no produto. Terminava em 481. A ficha da venda indicava 917.
+
+Antes de acusar o comprador ou dar a mercadoria como perdida, duas conferências podem mudar a história. A etiqueta aponta para o pedido certo? A série anotada na saída era a do fone, do estojo ou da caixa?
+
+## Chegaram várias devoluções juntas. Como identifico a venda?
+
+Na área de Pós-venda do Mercado Livre, abra as devoluções e use o código da etiqueta para procurar a operação. A orientação da plataforma permite ler o código de barras ou informar o número manualmente. Salve a tela que associa o pacote ao pedido.
+
+Fotografe a embalagem por inteiro, a etiqueta e qualquer indício de abertura ou reembalagem. Depois registre o produto, os acessórios e o identificador. Se o item já foi aberto, descreva em que condições ele foi encontrado. Evite remontar a cena como se a abertura ainda fosse acontecer.
+
+## A caixa chegou com outra embalagem. Isso prova que alguém trocou o produto?
+
+Não. Nas devoluções com revisão, o Mercado Livre informa que pode substituir uma embalagem danificada ou ausente. Procure a indicação de revisão na venda. Confira as fotos, o motivo, as observações e o destino informado para o item.
+
+Se a foto da revisão já mostra a série 481, essa informação ajuda a localizar quando a divergência estava presente. Se mostra 917 e a loja recebeu 481, a diferença aparece em outra etapa. Peça a conferência dos registros de transporte e de preparação do volume.
+
+## Quanto tempo a loja tem para reclamar?
+
+Abra a devolução assim que o pacote chegar e registre a data limite mostrada no painel. A orientação de acompanhamento do Mercado Livre indica até 60 dias do resultado da revisão para o produto Full e três dias do recebimento para produto armazenado pelo vendedor.
+
+Há uma diferença de redação que merece cuidado. A página específica de devoluções com revisão menciona três dias úteis a partir do recebimento para escrever sobre um problema nesse fluxo. Se houver dúvida sobre qual procedimento vale, use o canal da venda no próprio dia, guarde o protocolo e peça confirmação do prazo. Evite contar com o período mais longo só porque outro anúncio da loja usa Full.
+
+## Não filmei a abertura da caixa. Ainda posso demonstrar a diferença?
+
+Reúna o que identifica aquela unidade. Um vídeo atual pode registrar o estado em que ela está. Para saber o que saiu, procure os registros da expedição. A nota fiscal às vezes só informa o modelo e a quantidade.
+
+- Antes da postagem. Separe ficha de separação, leitura de série, foto do produto ou registro de teste associado ao pedido.
+- Durante o transporte. Compare etiqueta, rastreio, lacre e peso. Embalagens diferentes podem alterar o peso.
+- No retorno. Registre a série do mesmo componente, os acessórios e a condição do produto. Mantenha a unidade separada do estoque de revenda.
+
+O Código de Processo Civil admite diferentes meios lícitos de prova. A ata notarial pode documentar o que está disponível para observação, inclusive uma tela. Ela não reconstrói uma abertura que ninguém presenciou. A análise do marketplace segue seu próprio procedimento.
+
+## Como descrever o problema sem atribuir uma fraude que ainda não consigo provar?
+
+“Localizei a devolução pela etiqueta e conferi a série gravada no fone. O registro de expedição deste pedido mostra final 917. O fone que chegou tem final 481. Seguem as imagens dos dois registros e da embalagem. Peço que comparem as fotos da revisão, confirmem a vinculação do pacote à venda e reavaliem o débito.”
+
+Use o canal da operação. Mantenha os originais e restrinja a exposição de dados da etiqueta. Se a série coincidir e houver avaria, descreva o dano e o funcionamento observado. A comparação passa a ser sobre o estado do mesmo bem.
+
+## A contestação foi aceita. Onde vejo o acerto financeiro?
+
+Procure o reembolso ao comprador, o débito atribuído à loja e o crédito de eventual compensação. Veja se o aviso comunica uma decisão final ou informa apenas a abertura da revisão. Se o lançamento começou no mês anterior, confira como separar reserva e desconto do reembolso (https://rumosadv.com.br/artigos/mercado-pago-saldo-bloqueado-reembolso-desconto-duplo/).
+
+Se o protocolo for encerrado sem enfrentar a diferença, preserve a resposta e o valor líquido que ficou por conta da loja. Para uma análise dos repasses no marketplace (https://rumosadv.com.br/dinheiro-retido/), vale mais uma venda reconstruída do começo ao fim do que uma pasta com dezenas de fotos sem identificação.
+
+## Fontes para consulta
+
+- Mercado Livre, acompanhamento das devoluções no pós-venda (https://vendedores.mercadolivre.com.br/aprender/nota/use-a-secao-pos-venda-para-acompanhar-suas-devolucoes)
+- Mercado Livre, identificação do pacote pela etiqueta (https://vendedores.mercadolivre.com.br/nota/como-identificar-os-pacotes-das-suas-devolucoes)
+- Mercado Livre, devoluções com revisão e registro das evidências (https://vendedores.mercadolivre.com.br/aprender/nota/como-as-devolucoes-com-revisao-de-mercado-livre-funcionam)
+- Mercado Livre, apresentação de evidências em reclamação ou mediação (https://vendedores.mercadolivre.com.br/aprender/nota/quais-evidencias-apresentar-e-como-envia-las-em-uma-reclamacao-ou-mediacao)
+- Código de Processo Civil, arts. 369 e 384, meios de prova e ata notarial (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+## Guias relacionados
+
+- Como localizar uma etiqueta que ficou fora do romaneio da coleta (https://rumosadv.com.br/artigos/mercado-livre-coleta-pacote-fora-romaneio-atraso/)
+- Como responder à contestação de uma compra entregue (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+- Quando o marketplace desconta o saldo negativo das vendas seguintes (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
@@ -14199,6 +14665,7 @@ Para entender o atendimento da Rumos em casos de saldo retido em marketplace (ht
 
 - Como diferenciar retenção, disputa e prazo de liberação no Mercado Livre e na Shopee (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 - O produto foi entregue e o comprador contestou a venda no cartão (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+- O comprador foi reembolsado, mas o produto que voltou é outro (https://rumosadv.com.br/artigos/mercado-livre-devolucao-produto-diferente-reembolso/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -14988,6 +15455,7 @@ Para entender o atendimento sobre dinheiro retido (https://rumosadv.com.br/dinhe
 - O repasse da maquininha foi para outro banco (https://rumosadv.com.br/artigos/repasse-maquininha-outro-banco-contrato-desconhecido/)
 - A antecipação foi cancelada e os descontos continuam (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/)
 - Quando as vendas novas cobrem uma dívida anterior (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+- Compare a retenção de recebíveis na Stone, na Cielo, na Rede e na Getnet (https://rumosadv.com.br/artigos/maquininha-reserva-financeira-stone-cielo-rede-getnet/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -16955,6 +17423,8 @@ No PagBank, um crédito pode ter entrado antes de surgir a indicação de bloque
 
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
 
+- Como conferir o destino dos repasses durante uma troca de titularidade na Stone (https://rumosadv.com.br/artigos/ex-socio-stone-troca-titularidade-conta-repasse-cnpj/)
+
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
@@ -17692,6 +18162,7 @@ Para delimitar um parecer sobre o aditivo (https://rumosadv.com.br/contato/), re
 - Reparo urgente e comunicação à assembleia no caso do elevador (https://rumosadv.com.br/artigos/sindico-conserto-urgente-elevador-assembleia-campinas/)
 - Serviços extras e paralisação vistos pelo lado da empreiteira (https://rumosadv.com.br/artigos/empreiteiro-cliente-mandou-parar-obra-servicos-extras/)
 - Efeito de uma obra do prédio sobre a sala comercial alugada (https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/)
+- Quem paga a taxa extra se a unidade for vendida antes do primeiro vencimento? (https://rumosadv.com.br/artigos/condominio-taxa-extra-obra-aprovada-antes-compra-chaves/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -19064,7 +19535,7 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 ---
 
 URL: https://rumosadv.com.br/artigos/vendi-restaurante-repasse-vendas-antigas/
-Atualizado em: 2026-12-15
+Atualizado em: 2026-12-16
 Resumo: Como conferir o repasse que mistura pedidos de duas gestões, distinguir a venda de quotas da venda da operação e acertar os valores com o comprador.
 
 Artigos (https://rumosadv.com.br/artigos/) · Compra e venda de empresa
@@ -19073,7 +19544,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Compra e venda de empresa
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 15 de dezembro de 2026.
+Publicado em 15 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Se foram vendidas as quotas, a mesma sociedade continua titular dos créditos que já eram dela, salvo outra operação que os tenha transferido. Se houve venda do estabelecimento para outra empresa, examine quais créditos acompanharam o negócio. A data em que o dinheiro caiu na conta, sozinha, não decide a quem ele cabe.
 
@@ -19110,6 +19581,8 @@ Se a plataforma for o iFood, veja quais registros ajudam a localizar a conta que
 - Compra e venda de empresa PME ou ponto comercial (trespasse): como evitar passivos ocultos (https://rumosadv.com.br/artigos/compra-venda-empresa-pme-trespasse-passivos-contrato/)
 
 - Comprou uma empresa e ficou sem acesso às contas digitais? (https://rumosadv.com.br/artigos/comprar-empresa-transferencia-ativos-digitais/)
+
+- O mesmo CNPJ mudou de administrador e a Stone ainda pede confirmação do antigo titular (https://rumosadv.com.br/artigos/ex-socio-stone-troca-titularidade-conta-repasse-cnpj/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
