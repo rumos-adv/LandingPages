@@ -6332,6 +6332,52 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/acordo-credor-liberar-vendas-penhoradas-marketplace/
+Atualizado em: 2026-12-17
+Resumo: Veja se a ordem já chegou à plataforma e se o valor está em juízo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Último repasse da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+# Fiz acordo com o credor. O marketplace já pode liberar as vendas penhoradas?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Não conte com o repasse apenas porque o credor assinou o acordo. Se a plataforma recebeu ordem judicial para deixar de pagar à loja, confira o que o juiz decidiu sobre a penhora e se a nova orientação já chegou a quem faz o repasse.
+
+Imagine que uma loja de equipamentos negocie o pagamento de uma dívida em seis prestações. O advogado do credor protocola o acordo. A execução fica suspensa e a primeira parcela é paga. Na sexta-feira, o marketplace continua segurando as vendas. A loja contava com esse dinheiro para pagar a segunda prestação.
+
+## A decisão suspendeu a execução ou liberou o crédito?
+
+Leia a parte final da decisão junto com a intimação original. Veja se o documento identifica a plataforma ou a instituição de pagamento, quais créditos estão abrangidos e até que valor. Confira se as partes mantiveram a penhora como garantia até o pagamento integral ou se a liberação ficou condicionada à primeira parcela.
+
+O Código de Processo Civil permite suspender a execução durante o prazo combinado para o pagamento. A suspensão, por si só, não dá à plataforma uma ordem para voltar a pagar à loja.
+
+Quem deve o repasse e recebeu a intimação de penhora do crédito está obrigado a suspender o pagamento à loja nos limites dessa ordem. Se pagar mesmo assim, pode ter de pagar novamente, conforme o artigo 312 do Código Civil.
+
+## Onde está o dinheiro da sexta-feira?
+
+Solicite o demonstrativo da liquidação e verifique se o valor ficou reservado na plataforma ou se houve depósito judicial. No segundo caso, mudar o destino das próximas vendas pode deixar sem solução a quantia que já entrou no processo.
+
+Leve o acordo, o comprovante da primeira parcela, o extrato e as decisões ao advogado da execução. Se a intenção das partes era liberar o repasse, peça que o requerimento identifique os valores já depositados e as vendas futuras, com comunicação ao destinatário correto. Se a ordem de liberação já saiu, confira o comprovante de recebimento e se há outra penhora atingindo o mesmo saldo. Até confirmar o alcance da liberação, evite comprometer aquele saldo com o próximo vencimento.
+
+## Continue a leitura
+
+- A empresa está em liquidação. Quem pede o último repasse do marketplace? (https://rumosadv.com.br/artigos/empresa-liquidacao-solicitar-ultimo-repasse-marketplace/)
+- O Mercado Pago encerrou a conta. Como conferir as vendas que ficaram sem repasse? (https://rumosadv.com.br/artigos/mercado-pago-conta-encerrada-vendas-sem-repasse/)
+- A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu? (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Guia completo sobre o saldo depois do encerramento da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+## Fontes para consulta
+
+- Código de Processo Civil, arts. 855, 856, 922 a 925 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+- Código Civil, art. 312 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/acordo-de-socios-clausulas-essenciais-pme/
 Atualizado em: 2026-12-13
 Resumo: Quais cláusulas são essenciais em um acordo de sócios de PME? Divisão de funções, pró-labore, voto de desempate, saída e apuração de haveres, não concorrência e sucessão.
@@ -8909,6 +8955,57 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/amazon-duas-falhas-repasse-credito-menor/
+Atualizado em: 2026-12-17
+Resumo: Reconstitua as ordens malsucedidas e o que foi recomposto no saldo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Rastreio do repasse da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+# Depois de duas falhas no repasse da Amazon, recebi menos. Posso marcar a reclamação como resolvida?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se uma parte do dinheiro chegou e a diferença continua sem explicação, confirme o crédito pelo valor exato e peça a apuração do restante.
+
+Antes de encerrar o chamado, confira se a mensagem final trata só da correção bancária ou se pede que você reconheça a quitação de todo o repasse.
+
+Imagine que a loja espere R$ 12 mil. O banco devolveu a primeira transferência. A segunda falhou também. Depois da correção dos dados, entraram R$ 11.450. O cadastro parece resolvido. Ainda faltam R$ 550 na conciliação.
+
+## As duas falhas correspondem ao mesmo dinheiro?
+
+Peça ao suporte a referência de cada tentativa, a data em que foi iniciada, o valor enviado e, se a ordem chegou ao banco, a confirmação do retorno. Solicite ao banco o registro correspondente a cada devolução. Se ambas eram tentativas de pagar os mesmos R$ 12 mil, lançar dois créditos a receber no financeiro vai dobrar o saldo por engano.
+
+Para quem usa integração, o modelo financeiro da Amazon prevê um identificador de rastreamento, o TraceId. Se estiver disponível, ele pode ajudar na consulta externa. A data de início da transferência, por si só, não prova que a conta recebeu o dinheiro.
+
+## Um texto para responder ao suporte
+
+Adapte a mensagem aos dados do pedido e acrescente a data do crédito e o protocolo.
+
+Confirmamos o recebimento de R$ 11.450 na conta atualizada. Ainda precisamos identificar a diferença de R$ 550 em relação ao repasse de R$ 12 mil. Pedimos a referência do fechamento e os lançamentos que alteraram o valor.
+
+Compare a resposta com o relatório de liquidação. Um ajuste por reembolso de outro pedido pode explicar os R$ 550 se o valor devolvido entrou num fechamento posterior. Verifique o pedido e se aquele desconto já havia aparecido antes.
+
+Se a única opção da tela vier acompanhada de uma declaração ampla de quitação, salve o texto completo e peça uma confirmação restrita ao valor recebido. O efeito de encerrar o atendimento depende do texto exibido e do que foi aceito. Uma mensagem em separado pode não preservar a discussão se você também der quitação integral.
+
+## Continue a leitura
+
+- A Amazon diz que o repasse voltou menor e o banco não acha a transferência. De quem cobro a diferença? (https://rumosadv.com.br/artigos/amazon-repasse-voltou-menor-banco-nao-localiza/)
+- O repasse da Amazon bateu com o extrato. Como conferir se a venda antiga foi paga? (https://rumosadv.com.br/artigos/amazon-repasse-bate-extrato-venda-antiga/)
+- A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu? (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Guia completo sobre a devolução do repasse da Amazon pelo banco (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+## Fontes para consulta
+
+- Amazon SP-API, Settlement Reports, Flat File V2 (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Código Civil, arts. 113, 319, 320, 422 e 843 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Amazon, API Financeira, grupos de eventos e dados da transferência (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/amazon-duas-transferencias-banco-nao-localizou/
 Atualizado em: 2026-12-17
 Resumo: Reconstrua o caminho de cada remessa e identifique o que o banco consegue localizar quando o crédito ainda não apareceu.
@@ -9642,6 +9739,56 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/amazon-guardar-prova-devolucao-bancaria-repasse/
+Atualizado em: 2026-12-17
+Resumo: Defina quais dados ficam com a loja, o integrador e o banco.
+
+Artigos (https://rumosadv.com.br/artigos/) · Rastreio do repasse da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+# Quem guarda a prova se o banco devolver um repasse da Amazon?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Pergunte ao prestador que vai conciliar as vendas o que ele entrega quando o depósito fica pelo caminho. Se a demonstração do sistema termina com uma lista de vendas pagas, peça para ver um repasse que saiu da plataforma e ainda não entrou no banco.
+
+É nessa tela que a empresa descobre o que poderá cobrar do prestador.
+
+## O teste antes de contratar
+
+Suponha que uma loja espere dois repasses de R$ 4.800 na mesma semana. O banco registra um crédito. O outro valor teria voltado à Amazon. Um sistema que procura apenas o valor pode dar baixa na transferência errada. Na semana seguinte, quando sair o novo pagamento, será difícil explicar qual pendência acabou.
+
+Use dados simulados e peça ao fornecedor que demonstre a sequência. O relatório de liquidação da Amazon traz o identificador do fechamento, o período, o total e a data de depósito indicada. A integração financeira pode trazer ainda uma referência da transferência bancária. Confira qual versão o fornecedor utiliza e quais campos de fato consegue obter para sua conta.
+
+O prestador deve conseguir apontar o crédito conciliado, manter a outra ocorrência aberta e guardar juntos o pedido de esclarecimento, a resposta recebida e a referência de eventual reenvio.
+
+## Um texto para negociar com o prestador
+
+A contratada manterá a conciliação por repasse. Na falta de crédito na data indicada no calendário de recebimentos acordado com a loja, abrirá ocorrência até o próximo dia útil e entregará à loja o extrato da liquidação e os identificadores disponíveis. Registrará as tentativas de obter o comprovante de devolução e disponibilizará a resposta recebida. A baixa por recebimento dependerá de correspondência com o lançamento bancário. Ao término do contrato, entregará o histórico em arquivo exportável.
+
+Esse prazo é uma sugestão para a rotina das duas empresas. Combine quem abrirá o chamado quando só o titular tiver acesso ao atendimento. Se o banco não localizar a transferência, registre essa resposta sem assumir que houve devolução.
+
+O contrato de conciliação não obriga a Amazon ou o banco a emitir um comprovante. Se a proposta incluir garantia de recebimento ou autorização para movimentar dinheiro, vale examinar separadamente os riscos e os poderes conferidos ao prestador.
+
+## Continue a leitura
+
+- A Amazon diz que o banco devolveu o repasse, mas ninguém mostra o comprovante. O que eu peço? (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-sem-comprovante/)
+- O repasse da Amazon bateu com o extrato. Como conferir se a venda antiga foi paga? (https://rumosadv.com.br/artigos/amazon-repasse-bate-extrato-venda-antiga/)
+- A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu? (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Guia completo sobre a devolução do repasse da Amazon pelo banco (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+## Fontes para consulta
+
+- Amazon, Settlement Reports, Flat File V2 Settlement Report (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Código Civil, arts. 421-A e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Amazon, API Financeira, grupos de eventos e dados da transferência (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
+- Amazon, API Financeira, transações e referências associadas (https://developer-docs.amazon.com/sp-api/reference/listtransactions)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/
 Atualizado em: 2026-12-16
 Resumo: Localize a venda no Seller Central e descubra se o valor está adiado, em reserva ou em uma transferência que o banco ainda não identificou.
@@ -10117,6 +10264,152 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/amazon-repasse-bate-extrato-venda-antiga/
+Atualizado em: 2026-12-17
+Resumo: Verifique cada pedido mesmo se o total depositado estiver certo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Rastreio do repasse da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+# O repasse da Amazon bateu com o extrato. Como conferir se a venda antiga foi paga?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Peça que o relatório permita sair de um depósito bancário e chegar aos pedidos e ajustes que formaram aquele valor. Teste também o caminho inverso. A partir da venda antiga, em qual repasse apareceu o dinheiro?
+
+Se o sistema só mostra o total por semana, uma pendência pode desaparecer do controle sem explicação.
+
+Imagine que em maio uma loja receba R$ 9.000 da Amazon. O prestador separa R$ 8.700 de vendas recentes e atribui os R$ 300 restantes a um pedido em aberto desde abril. O lançamento, porém, traz o identificador de um ajuste por avaria no estoque. A venda antiga pode continuar sem pagamento.
+
+## Qual depósito inclui a venda de abril?
+
+Na implantação do serviço, peça que o prestador mostre, lado a lado, a data do pedido, a data em que a plataforma lançou o crédito e a data em que o depósito entrou no banco. Essas datas podem cair em meses diferentes.
+
+No relatório de liquidação V2 da Amazon, o identificador do lote aparece como “settlement-id”. Procure “order-id” para o pedido, “adjustment-id” para o ajuste e “posted-date” para a data do lançamento. Confira o tipo, a descrição e o valor da movimentação. O crédito pode ter uma referência própria sem corresponder diretamente a uma venda.
+
+No exemplo, peça que o conciliador localize o ajuste de R$ 300 e a solicitação sobre a avaria. Deixe o pedido de abril em aberto até encontrar o lançamento que o explica.
+
+## Uma condição para aceitar a entrega mensal
+
+O relatório incluirá a composição de cada depósito e manterá identificadas as diferenças sem origem confirmada. Toda baixa de pendência anterior indicará o registro de origem e a movimentação usada no acerto. A contratada entregará o arquivo da plataforma junto da conciliação e conservará o histórico das correções.
+
+Definam quem pode encerrar uma diferença e quando o prestador deve pedir esclarecimentos ao canal. Se o crédito mudar a informação de um período contábil já encerrado, encaminhe os documentos ao contador antes de alterar a escrituração. A conciliação do dinheiro é só uma parte dessa decisão.
+
+## Continue a leitura
+
+- Quem guarda a prova se o banco devolver um repasse da Amazon? (https://rumosadv.com.br/artigos/amazon-guardar-prova-devolucao-bancaria-repasse/)
+- Entrou dinheiro a mais no repasse da Amazon. Preciso devolver? (https://rumosadv.com.br/artigos/amazon-repasse-valor-maior-devolver/)
+- O marketplace pode usar o dinheiro de vendas novas para cobrir uma dívida antiga? (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+- Guia completo sobre a devolução do repasse da Amazon pelo banco (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+## Fontes para consulta
+
+- Amazon SP-API, Flat File V2 Settlement Report, lista de atributos (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Código Civil, arts. 421-A e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-sem-comprovante/
+Atualizado em: 2026-12-17
+Resumo: Peça a referência que permite às duas partes localizar a mesma transferência.
+
+Artigos (https://rumosadv.com.br/artigos/) · Rastreio do repasse da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+# A Amazon diz que o banco devolveu o repasse, mas ninguém mostra o comprovante. O que eu peço?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Peça o identificador da transferência enviada ao banco e o registro do retorno daquele mesmo valor. O número de um pedido ajuda a localizar a venda. Para o banco procurar o depósito, a referência útil pode ser a do repasse que reuniu dezenas de pedidos.
+
+Imagine que a loja esperasse R$ 12.600 na sexta-feira. O atendimento respondeu na segunda que houve devolução. O banco consultou a conta e informou que nenhum crédito entrou. As duas respostas ainda deixam em aberto se houve tentativa de transferência, para qual conta e com qual resultado.
+
+## Comece pelo valor líquido
+
+No relatório de liquidação da Amazon, localize o período, o total, a moeda e a data indicada para o depósito. Guarde o identificador da liquidação. Se a conta de recebimento foi alterada, confira os últimos dígitos da conta que valia quando a transferência começou.
+
+Para quem usa integração financeira, a documentação da Amazon distingue o fechamento do grupo de lançamentos da situação da transferência. No modelo Finances v0, o campo “FundTransferDate” informa o início da operação. O código “TraceId”, quando disponível, ajuda na pesquisa externa. Na versão de 19 de junho de 2024, procure também “DISBURSEMENT_ID”, o identificador do repasse bancário da Amazon. Pergunte ao banco qual dessas referências ele consegue consultar.
+
+## Leve a mesma referência aos dois atendimentos
+
+Ao banco, informe o valor, a data, a conta de destino e a referência disponível. Peça que esclareça se pesquisou também tentativas rejeitadas antes do crédito. Uma declaração de ausência de depósito pode se limitar ao extrato da conta.
+
+À Amazon, peça a referência da remessa original, a data e o motivo do retorno informado e o demonstrativo que permita verificar se o dinheiro voltou a compor o saldo. Se houver outra transferência, peça o número dela também.
+
+Monte a sequência com os protocolos, os arquivos e os horários. Deixe em branco o evento que ainda falta comprovar. Se for necessário pedir a exibição de documento em juízo, essa lacuna ajuda a explicar qual registro se busca, o que ele pode demonstrar e por que se acredita que esteja com a outra parte.
+
+## Continue a leitura
+
+- A Amazon diz que o repasse voltou menor e o banco não acha a transferência. De quem cobro a diferença? (https://rumosadv.com.br/artigos/amazon-repasse-voltou-menor-banco-nao-localiza/)
+- Quem guarda a prova se o banco devolver um repasse da Amazon? (https://rumosadv.com.br/artigos/amazon-guardar-prova-devolucao-bancaria-repasse/)
+- A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu? (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Guia completo sobre a devolução do repasse da Amazon pelo banco (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+## Fontes para consulta
+
+- Amazon, Flat File V2 Settlement Report, atributos (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Código de Processo Civil, arts. 396 e 397 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+- Amazon, API Financeira, grupos de eventos e dados da transferência (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
+- Amazon, API Financeira, transações e referências associadas (https://developer-docs.amazon.com/sp-api/reference/listtransactions)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/
+Atualizado em: 2026-12-17
+Resumo: Rastreie a ordem original, a devolução bancária e o novo pagamento. Veja o que fazer quando sobrou ou faltou dinheiro no acerto.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Rastreio do repasse da Amazon
+
+# O banco devolveu o repasse da Amazon. Por que o novo depósito veio diferente?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Localize a liquidação original e a referência de cada transferência. Compare o que saiu da Amazon com a devolução registrada pelo banco, os ajustes seguintes e o valor que finalmente chegou à conta.
+
+Uma transferência foi recusada duas vezes e o terceiro depósito veio menor. Se a loja comparar só o primeiro e o último valor, pode misturar a tarifa de uma venda posterior com a diferença ainda devida.
+
+## Localize a ordem e a resposta do banco
+
+A Amazon diz que o banco devolveu o repasse, mas ninguém mostra o comprovante. O que eu peço? (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-sem-comprovante/) Peça a referência que permite às duas partes localizar a mesma transferência.
+
+Quem guarda a prova se o banco devolver um repasse da Amazon? (https://rumosadv.com.br/artigos/amazon-guardar-prova-devolucao-bancaria-repasse/) Defina quais dados ficam com a loja, o integrador e o banco.
+
+A Amazon diz que o repasse voltou menor e o banco não acha a transferência. De quem cobro a diferença? (https://rumosadv.com.br/artigos/amazon-repasse-voltou-menor-banco-nao-localiza/) Descubra em qual etapa o valor mudou antes de decidir a quem cobrar.
+
+## Confira o depósito final
+
+Depois de duas falhas no repasse da Amazon, recebi menos. Posso marcar a reclamação como resolvida? (https://rumosadv.com.br/artigos/amazon-duas-falhas-repasse-credito-menor/) Reconstitua as ordens malsucedidas e o que foi recomposto no saldo.
+
+O repasse da Amazon bateu com o extrato. Como conferir se a venda antiga foi paga? (https://rumosadv.com.br/artigos/amazon-repasse-bate-extrato-venda-antiga/) Verifique cada pedido mesmo se o total depositado estiver certo.
+
+Entrou dinheiro a mais no repasse da Amazon. Preciso devolver? (https://rumosadv.com.br/artigos/amazon-repasse-valor-maior-devolver/) Confira se houve pagamento indevido ou ajuste de outra venda antes de devolver.
+
+Guarde as respostas que indicam a conta, a data e o valor de cada ordem. Antes de encerrar o chamado, procure também os pedidos antigos que deveriam ter entrado no repasse.
+
+## Leia também
+
+- A Amazon informou o pagamento, mas o dinheiro não chegou. Onde procurar? (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+- O marketplace pagou depois que a filial fechou. A qual venda pertence o crédito? (https://rumosadv.com.br/artigos/marketplace-repasse-filial-fechada-conferencia-venda/)
+- A plataforma liberou uma venda antiga. Preciso retificar o Simples Nacional? (https://rumosadv.com.br/artigos/simples-nacional-repasse-atrasado-marketplace-pgdas/)
+
+## Fontes para consulta
+
+- Amazon, relatórios de liquidação financeira (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Amazon, dados da transferência bancária (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
+- Amazon, transações e identificadores relacionados (https://developer-docs.amazon.com/sp-api/reference/listtransactions)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/amazon-repasse-devolvido-diferenca-conta-nova/
 Atualizado em: 2026-12-17
 Resumo: Compare os dois repasses da Amazon com ajustes e lançamentos intermediários antes de atribuir a diferença a uma tarifa do banco.
@@ -10312,6 +10605,110 @@ Veja também as orientações da Rumos sobre suspensão de lojas em marketplaces
 ## Fontes para consulta
 
 - Amazon, documentação do relatório de liquidação de pagamentos para integrações (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-repasse-valor-maior-devolver/
+Atualizado em: 2026-12-17
+Resumo: Confira se houve pagamento indevido ou ajuste de outra venda antes de devolver.
+
+Artigos (https://rumosadv.com.br/artigos/) · Rastreio do repasse da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+# Entrou dinheiro a mais no repasse da Amazon. Preciso devolver?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Antes de fazer uma devolução, verifique se houve dois pagamentos ou se uma transação antiga só agora ficou disponível. O mesmo pedido pode aparecer na data da venda, na liberação do valor e na composição do depósito.
+
+Se a empresa realmente recebeu algo que não lhe era devido, a regra do Código Civil é restituir. Mas o fato de o depósito superar as vendas líquidas da semana, por si só, não mostra que houve pagamento indevido.
+
+## A diferença de R$ 480
+
+Em um exemplo hipotético, a loja espera R$ 7.900 e recebe R$ 8.380. A diferença coincide com o valor líquido de uma venda do mês passado. A planilha daquela época marca o pedido como concluído.
+
+Abra o extrato bancário e o relatório de liquidação do mês anterior. Na planilha, “concluído” quer dizer entregue, liberado para pagamento ou já recebido? Localize o lote anterior que supostamente incluiu os R$ 480. Confira se a transferência desse lote efetivamente chegou ao banco e se a venda entrou na soma, depois dos ajustes.
+
+Imagine que o pedido aparecia na relação de vendas, mas que os R$ 480 ficaram de fora do total daquele depósito. A liberação no lote atual pode explicar toda a diferença. Nesse caso, devolver os R$ 480 deixaria a loja sem receber pela venda.
+
+## Como ligar os dois lançamentos
+
+Peça o relatório de composição dos dois repasses. Marque em cada um o saldo inicial, os créditos, as deduções, o valor transferido e a referência da liquidação. Se o saldo inicial já inclui o crédito anterior, cuidado para não somá-lo de novo.
+
+Quem usa integração pode pedir ao responsável pelo sistema que confira os identificadores das transações relacionadas. Na documentação financeira da Amazon, o campo DEFERRED_TRANSACTION_ID identifica a transação que ficou pendente. O campo RELEASE_TRANSACTION_ID aponta para a liberação relacionada. Esses campos podem não aparecer com os mesmos nomes no painel. Se faltarem, peça ao suporte que indique de qual transação veio o crédito.
+
+## Se os R$ 480 entraram duas vezes
+
+Reserve a quantia em discussão e confira se a plataforma já programou uma dedução no repasse seguinte. Peça uma orientação formal que identifique o crédito, o lançamento de correção e o destino de eventual devolução. Guarde o comprovante e confira a baixa no acerto seguinte.
+
+Se a plataforma pretende descontar o valor e a loja também recebeu uma instrução de transferência separada, confirme as duas instruções pelo suporte oficial antes de pagar. Se as partes discordam sobre o crédito ou a forma de compensação, leve os dois relatórios e a cláusula de ajustes para análise jurídica. Entregue à contabilidade os extratos de ambos os períodos. A data de entrada no banco, isoladamente, não permite concluir como registrar a operação no fechamento fiscal.
+
+## Continue a leitura
+
+- O repasse da Amazon bateu com o extrato. Como conferir se a venda antiga foi paga? (https://rumosadv.com.br/artigos/amazon-repasse-bate-extrato-venda-antiga/)
+- Depois de duas falhas no repasse da Amazon, recebi menos. Posso marcar a reclamação como resolvida? (https://rumosadv.com.br/artigos/amazon-duas-falhas-repasse-credito-menor/)
+- A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu? (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Guia completo sobre a devolução do repasse da Amazon pelo banco (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+## Fontes para consulta
+
+- Código Civil, arts. 422, 876 e 877 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Amazon, API Financeira, transações e referências associadas (https://developer-docs.amazon.com/sp-api/reference/listtransactions)
+- Amazon, API Financeira, grupos de eventos e dados da transferência (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-repasse-voltou-menor-banco-nao-localiza/
+Atualizado em: 2026-12-17
+Resumo: Descubra em qual etapa o valor mudou antes de decidir a quem cobrar.
+
+Artigos (https://rumosadv.com.br/artigos/) · Rastreio do repasse da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+# A Amazon diz que o repasse voltou menor e o banco não acha a transferência. De quem cobro a diferença?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Peça primeiro à Amazon os valores da ordem enviada, da devolução recebida e do crédito lançado de volta na conta da loja. Ao banco de destino, peça uma pesquisa pela referência bancária da transferência.
+
+Com esses registros, dá para localizar a etapa em que a diferença apareceu antes de atribuir a cobrança a alguém.
+
+Imagine que o relatório de liquidação mostre R$ 8.400. O dinheiro não entra no banco e, dias depois, o painel da Amazon volta a mostrar R$ 8.150 disponíveis. O gerente procura um depósito de R$ 8.400 e não encontra.
+
+## O que pedir à Amazon
+
+Qual foi a referência bancária da ordem vinculada à liquidação indicada no comprovante? Informem o valor enviado, a data, o final da conta de destino e a resposta da instituição que devolveu o pagamento. Em que lançamento a devolução recompôs o saldo?
+
+Se a loja usa uma integração financeira, confira se ela preservou a referência externa de rastreamento. No modelo Finances v0 da Amazon, esse campo se chama TraceId. Guarde o identificador da liquidação em campo separado. No relatório de liquidação V2, examine também os lançamentos de ajuste, com descrição, valor e data.
+
+## O que muda na busca do banco
+
+Informe pelos canais oficiais o valor efetivamente enviado, a instituição de origem, a referência, a data e a conta de destino. Pergunte se houve tentativa recusada antes de um crédito aparecer no extrato. Se o banco não identificar a ordem, guarde a resposta e peça à Amazon que a instituição remetente rastreie a operação.
+
+## Onde ficaram os R$ 250?
+
+Se a devolução foi de R$ 8.400 e o mesmo valor reapareceu no histórico, procure um débito de R$ 250 ou vários ajustes que somem essa quantia. Uma venda reembolsada no intervalo pode ter reduzido o saldo disponível.
+
+Se a ordem saiu por R$ 8.400 e a prova de retorno aponta R$ 8.150, peça à Amazon que solicite a quem processou a devolução o detalhamento dos R$ 250. Se já saíram R$ 8.150, peça a conferência do valor da ordem original. Solicite o documento que justifica o desconto e a regra contratual aplicada. Se nem sequer houver prova de envio, mantenha em aberto o pedido de esclarecimento do repasse inteiro.
+
+## Continue a leitura
+
+- A Amazon diz que o banco devolveu o repasse, mas ninguém mostra o comprovante. O que eu peço? (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-sem-comprovante/)
+- Depois de duas falhas no repasse da Amazon, recebi menos. Posso marcar a reclamação como resolvida? (https://rumosadv.com.br/artigos/amazon-duas-falhas-repasse-credito-menor/)
+- A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu? (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Guia completo sobre a devolução do repasse da Amazon pelo banco (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+
+## Fontes para consulta
+
+- Amazon, relatório de liquidação V2 (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Código Civil, arts. 113 e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Amazon, API Financeira, grupos de eventos e dados da transferência (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -16509,6 +16906,58 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/comprar-loja-virtual-primeiro-saque-antigo-dono/
+Atualizado em: 2026-12-17
+Resumo: Inclua a validação da plataforma entre as providências da transferência do negócio.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# Vou comprar uma loja virtual. Como evitar que o primeiro saque dependa do antigo dono?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Confirme com a plataforma se a conta de pagamentos pode passar ao comprador e inclua a aprovação da troca entre as etapas da compra.
+
+Antes de definir a data do primeiro repasse, confira qual CPF ou CNPJ está cadastrado, quem precisa assinar a mudança e se o banco de destino aceita o crédito em nome do novo titular.
+
+Imagine que uma comerciante compre o estoque, a marca e a operação de uma loja na Nuvemshop. Ela passa a vender pelo seu CNPJ e altera os dados fiscais no painel. Na sexta, ao tentar sacar o dinheiro das primeiras vendas, descobre que o cadastro do Nuvem Pago continua em nome do vendedor.
+
+## Quando reservar a presença do vendedor
+
+A Nuvemshop informa que alterar os dados fiscais da loja não atualiza automaticamente o Nuvem Pago. A mudança do documento de titularidade passa pelo atendimento e exige a autenticação em dois fatores ativa na conta da loja. Se houver duas empresas, organize previamente os contratos sociais e confirme os poderes dos administradores.
+
+No procedimento divulgado pela plataforma, o termo de responsabilidade pode levar até sete dias úteis para ser enviado depois da entrega dos documentos, se estiverem em ordem. Os envolvidos têm 24 horas para assinar. Uma viagem do antigo dono pode coincidir justamente com esse intervalo.
+
+## O que combinar sobre o dinheiro das vendas
+
+A compradora e o vendedor podem prever no contrato uma obrigação de colaboração.
+
+Cada parte indicará o responsável por atender às solicitações da plataforma e assinar os documentos de sua competência. Na data da transição, as partes registrarão o saldo, os repasses pendentes e os números dos pedidos a que se referem, sem circular cadastros completos de compradores. O acerto identificará separadamente os estornos e os valores recebidos por uma parte que pertençam à outra.
+
+Depois que todos assinam corretamente, a plataforma prevê até três dias úteis para concluir a mudança. Os saques podem ficar suspensos durante a transição, e o guia informa uma espera de até 16 horas úteis para novos saques depois da conclusão. Confira se o titular da conta bancária corresponde ao cadastro aprovado e reserve caixa para as despesas do período.
+
+Se a aquisição for das quotas e o CNPJ da loja continuar igual, confirme se a providência é apenas atualizar os representantes e acessos. Em qualquer caso, cada pessoa deve cumprir a sua própria etapa de validação. Se chegar um novo pedido de identificação, consulte o suporte pelo canal oficial e confirme de qual titular a plataforma precisa. Não compartilhe senhas nem códigos de confirmação.
+
+## Continue a leitura
+
+- A razão social mudou e o CNPJ continua o mesmo. Preciso trocar a titularidade no Nuvem Pago? (https://rumosadv.com.br/artigos/nuvem-pago-razao-social-mesmo-cnpj-titularidade/)
+- A razão social mudou, o CNPJ é o mesmo e o Nuvem Pago recusou a validação. Quando a loja poderá sacar? (https://rumosadv.com.br/artigos/nuvem-pago-validacao-recusada-depois-mudar-nome/)
+- O sócio saiu da empresa, mas a Stone ainda pede a confirmação dele. Como trocar o acesso? (https://rumosadv.com.br/artigos/ex-socio-stone-troca-titularidade-conta-repasse-cnpj/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Nuvemshop, alteração de titularidade no Nuvem Pago, etapas, prazos e documentos (https://atendimento.nuvemshop.com.br/pt_BR/titularidade-e-dados-bancarios/como-alterar-a-titularidade-da-minha-conta-bancaria-no-nuvem-pago)
+- Nuvemshop, cadastro e edição da conta bancária (https://atendimento.nuvemshop.com.br/pt_BR/titularidade-e-dados-bancarios/como-cadastrar-uma-conta-bancaria-no-nuvem-pago)
+- Código Civil, arts. 47, 49-A, 421-A e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- LGPD, arts. 6º e 46 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/condominio-atrasado-antigo-dono-comprador-reembolso/
 Atualizado em: 2026-12-16
 Resumo: Saiba como conferir cotas, juros, multas e honorários de uma ação antiga antes de pagar o condomínio e pedir reembolso ao vendedor do apartamento.
@@ -22045,6 +22494,54 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/duas-lojas-etsy-mesma-conta-payoneer/
+Atualizado em: 2026-12-17
+Resumo: Confira como separar os créditos se a conta recebe valores de mais de uma loja.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# Tenho duas lojas na Etsy. Posso receber pelas duas na mesma conta Payoneer?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Sim. A Etsy permite que o vendedor que administra mais de uma loja vincule a mesma conta Payoneer a elas. Cada loja continua com sua própria conta na Etsy, seu próprio e-mail e seu próprio histórico de vendas.
+
+Imagine que uma artesã brasileira venda cadernos em uma loja e peças de cerâmica em outra. Depois dos depósitos de segunda-feira, ela consulta a Payoneer e encontra menos dólares do que esperava receber pelas vendas da semana. Se olhar apenas o total dos pedidos, fica difícil descobrir qual das lojas explica a diferença.
+
+## Qual saldo cada loja tinha para receber?
+
+Entre na primeira conta e procure o valor disponível para depósito na seção financeira. Repita a consulta na segunda. A Etsy informa que envia os fundos disponíveis à Payoneer às segundas-feiras. Uma venda de domingo pode continuar aguardando liberação mesmo com o pagamento do comprador aprovado.
+
+Suponha que a loja de cadernos tenha US$ 180 em vendas já disponíveis e US$ 15 de custos a deduzir. A de cerâmica tem US$ 120 em vendas, mas US$ 40 ainda estão indisponíveis e há US$ 10 a deduzir. Sem outros lançamentos, a primeira responde por US$ 165 e a segunda por US$ 70. O total esperado é de US$ 235. Se partir do saldo que a Etsy já mostra como disponível para depósito, evite subtrair esses custos pela segunda vez.
+
+## Onde localizar a diferença depois?
+
+No gerenciador de cada loja na Etsy, abra “Finances”, escolha “Monthly statements” e gere o arquivo CSV do mês. Identifique o arquivo pelo nome da loja, confira o último depósito e veja na coluna “Info” quando as vendas pendentes ficarão disponíveis. Guarde as datas, os valores e as referências dos envios para comparar com o extrato da Payoneer.
+
+Se os dólares chegaram corretamente, examine à parte a retirada para o banco brasileiro, a conversão e as tarifas do serviço.
+
+Ao abrir a segunda loja, liste todas as lojas que administra no perfil público de cada conta, como pede a Etsy. A possibilidade de compartilhar a Payoneer vale para as lojas do vendedor. Se a segunda operação pertence a outra pessoa ou a outro CNPJ, verifique a titularidade antes de indicar a mesma conta de recebimento.
+
+## Continue a leitura
+
+- A Etsy recusou a vinculação à Payoneer mesmo com o nome certo. O país do banco pode ser o problema? (https://rumosadv.com.br/artigos/etsy-payoneer-pais-banco-vinculacao-recusada/)
+- Se a Etsy encerrar minha loja, como vou conferir o último repasse sem acesso ao painel? (https://rumosadv.com.br/artigos/etsy-guardar-extrato-antes-encerrar-loja/)
+- A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu? (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy Help, uso da Payoneer no Etsy Payments (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+- Etsy Help, abertura de segunda loja (https://help.etsy.com/hc/en-us/articles/360017604474)
+- Etsy Help, cálculo do depósito e extrato mensal (https://help.etsy.com/hc/en-us/articles/360016389113-How-to-Calculate-Your-Etsy-Payments-Deposit-Amount)
+- Etsy Payments Policy de 24/11/2026 (https://www.etsy.com/legal/etsy-payments/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/duas-nfe-mesma-venda-cancelamento-sp/
 Atualizado em: 2026-12-17
 Resumo: Confira qual chave acompanhou a venda e como funcionam o prazo geral e o recebimento de pedidos fora do prazo em São Paulo.
@@ -23172,6 +23669,112 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/empresa-liquidacao-etsy-acompanhar-reserva/
+Atualizado em: 2026-12-17
+Resumo: Organize a entrega dos documentos ao responsável pelos valores pendentes.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# A empresa está em liquidação. Quem acompanha o dinheiro que a Etsy ainda pode devolver?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se a loja estava em nome da sociedade, entregue ao liquidante os documentos das vendas, o extrato da plataforma e os comprovantes da conta de pagamento. A sociedade continua existindo para os fins da liquidação.
+
+Um valor ainda em discussão pode exigir acompanhamento mesmo depois da saída da equipe que operava a loja.
+
+Imagine uma limitada brasileira que parou de vender e encerrou o acesso ao Etsy Payments. O relatório guardado pelo financeiro mostra US$ 3 mil a receber. Na Payoneer entraram US$ 2.200. Um dos sócios propõe dividir o depósito e tratar os US$ 800 restantes como perda.
+
+## O que aconteceu com os US$ 800?
+
+Peça a composição do acerto final. A política do Etsy Payments prevê o depósito de fundos disponíveis sem disputa e admite separar quantia para cobrir estornos, reembolsos e outros ajustes ligados às compras. O período indicado para esse acerto é de 180 dias após o encerramento do acesso ao serviço de pagamentos.
+
+Ao fim do período, a política prevê a entrega do que sobrar ou a cobrança de eventual insuficiência. Para marcar a data de conferência, procure a mensagem de término do Etsy Payments. O dia em que a loja retirou o último anúncio pode ter sido outro.
+
+## Como reconstruir a conta sem o painel da loja
+
+Reúna os avisos de depósito e os extratos da Payoneer. No fluxo brasileiro, o valor pode ter chegado a essa conta antes de ser transferido ao banco. Procure também os e-mails de devolução e as decisões sobre contestações de cartão.
+
+Para cada desconto, registre o pedido, a data e a quantia efetivamente utilizada. Se uma devolução de US$ 100 já reduziu a reserva, confira se ela voltou a aparecer na fatura seguinte sem o crédito correspondente.
+
+Documente no inventário o saldo em apuração. Na liquidação prevista no Código Civil, a antecipação da partilha depende do pagamento dos credores e de decisão dos sócios por maioria de votos. O depósito na Payoneer não basta para autorizar a divisão dos US$ 2.200.
+
+## E se a conta estiver no nome de um sócio?
+
+Antes de aprovar as contas finais, verifique os direitos a receber, as obrigações em aberto e quem está autorizado a dar quitação. Se o cadastro for pessoal, confronte o contrato da loja com as notas de venda e os registros da sociedade antes de destinar o dinheiro.
+
+## Continue a leitura
+
+- A empresa está em liquidação. Quem pede o último repasse do marketplace? (https://rumosadv.com.br/artigos/empresa-liquidacao-solicitar-ultimo-repasse-marketplace/)
+- A Etsy encerrou a loja e bloqueou o extrato. Como conferir a reserva para devoluções? (https://rumosadv.com.br/artigos/etsy-extrato-bloqueado-reserva-devolucoes/)
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy Payments Policy, Brasil e seção 11, Termination (https://www.etsy.com/legal/etsy-payments/)
+- Etsy, uso da Payoneer com Etsy Payments, recebimento e transferência (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+- Código Civil, arts. 51, 1.102, 1.103, 1.105 a 1.109 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/empresa-liquidacao-solicitar-ultimo-repasse-marketplace/
+Atualizado em: 2026-12-17
+Resumo: Confira a nomeação e as tarefas do liquidante antes de solicitar o pagamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Último repasse da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+# A empresa está em liquidação. Quem pede o último repasse do marketplace?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se uma sociedade limitada foi dissolvida e o liquidante já assumiu a função, cabe a ele representar a empresa na cobrança do saldo. O dinheiro continua sendo da sociedade.
+
+Ter sido o sócio que abriu a loja na plataforma não dá a alguém o direito de receber o repasse na conta pessoal.
+
+## A loja fechou antes de a empresa terminar a liquidação
+
+Imagine que uma empresa tenha parado de vender cursos. Os sócios decidiram dissolver a limitada e nomearam uma contadora de fora da administração como liquidante. Os avisos de vendas ainda chegam ao e-mail de um sócio. Peça a ele o último extrato e a comunicação de encerramento da loja.
+
+O Código Civil mantém a pessoa jurídica para os fins da liquidação. Quando a pessoa escolhida para liquidar a sociedade não era administradora, sua investidura se dá com a averbação da nomeação no registro próprio. Confira o ato de dissolução, a nomeação e o registro antes de enviar o pedido.
+
+Em documentos da liquidação, a denominação da sociedade deve vir seguida da expressão “em liquidação”. A liquidante assina individualmente e indica essa qualidade. Peça à plataforma que informe o procedimento para atualizar a representação e receber a documentação em canal seguro.
+
+## O extrato mostra R$ 18 mil. Quanto entrou na conta?
+
+No exemplo, há R$ 11 mil disponíveis e R$ 7 mil reservados para possíveis reembolsos. Se a plataforma transferiu os R$ 11 mil, a liquidante já pode identificar essa entrada no extrato bancário. Para o restante, peça a relação das vendas envolvidas, o motivo da reserva, as deduções já feitas e a previsão de liberação.
+
+Se a empresa vendia pela Hotmart no Brasil, os termos exigem conta corrente da própria titular no mesmo domicílio. A política de pagamentos prevê comunicação sobre o encerramento da conta de pagamento, com saldo e instruções para retirada. Passado o prazo informado, o pedido dos valores segue para a Central de Atendimento.
+
+## E a prestação final de contas?
+
+A conferência começa cedo. O art. 1.103, III, do Código Civil dá ao liquidante os quinze dias seguintes à investidura para elaborar o inventário e o balanço geral do ativo e do passivo. Inclua na análise contábil o saldo sujeito a ajustes. Antes de aprovar as contas finais, os sócios precisam saber quanto foi recebido, o que continua em discussão e como serão tratados possíveis débitos da plataforma. Uma declaração de quitação integral na retirada dos R$ 11 mil pode dificultar a discussão dos R$ 7 mil.
+
+Se a ata de encerramento da liquidação já foi averbada e a sociedade foi extinta, muda a questão de quem pode cobrar. É preciso examinar o ato final e o destino dado aos créditos pendentes. Falência e liquidação judicial também exigem análise própria.
+
+## Continue a leitura
+
+- A empresa está em liquidação. Quem acompanha o dinheiro que a Etsy ainda pode devolver? (https://rumosadv.com.br/artigos/empresa-liquidacao-etsy-acompanhar-reserva/)
+- A Hotmart encerrou os pagamentos e a conta bancária da empresa já foi fechada. Como a liquidante pede o saldo? (https://rumosadv.com.br/artigos/hotmart-empresa-liquidacao-saldo-banco-fechado/)
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+- Guia completo sobre o saldo depois do encerramento da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+## Fontes para consulta
+
+- Código Civil, arts. 51, 1.102, 1.103, I a IV, VIII e IX e parágrafo único, 1.105 e 1.109 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Hotmart, Termos Gerais de Uso, item 2.8 (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Hotmart, Política Geral de Pagamentos, itens 6.3 e 6.4 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/empresa-pagou-boleto-falso/
 Atualizado em: 2026-12-17
 Resumo: Veja como agir junto ao banco, preservar os registros do pagamento e tratar a cobrança do fornecedor quando o boleto pode ter sido adulterado.
@@ -23608,6 +24211,53 @@ De qualquer forma, fotografe e filme o estado da bolsa e a embalagem antes de en
 - Enjoei, Central de Ajuda, produto perdido no trajeto (https://www.enjoei.com.br/ajuda/para-vendedores/sobre-a-entrega-do-produto/o-que-fazer-caso-o-produto-seja-perdido-no-trajeto)
 - Enjoei, Termos de Uso, itens 3, 6, 6.1 e 9 (https://www.enjoei.com.br/ajuda/sobre-o-enjoei/sobre-os-termos-de-uso/termos-de-uso-do-enjoei)
 - Código Civil, arts. 113 e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/enjoei-aviso-180-dias-prazo-saque/
+Atualizado em: 2026-12-17
+Resumo: Identifique a situação em que o aviso surgiu antes de aguardar pelo saque.
+
+Artigos (https://rumosadv.com.br/artigos/) · Último repasse da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+# O Enjoei falou em 180 dias. Preciso esperar seis meses para sacar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Não espere só porque esse número apareceu na tela. Os termos do Enjoei mencionam 180 dias em duas situações. Em uma, falta o usuário terminar um procedimento. Na outra, a plataforma pode suspender provisoriamente o pagamento durante uma análise de risco e segurança.
+
+Guarde a mensagem inteira, com a data, e abra as movimentações do Enjugrana. Veja se o dinheiro está disponível para saque, se há uma solicitação iniciada ou se a restrição está ligada às vendas.
+
+## Entrou um centavo na minha conta
+
+Em uma situação hipotética, a vendedora pede a transferência de R$ 480, recebe um depósito de R$ 0,01 e vê um aviso para concluir a solicitação em 180 dias. O Enjoei usa esse depósito de um centavo para conferir a titularidade da conta bancária. A confirmação do saque é outra etapa, para a qual o guia prevê até dois dias úteis no fluxo normal.
+
+O primeiro passo é olhar na página inicial do Enjugrana se há uma inconsistência a corrigir. A central de ajuda orienta usar conta de pessoa física vinculada ao mesmo CPF, em que o vendedor seja o primeiro titular. Se não houver indicação do que falta, peça ao atendimento a etapa pendente e a data em que a solicitação foi registrada.
+
+Para saques ou reembolsos iniciados, os termos dão ao usuário até 180 dias para concluir o procedimento, sob pena de cancelamento. Esse trecho, por si só, não diz que o vendedor perde o saldo.
+
+## E se o aviso mencionar segurança?
+
+Na análise de risco, a plataforma prevê suspender por até 180 dias o pagamento das vendas atingidas. Peça as datas de início da restrição e de eventual revisão, os pedidos envolvidos e a indicação dos documentos que podem esclarecer a operação.
+
+Há ainda o bloqueio por cobrança em aberto. Isso pode acontecer se a loja já recebeu por uma venda que acabou cancelada e ainda não devolveu o valor cobrado. Aqui vale localizar a cobrança, conferir se já foi paga e pedir o demonstrativo atualizado. A menção aos 180 dias em outra parte dos termos não define o prazo desse bloqueio.
+
+## Continue a leitura
+
+- A Etsy fechou a loja. Preciso esperar 180 dias para saber quanto falta receber? (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-prazo-180-dias/)
+- O Mercado Pago encerrou a conta. Como conferir as vendas que ficaram sem repasse? (https://rumosadv.com.br/artigos/mercado-pago-conta-encerrada-vendas-sem-repasse/)
+- A Hotmart pediu documentos no dia do saque. Preciso esperar 30 dias para receber? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
+- Guia completo sobre o saldo depois do encerramento da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+## Fontes para consulta
+
+- Enjoei, Termos de Uso, atualização de 7/12/2026, item 7 (https://www.enjoei.com.br/ajuda/sobre-o-enjoei/sobre-os-termos-de-uso/termos-de-uso-do-enjoei)
+- Enjoei, Como sacar o dinheiro de suas vendas, passos 1 a 5 (https://www.enjoei.com.br/ajuda/para-vendedores/sobre-pagamentos/como-sacar-o-dinheiro-de-suas-vendas)
+- Enjoei, O que fazer caso ocorra um erro no saque, passos 1 a 5 (https://www.enjoei.com.br/ajuda/para-vendedores/sobre-pagamentos/o-que-fazer-caso-ocorra-um-erro-no-saque)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -25023,6 +25673,357 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/etsy-email-passaporte-administrador-saque/
+Atualizado em: 2026-12-17
+Resumo: Verifique onde está o saldo antes de encaminhar documentos de identificação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# Vendo na Etsy e recebi um e-mail pedindo o passaporte do administrador para sacar. A quem pergunto?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se o saldo já aparece na Payoneer, entre na conta pelo caminho que você usa habitualmente e confira a central de verificação da Payoneer (Verification Center). Procure o suporte pelo canal oficial.
+
+Informe quando recebeu o aviso e pergunte se há uma verificação em aberto. Enquanto não conseguir confirmar a origem, evite responder com cópias de documentos ou usar o link do e-mail.
+
+Imagine uma loja brasileira cujo administrador nasceu no Chile e mora no Brasil. O financeiro vê o crédito em dólares na Payoneer. Minutos depois, chega à caixa de compras da empresa um pedido de foto do passaporte. A mensagem menciona a loja pelo nome e dá até o fim do dia para responder.
+
+## O que aparece no extrato da loja?
+
+A Etsy informa que vendedores localizados no Brasil usam o Etsy Payments com uma conta de pagamento Payoneer. O depósito nessa conta e a retirada para o banco local são movimentos diferentes. Se a venda só aparece no extrato da Etsy e ainda falta o depósito, peça à Etsy a situação do repasse. Guarde o identificador, a moeda e o valor líquido para comparar com o crédito.
+
+A própria Etsy prevê que a Payoneer pode voltar a verificar a identidade e que as duas empresas avisarão quando houver providências a cumprir. Isso ajuda a entender por que um aviso pode chegar depois de meses de vendas. O guia da Etsy orienta concluir a verificação em até 30 dias do recebimento da solicitação para evitar interrupções na loja. Confira logo o aviso autêntico na central. Esse prazo não indica quando o dinheiro será liberado.
+
+## E se o formulário pedir um documento que o administrador não tem?
+
+Peça à Payoneer a lista aplicável à pessoa que representa a empresa e o local seguro para envio. Se o aviso mencionar divergência de país, confira onde fica a conta bancária vinculada e qual país consta no Etsy Payments. A nacionalidade do administrador, sozinha, não explica essa divergência.
+
+Na coleta feita enquanto ele está no Brasil, o administrador pode invocar a LGPD para saber quem decide sobre o uso dos seus dados, para qual finalidade e com quem haverá compartilhamento. Para discutir a retenção do saldo da loja, conserve também os termos da conta, os extratos e as respostas de cada serviço. São esses registros que permitem avaliar quem tinha de transferir o valor e quando.
+
+## Continue a leitura
+
+- O saque da Etsy parou e o aviso de verificação desapareceu. Onde conferir o que falta? (https://rumosadv.com.br/artigos/etsy-saque-parado-aviso-verificacao-sumiu/)
+- Recebi por mensagem um pedido de selfie para liberar o saque no Nuvem Pago. Onde devo enviar? (https://rumosadv.com.br/artigos/nuvem-pago-pedido-selfie-mensagem-canal/)
+- Quando procurar um advogado para recuperar uma conta empresarial? (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy, How Do I Use a Payoneer Account With Etsy Payments?, Brasil, funcionamento e verificação periódica (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+- LGPD, arts. 3º, III e § 1º, 6º, III, VI e VII, e 9º, I e III a V (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/etsy-extrato-bloqueado-reserva-devolucoes/
+Atualizado em: 2026-12-17
+Resumo: Solicite as movimentações que explicam os descontos depois do fechamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# A Etsy encerrou a loja e bloqueou o extrato. Como conferir a reserva para devoluções?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Peça à Etsy a data de encerramento do Etsy Payments, o valor disponível naquela data e o cálculo do que ficou separado para reembolsos e contestações.
+
+Mesmo sem conseguir exportar o extrato, uma loja brasileira pode usar os comprovantes da Payoneer para mostrar quais depósitos recebeu e quais ainda precisa localizar.
+
+Imagine que a última captura da tela mostre US$ 2.400 de saldo. Depois de encerrada a conta, entram US$ 1.650 na Payoneer. A equipe supõe que os US$ 750 restantes ficaram em reserva. O aviso de encerramento não informa o valor.
+
+## Peça os lançamentos entre a captura e o depósito
+
+Procure comprovantes de vendas, mensagens sobre cancelamentos e os arquivos que a contabilidade baixou antes do bloqueio. Separe o que já estava lançado na data da captura. Suponha que, depois da captura, a Etsy tenha processado um reembolso de US$ 150 por conta da loja. Sem outros movimentos, ainda restariam US$ 600 a explicar.
+
+Guarde a tela que impede a exportação. No atendimento da Etsy, delimite o pedido pelo último dia em que a loja conseguiu conferir a conta.
+
+Precisamos da movimentação desde a última conciliação até o encerramento, do valor transferido à Payoneer e da composição de eventual reserva. Para cada desconto posterior, solicitamos a data, o motivo, o pedido relacionado e o valor. Qual saldo permanece pendente?
+
+## É preciso esperar 180 dias para pedir essas informações?
+
+A loja pode pedir a discriminação dos valores desde já. A seção 11 do Etsy Payments prevê depósito dos fundos disponíveis sem disputa e permite separar uma quantia para cobrir reembolsos, ajustes e contestações previstos para os 180 dias seguintes ao encerramento.
+
+Ao fim do período, a política prevê a liberação do que sobrou ou a cobrança de eventual insuficiência. Confira se houve encerramento efetivo do serviço de pagamentos. Uma suspensão temporária pode envolver outras regras.
+
+Se a Etsy informar que depositou o valor, peça a referência da transferência e apresente-a à Payoneer. Se faltarem os registros que só a plataforma possui, os protocolos ajudam a delimitar um eventual pedido judicial de documentos. Por se tratar de contratação internacional, verifique a empresa contratada, a lei aplicável e o foro antes de escolher a medida.
+
+## Continue a leitura
+
+- A Etsy liberou uma parte da reserva e o saldo retido aumentou. A contagem recomeçou? (https://rumosadv.com.br/artigos/etsy-reserva-aumentou-apos-liberacao-parcial/)
+- Se a Etsy encerrar minha loja, como vou conferir o último repasse sem acesso ao painel? (https://rumosadv.com.br/artigos/etsy-guardar-extrato-antes-encerrar-loja/)
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy Payments Policy, Country and Currency Options e seção 11, Termination (https://www.etsy.com/legal/etsy-payments/)
+- CPC, arts. 21, 396 e 397 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+- Lei de Introdução às Normas do Direito Brasileiro, art. 9º (https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4657-4-setembro-1942-414605-normaatualizada-pe.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/etsy-guardar-extrato-antes-encerrar-loja/
+Atualizado em: 2026-12-17
+Resumo: Salve o que será necessário para conciliar os créditos sem acesso ao painel.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# Se a Etsy encerrar minha loja, como vou conferir o último repasse sem acesso ao painel?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Guarde o extrato mensal da conta de pagamentos fora da plataforma enquanto a loja estiver aberta. Junto dele, mantenha uma lista das vendas que ainda não entraram em nenhum depósito. Essa segunda lista é o ponto de partida para conferir o encerramento.
+
+Imagine uma artesã brasileira que vende no exterior. No último dia do mês, três encomendas já foram pagas pelos compradores. Duas estão disponíveis para depósito e uma ainda tem data futura de liberação. Quando a loja perde o acesso, o financeiro só tem o resumo de vendas do mês. A diferença entre esse total e o depósito na Payoneer parece um desconto.
+
+## Guarde a data em que cada venda ficou disponível
+
+A Etsy mostra as movimentações dos últimos 60 dias em “Recent activities”. Para consultar períodos anteriores, orienta baixar os extratos mensais. No gerenciador da loja, abra “Finances”, escolha “Monthly statements”, selecione o mês e solicite “Generate CSV”. O link de download chega por e-mail.
+
+Preserve o arquivo original e trabalhe em uma cópia. Localize o último depósito. Confira as vendas posteriores e recupere da lista anterior as que só agora ficaram disponíveis. A coluna “Info” ajuda a identificar os valores que ainda aguardam liberação. Verifique tarifas, tributos e reembolsos. Faça a conciliação pelo intervalo entre depósitos, mesmo que seja preciso abrir dois meses.
+
+No fluxo brasileiro com Payoneer, confira primeiro o crédito em dólares nessa conta e só depois a transferência para o banco local.
+
+## Como deixar o fechamento preparado
+
+Se terceirizar o financeiro, combine a entrega mensal dos arquivos e da relação de pendências por pedido. Indique quem acompanhará os créditos se o contrato de gestão terminar. O arquivo deve ficar em local seguro controlado pela loja.
+
+A política do Etsy Payments prevê no encerramento o depósito dos valores disponíveis sem disputa e admite separar quantias para cobrir ajustes ao longo de 180 dias. Registre a data em que terminou o acesso ao serviço de pagamentos e peça a composição dessa reserva. Se a plataforma usar parte dela, procure a operação correspondente antes de discutir a diferença. Em uma disputa internacional, confira também a entidade contratada e a lei aplicável.
+
+## Continue a leitura
+
+- Tenho duas lojas na Etsy. Posso receber pelas duas na mesma conta Payoneer? (https://rumosadv.com.br/artigos/duas-lojas-etsy-mesma-conta-payoneer/)
+- A Etsy encerrou a loja e bloqueou o extrato. Como conferir a reserva para devoluções? (https://rumosadv.com.br/artigos/etsy-extrato-bloqueado-reserva-devolucoes/)
+- O marketplace pode usar o dinheiro de vendas novas para cobrir uma dívida antiga? (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy, How to Calculate Your Etsy Payments Deposit Amount, Recent activities e monthly statement CSV (https://help.etsy.com/hc/en-us/articles/360016389113-How-to-Calculate-Your-Etsy-Payments-Deposit-Amount)
+- Etsy, Payoneer, países, How does Payoneer work e Shop currency (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+- Etsy Payments Policy, § 11, Termination (https://www.etsy.com/legal/etsy-payments/)
+- LINDB, art. 9º e §§ 1º e 2º (https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4657-4-setembro-1942-414605-normaatualizada-pe.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/etsy-loja-banco-encerrados-localizar-pagamento/
+Atualizado em: 2026-12-17
+Resumo: Siga o dinheiro da plataforma à Payoneer e à conta bancária.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# A Etsy encerrou a loja e o banco fechou a conta. Onde está o último pagamento?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Para quem vende do Brasil, o primeiro extrato a conferir é o da conta Payoneer vinculada à Etsy. Se o depósito em dólares entrou ali, o problema pode estar no saque para o banco brasileiro.
+
+Se não entrou, confira na Etsy quanto estava disponível para depósito e quanto ficou separado para reembolsos e contestações.
+
+Imagine que uma papelaria receba o aviso de encerramento do Etsy Payments quando o painel mostra US$ 900. A empresa também fechou sua antiga conta bancária no Brasil. Na Payoneer há um crédito de US$ 650 e a Etsy informa ter reservado US$ 250. Vale abrir duas conferências, uma para cada valor.
+
+## Os US$ 650 saíram da conta de pagamento?
+
+Compare a referência do depósito com o extrato em dólares. Consulte o histórico de saques, o banco indicado, os últimos dígitos da conta e a situação da transferência. Um saldo disponível na Payoneer pode ainda depender de solicitação de saque, de validação bancária ou de valor mínimo.
+
+Se houve transferência para a conta encerrada, peça o identificador da operação, a data e a confirmação de eventual devolução. Antes de solicitar novo envio, confirme com o prestador a atualização da conta de destino. Guarde o comprovante do encerramento e os documentos da nova conta. Compare o valor em reais com o demonstrativo de conversão e as tarifas da operação.
+
+## Quando a Etsy deve acertar os US$ 250?
+
+Confira se a comunicação encerrou o acesso ao Etsy Payments ou apenas suspendeu a loja. A seção 11 da política do Etsy Payments prevê o depósito dos fundos disponíveis sem disputa por ocasião do encerramento e admite separar uma quantia para contestações de cartão, reembolsos e outros ajustes nos 180 dias seguintes.
+
+Ao fim desse período, a política prevê repassar o que sobrou ou cobrar eventual diferença se os ajustes ultrapassarem o valor separado. No exemplo, se um reembolso de US$ 60 consumiu parte da reserva e não houve outro ajuste, peça a localização dos US$ 190 restantes.
+
+Guarde o aviso com a data de término, a versão da política, o extrato detalhado da reserva e os comprovantes da Payoneer. Se a Etsy e a Payoneer atribuírem uma à outra a falta de pagamento, identifique qual obrigação ficou pendente e quem a assumiu. Em uma contratação internacional, as condições de cada serviço e a lei aplicável precisam ser examinadas antes da cobrança.
+
+## Continue a leitura
+
+- A Etsy fechou a loja. Preciso esperar 180 dias para saber quanto falta receber? (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-prazo-180-dias/)
+- A TikTok Shop fechou a loja e o banco encerrou a conta. Como localizar o último repasse sem o extrato? (https://rumosadv.com.br/artigos/tiktok-shop-ultimo-repasse-conta-bancaria-fechada/)
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy Payments Policy, versão de 24/11/2026, seções 1, 7 e 11 (https://www.etsy.com/legal/etsy-payments/)
+- Etsy Help, uso de conta Payoneer com Etsy Payments (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+- Lei de Introdução às Normas do Direito Brasileiro, art. 9º (https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4657-4-setembro-1942-414605-normaatualizada-pe.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/
+Atualizado em: 2026-12-17
+Resumo: Localize a parte disponível, a reserva para devoluções e o dinheiro já enviado à Payoneer antes ou depois do encerramento da loja.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Reserva e pagamentos da Etsy
+
+# A Etsy reteve parte do saldo. Onde acompanhar a reserva e os depósitos da Payoneer?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Confira a conta de pagamento da Etsy e o extrato da Payoneer vinculada. Separe o saldo reservado das transferências iniciadas e dos valores disponíveis para enviar ao banco.
+
+Uma loja pode ter uma parte liberada e ver a reserva total crescer no mesmo dia. Compare os pedidos que saíram da reserva com as novas retenções antes de concluir que o prazo recomeçou.
+
+## Acesso e verificação da conta
+
+A Etsy recusou a vinculação à Payoneer mesmo com o nome certo. O país do banco pode ser o problema? (https://rumosadv.com.br/artigos/etsy-payoneer-pais-banco-vinculacao-recusada/) Compare o país bancário e o cadastro das duas contas.
+
+Tenho duas lojas na Etsy. Posso receber pelas duas na mesma conta Payoneer? (https://rumosadv.com.br/artigos/duas-lojas-etsy-mesma-conta-payoneer/) Confira como separar os créditos se a conta recebe valores de mais de uma loja.
+
+Vendo na Etsy e recebi um e-mail pedindo o passaporte do administrador para sacar. A quem pergunto? (https://rumosadv.com.br/artigos/etsy-email-passaporte-administrador-saque/) Verifique onde está o saldo antes de encaminhar documentos de identificação.
+
+O saque da Etsy parou e o aviso de verificação desapareceu. Onde conferir o que falta? (https://rumosadv.com.br/artigos/etsy-saque-parado-aviso-verificacao-sumiu/) Localize a exigência mesmo quando o aviso desapareceu da tela.
+
+## Valores que ficaram para trás
+
+A Etsy liberou uma parte da reserva e o saldo retido aumentou. A contagem recomeçou? (https://rumosadv.com.br/artigos/etsy-reserva-aumentou-apos-liberacao-parcial/) Confira as entradas e liberações da reserva por pedido.
+
+A Etsy fechou a loja. Preciso esperar 180 dias para saber quanto falta receber? (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-prazo-180-dias/) Veja quais informações podem ser pedidas desde o encerramento.
+
+A Etsy encerrou a loja e bloqueou o extrato. Como conferir a reserva para devoluções? (https://rumosadv.com.br/artigos/etsy-extrato-bloqueado-reserva-devolucoes/) Solicite as movimentações que explicam os descontos depois do fechamento.
+
+A Etsy encerrou a loja e o banco fechou a conta. Onde está o último pagamento? (https://rumosadv.com.br/artigos/etsy-loja-banco-encerrados-localizar-pagamento/) Siga o dinheiro da plataforma à Payoneer e à conta bancária.
+
+A empresa está em liquidação. Quem acompanha o dinheiro que a Etsy ainda pode devolver? (https://rumosadv.com.br/artigos/empresa-liquidacao-etsy-acompanhar-reserva/) Organize a entrega dos documentos ao responsável pelos valores pendentes.
+
+Se a Etsy encerrar minha loja, como vou conferir o último repasse sem acesso ao painel? (https://rumosadv.com.br/artigos/etsy-guardar-extrato-antes-encerrar-loja/) Salve o que será necessário para conciliar os créditos sem acesso ao painel.
+
+Exporte os demonstrativos enquanto a loja estiver acessível. Se uma empresa for encerrada, entregue a documentação ao responsável por acompanhar os créditos remanescentes.
+
+## Leia também
+
+- A loja encerrou as atividades. Quem pode buscar o último repasse do marketplace? (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+- A Etsy cobrou anúncios em dólar. Como distinguir cliques, vendas e campanhas antigas? (https://rumosadv.com.br/artigos/etsy-ads-anuncios-externos-cobranca-dolar/)
+- O saque foi bloqueado para validar a identidade. O que a empresa deve corrigir? (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Etsy Payments, reservas, pagamentos e encerramento (https://www.etsy.com/legal/etsy-payments/)
+- Etsy, recebimento por meio da Payoneer (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-prazo-180-dias/
+Atualizado em: 2026-12-17
+Resumo: Veja quais informações podem ser pedidas desde o encerramento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# A Etsy fechou a loja. Preciso esperar 180 dias para saber quanto falta receber?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Peça desde já a lista dos valores pagos e dos que ficaram retidos. A política do Etsy Payments prevê, no encerramento, o depósito dos valores disponíveis sem disputa e admite separar uma quantia para cobrir possíveis reembolsos, contestações e outros ajustes.
+
+Os 180 dias dizem respeito a esse acerto. O simples fechamento da vitrine não basta para concluir que todo o saldo ficou retido por esse prazo.
+
+A primeira data a conferir é a do término do acesso ao Etsy Payments. Uma comunicação de suspensão da vitrine pode ter chegado antes. Guarde os dois avisos e peça a confirmação da medida aplicada à conta de pagamentos.
+
+## Onde ficaram os últimos US$ 300?
+
+Suponha que a última captura do painel mostre saldo de US$ 900. A artesã, no Brasil, encontra um crédito de US$ 600 na Payoneer. Falta explicar a diferença de US$ 300.
+
+Recupere a data da captura, os comprovantes das vendas posteriores, as tarifas e os e-mails sobre devoluções. Confira quanto daqueles US$ 900 já aparecia como disponível para depósito. Uma parcela podia estar em reserva antes mesmo do fechamento.
+
+Compare em dólares o envio registrado pela Etsy com o crédito na Payoneer. O saque para o banco brasileiro é outra operação. Se os mesmos US$ 600 entraram na Payoneer, é no comprovante do saque que se deve procurar a conversão e as tarifas que afetaram o valor em reais.
+
+## O que cobrar no fechamento da conta
+
+Peça a identificação dos depósitos, a quantia separada na saída, os pedidos atingidos e as deduções feitas depois. Se houver retenção anterior, peça também sua origem e a data prevista para liberação.
+
+Pela política consultada, ao final dos 180 dias após o encerramento, a plataforma deve repassar a parte da quantia reservada na saída que não foi usada nesses ajustes. Se as despesas previstas na política consumirem mais que a quantia separada, a plataforma prevê a cobrança da diferença.
+
+Para avaliar uma contestação, reúna a versão dos termos aceita pela loja e identifique a empresa contratada em cada etapa. O contrato internacional e o local de constituição das obrigações importam na definição do direito aplicável.
+
+## Continue a leitura
+
+- A Etsy encerrou a loja e bloqueou o extrato. Como conferir a reserva para devoluções? (https://rumosadv.com.br/artigos/etsy-extrato-bloqueado-reserva-devolucoes/)
+- A Etsy encerrou a loja e o banco fechou a conta. Onde está o último pagamento? (https://rumosadv.com.br/artigos/etsy-loja-banco-encerrados-localizar-pagamento/)
+- O marketplace pode usar o dinheiro de vendas novas para cobrir uma dívida antiga? (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy Payments Policy, seções sobre disponibilidade, reservas e 11, Termination, 24/11/2026 (https://www.etsy.com/legal/etsy-payments/)
+- Etsy, How Do I Use a Payoneer Account With Etsy Payments?, Brasil, Shop currency e saques (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+- Lei de Introdução às Normas do Direito Brasileiro, art. 9º e parágrafos (https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4657-4-setembro-1942-414605-normaatualizada-pe.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/etsy-payoneer-pais-banco-vinculacao-recusada/
+Atualizado em: 2026-12-17
+Resumo: Compare o país bancário e o cadastro das duas contas.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# A Etsy recusou a vinculação à Payoneer mesmo com o nome certo. O país do banco pode ser o problema?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Pode. Para a mensagem “Looks like some details don’t match”, a Etsy orienta conferir o país escolhido no Etsy Payments e o país da conta bancária vinculada à Payoneer. A divergência pode continuar mesmo que o nome do titular esteja correto nas duas plataformas.
+
+Imagine que uma loja brasileira use um banco no Brasil e mantenha outra conta fora do país. Ao ver que a Etsy envia os pagamentos à Payoneer em dólares, a responsável pelo financeiro associa a conta estrangeira ao cadastro e recebe o aviso de incompatibilidade.
+
+## O que conferir antes de tentar de novo?
+
+Veja qual país bancário ficou registrado na abertura da loja. A Etsy explica que essa escolha define o país da loja e da conta bancária correspondente. Em seguida, entre diretamente na Payoneer e confirme se há uma conta bancária do mesmo país vinculada à conta de pagamentos.
+
+No exemplo, falta verificar o vínculo com o banco brasileiro. A moeda em que a Etsy paga a loja pode ser diferente da usada no saque local.
+
+Se a correção estiver nos dados bancários da Payoneer, faça a atualização ali. O roteiro da Etsy para mudar a conta de depósito direto no banco se aplica a vendedores que recebem por essa outra modalidade.
+
+## E se a loja foi aberta com o país errado?
+
+A Etsy informa que, fora da hipótese de mudança dentro da zona do euro, não altera o país bancário da loja. Confirme com o suporte qual dado ficou salvo e quais opções estão disponíveis antes de abrir outra loja. Segundo a Etsy, não há ferramenta para transferir os dados de uma loja para outra nem para juntar as duas.
+
+Se os países já coincidem, anote a mensagem exata e em que tela ela aparece. Se houver pedido de verificação de identidade na Payoneer, a Etsy orienta concluir o processo em até 30 dias do recebimento da solicitação. Confira a central de verificação dentro da própria conta e use o suporte oficial. Ao documentar o erro, oculte dados bancários completos e mantenha visíveis os países que precisam ser comparados.
+
+## Continue a leitura
+
+- Tenho duas lojas na Etsy. Posso receber pelas duas na mesma conta Payoneer? (https://rumosadv.com.br/artigos/duas-lojas-etsy-mesma-conta-payoneer/)
+- O saque da Etsy parou e o aviso de verificação desapareceu. Onde conferir o que falta? (https://rumosadv.com.br/artigos/etsy-saque-parado-aviso-verificacao-sumiu/)
+- A Amazon reativou minha loja. Por que o dinheiro das vendas ainda não caiu? (https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy Help, uso da Payoneer com Etsy Payments (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+- Etsy Help, países elegíveis e país bancário da loja (https://help.etsy.com/hc/en-us/articles/115015710408-Countries-Eligible-for-Etsy-Payments)
+- Etsy Help, atualização e verificação de conta para depósitos (https://help.etsy.com/hc/en-us/articles/115015775908-How-to-Update-and-Verify-Your-Bank-Account-for-Etsy-Payments-Deposits)
+- Etsy Payments Policy, versão de 24/11/2026 (https://www.etsy.com/legal/etsy-payments/)
+- Etsy Help, abertura de segunda loja (https://help.etsy.com/hc/en-us/articles/360017604474)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/etsy-reembolso-duas-taxas-seis-meio/
 Atualizado em: 2026-12-17
 Resumo: Identifique o que cada percentual remunerava na venda.
@@ -25118,6 +26119,101 @@ Se o extrato ainda divergir da cobertura comunicada, envie pelo suporte o identi
 
 - Etsy Payments Policy, seções de reembolso e ressarcimento e item 9.A, atualização de 24/11/2026 (https://www.etsy.com/legal/etsy-payments/)
 - Etsy Help, reembolso total ou parcial de pedido (https://help.etsy.com/hc/en-us/articles/360002089188)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/etsy-reserva-aumentou-apos-liberacao-parcial/
+Atualizado em: 2026-12-17
+Resumo: Confira as entradas e liberações da reserva por pedido.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# A Etsy liberou uma parte da reserva e o saldo retido aumentou. A contagem recomeçou?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Em uma reserva fixa, cada nova venda sujeita à retenção tem sua própria contagem. O saldo total pode crescer no dia em que a Etsy libera dinheiro de uma venda antiga, porque uma parcela de outra venda acabou de entrar na reserva.
+
+Veja como isso afeta uma loja de bolsas. Imagine que o aviso da Etsy preveja retenção de 30% por 45 dias, números usados como exemplo na própria política. Use o percentual e o prazo exibidos na sua conta. Se o aviso mencionar reserva variável, a forma de liberação pode mudar.
+
+No primeiro dia, a conta tem US$ 100 sujeitos à reserva e a Etsy separa US$ 30. No quarto dia, uma venda de US$ 200 acrescenta US$ 60 à reserva.
+
+Sem outras movimentações ou impedimentos, os US$ 30 saem da reserva no 46º dia e os US$ 60, no 49º. Se no 46º dia entrar uma nova venda de US$ 150 sujeita à mesma retenção, a Etsy separa mais US$ 45. Dos US$ 90 retidos, saíram US$ 30 e entraram US$ 45. O novo saldo é de US$ 105.
+
+## Como verificar o prazo de cada bolsa?
+
+Baixe o extrato mensal em CSV e localize a venda pelo pedido. A coluna “Status” indica se ela está na reserva. A coluna “Availability Date” mostra a data estimada em que a parcela ficará disponível para depósito.
+
+Em pedidos de produtos físicos, o rastreamento pode antecipar a liberação quando a Etsy consegue confirmar que o pacote está em trânsito. Confira se a plataforma reconheceu a movimentação da transportadora.
+
+## A data passou e a parcela ainda aparece retida
+
+Verifique se o comprador abriu uma reclamação ou contestou o pagamento. Reembolsos, contestações e tarifas podem consumir recursos da reserva quando o saldo disponível é insuficiente.
+
+Se o extrato já mostrar a parcela disponível, acompanhe a próxima transferência à Payoneer. Para uma loja brasileira que recebe por esse caminho, liberar a reserva e enviar os dólares são etapas diferentes.
+
+## Continue a leitura
+
+- A Etsy encerrou a loja e bloqueou o extrato. Como conferir a reserva para devoluções? (https://rumosadv.com.br/artigos/etsy-extrato-bloqueado-reserva-devolucoes/)
+- A Etsy fechou a loja. Preciso esperar 180 dias para saber quanto falta receber? (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-prazo-180-dias/)
+- A maquininha reteve parte das vendas. É reserva da operadora ou garantia do empréstimo? (https://rumosadv.com.br/artigos/maquininha-reserva-financeira-stone-cielo-rede-getnet/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy Payments Policy, seção 7, reservas e depósitos (https://www.etsy.com/legal/etsy-payments/)
+- Etsy Help, reserva da conta de pagamentos (https://help.etsy.com/hc/en-us/articles/360058722214)
+- Etsy Help, Payoneer e Etsy Payments (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/etsy-saque-parado-aviso-verificacao-sumiu/
+Atualizado em: 2026-12-17
+Resumo: Localize a exigência mesmo quando o aviso desapareceu da tela.
+
+Artigos (https://rumosadv.com.br/artigos/) · Reserva e pagamentos da Etsy (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+# O saque da Etsy parou e o aviso de verificação desapareceu. Onde conferir o que falta?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Entre diretamente na conta da Payoneer e consulte o centro de verificação. Depois confira a conta de pagamentos da Etsy.
+
+Para uma loja brasileira que usa esses serviços, é importante saber se o dinheiro ainda está na Etsy, se chegou à Payoneer ou se já houve uma tentativa de saque para o banco.
+
+Imagine que a lojista tenha enviado o documento na abertura da loja. Meses depois, vê um aviso rápido na tela, fecha a janela e não consegue encontrá-lo de novo. Na segunda-feira seguinte, o valor esperado não aparece na conta bancária.
+
+## Uma nova verificação é possível?
+
+Sim. A Payoneer pode fazer verificações periódicas, segundo a central da Etsy. Em caso de nova solicitação, consulte as notificações dos dois serviços. A Etsy orienta concluir a verificação em até 30 dias do recebimento do pedido para evitar interrupções.
+
+Se a data for incerta, peça a confirmação da emissão e do recebimento do aviso, o prazo ainda disponível e qual etapa permanece aberta. Guarde a tela de pendências e os números dos atendimentos. Antes de enviar um novo documento, confirme o destinatário e use o ambiente oficial da conta.
+
+## O repasse de segunda chegou até onde?
+
+A Etsy informa que envia os valores disponíveis à Payoneer às segundas-feiras, em dólares. Na segunda-feira do exemplo, portanto, o primeiro extrato a conferir é o da Payoneer. O depósito no banco brasileiro depende de uma etapa posterior de retirada. Se houve crédito na Payoneer, procure o comprovante da retirada e a resposta do banco. Se o dinheiro não saiu da Etsy, confira também se já estava disponível ou se havia reserva.
+
+Essa sequência ajuda a evitar o reenvio de documentos pessoais para tentar corrigir uma demora bancária. Se a questão envolver os dados da pessoa que representa a loja, ela pode solicitar confirmação de tratamento e acesso aos próprios dados nos casos abrangidos pela LGPD. Esse direito não garante acesso a todo o procedimento interno nem liberação imediata do saldo.
+
+## Continue a leitura
+
+- Vendo na Etsy e recebi um e-mail pedindo o passaporte do administrador para sacar. A quem pergunto? (https://rumosadv.com.br/artigos/etsy-email-passaporte-administrador-saque/)
+- A Etsy recusou a vinculação à Payoneer mesmo com o nome certo. O país do banco pode ser o problema? (https://rumosadv.com.br/artigos/etsy-payoneer-pais-banco-vinculacao-recusada/)
+- Guia completo sobre a reserva da Etsy e os depósitos na Payoneer (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+
+## Fontes para consulta
+
+- Etsy, How Do I Use a Payoneer Account With Etsy Payments?, Verification Center, Brasil e depósitos (https://help.etsy.com/hc/articles/16999319005207?segment=selling)
+- Etsy Payments Policy, seções sobre registro, depósitos e reservas (https://www.etsy.com/legal/etsy-payments/)
+- Lei Geral de Proteção de Dados, arts. 3º, 5º, V, 6º, 18, 19 e 46 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -28594,6 +29690,314 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/
+Atualizado em: 2026-12-17
+Resumo: Confira parcelas antecipadas, conversão de moeda, taxas e cobranças de assinantes antes de usar o saldo ou mudar de plataforma.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Receita e saldo da Hotmart
+
+# Quanto da receita da Hotmart ainda pertence à empresa?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Abra o extrato da venda e procure os valores já antecipados, os que ainda dependem de liberação e as taxas. Se o pagamento veio do exterior, verifique em que momento o valor foi convertido.
+
+O assinante pagou a mesma quantia em dois meses e a produtora recebeu valores diferentes em reais. Para conferir o repasse, compare a moeda da cobrança, o saldo da carteira e a data de conversão.
+
+## Preço e antecipação
+
+O curso custa R$ 600 à vista e R$ 660 parcelado. Posso incluir no preço o custo da antecipação da Hotmart? (https://rumosadv.com.br/artigos/hotmart-curso-preco-parcelado-custo-antecipacao/) Confira como apresentar o preço do curso e o custo da opção parcelada.
+
+O banco pediu as parcelas dos cursos da Hotmart em garantia. Posso oferecer o que já antecipei? (https://rumosadv.com.br/artigos/hotmart-parcelas-antecipadas-garantia-banco/) Identifique quais parcelas ainda estão disponíveis para oferecer ao banco.
+
+## Conversão e destino do dinheiro
+
+O assinante paga sempre o mesmo valor na Hotmart. Por que recebo menos reais em alguns meses? (https://rumosadv.com.br/artigos/hotmart-assinatura-mesmo-valor-menos-reais/) Separe o valor pago pelo assinante do saldo convertido pela plataforma.
+
+Desativei a conversão de dólares na Hotmart e recebi reais no dia seguinte. Como conferir? (https://rumosadv.com.br/artigos/hotmart-desativei-conversao-dolar-recebi-reais/) Compare a hora do comando com a entrada do saldo na conversão.
+
+Mudei meu domicílio na Hotmart e fechei a conta antiga. Posso sacar tudo no novo banco? (https://rumosadv.com.br/artigos/hotmart-mudanca-domicilio-saque-novo-banco/) Confira o destino de cada saldo quando a antiga conta bancária foi encerrada.
+
+## Depois de parar de vender
+
+Saí da Hotmart. Já posso cobrar os assinantes pela nova plataforma? (https://rumosadv.com.br/artigos/hotmart-migrar-assinantes-evitar-cobranca-duplicada/) Identifique o fim do período pago antes de iniciar a cobrança no serviço novo.
+
+Parei de vender na Hotmart, mas liberei um Hotlink. A taxa de inatividade cabe? (https://rumosadv.com.br/artigos/hotmart-taxa-inatividade-liberacao-hotlink/) Confira o histórico de saques, de produtos e de links no período usado para a taxa.
+
+Se a empresa mudar de plataforma, registre até quando cada assinatura está quitada. Mantenha acessíveis as informações necessárias para explicar os últimos lançamentos.
+
+## Leia também
+
+- A Hotmart bloqueou o saque ou fechou a conta. Como conferir o saldo final? (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+- O cliente parcelou e o reembolso saiu de uma vez. O que a loja ainda tem a receber? (https://rumosadv.com.br/artigos/marketplace-reembolso-integral-venda-parcelada/)
+- A loja encerrou as atividades. Quem pode buscar o último repasse do marketplace? (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Hotmart, Termos Gerais de Uso (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Banco Central, Resolução BCB 96/2021, contrato da conta de pagamento (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=96)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-assinatura-mesmo-valor-menos-reais/
+Atualizado em: 2026-12-17
+Resumo: Separe o valor pago pelo assinante do saldo convertido pela plataforma.
+
+Artigos (https://rumosadv.com.br/artigos/) · Receita e saldo da Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+# O assinante paga sempre o mesmo valor na Hotmart. Por que recebo menos reais em alguns meses?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+O valor pode ficar fixo para quem compra e variar para quem vende. A Hotmart prevê uma configuração que mantém a cobrança recorrente no valor da primeira parcela na moeda do comprador.
+
+A conversão do dinheiro que chega ao produtor pode ocorrer em outra data e por outra taxa.
+
+Por isso, antes de pedir a correção da mensalidade, separe os comprovantes de duas cobranças do mesmo assinante e os lançamentos correspondentes na conta do produtor.
+
+## O que aconteceu com os dólares?
+
+Imagine uma assinatura de US$ 20 vendida por uma empresa brasileira a um comprador nos Estados Unidos. Em dois meses consecutivos, ele pagou os mesmos US$ 20. Suponha que, depois dos descontos, tenham sobrado US$ 16 em cada mês para o produtor.
+
+Se a conversão líquida rendeu R$ 5,10 por dólar na primeira vez e R$ 5 na segunda, entram R$ 81,60 e R$ 80. Nesse exemplo hipotético, os R$ 1,60 de diferença surgem na conversão. Agora mude um dado. Se na segunda venda sobraram apenas US$ 14 antes do câmbio, procure os US$ 2 que faltam na discriminação dos descontos.
+
+## Onde procurar a diferença
+
+Confira a opção de moeda da assinatura, o comprovante da primeira compra e a moeda em que o assinante foi efetivamente cobrado. A tela da oferta pode mostrar um preço convertido só para facilitar a leitura.
+
+No extrato do produtor, procure a aprovação, a liberação para saque e a conversão. Confira a moeda do saldo e a taxa aplicada. Para quem declarou domicílio no Brasil e gerou saldo em dólares com vendas no exterior, a política prevê conversão automática diária do saldo disponível, com possibilidade de desativação na carteira.
+
+Se os lançamentos vieram agrupados, peça a composição da transferência e o registro da opção que valia naquele mês. A conversão pode ter ocorrido dias antes do crédito no banco. Peça a taxa daquela operação e quanto a parceira de câmbio cobrou pela conversão. Se a cobrança do assinante mudou apesar da configuração, guarde também o histórico de alterações do plano antes de discutir qual preço deveria ter sido cobrado.
+
+## Continue a leitura
+
+- Desativei a conversão de dólares na Hotmart e recebi reais no dia seguinte. Como conferir? (https://rumosadv.com.br/artigos/hotmart-desativei-conversao-dolar-recebi-reais/)
+- Mudei meu domicílio na Hotmart e fechei a conta antiga. Posso sacar tudo no novo banco? (https://rumosadv.com.br/artigos/hotmart-mudanca-domicilio-saque-novo-banco/)
+- A Hotmart encerrou a conta antes de eu baixar o extrato. Como conferir o último repasse? (https://rumosadv.com.br/artigos/hotmart-sem-acesso-extrato-ultimo-repasse/)
+- Guia completo sobre a conciliação de assinaturas e antecipações na Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos, versão de 21/9/2026, itens 4.2 a 4.7.2 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-curso-preco-parcelado-custo-antecipacao/
+Atualizado em: 2026-12-17
+Resumo: Confira como apresentar o preço do curso e o custo da opção parcelada.
+
+Artigos (https://rumosadv.com.br/artigos/) · Receita e saldo da Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+# O curso custa R$ 600 à vista e R$ 660 parcelado. Posso incluir no preço o custo da antecipação da Hotmart?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Pode haver preços diferentes conforme o prazo ou o meio de pagamento. A política da Hotmart prevê a opção de incluir certos custos da antecipação no preço parcelado.
+
+Antes de ativá-la, confira o que o comprador vai ler no anúncio, na página do curso e na tela de pagamento.
+
+Imagine que a página prometa “curso completo por R$ 600 em até dez vezes sem acréscimo”. Ao escolher dez parcelas, o aluno vê R$ 66 em cada uma. O criador pretende receber antes e deixou a plataforma incorporar o custo à compra. Para o aluno, o preço subiu R$ 60 sem que o anúncio avisasse.
+
+## Como apresentar a diferença
+
+Uma forma de mostrar os valores do exemplo é escrever R$ 600 à vista ou 10 parcelas mensais de R$ 66, total de R$ 660. Coloque a informação ao lado da descrição do curso, com o preço à vista em caracteres legíveis e fonte de tamanho pelo menos 12. Confira também a página no celular.
+
+Se houver oferta de crédito ou venda a prazo, o artigo 54-B do Código de Defesa do Consumidor exige, entre outras informações, o custo efetivo total, a identificação de quem financia e a soma a pagar com e sem financiamento. Confira também os juros e encargos. A frase com os dois preços não esgota essas exigências.
+
+## O que levar à contabilidade
+
+Segundo o item 11.3.1 da política de pagamentos da Hotmart, a opção pode incorporar ao preço a taxa de cessão dos recebíveis ou o deságio da modalidade indicada no contrato. Nessa hipótese, a plataforma considera o valor final cobrado do comprador como preço do produto para fins legais e tributários.
+
+Guarde a versão da oferta, as configurações do parcelamento e o resumo da venda. Leve à contabilidade o preço final e o demonstrativo do repasse líquido.
+
+Se alguém já comprou com a promessa de dez vezes sem acréscimo, preserve o anúncio e confira o valor cobrado. A promessa objetiva faz parte do contrato. Se o fornecedor se recusar a honrá-la, o consumidor pode, por exemplo, exigir que o curso seja entregue nas condições anunciadas.
+
+## Continue a leitura
+
+- O banco pediu as parcelas dos cursos da Hotmart em garantia. Posso oferecer o que já antecipei? (https://rumosadv.com.br/artigos/hotmart-parcelas-antecipadas-garantia-banco/)
+- O assinante paga sempre o mesmo valor na Hotmart. Por que recebo menos reais em alguns meses? (https://rumosadv.com.br/artigos/hotmart-assinatura-mesmo-valor-menos-reais/)
+- A Hotmart descontou o reembolso e ainda aparece uma parcela a receber. Posso contar com ela? (https://rumosadv.com.br/artigos/hotmart-parcela-prevista-apos-reembolso/)
+- Guia completo sobre a conciliação de assinaturas e antecipações na Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 11.2, 11.3, 11.3.1 e 11.8 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Lei 13.455/2017, art. 1º (https://www2.camara.leg.br/legin/fed/lei/2017/lei-13455-26-junho-2017-785093-publicacaooriginal-153193-pl.html)
+- Lei 10.962/2004, arts. 2º, III, e 5º-A (https://www2.camara.leg.br/legin/fed/lei/2004/lei-10962-11-outubro-2004-534307-normaatualizada-pl.html)
+- Decreto 5.903/2006, art. 3º (https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5903-20-setembro-2006-545543-normaatualizada-pe.html)
+- CDC, arts. 30, 31, 35, 52 e 54-B (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-deposito-sem-extrato-quitacao-liquidante/
+Atualizado em: 2026-12-17
+Resumo: Delimite o que o depósito recebido permite reconhecer sem o extrato final.
+
+Artigos (https://rumosadv.com.br/artigos/) · Último repasse da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+# Recebi um depósito da Hotmart, mas não consigo baixar o último extrato. Posso dar quitação pela empresa em liquidação?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Na liquidação voluntária de uma limitada, o liquidante pode receber valores e dar quitação em nome da sociedade. A dificuldade é saber o que ele está confirmando.
+
+Se o banco mostra um único depósito e o painel não fornece o extrato, o comprovante permite identificar quanto entrou. Para encerrar todas as vendas, ainda falta conferir a composição do repasse.
+
+Imagine uma empresa que vendia cursos e decidiu encerrar as atividades. No último arquivo salvo, havia R$ 12 mil em vendas ainda por acertar. A conta bancária recebeu R$ 9 mil depois do aviso de encerramento da conta de pagamento. O antigo gestor já saiu e o botão de exportar está indisponível.
+
+## O que aconteceu com os R$ 3 mil?
+
+Comece pela data do arquivo. Ele mostrava o valor bruto vendido, o líquido previsto ou o saldo já disponível para saque? Se havia vendas parceladas, identifique quais parcelas deveriam entrar naquele depósito. Confira taxas, reembolsos e retiradas anteriores.
+
+O aviso de encerramento é uma segunda fonte. Pelos termos de pagamento da Hotmart, a comunicação deve informar o motivo do encerramento, o saldo remanescente e, se houver valores a retirar, os procedimentos e prazos. Os demonstrativos e faturas são disponibilizados eletronicamente pela plataforma.
+
+## Como pedir os dados sem o acesso antigo
+
+Comprove a nomeação do liquidante e indique a conta da empresa, as datas que faltam e os identificadores das vendas já conhecidas. Peça à central o demonstrativo do período, a relação de ajustes e o vínculo entre o depósito e as transações. Registre o erro na exportação e guarde o protocolo.
+
+Se a plataforma pedir um recibo, descreva o valor recebido, a data e a conta de destino. Deixe no próprio recibo a relação do que continua em conferência. Antes de assinar uma declaração de saldo integralmente liquidado, leve a diferença à contabilidade.
+
+Se os documentos continuarem inacessíveis, cabe avaliar um pedido judicial de exibição. A lista de arquivos, o que cada um demonstraria e por que a empresa acredita que a plataforma os possui ajudam a delimitar o pedido.
+
+## Continue a leitura
+
+- A Hotmart encerrou os pagamentos e a conta bancária da empresa já foi fechada. Como a liquidante pede o saldo? (https://rumosadv.com.br/artigos/hotmart-empresa-liquidacao-saldo-banco-fechado/)
+- A empresa está em liquidação. Quem acompanha o dinheiro que a Etsy ainda pode devolver? (https://rumosadv.com.br/artigos/empresa-liquidacao-etsy-acompanhar-reserva/)
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+- Guia completo sobre o saldo depois do encerramento da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+## Fontes para consulta
+
+- Código Civil, arts. 320, 1.102, 1.103, II a IV, e 1.105 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Hotmart, Termos de Pagamento, itens 6.3, 6.4 e 6.13 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- CPC, arts. 396 a 400 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-desativei-conversao-dolar-recebi-reais/
+Atualizado em: 2026-12-17
+Resumo: Compare a hora do comando com a entrada do saldo na conversão.
+
+Artigos (https://rumosadv.com.br/artigos/) · Receita e saldo da Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+# Desativei a conversão de dólares na Hotmart e recebi reais no dia seguinte. Como conferir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Compare o horário em que a Hotmart registrou a mudança na carteira com o momento em que o saldo disponível entrou na operação de conversão. O dia em que os reais apareceram no extrato, sozinho, não responde se a mudança chegou antes ou depois.
+
+Imagine que um produtor domiciliado no Brasil venda cursos no exterior. Na terça, às 16h, ele desativa na Wallet a conversão automática. Na quarta, o extrato mostra um crédito em reais e uma redução de US$ 800 no saldo em dólares.
+
+## Onde os reais entraram?
+
+A política da Hotmart prevê transferências automáticas diárias do saldo disponível em dólares para a conta de pagamento em reais, com participação da DLocal. O usuário pode desabilitar a conversão na carteira e manter o saldo em dólares na origem.
+
+O mesmo documento prevê um repasse mensal automático para a conta bancária cadastrada, nas vendas processadas pela Hotmart BV, com ressalva expressa para a conversão automática de dólares em reais. Confira se o lançamento foi na conta de pagamento ou no banco e se houve algum saque solicitado à parte.
+
+## Que informação pedir sobre os US$ 800?
+
+Guarde a confirmação da alteração e os extratos das duas moedas. Leve três perguntas ao suporte.
+
+Quando os US$ 800 ficaram disponíveis e em que momento entraram no lote de conversão?
+
+Em que data, horário e fuso a mudança na carteira passou a valer?
+
+Qual foi o valor convertido, que taxa de câmbio e margem a parceira aplicou e onde estão os demais custos no relatório de vendas?
+
+Se a ordem já estava em processamento na terça, peça a regra aplicada às transferências em curso. A possibilidade de desativar a função a qualquer momento não equivale a uma promessa de desfazer conversões anteriores.
+
+Se a Hotmart informar que o saldo só ficou disponível depois da desativação, junte a resposta aos extratos e peça a revisão da operação específica. Para demonstrar eventual diferença financeira, confira a taxa pactuada e os custos daquele lançamento. A cotação divulgada em um portal de notícias pode ser diferente da contratada.
+
+## Continue a leitura
+
+- O assinante paga sempre o mesmo valor na Hotmart. Por que recebo menos reais em alguns meses? (https://rumosadv.com.br/artigos/hotmart-assinatura-mesmo-valor-menos-reais/)
+- Mudei meu domicílio na Hotmart e fechei a conta antiga. Posso sacar tudo no novo banco? (https://rumosadv.com.br/artigos/hotmart-mudanca-domicilio-saque-novo-banco/)
+- Posso pedir o número do cartão pelo WhatsApp para localizar um estorno? (https://rumosadv.com.br/artigos/localizar-estorno-whatsapp-sem-numero-cartao/)
+- Guia completo sobre a conciliação de assinaturas e antecipações na Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos, 21/09/2026, itens 4.7.1 a 4.7.2 e 12.1.3.1 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Lei 14.286/2021, arts. 2º, parágrafo único, e 3º (https://www2.camara.leg.br/legin/fed/lei/2021/lei-14286-29-dezembro-2021-792180-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-documento-administrador-estrangeiro-pais-conta/
+Atualizado em: 2026-12-17
+Resumo: Distinga o domicílio da sociedade da nacionalidade do administrador.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# A Hotmart pediu o documento do administrador estrangeiro. Devo mudar o país da conta da empresa?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se a titular continua sendo a mesma sociedade limitada cadastrada e domiciliada no Brasil, mantenha o país da empresa e confira os dados de quem a representa.
+
+A nacionalidade que aparece no documento do administrador não determina para onde deve ir o dinheiro das vendas.
+
+Para cadastros brasileiros, os Termos de Uso da Hotmart exigem conta bancária da própria titular no mesmo domicílio do cadastro. Usar a conta pessoal do administrador, mesmo que ele também seja sócio, cria outra divergência.
+
+## Em que campo apareceu o pedido?
+
+Imagine uma escola de idiomas brasileira que vende cursos pela plataforma. Na hipótese, um administrador argentino, residente no Brasil, acaba de assumir. No dia do saque, a escola recebe um pedido de identificação do novo responsável. Suponha que o formulário peça o país de emissão do documento.
+
+Nesse campo, a resposta depende do documento apresentado. No cadastro da escola, o país de domicílio fiscal continua sendo o Brasil. Levar o país emissor para esse cadastro pode dificultar o recebimento.
+
+Separe os comprovantes conforme a informação que falta.
+
+Identidade. Confirme na solicitação oficial quais documentos a plataforma aceita para aquela pessoa. Se o formulário não comportar o documento disponível, guarde a tela com os dados pessoais protegidos e peça uma alternativa pelo suporte.
+
+Poderes. Localize a cláusula do contrato social que indica quem administra a empresa e se precisa agir em conjunto. Se a nomeação ocorreu em ato separado, confira o termo de posse e a averbação.
+
+Destino do dinheiro. Confira se o comprovante bancário identifica a mesma empresa que aparece como titular das vendas.
+
+## E se a empresa realmente mudou de país?
+
+Nesse caso, a Política Geral de Pagamentos exige que o usuário atualize o cadastro imediatamente e informe uma nova conta bancária. Mas o item 12.2 traz uma ressalva para o caixa da empresa. O saldo que já existia só pode ser sacado pela conta anteriormente informada.
+
+Antes de encerrar essa conta, guarde a posição do saldo e peça confirmação de como serão tratadas as vendas anteriores. Se o banco já encerrou a conta ou se uma sociedade no exterior vai assumir as vendas, leve os documentos da operação e a resposta da plataforma para análise. A troca de titular exige uma avaliação própria.
+
+## Continue a leitura
+
+- A Hotmart pediu nova identificação no saque. O nome da empresa mudou e o administrador é estrangeiro. O que corrigir? (https://rumosadv.com.br/artigos/hotmart-empresa-mudou-nome-validar-saque/)
+- O Nuvem Pago recusou o documento do administrador estrangeiro. Como pedir nova análise para sacar? (https://rumosadv.com.br/artigos/nuvem-pago-administrador-estrangeiro-documento-recusado/)
+- A Hotmart pediu documentos no dia do saque. Preciso esperar 30 dias para receber? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Hotmart, Termos de Uso, itens 2.5 a 2.8 (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Hotmart, Política Geral de Pagamentos, itens 2.2, 6.1.2 e 12.2 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Código Civil, arts. 47, 75, IV, 1.060 e 1.062 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/
 Atualizado em: 2026-12-17
 Resumo: Confira a data da solicitação, o envio dos documentos e a situação da transferência antes de calcular o prazo de pagamento.
@@ -28643,6 +30047,101 @@ A pessoa física pode pedir a correção dos próprios dados inexatos. A valida�
 - Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 2.2, 6.1.2, 12.1 e 13.1 a 13.4 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
 - Código Civil, art. 47 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 - Lei Geral de Proteção de Dados Pessoais, arts. 6º, III, 18, III, e 46 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-empresa-liquidacao-saldo-banco-fechado/
+Atualizado em: 2026-12-17
+Resumo: Identifique o canal para solicitar o valor residual pela empresa em liquidação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Último repasse da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+# A Hotmart encerrou os pagamentos e a conta bancária da empresa já foi fechada. Como a liquidante pede o saldo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se passou o prazo de retirada indicado no aviso de encerramento da Conta de Pagamento, solicite o saldo à Central de Atendimento da Hotmart. Informe que a sociedade está em liquidação e que a conta bancária cadastrada deixou de existir.
+
+Peça o procedimento para comprovar a representação e validar um novo destino antes de assinar a quitação.
+
+Imagine uma limitada brasileira que vendeu cursos em reais a compradores no Brasil. Quando a liquidante abre o e-mail de encerramento, encontra R$ 9 mil de saldo, dos quais R$ 2 mil estavam ligados a vendas contestadas. A equipe já entregou o extrato final do banco. Não há crédito da plataforma.
+
+## O aviso era sobre a loja ou sobre o pagamento?
+
+A política da Hotmart prevê, para o encerramento da Conta de Pagamento, aviso com antecedência mínima de sete dias, com informações sobre o saldo e a retirada. Esse prazo não significa que todas as vendas ficam disponíveis em uma semana. Confira se a comunicação recebida tratava dessa conta ou apenas da retirada dos cursos da plataforma.
+
+Anexe ao pedido o aviso, o extrato da plataforma e a confirmação do encerramento bancário. Se a Hotmart disser que já enviou os R$ 7 mil, peça a referência da transferência e, se houve devolução, o registro do retorno. O banco antigo pode ajudar a identificar o destino da ordem.
+
+## O sócio pode receber no lugar da empresa?
+
+A sociedade continua existindo para os fins da liquidação. Cabe à liquidante arrecadar seus créditos e representá-la, inclusive para receber e dar quitação. Apresente o ato de nomeação e confirme pelo canal oficial como atualizar a conta de destino. Evite indicar a conta pessoal de um sócio como atalho.
+
+Se os R$ 7 mil forem liberados, identifique esse pagamento no recibo. Peça a lista das transações que compõem os outros R$ 2 mil e combine como acompanhar as decisões sem o painel. Antes de prestar contas aos sócios, a liquidante precisa saber se ainda há um crédito a realizar ou se algum desconto já se tornou definitivo.
+
+## Continue a leitura
+
+- Recebi um depósito da Hotmart, mas não consigo baixar o último extrato. Posso dar quitação pela empresa em liquidação? (https://rumosadv.com.br/artigos/hotmart-deposito-sem-extrato-quitacao-liquidante/)
+- A empresa está em liquidação. Quem pede o último repasse do marketplace? (https://rumosadv.com.br/artigos/empresa-liquidacao-solicitar-ultimo-repasse-marketplace/)
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+- Guia completo sobre o saldo depois do encerramento da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 2.2, 4.6, 6.1.2, 6.3, 6.4, 6.7, 6.13 e 12.1 a 12.1.2 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Código Civil, arts. 51, 320, 1.103, II a IV, 1.105 e 1.106 a 1.109 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-empresa-mudou-nome-validar-saque/
+Atualizado em: 2026-12-17
+Resumo: Cruze o nome da empresa na Hotmart, no banco e no cadastro fiscal.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# A Hotmart pediu nova identificação no saque. O nome da empresa mudou e o administrador é estrangeiro. O que corrigir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se a mesma sociedade continua titular da conta, comece pelo dado que diverge entre a Hotmart, o banco e o cadastro da Receita Federal. O passaporte do administrador, por si só, não muda o domicílio fiscal da empresa.
+
+Alterar a titularidade para tentar liberar o dinheiro pode criar outra pendência.
+
+Imagine uma limitada brasileira que vende cursos em reais. A empresa alterou o nome empresarial e manteve o CNPJ. O banco já usa o novo nome, a Hotmart ainda mostra o anterior e o administrador português recebeu um pedido de identificação no dia do saque.
+
+## O pedido é sobre a empresa ou sobre a pessoa que a representa?
+
+Guarde o aviso completo e abra o painel por um acesso conhecido. Se a pendência for a razão social, compare o comprovante de inscrição no CNPJ, a alteração contratual registrada e o comprovante de titularidade bancária. Mostre onde o nome antigo foi substituído pelo atual.
+
+Se o pedido for sobre representação, consulte o quadro de sócios e administradores e leia a cláusula de administração. Na limitada, a designação pode constar de ato separado. Confira se o administrador tem poderes para atuar sozinho ou se depende de outra assinatura.
+
+O pedido pode ser apenas de identificação pessoal. Se o documento estrangeiro não aparece entre as opções disponíveis, peça orientação pelo atendimento oficial para aquele tipo de conta. Envie os documentos pelo canal indicado e preserve o protocolo. Evite usar o documento de outro sócio apenas porque o formulário o aceita.
+
+## E o saque que ficou pendente?
+
+Na política da Hotmart para operações em reais entre usuários domiciliados no Brasil, o titular deve manter os dados atualizados e pode ter de apresentar comprovação adicional. A atualização deve ser feita no painel ou, quando aplicável, pela Central de Ajuda. A troca efetiva de titularidade tem procedimento próprio, com encerramento da conta de pagamento anterior e abertura de outra.
+
+Ao concluir a atualização, peça confirmação do dado validado e do estado do saque. Se o saldo continuar indisponível, solicite o motivo específico, a indicação dos valores atingidos e o que ainda falta apresentar. A correção do nome pode resolver a divergência bancária sem concluir a verificação de identidade.
+
+## Continue a leitura
+
+- A Hotmart pediu o documento do administrador estrangeiro. Devo mudar o país da conta da empresa? (https://rumosadv.com.br/artigos/hotmart-documento-administrador-estrangeiro-pais-conta/)
+- A razão social mudou, o CNPJ é o mesmo e o Nuvem Pago recusou a validação. Quando a loja poderá sacar? (https://rumosadv.com.br/artigos/nuvem-pago-validacao-recusada-depois-mudar-nome/)
+- A Hotmart pediu documentos no dia do saque. Preciso esperar 30 dias para receber? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Hotmart, Política de Pagamentos, itens 2.2, 6.1.2 e 6.2.3 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Receita Federal, consultar CNPJ e quadro de sócios e administradores (https://www.gov.br/pt-br/servicos/consultar-cadastro-nacional-de-pessoas-juridicas)
+- Código Civil, arts. 46, 47, 1.060, 1.062 e 1.126 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -28700,6 +30199,103 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/hotmart-migrar-assinantes-evitar-cobranca-duplicada/
+Atualizado em: 2026-12-17
+Resumo: Identifique o fim do período pago antes de iniciar a cobrança no serviço novo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Receita e saldo da Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+# Saí da Hotmart. Já posso cobrar os assinantes pela nova plataforma?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Antes de programar o primeiro débito, confirme quando termina a cobrança antiga de cada assinante e qual período ele já pagou.
+
+Os termos da Hotmart permitem que ela continue processando pagamentos de assinaturas no cartão mesmo depois do encerramento do contrato com o produtor.
+
+É possível preparar a mudança enquanto se verifica a situação dos débitos. Avise os assinantes sobre a troca, explique o que ocorrerá com o acesso e indique um canal para resolver problemas. Se a renovação anterior ainda está em aberto, espere a confirmação antes de iniciar a nova cobrança automática.
+
+## Duas datas para o mesmo curso
+
+Imagine uma escola que migra o curso no dia 20. Uma aluna pagou no dia 15 pelo período que vai até o dia 14 do mês seguinte. Outra tem renovação prevista para o dia 22.
+
+Se a escola programar uma mensalidade para as duas no dia 20, a primeira poderá pagar de novo por dias que já comprou. A segunda pode receber duas cobranças em menos de uma semana.
+
+Nesse exemplo hipotético, a escola precisa preservar o acesso da primeira até o fim do período pago e confirmar se a Hotmart ainda vai cobrar a mensalidade da outra aluna no dia 22. Uma data única de abertura das aulas na nova plataforma não resolve o calendário financeiro.
+
+## O que conferir com cada assinante
+
+Registre a última cobrança aprovada, o período de acesso, a próxima tentativa prevista e a confirmação de encerramento da recorrência anterior. Se faltar algum dado, peça esclarecimento sobre a transação. Os termos atribuem a migração ao criador e ao coprodutor no prazo concedido e avisam que a Hotmart não fornecerá dados adicionais para esse trabalho.
+
+O comprador autorizou a Hotmart a processar os débitos. Confira se há autorização válida para outro meio de cobrança. Se for preciso contratar uma nova assinatura, apresente preço, periodicidade, primeiro vencimento e condições de cancelamento. Use uma página de pagamento segura, guarde o aceite e envie a confirmação e uma cópia do contrato ao consumidor. Caso o cliente mostre duas cobranças, identifique qual período cada uma cobriu antes de pedir a correção ao processador responsável.
+
+## Continue a leitura
+
+- Parei de vender na Hotmart, mas liberei um Hotlink. A taxa de inatividade cabe? (https://rumosadv.com.br/artigos/hotmart-taxa-inatividade-liberacao-hotlink/)
+- O assinante paga sempre o mesmo valor na Hotmart. Por que recebo menos reais em alguns meses? (https://rumosadv.com.br/artigos/hotmart-assinatura-mesmo-valor-menos-reais/)
+- A Hotmart encerrou a conta. O saldo sai em 30 dias ou pode ficar retido por 180? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
+- Guia completo sobre a conciliação de assinaturas e antecipações na Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+## Fontes para consulta
+
+- Hotmart, Termos Gerais de Uso de 21/9/2026, item 11.4.3 (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Hotmart, Política Geral de Pagamentos de 21/9/2026, item 9.1 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Decreto 7.962/2013, arts. 2º, V, e 4º, I a VII (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-mudanca-domicilio-saque-novo-banco/
+Atualizado em: 2026-12-17
+Resumo: Confira o destino de cada saldo quando a antiga conta bancária foi encerrada.
+
+Artigos (https://rumosadv.com.br/artigos/) · Receita e saldo da Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+# Mudei meu domicílio na Hotmart e fechei a conta antiga. Posso sacar tudo no novo banco?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Cadastrar o novo banco não transfere automaticamente para ele o saldo que já existia na data da mudança. A política de pagamentos da Hotmart prevê que esse saldo só pode ser sacado pela conta bancária informada antes da alteração, mesmo quando a retirada é parcial.
+
+Se o banco antigo já encerrou a conta, reúna o comprovante de encerramento e o último extrato. Solicite à Hotmart um procedimento para receber o saldo anterior em conta válida de sua titularidade. Encaminhe apenas os comprovantes necessários pelo canal oficial.
+
+## Qual era o saldo no dia da mudança?
+
+Imagine que o cadastro tenha mudado no dia 10. Havia R$ 1.800 disponíveis. Uma venda feita no dia 8 só ficou disponível no dia 15. Outra venda ocorreu no dia 12.
+
+Recupere o saldo de fechamento anterior à mudança e o extrato dos dias seguintes. Para a venda do dia 8, peça que a Hotmart identifique se aquele crédito já integrava o saldo na data da alteração ou se entrou depois. A data em que ficou liberado para saque pode ser diferente da data em que foi contabilizado.
+
+Confira também a moeda e a empresa que processou a operação. Para vendas processadas pela Hotmart BV, a política prevê transferência automática mensal do valor disponível, com exceção dos casos sujeitos à conversão automática de dólares em reais. Se houve uma tentativa de transferência, peça o comprovante e o registro de eventual devolução pelo banco antigo.
+
+## Posso usar a conta de um sócio?
+
+Os termos vedam o repasse para conta de terceiros. Para uma empresa, a conta pessoal do sócio tem outro titular. Atualize imediatamente o cadastro. Para empresas com conta no exterior, o item 2.8 menciona a possibilidade de conta em outro país e, no fim do mesmo texto, veda conta fora do país de domicílio. Peça confirmação por escrito de qual banco a plataforma aceita para cada saldo.
+
+No chamado, separe o valor já existente, as vendas que estavam em processamento e os créditos posteriores. No exemplo, solicite que a plataforma localize os R$ 1.800 e identifique o destino de cada venda dos dias 8 e 12.
+
+## Continue a leitura
+
+- Desativei a conversão de dólares na Hotmart e recebi reais no dia seguinte. Como conferir? (https://rumosadv.com.br/artigos/hotmart-desativei-conversao-dolar-recebi-reais/)
+- A Hotmart encerrou os pagamentos e a conta bancária da empresa já foi fechada. Como a liquidante pede o saldo? (https://rumosadv.com.br/artigos/hotmart-empresa-liquidacao-saldo-banco-fechado/)
+- O banco encerrou a conta PJ e o saldo não chegou à outra conta. O que pedir? (https://rumosadv.com.br/artigos/conta-pj-encerrada-saldo-nao-chegou/)
+- Guia completo sobre a conciliação de assinaturas e antecipações na Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos, versão de 21/9/2026, itens 4.6, 4.7, 6.1.2, 12.1.3.1 e 12.2 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Hotmart, General Payment Policy, itens 12.1.3.1 e 12.2, em inglês (https://hotmart.com/en/legal/payments-policy)
+- Hotmart, Termos Gerais de Uso, itens D, P e 2.8, de 21/9/2026 (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Hotmart, General Terms of Use, item 2.8, em inglês (https://hotmart.com/en/legal/terms-of-use)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/hotmart-parcela-prevista-apos-reembolso/
 Atualizado em: 2026-12-17
 Resumo: Descubra se o valor da planilha já foi antecipado à produtora.
@@ -28743,6 +30339,54 @@ Se no mês seguinte aparecer outra saída de R$ 100, compare os identificadores 
 
 - Hotmart, Política Geral de Pagamentos de 21/9/2026, itens 11.2 a 11.4, 11.5.1.6 e 11.8.1.5 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
 - Código Civil, arts. 286, 347, 349 e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-parcelas-antecipadas-garantia-banco/
+Atualizado em: 2026-12-17
+Resumo: Identifique quais parcelas ainda estão disponíveis para oferecer ao banco.
+
+Artigos (https://rumosadv.com.br/artigos/) · Receita e saldo da Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+# O banco pediu as parcelas dos cursos da Hotmart em garantia. Posso oferecer o que já antecipei?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se a antecipação transferiu definitivamente os recebíveis a um terceiro, esses créditos saíram do patrimônio do criador.
+
+Antes de oferecer ao banco as parcelas que ainda aparecem no relatório, confirme qual modalidade de antecipação foi usada e quais vendas entraram nela.
+
+Imagine que uma empresa venda um curso em doze vezes. Os alunos ainda vão pagar oito prestações, mas a empresa já recebeu o valor antecipado, descontadas as taxas. Ao pedir capital de giro, ela recebe uma minuta que oferece em garantia todas as vendas de cartão do CNPJ, inclusive as futuras.
+
+## Que operação gerou o depósito?
+
+A política de pagamentos da Hotmart descreve mais de uma forma de antecipação. Há pré-pagamento, cessão de direitos e pagamento por sub-rogação. Um depósito antecipado no extrato não identifica sozinho a modalidade.
+
+No caso da cessão tratada no item 11.5, a política prevê a transferência definitiva dos créditos já existentes. Se a adquirente for o fundo Hotfund, peça também o instrumento referido no item 11.6 e a identificação das transações abrangidas. Confira se a mesma venda aparece na lista que o banco pretende receber em garantia.
+
+## Basta excluir as oito parcelas?
+
+O item 11.5.1.7 traz uma restrição mais ampla. No contexto das operações que disciplina, veda ao criador oferecer a terceiros, em garantia de crédito, recebíveis já constituídos ou futuros das transações da plataforma. Negociar novamente os créditos cedidos pode levar ao bloqueio do criador na plataforma e de valores da conta de pagamento até o limite da operação de crédito contratada.
+
+Peça ao banco uma proposta que identifique os canais de venda disponíveis e deixe fora os créditos já negociados ou sujeitos a restrição. Confira ainda se a declaração de que os recebíveis estão livres corresponde ao que a empresa pode provar.
+
+Se a proposta alcançar também as vendas do site próprio, peça uma simulação com apenas os créditos livres desse canal. Leve os contratos das duas operações para análise antes de assinar. O alcance da restrição contratual e os efeitos perante o banco dependem dos documentos que ele recebeu e da natureza de cada direito.
+
+## Continue a leitura
+
+- O curso custa R$ 600 à vista e R$ 660 parcelado. Posso incluir no preço o custo da antecipação da Hotmart? (https://rumosadv.com.br/artigos/hotmart-curso-preco-parcelado-custo-antecipacao/)
+- Mudei meu domicílio na Hotmart e fechei a conta antiga. Posso sacar tudo no novo banco? (https://rumosadv.com.br/artigos/hotmart-mudanca-domicilio-saque-novo-banco/)
+- Recebi a venda antecipada na Hotmart. O reembolso de uma compra em seis vezes pode sair todo de uma vez? (https://rumosadv.com.br/artigos/hotmart-venda-antecipada-reembolso-seis-parcelas/)
+- Guia completo sobre a conciliação de assinaturas e antecipações na Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 11.4, 11.5.1.2, 11.5.1.6, 11.5.1.7 e 11.6 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Código Civil, arts. 286 e 295 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -28898,6 +30542,52 @@ Para pedir a exibição de documentos, descreva os registros, os fatos que eles 
 - Hotmart, Termos Gerais de Uso de 21/09/2026, itens 11.4.1, 11.4.4, 11.4.6 e 11.4.7 (https://hotmart.com/pt-br/legal/termos-de-uso)
 - Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 6.3 a 6.5, 6.13 e 12.1 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
 - Código de Processo Civil, arts. 396, 397, 550 e 551 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-taxa-inatividade-liberacao-hotlink/
+Atualizado em: 2026-12-17
+Resumo: Confira o histórico de saques, de produtos e de links no período usado para a taxa.
+
+Artigos (https://rumosadv.com.br/artigos/) · Receita e saldo da Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+# Parei de vender na Hotmart, mas liberei um Hotlink. A taxa de inatividade cabe?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se a liberação do Hotlink ocorreu dentro do período usado para a cobrança, vale contestar a classificação. A política de pagamentos da Hotmart exige três condições simultâneas por mais de 12 meses para considerar inativa a conta de pagamento em reais no Brasil.
+
+Para aplicar a regra, a plataforma considera se, durante todo esse tempo, o usuário deixou de sacar apesar de haver valores disponíveis, não criou nenhum produto e não liberou nenhum Hotlink. A data da última venda, sozinha, não resolve a questão.
+
+Imagine que a empresa tenha parado de vender há 14 meses. Há quatro meses, liberou um novo link de divulgação para um afiliado. Se a cobrança deste mês se baseou apenas no tempo desde a última venda, recupere o registro da liberação. Uma mensagem que só encaminha um link antigo pode não provar uma nova liberação.
+
+## Quanto a Hotmart pode cobrar segundo a política?
+
+A Hotmart pode optar pela cobrança mensal. A conta é feita sobre o saldo total no fim do mês, comparando R$ 10 com 5% desse saldo. Prevalece o maior valor.
+
+Com R$ 120, o percentual dá R$ 6 e a regra aponta R$ 10. Com R$ 600, dá R$ 30. A política exclui a cobrança para conta sem saldo ou com saldo negativo.
+
+## O extrato mostra um saque que não chegou ao banco
+
+Confira se a operação foi concluída, cancelada ou estornada. Se a empresa só tinha vendas em prazo de liberação, peça que a plataforma indique em quais datas havia dinheiro disponível para retirar. O total mostrado na tela inicial pode incluir valores em situações diferentes.
+
+Na contestação, indique o mês do débito, o saldo de fechamento e a data do saque, da criação do produto ou da liberação do link. Peça a identificação do período que a Hotmart usou e solicite a cópia do contrato da conta, com o procedimento de cobrança da tarifa. Se houver descontos em vários meses, confira cada fechamento, pois o valor pode mudar.
+
+## Continue a leitura
+
+- Saí da Hotmart. Já posso cobrar os assinantes pela nova plataforma? (https://rumosadv.com.br/artigos/hotmart-migrar-assinantes-evitar-cobranca-duplicada/)
+- Mudei meu domicílio na Hotmart e fechei a conta antiga. Posso sacar tudo no novo banco? (https://rumosadv.com.br/artigos/hotmart-mudanca-domicilio-saque-novo-banco/)
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+- Guia completo sobre a conciliação de assinaturas e antecipações na Hotmart (https://rumosadv.com.br/artigos/hotmart-antecipacao-assinaturas-conversao-saldo/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos de 21/9/2026, itens 1.1, 6.1, 6.8 a 6.13 e 12.1 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Resolução BCB 96/2021, art. 6º, II, VIII e §§ 1º e 2º (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=96)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -33824,6 +35514,58 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/
+Atualizado em: 2026-12-17
+Resumo: Identifique quem representa a empresa, confira se há retenção judicial e localize os documentos para receber ou dar quitação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Último repasse da loja
+
+# A loja encerrou as atividades. Quem pode buscar o último repasse do marketplace?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Confirme quem pode representar a empresa e onde o saldo ficou retido. Localize o último extrato antes de assinar a quitação ou informar uma nova conta para depósito.
+
+A sociedade está em liquidação e a conta que recebia as vendas já foi encerrada. Um pagamento pode ter voltado ao marketplace, enquanto outro permanece vinculado a uma ordem judicial. O primeiro documento a pedir depende do destino do dinheiro.
+
+## Quem pode pedir o dinheiro
+
+A empresa está em liquidação. Quem pede o último repasse do marketplace? (https://rumosadv.com.br/artigos/empresa-liquidacao-solicitar-ultimo-repasse-marketplace/) Confira a nomeação e as tarefas do liquidante antes de solicitar o pagamento.
+
+Fiz acordo com o credor. O marketplace já pode liberar as vendas penhoradas? (https://rumosadv.com.br/artigos/acordo-credor-liberar-vendas-penhoradas-marketplace/) Veja se a ordem já chegou à plataforma e se o valor está em juízo.
+
+A Hotmart encerrou os pagamentos e a conta bancária da empresa já foi fechada. Como a liquidante pede o saldo? (https://rumosadv.com.br/artigos/hotmart-empresa-liquidacao-saldo-banco-fechado/) Identifique o canal para solicitar o valor residual pela empresa em liquidação.
+
+Recebi um depósito da Hotmart, mas não consigo baixar o último extrato. Posso dar quitação pela empresa em liquidação? (https://rumosadv.com.br/artigos/hotmart-deposito-sem-extrato-quitacao-liquidante/) Delimite o que o depósito recebido permite reconhecer sem o extrato final.
+
+## A plataforma ou o banco encerrou a conta
+
+A TikTok Shop fechou a loja e o banco encerrou a conta. Como localizar o último repasse sem o extrato? (https://rumosadv.com.br/artigos/tiktok-shop-ultimo-repasse-conta-bancaria-fechada/) Relacione as vendas agrupadas às tentativas de transferência para a conta antiga.
+
+O Mercado Pago encerrou a conta. Como conferir as vendas que ficaram sem repasse? (https://rumosadv.com.br/artigos/mercado-pago-conta-encerrada-vendas-sem-repasse/) Peça um relatório que ligue as vendas aos valores pagos, bloqueados ou estornados.
+
+O Enjoei falou em 180 dias. Preciso esperar seis meses para sacar? (https://rumosadv.com.br/artigos/enjoei-aviso-180-dias-prazo-saque/) Identifique a situação em que o aviso surgiu antes de aguardar pelo saque.
+
+Guarde o demonstrativo das vendas e os documentos de representação junto com as respostas recebidas. A quitação deve deixar claro quais ordens e valores foram resolvidos.
+
+## Leia também
+
+- A Etsy reteve parte do saldo. Onde acompanhar a reserva e os depósitos da Payoneer? (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+- O banco devolveu o repasse da Amazon. Por que o novo depósito veio diferente? (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-banco-valor-diferente/)
+- O banco encerrou a conta PJ. O que fazer com os boletos, cheques e parcelas? (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+## Fontes para consulta
+
+- Código Civil, liquidação da sociedade e pagamento (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Código de Processo Civil, penhora de crédito e exibição de documentos (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+- Hotmart, Política Geral de Pagamentos (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/
 Atualizado em: 2026-12-13
 Resumo: Entenda a diferença entre matrícula, escritura e IPTU, o que cada documento informa e quais dados comparar antes de comprar, vender ou regularizar um imóvel.
@@ -34569,6 +36311,55 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - Mercado Livre apontou contas vinculadas após uma migração. Como responder? (https://rumosadv.com.br/artigos/mercado-livre-contas-vinculadas-migracao-erp/)
 - Conta do Mercado Livre suspensa ou inabilitada sem explicação: o que fazer (https://rumosadv.com.br/artigos/conta-mercado-livre-suspensa-inabilitada-o-que-fazer/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/mercado-pago-conta-encerrada-vendas-sem-repasse/
+Atualizado em: 2026-12-17
+Resumo: Peça um relatório que ligue as vendas aos valores pagos, bloqueados ou estornados.
+
+Artigos (https://rumosadv.com.br/artigos/) · Último repasse da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+# O Mercado Pago encerrou a conta. Como conferir as vendas que ficaram sem repasse?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se o extrato final mostra só o saldo, peça um demonstrativo que permita seguir cada pagamento até a liberação, o bloqueio ou o estorno. O contador precisa ligar o dinheiro a cada pedido, inclusive aos que ainda tinham valores a liberar na data de corte.
+
+Imagine três pedidos de uma loja no Mercado Livre que somaram R$ 9 mil. Com R$ 900 de tarifas previstas, o financeiro esperava R$ 8.100. O banco recebeu R$ 7.600. Há R$ 500 a explicar.
+
+## O que o banco consegue mostrar?
+
+O banco pode confirmar o crédito recebido. A nota fiscal identifica a venda. Para ligar os dois registros, anote em cada pedido a data do pagamento, a previsão de liberação, o valor líquido e o depósito em que ele deveria ter entrado. Um único depósito pode reunir vendas de dias diferentes.
+
+Recupere as exportações guardadas pelo financeiro e pelo contador. Se a loja recebia os dados por uma integração autorizada, consulte os arquivos salvos antes do encerramento. Mesmo que a conexão tenha parado de funcionar, o sistema da empresa pode conservar cópias locais. O Bling, por exemplo, permite comparar o líquido previsto de um pedido do Mercado Livre com o repasse e verificar a situação financeira. Confira até quando os dados foram atualizados.
+
+Se os R$ 500 constarem como bloqueados, procure uma liberação posterior ou um estorno ligado ao mesmo pagamento. Se a diferença vier de uma contestação, localize também o aviso e a decisão. Se faltar a nota de venda, procure o XML no emissor usado pela loja. Se faltar o documento de uma tarifa, confira qual prestador faturou o serviço e peça a ele a segunda via.
+
+## Como pedir os dados sem acesso ao painel
+
+Preciso conciliar as vendas da conta e do período indicados no protocolo. Solicito o relatório de Liberações ou demonstrativo equivalente que relacione cada operação aos valores liberados, bloqueados ou estornados, com datas e descontos. O painel está indisponível desde a data informada no chamado. Por qual canal seguro posso comprovar a representação da empresa e receber o arquivo?
+
+Guarde a comunicação de encerramento e o protocolo desse pedido. A suspensão da loja no Mercado Livre e o encerramento da conta no Mercado Pago podem ter datas diferentes. Encaminhe o pedido de documentos ao responsável pelos registros financeiros, mesmo que haja um recurso de reativação em andamento.
+
+Se a resposta trouxer apenas o saldo outra vez, indique os números dos pedidos e as datas que ficaram sem explicação. Preserve as respostas e documente o efeito concreto da falta dos dados, como a impossibilidade de fechar a conciliação do mês. Esse histórico ajuda a avaliar se cabe pedir judicialmente documentos específicos ou cobrar um repasse já identificado.
+
+## Continue a leitura
+
+- A TikTok Shop fechou a loja e o banco encerrou a conta. Como localizar o último repasse sem o extrato? (https://rumosadv.com.br/artigos/tiktok-shop-ultimo-repasse-conta-bancaria-fechada/)
+- Fiz acordo com o credor. O marketplace já pode liberar as vendas penhoradas? (https://rumosadv.com.br/artigos/acordo-credor-liberar-vendas-penhoradas-marketplace/)
+- O Mercado Pago bloqueou o saldo e depois descontou o reembolso. Paguei duas vezes? (https://rumosadv.com.br/artigos/mercado-pago-saldo-bloqueado-reembolso-desconto-duplo/)
+- Guia completo sobre o saldo depois do encerramento da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+## Fontes para consulta
+
+- Central do Bling, Conferência de Recebíveis do Mercado Livre, aba Pedidos e situação financeira (https://ajuda.bling.com.br/hc/pt-br/articles/41957704803607-Confer%C3%AAncia-de-Receb%C3%ADveis-Como-auditar-seus-repasses-do-Mercado-Livre-no-Bling)
+- Código Civil, arts. 113, 422, 1.179 e 1.194 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Código de Processo Civil, arts. 396 e 397 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
@@ -35617,6 +37408,424 @@ Para relatar a falha ao WhatsApp, reúna a data de ativação, o horário de che
 - Como provar que uma conta comercial pertence à empresa? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
 
 - WhatsApp Business via API falhou. A Meta restringiu a conta ou pausou um modelo? (https://rumosadv.com.br/artigos/whatsapp-business-api-modelo-pausado-conta-restrita/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/nuvem-pago-administrador-estrangeiro-documento-recusado/
+Atualizado em: 2026-12-17
+Resumo: Confirme qual documento o canal aceita e como provar a representação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# O Nuvem Pago recusou o documento do administrador estrangeiro. Como pedir nova análise para sacar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Entre no painel e confira se a mensagem pede uma nova validação ou informa que a análise foi reprovada. Guarde a tela antes de tentar outro envio.
+
+Se a pessoa que representa a loja só tem um documento diferente dos indicados no formulário, peça ao atendimento a alternativa aceita para o cadastro da empresa.
+
+Imagine uma loja nova, criada com Nuvem Pago, que tenta sacar o saldo da primeira semana. O administrador estrangeiro mora no Brasil e enviou uma imagem do passaporte. A tela indicou recusa, sem explicar o motivo. No dia do saque, o painel pede que a loja valide a identidade outra vez.
+
+## A mensagem anterior desapareceu?
+
+Anote o dia e a hora das tentativas, o tipo de documento enviado e o texto que ainda aparece em Nuvem Pago → Painel de gestão. Localize os protocolos de atendimento e as imagens de tela que a equipe tenha guardado. O guia para lojas novas informa que o resultado fica no painel e que a plataforma não envia notificação de aprovação ou recusa.
+
+O guia cita RG ou CNH nas orientações de envio. Ele não esclarece se o passaporte será aceito nessa situação. Também não dá para concluir que a nacionalidade motivou o pedido de nova análise.
+
+## O que perguntar sem enviar outra cópia do documento
+
+O saldo está vinculado ao CNPJ da loja. O painel voltou a pedir validação na data indicada na imagem. A pendência é do documento da pessoa física, da representação da empresa ou da conta bancária? Qual documento é aceito para esse representante e onde faço o envio seguro?
+
+Confira no contrato social quem representa a empresa. Em seguida, compare o CNPJ do cadastro do Nuvem Pago com o da conta de recebimento. Evite transferir a titularidade para um funcionário só porque ele tem o documento sugerido na tela.
+
+## Quando a LGPD pode ajudar
+
+O administrador pode pedir ao responsável pelo tratamento acesso aos próprios dados pessoais e a correção de informações incompletas, inexatas ou desatualizadas. Se uma decisão que afeta seus interesses tiver sido tomada exclusivamente por tratamento automatizado de dados pessoais, pode pedir revisão e informações sobre os critérios, respeitados os segredos comercial e industrial.
+
+A loja precisa acompanhar em separado o destino do saldo. Peça o valor disponível, a razão informada para a restrição e a próxima providência exigida para o saque.
+
+## Continue a leitura
+
+- O Nuvem Pago recusou meu documento sem explicar. Quem pode pedir a revisão? (https://rumosadv.com.br/artigos/nuvem-pago-documento-recusado-quem-pede-revisao/)
+- A Hotmart pediu nova identificação no saque. O nome da empresa mudou e o administrador é estrangeiro. O que corrigir? (https://rumosadv.com.br/artigos/hotmart-empresa-mudou-nome-validar-saque/)
+- Quando procurar um advogado para recuperar uma conta empresarial? (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Nuvemshop, validação de documentos no Nuvem Pago (https://atendimento.nuvemshop.com.br/pt_BR/sacar-o-saldo/validacao-de-documentos-nuvem-pago)
+- Nuvem Pago, alteração de titularidade e documento (https://atendimento.nuvemshop.com.br/pt_BR/titularidade-e-dados-bancarios/como-alterar-a-titularidade-da-minha-conta-bancaria-no-nuvem-pago)
+- Código Civil, art. 47 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- LGPD, arts. 5º, V, 18, II e III, 20, caput e § 1º, e 46 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/nuvem-pago-documento-recusado-quem-pede-revisao/
+Atualizado em: 2026-12-17
+Resumo: Separe a solicitação do titular dos dados da cobrança feita pela empresa.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# O Nuvem Pago recusou meu documento sem explicar. Quem pode pedir a revisão?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+A loja pode pedir esclarecimentos sobre o saque e a pessoa que aparece no documento pode exercer direitos sobre seus dados pessoais. Se a recusa chegou por mensagem fora do painel, confirme o resultado por conta própria antes de enviar qualquer outra imagem.
+
+Imagine que a sócia de uma loja nova receba um e-mail pedindo outra foto da carteira de habilitação. A mensagem diz que houve reprovação. Quando ela abre o painel pelo caminho habitual, encontra “Validação em processo”.
+
+## Onde está o resultado?
+
+No procedimento que a Nuvemshop descreve para lojas novas com Nuvem Pago, o envio ocorre em “Nuvem Pago”, no “Painel de gestão”, pela opção “Validar Identidade”. A empresa informa que o resultado fica no painel e que não envia notificações de aprovação ou reprovação.
+
+Evite o link da mensagem e peça confirmação pelo atendimento oficial. Guarde a mensagem original e a tela com data. Se o painel pedir nova tentativa, confira a validade do documento e se a imagem está legível e sem rasuras.
+
+## E se o painel confirmar a recusa?
+
+No chamado da loja, informe a data do pedido de saque, o valor e o resultado exibido. Peça a indicação da pendência que pode ser corrigida e a posição do saldo. A estimativa de até 48 horas úteis para análise não garante que o dinheiro estará na conta nesse prazo.
+
+Já a sócia pode pedir acesso aos próprios dados e correção de informações inexatas. Se o sistema tomou a decisão usando apenas o tratamento automatizado dos dados pessoais e isso afetou os interesses dela, a lei permite pedir revisão. Ela também pode solicitar informações claras sobre os critérios e procedimentos usados, respeitados os segredos comercial e industrial.
+
+A falta de explicação na tela não prova que tudo foi decidido por um sistema automático. Pergunte como a análise foi feita. Antes de encerrar o chamado, verifique se o atendimento resolveu a validação, autorizou o saque ou apenas confirmou o recebimento da foto.
+
+## Continue a leitura
+
+- O Nuvem Pago recusou minha identificação sem explicar. Posso pedir revisão pela LGPD? (https://rumosadv.com.br/artigos/nuvem-pago-recusou-identificacao-revisao-lgpd/)
+- O Nuvem Pago recusou o documento do administrador estrangeiro. Como pedir nova análise para sacar? (https://rumosadv.com.br/artigos/nuvem-pago-administrador-estrangeiro-documento-recusado/)
+- Baixei o MEI. Posso sacar no meu CPF o saldo de vendas da plataforma? (https://rumosadv.com.br/artigos/mei-baixado-saque-saldo-vendas-plataforma-cpf/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Nuvemshop, Como fazer a validação de documentos no Nuvem Pago, passos e perguntas frequentes (https://atendimento.nuvemshop.com.br/pt_BR/sacar-o-saldo/validacao-de-documentos-nuvem-pago)
+- Nuvemshop, guia de prevenção a phishing (https://atendimento.nuvemshop.com.br/pt_BR/seguranca-e-acessos/o-que-e-phishing-e-como-proteger-a-minha-conta)
+- Lei Geral de Proteção de Dados Pessoais, arts. 18, I a III, e 20, caput e § 1º (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/nuvem-pago-email-selfie-razao-social-alterada/
+Atualizado em: 2026-12-17
+Resumo: Compare o e-mail com a situação do cadastro antes de enviar a imagem.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# Mudei a razão social e chegou um e-mail pedindo uma selfie para liberar o Nuvem Pago. Envio?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Não responda com a foto. Entre na Nuvemshop pelo endereço que a loja já usa e confira se há uma solicitação no painel. É possível que exista uma pendência real de cadastro e que a mensagem tenha vindo de outra pessoa.
+
+Imagine que a empresa tenha mudado de nome sem trocar o CNPJ. No dia do saque, o gerente da loja recebe um e-mail com a razão social nova e uma foto do cartão do CNPJ. O remetente pede os documentos de um sócio até o fim da tarde.
+
+## O nome certo no e-mail não confirma o remetente
+
+Dados cadastrais podem ser consultados na Receita Federal. Abra o comprovante atualizado por conta própria e compare os nomes que aparecem ali, no cadastro do meio de pagamento e na conta bancária de destino. Anote a data da alteração. O nome antigo pode ter ficado em apenas um desses lugares.
+
+No painel administrador da Nuvemshop, o caminho indicado é Nuvem Pago → Painel de gestão. Se aparecer a opção de validar a identidade, siga as instruções dentro do painel. A orientação da plataforma é usar o documento cadastrado e uma selfie do titular segurando esse documento.
+
+Se o sócio indicado no e-mail nunca foi o responsável pelo cadastro, peça ao suporte oficial que identifique qual informação precisa ser atualizada e quem deve fazer a validação. Informe o número da loja e o horário da tentativa de saque. Evite encaminhar documentos de todos os sócios para descobrir qual deles o sistema espera.
+
+## E se o e-mail disser que a análise foi reprovada?
+
+Segundo o guia do Nuvem Pago, o resultado da análise fica no painel. A empresa informa que não envia notificações sobre esse resultado. Preserve o e-mail recebido e registre o que aparece na conta antes de abrir o chamado.
+
+Se alguém da equipe já enviou a selfie e o documento em resposta ao e-mail, avise o titular e quem cuida da proteção de dados na empresa. Verifique quais informações foram expostas, se houve alteração na conta de saque e quais medidas de proteção e comunicação o caso exige.
+
+## Continue a leitura
+
+- Recebi por mensagem um pedido de selfie para liberar o saque no Nuvem Pago. Onde devo enviar? (https://rumosadv.com.br/artigos/nuvem-pago-pedido-selfie-mensagem-canal/)
+- A razão social mudou e o CNPJ continua o mesmo. Preciso trocar a titularidade no Nuvem Pago? (https://rumosadv.com.br/artigos/nuvem-pago-razao-social-mesmo-cnpj-titularidade/)
+- Paguei para recuperar o Instagram e agora pedem outra taxa. Como agir? (https://rumosadv.com.br/artigos/golpe-recuperacao-conta-instagram-pagamento/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Nuvem Pago, Como fazer a validação de documentos no Nuvem Pago?, passos 1 a 8 e perguntas frequentes (https://atendimento.nuvemshop.com.br/pt_BR/sacar-o-saldo/validacao-de-documentos-nuvem-pago)
+- Nuvemshop, orientações sobre phishing e e-mails suspeitos (https://atendimento.nuvemshop.com.br/pt_BR/seguranca-e-acessos/o-que-e-phishing-e-como-proteger-a-minha-conta)
+- Receita Federal, Consultar CNPJ e emitir comprovante de inscrição e situação cadastral (https://www.gov.br/pt-br/servicos/consultar-cadastro-nacional-de-pessoas-juridicas)
+- LGPD, arts. 6º, 46 e 48 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/nuvem-pago-pedido-selfie-mensagem-canal/
+Atualizado em: 2026-12-17
+Resumo: Confira se a solicitação recebida por mensagem aparece no painel da loja.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# Recebi por mensagem um pedido de selfie para liberar o saque no Nuvem Pago. Onde devo enviar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Abra o painel da loja pelo caminho que você já usa, sem seguir o link da mensagem. No procedimento descrito pela Nuvemshop para lojas novas criadas com Nuvem Pago, a validação começa em Nuvem Pago > Painel de gestão > Validar Identidade.
+
+Se a opção não aparece, confirme com o suporte oficial qual é a pendência da sua loja antes de compartilhar documentos.
+
+## O aviso chegou justamente quando o saque parou
+
+Imagine que, pela manhã, a dona de uma loja não conseguiu transferir o saldo. À tarde, recebeu uma mensagem com o nome da empresa e o pedido de uma foto segurando o documento.
+
+A gerente abriu o painel e encontrou uma solicitação de validação. Achou que poderia responder à mensagem com a selfie que a dona da loja acabava de tirar.
+
+Há duas verificações a fazer. A loja pode realmente precisar validar a identidade. Ainda falta saber se quem enviou a mensagem tem autorização para receber a imagem. Conclua a etapa pelo procedimento oficial e guarde a confirmação. Não forneça a quem fez o contato a senha da loja ou códigos de verificação.
+
+Se a empresa já passou pela validação ou usa uma conta antiga, o roteiro para lojas novas talvez não explique o bloqueio. No chamado, informe quando o saque falhou, transcreva o aviso do painel e pergunte se existe uma segunda análise. Peça a indicação do canal de envio sem anexar a selfie de novo.
+
+## A gerente já mandou o documento
+
+Avise a pessoa retratada. Preserve a mensagem original, o endereço do remetente, o horário e a relação do que foi enviado. Restrinja o acesso a esse material. Confira com o suporte os acessos à loja, os dados bancários cadastrados e as retiradas recentes. Se houver movimentação desconhecida, comunique a plataforma e a instituição financeira pelos canais oficiais.
+
+Verifique se mais alguém teve acesso à foto e quais dados chegaram a terceiros. Identifique quem tomou as decisões sobre o uso desses dados, pois é essa a função do controlador. Uma tentativa de fraude ignorada e o envio confirmado da imagem a um desconhecido exigem avaliações diferentes.
+
+Se houver incidente confirmado com dados pessoais sujeitos à LGPD e possibilidade de risco ou dano relevante, o controlador deve comunicar a ANPD e as pessoas afetadas. A ANPD informa prazo geral de três dias úteis. Confira o início da contagem e se há regra específica aplicável à empresa. Não espere o resultado do pedido de saque. Para essa análise, registre quando a empresa soube da exposição e se foram enviados outros dados que poderiam facilitar o uso indevido da identidade.
+
+## Continue a leitura
+
+- Mudei a razão social e chegou um e-mail pedindo uma selfie para liberar o Nuvem Pago. Envio? (https://rumosadv.com.br/artigos/nuvem-pago-email-selfie-razao-social-alterada/)
+- Vendo na Etsy e recebi um e-mail pedindo o passaporte do administrador para sacar. A quem pergunto? (https://rumosadv.com.br/artigos/etsy-email-passaporte-administrador-saque/)
+- Paguei para recuperar o Instagram e agora pedem outra taxa. Como agir? (https://rumosadv.com.br/artigos/golpe-recuperacao-conta-instagram-pagamento/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Nuvemshop, Como fazer a validação de documentos no Nuvem Pago?, atualização de 14/01/2026 (https://atendimento.nuvemshop.com.br/pt_BR/sacar-o-saldo/validacao-de-documentos-nuvem-pago)
+- Nuvemshop, O que é phishing e como proteger a minha conta?, atualização de 17/02/2025 (https://atendimento.nuvemshop.com.br/pt_BR/seguranca-e-acessos/o-que-e-phishing-e-como-proteger-a-minha-conta)
+- LGPD, arts. 5º, VI, 6º, III, 46 e 48 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+- ANPD, Comunicação de Incidente de Segurança, perguntas 1 a 4 (https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/nuvem-pago-razao-social-mesmo-cnpj-titularidade/
+Atualizado em: 2026-12-17
+Resumo: Diferencie a atualização do nome da mudança de titular da conta.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# A razão social mudou e o CNPJ continua o mesmo. Preciso trocar a titularidade no Nuvem Pago?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se a única mudança foi o nome empresarial da mesma sociedade, comece pedindo a atualização desse dado. Trocar o CNPJ vinculado à conta é outro procedimento.
+
+A Nuvemshop avisa que alterar os dados fiscais da loja no painel não atualiza automaticamente o Nuvem Pago.
+
+## A mesma empresa aparece com dois nomes
+
+Imagine uma papelaria que passou a vender material de escritório e mudou a denominação da sociedade limitada. Neste exemplo hipotético, a alteração já foi registrada e o comprovante de inscrição no CNPJ mostra o nome novo. O banco ainda emite o comprovante da conta com o nome antigo.
+
+No dia do saque, o Nuvem Pago pede outra validação. O gerente da papelaria pensa em cadastrar a conta pessoal de um sócio para receber a tempo de pagar o fornecedor. Isso criaria uma nova diferença. A orientação da plataforma é que o documento do titular da conta bancária coincida com o do cadastro de recebimento.
+
+## Onde ficou o nome antigo?
+
+Coloque lado a lado a alteração contratual registrada, o comprovante atualizado do CNPJ, o documento de titularidade bancária e os dados exibidos no Nuvem Pago. Confira o número completo, inclusive o trecho que identifica o estabelecimento.
+
+Se só o banco conserva o nome antigo, solicite a atualização e um comprovante novo. Se a divergência está na plataforma, indique os documentos que ligam o nome anterior ao atual. Peça uma confirmação objetiva.
+
+A empresa alterou apenas a denominação e manteve o CNPJ. Qual campo impede a validação? Como atualizar o nome no cadastro de recebimento sem trocar o CNPJ?
+
+Guarde o pedido de validação e o protocolo. Confira à parte se o saque foi efetivamente solicitado e se há uma transferência para localizar.
+
+## O que muda se a loja foi vendida?
+
+Quem comprou os equipamentos e a marca pode explorar a mesma papelaria por outra empresa. Nesse caso, usar o mesmo nome na vitrine não resolve a titularidade. Antes de direcionar os próximos pagamentos, examine o contrato de venda, quem tem direito ao saldo anterior e o procedimento de transferência de cadastro.
+
+## Continue a leitura
+
+- A razão social mudou, o CNPJ é o mesmo e o Nuvem Pago recusou a validação. Quando a loja poderá sacar? (https://rumosadv.com.br/artigos/nuvem-pago-validacao-recusada-depois-mudar-nome/)
+- Mudei a razão social e chegou um e-mail pedindo uma selfie para liberar o Nuvem Pago. Envio? (https://rumosadv.com.br/artigos/nuvem-pago-email-selfie-razao-social-alterada/)
+- A Hotmart pediu documentos no dia do saque. Preciso esperar 30 dias para receber? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Nuvem Pago, Alteração de titularidade, 09/10/2026 (https://atendimento.nuvemshop.com.br/pt_BR/titularidade-e-dados-bancarios/como-alterar-a-titularidade-da-minha-conta-bancaria-no-nuvem-pago)
+- Nuvem Pago, Cadastro de conta bancária, 17/06/2026 (https://atendimento.nuvemshop.com.br/pt_BR/titularidade-e-dados-bancarios/como-cadastrar-uma-conta-bancaria-no-nuvem-pago)
+- Receita Federal, Atualizar CNPJ ou inscrever filial, 29/10/2026 (https://www.gov.br/pt-br/servicos/inscrever-ou-atualizar-cadastro-nacional-de-pessoas-juridicas)
+- Código Civil, arts. 45, 46, 997, II, 1.054 e 1.158 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/nuvem-pago-recusou-identificacao-revisao-lgpd/
+Atualizado em: 2026-12-17
+Resumo: Veja o que perguntar sobre a correção dos dados e o uso de decisão automatizada.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# O Nuvem Pago recusou minha identificação sem explicar. Posso pedir revisão pela LGPD?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Você pode pedir acesso aos seus dados pessoais e a correção do que estiver errado. Para pedir revisão com fundamento no art. 20 da LGPD, é preciso que uma decisão que afete seus interesses tenha sido tomada unicamente por tratamento automatizado de dados pessoais.
+
+Uma recusa que aparece em segundos na tela não prova isso.
+
+Se a loja está no CNPJ, separe o pedido do representante sobre a própria identificação da reclamação da empresa sobre o saldo.
+
+## A tela recusou a foto ou a análise terminou?
+
+No procedimento que a Nuvemshop descreve para lojas novas criadas com o Nuvem Pago, o titular envia o documento e uma foto segurando esse documento. O guia informa que é possível tentar outra vez se a selfie for recusada. Já o resultado final da análise fica disponível no painel.
+
+Considere uma hipótese. A administradora de uma loja tenta validar a identidade. Na primeira foto, o documento cobre parte do rosto. Ela refaz a imagem e aparece “Validação em processo”. Dois dias depois, o painel mostra a reprovação.
+
+A nova imagem resolveu a dificuldade de envio. A causa da decisão final continua desconhecida. Antes de mandar outra cópia, guarde a tela com data e horário e confira se a plataforma pediu novo envio.
+
+## O que a administradora pode perguntar
+
+Solicito confirmação e acesso aos dados pessoais usados na validação indicada no protocolo. Há alguma divergência cadastral que possa ser corrigida? A decisão sobre a minha identificação foi tomada exclusivamente por processamento automatizado? Se foi, solicito revisão e informações sobre os critérios e procedimentos usados.
+
+Use o canal oficial de privacidade do responsável pelo tratamento. Identifique o pedido sem expor a foto em uma reclamação pública. A lei prevê informações claras e adequadas sobre a decisão automatizada, respeitados os segredos comercial e industrial. A redação do art. 20 não exige expressamente que essa revisão seja feita por uma pessoa natural.
+
+## E o dinheiro da loja?
+
+Peça em nome da empresa a situação do credenciamento, o motivo contratual da restrição, o valor disponível, as vendas atingidas e a condição para liberação. O guia estima até 48 horas úteis para a análise dos documentos. Esse tempo não é uma promessa de depósito. Ao tratar da reprovação, o guia menciona possível descredenciamento com retenção de até 14 dias. Em outra resposta, admite retenção por tempo indeterminado. Peça que a plataforma identifique por escrito em qual situação enquadrou a loja e com que fundamento.
+
+Se a pessoa foi identificada corretamente, mas a empresa continua sem sacar, confronte o aviso com os termos aceitos pela loja e o histórico do saldo. A correção dos dados do representante pode não resolver uma retenção que tenha outra causa.
+
+## Continue a leitura
+
+- O Nuvem Pago recusou meu documento sem explicar. Quem pode pedir a revisão? (https://rumosadv.com.br/artigos/nuvem-pago-documento-recusado-quem-pede-revisao/)
+- A razão social mudou, o CNPJ é o mesmo e o Nuvem Pago recusou a validação. Quando a loja poderá sacar? (https://rumosadv.com.br/artigos/nuvem-pago-validacao-recusada-depois-mudar-nome/)
+- A Hotmart pediu documentos no dia do saque. Preciso esperar 30 dias para receber? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Nuvem Pago, validação de documentos, etapas 3 a 8 e perguntas frequentes, atualização de 14/01/2026 (https://atendimento.nuvemshop.com.br/pt_BR/sacar-o-saldo/validacao-de-documentos-nuvem-pago)
+- LGPD, arts. 5º, I, V e VI, 18, I a III e §§ 3º a 5º, e 20 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/
+Atualizado em: 2026-12-17
+Resumo: Confira razão social, titular da conta e representação da empresa. Veja como pedir revisão e onde enviar documentos com segurança.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Validação do saque
+
+# O saque foi bloqueado para validar a identidade. O que a empresa deve corrigir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Entre diretamente no painel da plataforma. Identifique se a pendência é do CNPJ, dos poderes de quem representa a empresa ou dos dados pessoais usados na verificação.
+
+Uma loja mudou o nome empresarial e manteve o CNPJ. No mesmo dia, chegou uma mensagem pedindo uma selfie do administrador. Para tratar a divergência, confirme primeiro qual dado o painel solicita e por qual canal.
+
+## Mudou o dono ou apenas o nome
+
+Vou comprar uma loja virtual. Como evitar que o primeiro saque dependa do antigo dono? (https://rumosadv.com.br/artigos/comprar-loja-virtual-primeiro-saque-antigo-dono/) Inclua a validação da plataforma entre as providências da transferência do negócio.
+
+A razão social mudou e o CNPJ continua o mesmo. Preciso trocar a titularidade no Nuvem Pago? (https://rumosadv.com.br/artigos/nuvem-pago-razao-social-mesmo-cnpj-titularidade/) Diferencie a atualização do nome da mudança de titular da conta.
+
+A razão social mudou, o CNPJ é o mesmo e o Nuvem Pago recusou a validação. Quando a loja poderá sacar? (https://rumosadv.com.br/artigos/nuvem-pago-validacao-recusada-depois-mudar-nome/) Peça a identificação da divergência que impede a movimentação do saldo.
+
+## A mensagem pede foto ou documento
+
+Recebi por mensagem um pedido de selfie para liberar o saque no Nuvem Pago. Onde devo enviar? (https://rumosadv.com.br/artigos/nuvem-pago-pedido-selfie-mensagem-canal/) Confira se a solicitação recebida por mensagem aparece no painel da loja.
+
+Mudei a razão social e chegou um e-mail pedindo uma selfie para liberar o Nuvem Pago. Envio? (https://rumosadv.com.br/artigos/nuvem-pago-email-selfie-razao-social-alterada/) Compare o e-mail com a situação do cadastro antes de enviar a imagem.
+
+O Nuvem Pago recusou o documento do administrador estrangeiro. Como pedir nova análise para sacar? (https://rumosadv.com.br/artigos/nuvem-pago-administrador-estrangeiro-documento-recusado/) Confirme qual documento o canal aceita e como provar a representação.
+
+A Hotmart pediu o documento do administrador estrangeiro. Devo mudar o país da conta da empresa? (https://rumosadv.com.br/artigos/hotmart-documento-administrador-estrangeiro-pais-conta/) Distinga o domicílio da sociedade da nacionalidade do administrador.
+
+A Hotmart pediu nova identificação no saque. O nome da empresa mudou e o administrador é estrangeiro. O que corrigir? (https://rumosadv.com.br/artigos/hotmart-empresa-mudou-nome-validar-saque/) Cruze o nome da empresa na Hotmart, no banco e no cadastro fiscal.
+
+## A plataforma não explicou a recusa
+
+O Nuvem Pago recusou minha identificação sem explicar. Posso pedir revisão pela LGPD? (https://rumosadv.com.br/artigos/nuvem-pago-recusou-identificacao-revisao-lgpd/) Veja o que perguntar sobre a correção dos dados e o uso de decisão automatizada.
+
+O Nuvem Pago recusou meu documento sem explicar. Quem pode pedir a revisão? (https://rumosadv.com.br/artigos/nuvem-pago-documento-recusado-quem-pede-revisao/) Separe a solicitação do titular dos dados da cobrança feita pela empresa.
+
+Registre a resposta sobre a conta da empresa separadamente da resposta dada à pessoa identificada. Guarde o protocolo sem manter cópias desnecessárias dos documentos.
+
+## Leia também
+
+- A Etsy reteve parte do saldo. Onde acompanhar a reserva e os depósitos da Payoneer? (https://rumosadv.com.br/artigos/etsy-loja-encerrada-reserva-payoneer/)
+- A Hotmart bloqueou o saque ou fechou a conta. Como conferir o saldo final? (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+- A loja enviou dados de clientes à pessoa errada. Quem precisa ser avisado? (https://rumosadv.com.br/artigos/loja-dados-clientes-enviados-pessoa-errada-anpd/)
+
+## Fontes para consulta
+
+- Nuvem Pago, validação de identidade (https://atendimento.nuvemshop.com.br/pt_BR/sacar-o-saldo/validacao-de-documentos-nuvem-pago)
+- Nuvemshop, alteração de cadastro e titularidade (https://atendimento.nuvemshop.com.br/pt_BR/titularidade-e-dados-bancarios/como-alterar-a-titularidade-da-minha-conta-bancaria-no-nuvem-pago)
+- LGPD, direitos do titular e decisões automatizadas (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/nuvem-pago-validacao-recusada-depois-mudar-nome/
+Atualizado em: 2026-12-17
+Resumo: Peça a identificação da divergência que impede a movimentação do saldo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Validação do saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+# A razão social mudou, o CNPJ é o mesmo e o Nuvem Pago recusou a validação. Quando a loja poderá sacar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+A resposta depende de qual verificação falhou e da medida aplicada à conta. Salve a tela do painel e peça que o atendimento identifique se é preciso atualizar o nome da empresa, validar novamente o representante ou aguardar a liberação de um saldo retido.
+
+O prazo de análise dos documentos não é uma data prometida para o saque.
+
+Imagine uma confecção que alterou a razão social sem trocar de sócios, administrador ou banco. No dia de pagar os fornecedores, o painel pede uma nova validação. Depois do envio da foto do documento e da selfie, aparece apenas “reprovado”.
+
+## Que cadastro conferir primeiro?
+
+Emita o comprovante de inscrição e situação cadastral na Receita Federal. Compare o nome e o CNPJ com o cadastro da loja e com a titularidade da conta bancária. Consulte também o quadro de sócios e administradores e separe a alteração contratual registrada.
+
+Se a divergência for no documento pessoal, confirme qual pessoa consta no cadastro e qual documento deve ser usado. No fluxo descrito pelo Nuvem Pago, a pessoa da selfie deve ser a titular do documento apresentado. Se o painel solicitar nova validação, faça o envio pelo canal oficial indicado, sem circular fotos em grupos ou entre prestadores.
+
+## A recusa significa que o saldo sairá em 14 dias?
+
+O guia estima até 48 horas úteis para a análise. Ao tratar dos resultados possíveis, menciona inclusive retenção por tempo indeterminado. Já na resposta específica sobre reprovação, prevê a possibilidade de descredenciar a loja, reter o saldo por até 14 dias e depois liberar o saque.
+
+Peça a indicação da hipótese aplicada, da base contratual, da data inicial da restrição e do valor que poderá ser retirado. Se o atendimento propuser encerrar a conta, peça também o procedimento de pagamento e a identificação dos pedidos ainda em disputa.
+
+Se a recusa resultar exclusivamente do tratamento automatizado de dados pessoais do administrador e afetar seus interesses, ele pode pedir revisão e informações sobre os critérios utilizados, respeitados os segredos comercial e industrial. Esse pedido pertence à pessoa física. A empresa deve acompanhar em separado a cobrança do saldo.
+
+## Continue a leitura
+
+- A razão social mudou e o CNPJ continua o mesmo. Preciso trocar a titularidade no Nuvem Pago? (https://rumosadv.com.br/artigos/nuvem-pago-razao-social-mesmo-cnpj-titularidade/)
+- O Nuvem Pago recusou minha identificação sem explicar. Posso pedir revisão pela LGPD? (https://rumosadv.com.br/artigos/nuvem-pago-recusou-identificacao-revisao-lgpd/)
+- O sócio saiu da empresa, mas a Stone ainda pede a confirmação dele. Como trocar o acesso? (https://rumosadv.com.br/artigos/ex-socio-stone-troca-titularidade-conta-repasse-cnpj/)
+- Guia completo sobre a verificação de identidade para liberar o saque (https://rumosadv.com.br/artigos/nuvem-pago-validacao-identidade-saque-cnpj/)
+
+## Fontes para consulta
+
+- Nuvem Pago, validação de documentos para saque, instruções e respostas sobre prazo, resultado e reprovação (https://atendimento.nuvemshop.com.br/pt_BR/sacar-o-saldo/validacao-de-documentos-nuvem-pago)
+- Receita Federal, Consultar CNPJ, informações e comprovantes (https://www.gov.br/pt-br/servicos/consultar-cadastro-nacional-de-pessoas-juridicas)
+- LGPD, arts. 5º, I e V, 18, III, 20, § 1º, e 46 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -45416,6 +47625,56 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 - TikTok Shop sinalizou produto original por violação de marca. Que provas reunir? (https://rumosadv.com.br/artigos/tiktok-shop-violacao-marca-produto-original/)
 - Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/tiktok-shop-ultimo-repasse-conta-bancaria-fechada/
+Atualizado em: 2026-12-17
+Resumo: Relacione as vendas agrupadas às tentativas de transferência para a conta antiga.
+
+Artigos (https://rumosadv.com.br/artigos/) · Último repasse da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+# A TikTok Shop fechou a loja e o banco encerrou a conta. Como localizar o último repasse sem o extrato?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Comece pelo último depósito que a empresa consegue identificar no banco. Peça à TikTok Shop a relação das vendas incluídas naquele pagamento e nos pagamentos seguintes, inclusive nas tentativas que falharam.
+
+Se o painel já não permite baixar os arquivos, indique no chamado o período e os pedidos que precisa conferir.
+
+Imagine que uma loja tenha recebido R$ 3.200 em 4 de novembro. A conta bancária foi encerrada no dia 6. No dia 8, chegou um aviso de falha no pagamento de R$ 900. Depois disso, a empresa perdeu acesso aos relatórios.
+
+## Os R$ 900 correspondem a quais vendas?
+
+A TikTok Shop explica que um pagamento pode reunir mais de uma demonstração de liquidação. Por isso, uma venda de R$ 900 no sistema da empresa pode ter pouca relação com a transferência de mesmo valor.
+
+Guarde as notas fiscais, os números dos pedidos, as devoluções e os e-mails de pagamento. Peça à plataforma os valores brutos, as taxas, os descontos e o líquido de cada demonstração. Com essa relação, confira se parte das vendas que pareciam em aberto já entrou nos R$ 3.200.
+
+## Houve nova tentativa após a falha?
+
+Solicite a data, o identificador e o destino de cada transferência. Se alguma tentativa constar como paga, leve esses dados ao banco com a confirmação da data de encerramento da conta e peça a localização do crédito ou da devolução. Se o dinheiro voltou, pergunte em qual lançamento foi reincorporado ao saldo da loja.
+
+Segundo o guia de agendamento da TikTok Shop, quando o problema é um dado bancário inválido, o sistema tenta pagar novamente no dia seguinte à correção. Com a loja encerrada, confirme primeiro se existe outra restrição e qual canal permite validar uma nova conta da empresa. O crédito na conta depende também do processamento pelo banco.
+
+Se a plataforma recusar os relatórios, guarde a resposta e a tela que mostra a indisponibilidade. Para avaliar um pedido judicial de exibição, indique quais documentos existem, por que estão com a plataforma e que dúvida cada documento resolve. No exemplo, a demonstração identifica as vendas dos R$ 900. O comprovante bancário esclarece o destino desse dinheiro.
+
+## Continue a leitura
+
+- O Mercado Pago encerrou a conta. Como conferir as vendas que ficaram sem repasse? (https://rumosadv.com.br/artigos/mercado-pago-conta-encerrada-vendas-sem-repasse/)
+- A Etsy encerrou a loja e o banco fechou a conta. Onde está o último pagamento? (https://rumosadv.com.br/artigos/etsy-loja-banco-encerrados-localizar-pagamento/)
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+- Guia completo sobre o saldo depois do encerramento da loja (https://rumosadv.com.br/artigos/marketplace-ultimo-repasse-empresa-liquidacao-conta-fechada/)
+
+## Fontes para consulta
+
+- TikTok Shop Brasil, Pagamentos do TikTok Shop, 29/05/2026, alteração de conta e detalhes dos pagamentos (https://seller-br.tiktok.com/university/essay?knowledge_id=28418234664705&lang=pt-BR)
+- TikTok Shop Brasil, Agendar seus pagamentos, 17/12/2025, receita líquida e resposta P2 (https://seller-br.tiktok.com/university/essay?knowledge_id=6481737900607249&lang=pt-BR)
+- CPC, arts. 396 a 400, especialmente 397, I a III (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+- Resolução CMN 4.753/2019, art. 5º, II, IV e V (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
