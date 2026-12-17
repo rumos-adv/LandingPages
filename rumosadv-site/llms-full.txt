@@ -3892,6 +3892,430 @@ Atendendo agora
 
 # Parte 2 — Artigos
 
+URL: https://rumosadv.com.br/artigos/99food-faltou-pix-repasse-restaurante/
+Atualizado em: 2026-12-17
+Resumo: Cruze os pedidos pagos por Pix com o extrato do restaurante e a fatura da plataforma antes de solicitar a diferença.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+# A 99Food pagou os cartões, mas faltou o Pix. Como pedir o repasse certo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Abra “Detalhes do Pagamento” e confira o lote de Pix. A 99Food pode dividir o repasse semanal em vários depósitos. Se o envio falhou, informe ao suporte o período, o valor e a identificação do lote. Se constar como pago, peça o comprovante da transferência.
+
+## Quanto deveria ter entrado na conta?
+
+Imagine que o restaurante veja R$ 8.400 no campo “Valor a Pagar do Período Atual”. Esse valor já considera as taxas da plataforma. Ainda há R$ 400 de saldo devedor da semana passada e R$ 1.500 retidos por causa de uma garantia bancária.
+
+Nesse exemplo, o campo “Valor Real Recebido” indica R$ 6.500. Ao abrir o extrato bancário, o gerente encontra R$ 4 mil das vendas no cartão de crédito e R$ 1.600 das vendas no débito. Entraram R$ 5.600. A diferença é de R$ 900.
+
+Se o painel mostrar uma falha justamente no lote de Pix de R$ 900, o gerente pode apontar a transferência exata na conversa com o suporte.
+
+## Como conferir o destino do Pix?
+
+No 99Food Admin, abra o menu “Financeiro” e selecione “Pagamentos”. Escolha o período, entre em “Detalhes do Pagamento” e selecione Pix. Em “Ver Detalhes”, confira o banco, a conta de destino e o andamento do envio.
+
+Se aparecer “Falhou”, clique em “Expandir” e salve a justificativa. Se os dados bancários estiverem errados, cabe ao usuário com perfil de superadmin corrigi-los. A plataforma ainda precisa validar a mudança.
+
+Pelo chat do painel, peça a confirmação da conta que receberá o lote e a previsão de nova tentativa. Se aparecer “Pagamento com Sucesso”, use o comprovante para procurar o crédito com o banco antes de pedir outro envio.
+
+## E os R$ 1.500 da garantia?
+
+Essa quantia já foi descontada no cálculo dos R$ 6.500. Em “Detalhamento de Recebíveis por Cartão”, confira qual instituição aparece vinculada à retenção. Peça ao banco o lançamento que mostre se o dinheiro abateu a dívida e em qual contrato.
+
+## Continue a leitura
+
+- O cliente pagou na entrega. Quem recebeu o dinheiro? (https://rumosadv.com.br/artigos/99food-pagamento-entrega-repasse/)
+- O cliente recebeu reembolso. O desconto é do restaurante? (https://rumosadv.com.br/artigos/99food-reembolso-cliente-desconto-restaurante/)
+- Vou sair da 99Food. Como conferir o último pagamento? (https://rumosadv.com.br/artigos/99food-ultimo-repasse-apos-saida/)
+- Guia completo sobre os descontos no repasse da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+## Fontes para consulta
+
+- 99Food, Como acompanhar seus repasses e entender o novo pagamento dividido (https://99app.com/99food/restaurantes/guias/como-acompanhar-seus-repasses-e-entender-o-novo-pagamento-dividido/)
+- 99Food, Gestão da fatura, itens 2 a 5 (https://99app.com/99food/restaurantes/guias/gestao-da-fatura/)
+- 99Food, Termos de uso para estabelecimentos parceiros, itens 4.2 a 4.2.2 e 15 (https://99app.com/legal/termos/99food-estabelecimentos-parceiros/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/99food-frete-gratis-duas-cobrancas/
+Atualizado em: 2026-12-17
+Resumo: Compare os valores da entrega e da promoção no mesmo pedido para apurar quanto o restaurante realmente pagou pelo frete.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+# Dei frete grátis na 99Food. Por que a entrega aparece duas vezes no repasse?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Uma linha pode mostrar o desconto no frete do cliente e outra, o custo do serviço de entrega. Para descobrir se a loja pagou duas vezes, confira também quanto a 99Food devolveu pela promoção e quem levou o pedido.
+
+## Quanto custou oferecer a entrega grátis?
+
+Imagine que uma pizzaria ofereça R$ 9 de desconto no frete. No extrato, o gerente encontra um débito de R$ 9 e um crédito de R$ 6 na coluna “Subsídio 99Food (taxa de entrega)”. A parte da promoção que ficou com a pizzaria foi de R$ 3.
+
+Um entregador da plataforma levou a pizza. Nesse exemplo, aparecem ainda R$ 4 em custos logísticos. Somados aos R$ 3 da promoção, eles reduzem o repasse em R$ 7.
+
+Ao conferir a planilha, veja se o campo “Investimento da loja em custos de entrega” já resume a parte da loja na promoção. Se os mesmos R$ 3 estiverem ali, somá-los de novo faria a pizzaria calcular um gasto de R$ 10.
+
+## E se foi o entregador da pizzaria?
+
+A tabela de cobranças da 99Food exclui os custos logísticos quando a própria loja faz a entrega. Na modalidade flexível, é preciso identificar quem levou aquele pedido. Se foi alguém da sua equipe, guarde o registro de saída com o número da venda e peça ao suporte que identifique a corrida cobrada.
+
+A loja ainda pode ter concordado em bancar parte da entrega grátis para clientes novos. Nesse caso, confira no portal quantos pedidos entram na campanha e procure no extrato a contribuição da plataforma para essa promoção.
+
+## Qual valor vale a pena contestar?
+
+Se a oferta aceita pela pizzaria previa que a plataforma cobriria os R$ 9 por inteiro e só houve crédito de R$ 6, peça a revisão dos R$ 3 restantes. Anexe a oferta válida para aquela loja na data da venda.
+
+Para contestar uma cobrança do pedido, abra “Regras de Contestação”. No Brasil, o sistema dá 72 horas a partir da conclusão dos pedidos finalizados desde 7 de agosto de 2026.
+
+## Continue a leitura
+
+- A 99Food prometeu cobrir o frete. Por que faltaram R$ 11? (https://rumosadv.com.br/artigos/99food-promocao-frete-desconto-repasse/)
+- O cliente pagou na entrega. Quem recebeu o dinheiro? (https://rumosadv.com.br/artigos/99food-pagamento-entrega-repasse/)
+- Guia completo sobre os descontos no repasse da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+## Fontes para consulta
+
+- 99Food, Promoções e taxas, colunas do extrato financeiro (https://99app.com/99food/restaurantes/guias/promocoes-e-taxas-99food/)
+- 99Food, Como compreender o relatório, seção Logística e Entrega (https://99app.com/99food/restaurantes/guias/como-compreender-o-relatorio-da-99food/)
+- 99Food, Entendendo as cobranças, tabela por modalidade de entrega (https://99app.com/99food/restaurantes/guias/entendendo-as-cobrancas-da-99food/)
+- 99Food, Prazo de contestação pós-venda (https://99app.com/99food/restaurantes/guias/notificacao-de-alteracao-no-prazo-de-contestacao-pos-venda/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/99food-multa-reclamacao-pedido-reaberto/
+Atualizado em: 2026-12-17
+Resumo: Confira o histórico da reclamação, o cálculo da penalidade e o anexo do contrato antes de aceitar o desconto da 99Food.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+# A 99Food descontou uma multa por reclamações. Um pedido reaberto pode entrar duas vezes na conta?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+A reabertura, sozinha, não prova uma segunda falha. Peça à 99Food a regra usada para calcular a multa. O resultado muda conforme a loja tenha de responder por pedido afetado, por falha ou por reclamação considerada procedente.
+
+## Oito registros em seis pedidos. Quantos entram na conta?
+
+Imagine que o relatório do restaurante traga quatro pedidos com uma reclamação cada e outros dois com dois registros cada. Vale começar pelas duas vendas que apareceram mais de uma vez.
+
+Na primeira, o cliente escreveu no dia 12 porque faltou a sobremesa. No dia 16, voltou a perguntar quando receberia o reembolso. A segunda mensagem pode ser só o acompanhamento da primeira. Guarde os dois protocolos e a conversa completa.
+
+Na outra venda, o cliente reclamou do atraso e depois da falta de um prato. Confira quem levou o pedido e o que a equipe registrou ao fechar a embalagem. Pode haver duas falhas e só uma delas ser responsabilidade do restaurante.
+
+Se todos os pedidos tiverem um problema confirmado, a conta por venda chega a seis. Já a conta por falha chega a sete se a falta da sobremesa entrar uma vez e a loja responder tanto pelo atraso quanto pelo prato que faltou.
+
+## Onde está a regra da multa?
+
+O guia da 99Food sobre itens errados ou faltantes explica como as reclamações afetam a nota de qualidade da loja. Para uma penalidade financeira, os termos gerais remetem às condições comerciais e aos anexos do restaurante.
+
+Confira se o desconto realmente corresponde a uma multa. Se for uma multa contratual, identifique a obrigação descumprida e por que a falha foi atribuída à loja. Se também houve reembolso ao cliente, peça o valor e a justificativa de cada lançamento.
+
+## E se o anexo mudou no dia 15?
+
+No exemplo da sobremesa, a primeira reclamação veio antes da mudança e a segunda mensagem, depois. Confira se a regra considera a data da venda, da reclamação ou da decisão.
+
+O item 10.1 da 99Food prevê aviso prévio para mudanças nos termos gerais e trata o uso continuado da plataforma após a alteração como concordância. Para o anexo comercial, recupere a versão anterior, o comunicado à loja e a data em que a nova regra começou a valer.
+
+Peça o cálculo por período. Se a multa depender de um percentual, confira também quantos pedidos a plataforma usou como base.
+
+## Continue a leitura
+
+- O cliente recebeu reembolso. O desconto é do restaurante? (https://rumosadv.com.br/artigos/99food-reembolso-cliente-desconto-restaurante/)
+- Vou sair da 99Food. Como conferir o último pagamento? (https://rumosadv.com.br/artigos/99food-ultimo-repasse-apos-saida/)
+- Guia completo sobre os descontos no repasse da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+## Fontes para consulta
+
+- 99Food, Termos para estabelecimentos parceiros, itens 5.1.1, 5.1.2, 7.5 e 10.1 (https://99app.com/legal/termos/99food-estabelecimentos-parceiros/)
+- 99Food, Como zerar a taxa de pedidos errados e faltantes, cálculo da nota de qualidade (https://99app.com/99food/restaurantes/guias/como-zerar-a-taxa-de-pedidos-errados-e-faltantes/)
+- Código Civil, arts. 113, 408, 409 e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/99food-pagamento-entrega-repasse/
+Atualizado em: 2026-12-17
+Resumo: Identifique quem recolheu o valor do cliente e veja como isso muda o cálculo do repasse da plataforma ao restaurante.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+# O cliente pagou na entrega. Por que o valor do pedido não veio no repasse da 99Food?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se o cliente pagou diretamente à equipe da loja, procure o valor no caixa ou na maquininha do restaurante. Se um entregador da 99Food recolheu o dinheiro, confira o acerto com a plataforma. O primeiro passo é descobrir quem recebeu.
+
+## Dois pedidos de R$ 72 no mesmo turno
+
+Imagine que o primeiro cliente tenha pago pelo aplicativo. Na segunda entrega, o funcionário do restaurante recebeu uma nota de R$ 100 e devolveu R$ 28 de troco.
+
+A loja vendeu R$ 144. Desse total, R$ 72 já passaram pelas mãos da equipe. Nesse exemplo, só os R$ 72 do primeiro pedido entram na previsão de repasse da plataforma, antes das taxas, promoções e demais ajustes.
+
+No relatório, localize o número de retirada, a data e o horário. Veja o que consta em “Forma de Pagamento”. A indicação “Pagamento na Entrega” é o ponto de partida para conferir a venda manualmente.
+
+## A via da entrega sumiu. Onde procurar o pagamento?
+
+Se o cliente pagou em dinheiro, compare o troco que o funcionário levou, as vendas cobradas na rota e o dinheiro que voltou ao caixa. Às vezes, o caixa registra várias entregas em um só lançamento.
+
+Se foi no cartão, procure a transação no histórico da maquininha. Confira o estabelecimento que aparece no comprovante, o valor aprovado e eventual estorno. Depois, veja quando a empresa da maquininha depositou o valor.
+
+A comanda ajuda a identificar o pedido. Para demonstrar o pagamento, podem valer também os demais registros da operação. Se o cliente já pagou a quem o restaurante autorizou a receber, uma diferença interna no caixa não justifica cobrar dele outra vez.
+
+## Quando procurar a 99Food?
+
+O guia de cobranças da 99Food inclui o dinheiro recolhido por entregador da plataforma entre os pagamentos intermediados por ela. Se foi esse o caso, peça ao suporte que identifique onde o valor entrou no acerto.
+
+Se o comprovante do cliente indicar pagamento pelo aplicativo e o relatório indicar pagamento na entrega, guarde os dois. Peça ao responsável financeiro que abra “Lista de Pagamentos” no menu “Financeiro”, localize o ciclo de faturamento e informe ao suporte o identificador do pagamento e o número do pedido.
+
+## Continue a leitura
+
+- A 99Food pagou os cartões. Onde está o Pix? (https://rumosadv.com.br/artigos/99food-faltou-pix-repasse-restaurante/)
+- O frete apareceu em duas linhas. A 99Food cobrou em dobro? (https://rumosadv.com.br/artigos/99food-frete-gratis-duas-cobrancas/)
+- Guia completo sobre os descontos no repasse da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+## Fontes para consulta
+
+- 99Food, Como compreender o relatório, identificação do pedido e forma de pagamento (https://99app.com/99food/restaurantes/guias/como-compreender-o-relatorio-da-99food/)
+- 99Food, Entendendo as cobranças, seção Taxa de Pagamento Online (https://99app.com/99food/restaurantes/guias/entendendo-as-cobrancas-da-99food/)
+- 99Food, Gestão da fatura, acesso e consulta de pagamentos (https://99app.com/99food/restaurantes/guias/gestao-da-fatura/)
+- Código Civil, arts. 308 e 320, parágrafo único (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/99food-promocao-frete-desconto-repasse/
+Atualizado em: 2026-12-17
+Resumo: Confira as condições da campanha e reconstrua o desconto de um pedido antes de pedir a correção da fatura.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+# A 99Food prometeu cobrir o frete. Por que o repasse veio R$ 11 menor?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Confira quanto a 99Food creditou pelo frete e procure os outros ajustes da semana. Parte da diferença pode vir da promoção e outra parte, de um desconto ligado a uma venda anterior. Peça a identificação de cada lançamento.
+
+Imagine que o gerente de uma hamburgueria esperasse receber R$ 11 a mais. Ele encontra um desconto de R$ 8 descrito como compensação. É exatamente o preço do frete que a plataforma havia se comprometido a cobrir. Será que os dois valores de R$ 8 se referem à mesma venda?
+
+## Quanto voltou para a loja pelo frete?
+
+No extrato financeiro, procure as colunas “Desconto Total Taxa de Entrega” e “Subsídio 99Food (taxa de entrega)”. Suponha que o cliente tenha ganhado R$ 8 de desconto e a plataforma tenha creditado R$ 5 à hamburgueria.
+
+Nesse exemplo, R$ 3 do frete ficaram com a loja. Somados aos R$ 8 da compensação, explicam a diferença de R$ 11. Agora o gerente pode conferir se os dois descontos eram devidos.
+
+Recupere a oferta que a unidade aceitou e veja se aquele pedido cumpria as condições da promoção. Se a cobertura era integral, procure um crédito complementar. Caso ele não apareça, envie a oferta e o extrato ao suporte e peça a correção dos R$ 3.
+
+## De onde vieram os outros R$ 8?
+
+Compare os ganhos por pedido na aba “Desempenho” com o relatório financeiro da semana. Alguns ajustes só aparecem no fechamento. Peça a data e o número do pedido que deu origem à compensação. Se for um ajuste da conta, peça a descrição e o período a que ele se refere.
+
+Se o suporte indicar um reembolso, compare o valor devolvido ao cliente com a “Dedução de ganhos” da loja. Esses campos aparecem na análise de solicitações pendentes em “Pós-vendas”. Para reembolsos já concluídos, peça o histórico e confira se a dedução já entrou na conta daquele pedido.
+
+## Ainda dá tempo de contestar?
+
+Para pedidos finalizados no Brasil desde 7 de agosto de 2026, a 99Food aceita contestações pelo sistema em até 72 horas da conclusão. Consulte o tempo restante em “Regras de Contestação”.
+
+Se a diferença apareceu só na fatura, informe o número dela, a data e o valor ao suporte. Peça o procedimento e o prazo de revisão desse lançamento financeiro.
+
+## Continue a leitura
+
+- O frete apareceu em duas linhas. A 99Food cobrou em dobro? (https://rumosadv.com.br/artigos/99food-frete-gratis-duas-cobrancas/)
+- O cliente recebeu reembolso. O desconto é do restaurante? (https://rumosadv.com.br/artigos/99food-reembolso-cliente-desconto-restaurante/)
+- Guia completo sobre os descontos no repasse da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+## Fontes para consulta
+
+- 99Food, Promoções e taxas, descontos e subsídios de entrega (https://99app.com/99food/restaurantes/guias/promocoes-e-taxas-99food/)
+- 99Food, Diferença entre ganhos por pedido e valor final recebido (https://99app.com/99food/restaurantes/guias/guia-de-como-entender-a-diferenca-entre-seus-ganhos-por-pedido-e-o-valor/)
+- 99Food, Reembolso por item e dedução de ganhos (https://99app.com/99food/restaurantes/guias/valor-do-reembolso-editavel-reembolso-parcial-tambem-em-pedidos-com-reembolso-total/)
+- 99Food, Prazo de contestação pós-venda e perguntas frequentes (https://99app.com/99food/restaurantes/guias/notificacao-de-alteracao-no-prazo-de-contestacao-pos-venda/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/99food-reembolso-cliente-desconto-restaurante/
+Atualizado em: 2026-12-17
+Resumo: Veja como consultar o motivo, reunir a prova da entrega e identificar o canal e o prazo para contestar o desconto do pedido.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+# Entreguei o pedido e a 99Food reembolsou o cliente sem me consultar. O desconto é do restaurante?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Depende do motivo e das condições comerciais da loja. Em pedidos selecionados no Brasil, a 99Food pode aprovar o reembolso sem consultar o restaurante. Confira quanto voltou ao cliente e quanto a plataforma descontou do seu repasse.
+
+Se você discorda da cobrança, abra o pedido no Portal do Parceiro e consulte “Regras de Contestação”. Para pedidos finalizados no Brasil a partir de 7 de agosto de 2026, o sistema aceita a contestação em até 72 horas da finalização. Esperar o repasse semanal pode custar esse prazo.
+
+## O pedido chegou. E a bebida?
+
+Imagine que saíram da cozinha duas refeições e duas bebidas. O entregador confirmou a entrega e, mais tarde, o cliente reclamou que faltava um refrigerante. O restaurante esperava receber R$ 72 líquidos e encontrou R$ 54 no acerto.
+
+A confirmação da entrega ajuda a mostrar que a sacola chegou. Para saber o que havia dentro dela, confira a comanda e o registro de conferência feito antes de fechar o pacote. Se o cliente pediu uma troca, guarde a conversa no aplicativo.
+
+Vale conferir também quem fez a entrega. Pelos termos da 99Food, a loja responde pela preparação e pela embalagem. Quando usa entregadores próprios, assume também a entrega. Se o pedido foi cancelado por falha no preparo, os termos atribuem o reembolso à loja, conforme as condições comerciais e seus anexos.
+
+## Como saber de onde saíram os R$ 18?
+
+Se a solicitação ainda estiver pendente, entre em “Pós-vendas” e abra o pedido. Compare o “Valor total do reembolso”, que volta ao cliente, com a “Dedução de ganhos”, que sai da parte do restaurante.
+
+Se a plataforma já aprovou a devolução automaticamente, peça os dois valores ao suporte. Confira se os R$ 18 correspondem à bebida, a outro ajuste ou à soma de lançamentos.
+
+## O que perguntar ao suporte sobre esse pedido?
+
+“Esperávamos R$ 72 líquidos e identificamos R$ 54 no repasse. Quanto foi devolvido ao cliente pela bebida? Quanto saiu da loja? Podem indicar a regra aplicada e mostrar o cálculo por pedido?”
+
+Guarde o protocolo. Se houver uma multa além do reembolso, peça que indiquem qual obrigação a loja teria descumprido e onde a penalidade está prevista no contrato.
+
+## Continue a leitura
+
+- Um pedido reaberto pode contar duas vezes para a multa? (https://rumosadv.com.br/artigos/99food-multa-reclamacao-pedido-reaberto/)
+- A 99Food pagou os cartões. Onde está o Pix? (https://rumosadv.com.br/artigos/99food-faltou-pix-repasse-restaurante/)
+- Guia completo sobre os descontos no repasse da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+## Fontes para consulta
+
+- 99Food, Política de cancelamento e reembolso, seções 1, 2 e 6 (https://99app.com/legal/termos/99food-politica-de-cancelamento-e-reembolso/)
+- 99Food, Termos para estabelecimentos parceiros, itens 5.1, 7.5 e 15 (https://99app.com/legal/termos/99food-estabelecimentos-parceiros/)
+- 99Food, Termos de uso do usuário, itens 7.2.1 e 7.2.2 (https://99app.com/legal/termos/99food-usuario/)
+- 99Food, Prazo para contestar pedidos no Brasil (https://99app.com/99food/restaurantes/guias/notificacao-de-alteracao-no-prazo-de-contestacao-pos-venda/)
+- 99Food, Como conferir o reembolso por item e a dedução de ganhos (https://99app.com/99food/restaurantes/guias/valor-do-reembolso-editavel-reembolso-parcial-tambem-em-pedidos-com-reembolso-total/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/
+Atualizado em: 2026-12-17
+Resumo: Confira os pagamentos por Pix e na entrega, a participação da loja no frete grátis, os reembolsos e as multas antes de contestar a fatura.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Repasses da 99Food
+
+# O repasse da 99Food veio menor. Como conferir os descontos do restaurante?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Escolha um pedido com diferença e confira quem recebeu do cliente, quanto o restaurante assumiu na promoção e onde entrou cada desconto. Se há reembolso em discussão, consulte logo o prazo de contestação daquele pedido.
+
+No fechamento de domingo, o caixa mostra todos os pedidos entregues. Na fatura, o Pix de uma venda parece ter sumido e o frete de outra aparece duas vezes. Separe os dois pedidos. Um pode ter sido pago direto à loja. O outro exige abrir as condições da promoção.
+
+## O valor da venda não apareceu
+
+A 99Food pagou os cartões. Onde está o Pix? (https://rumosadv.com.br/artigos/99food-faltou-pix-repasse-restaurante/) Compare o Pix que entrou na conta da loja com os pagamentos processados pela plataforma.
+
+O cliente pagou na entrega. Quem recebeu o dinheiro? (https://rumosadv.com.br/artigos/99food-pagamento-entrega-repasse/) Descubra se o dinheiro foi recolhido pela equipe do restaurante ou por um entregador da 99Food.
+
+## O frete saiu mais caro que o combinado
+
+O frete apareceu em duas linhas. A 99Food cobrou em dobro? (https://rumosadv.com.br/artigos/99food-frete-gratis-duas-cobrancas/) Confira o sinal de cada lançamento e quanto a loja gastou na entrega.
+
+A 99Food prometeu cobrir o frete. Por que faltaram R$ 11? (https://rumosadv.com.br/artigos/99food-promocao-frete-desconto-repasse/) Recupere as condições da campanha que valiam no dia do pedido.
+
+## Houve desconto depois da entrega
+
+O cliente recebeu reembolso. O desconto é do restaurante? (https://rumosadv.com.br/artigos/99food-reembolso-cliente-desconto-restaurante/) Localize a justificativa do reembolso e a prova de que o cliente recebeu o pedido.
+
+Um pedido reaberto pode contar duas vezes para a multa? (https://rumosadv.com.br/artigos/99food-multa-reclamacao-pedido-reaberto/) Verifique se a mesma reclamação foi reaberta e como a plataforma calculou a penalidade.
+
+Vou sair da 99Food. Como conferir o último pagamento? (https://rumosadv.com.br/artigos/99food-ultimo-repasse-apos-saida/) Salve as faturas e combine o envio do demonstrativo final antes de perder o acesso ao painel.
+
+Ao contestar a fatura, mostre a conta de um pedido completo, com o valor esperado e o valor recebido. Se a diferença se repetir, junte os outros números de pedido e a soma das diferenças.
+
+Se o pagamento passou pela maquininha do restaurante, confira também o destino das vendas em cartão (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/).
+Veja também as orientações da Rumos sobre suspensão de lojas em marketplaces (https://rumosadv.com.br/marketplace/).
+
+## Fontes para consulta
+
+- 99Food, guia de leitura do relatório financeiro (https://99app.com/99food/restaurantes/guias/como-compreender-o-relatorio-da-99food/)
+- 99Food, prazo de contestação pós-venda (https://99app.com/99food/restaurantes/guias/notificacao-de-alteracao-no-prazo-de-contestacao-pos-venda/)
+- 99Food, termos dos estabelecimentos parceiros (https://99app.com/legal/termos/99food-estabelecimentos-parceiros/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/99food-ultimo-repasse-apos-saida/
+Atualizado em: 2026-12-17
+Resumo: Veja o que salvar enquanto o painel está aberto e como pedir a relação dos pedidos que só serão liquidados depois da saída.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+# Vou sair da 99Food. Como conferir o último repasse se o painel fechar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Baixe as faturas antes de sair e combine por escrito como receber o demonstrativo final. A 99Food exige aviso de sete dias quando o restaurante encerra o contrato. O acesso termina assim que a rescisão produz efeito, e os repasses seguem o calendário combinado.
+
+## Vai fechar uma loja ou encerrar a conta inteira?
+
+Imagine uma hamburgueria com duas unidades que recebem os depósitos na mesma conta bancária. Só a loja do centro vai deixar a plataforma.
+
+Antes de enviar o aviso, confira se essa unidade tem contrato próprio. Pelos termos da 99Food, uma filial adicionada à conta fica vinculada às condições gerais e comerciais do estabelecimento. Se as lojas dividem o contrato, pergunte como desativar apenas a unidade do centro.
+
+Identifique no aviso a loja, o contrato e a data pretendida. Guarde o protocolo e peça confirmação de qual unidade perderá o acesso e em que dia.
+
+## Quais arquivos levar do painel?
+
+No menu “Financeiro”, abra a “Central de downloads”. Selecione a loja que vai sair, o período e os tipos de fatura. Exporte também as notas fiscais disponíveis para aquela unidade.
+
+Confira o histórico no fim da página. Se aparecer “Em processamento”, volte mais tarde. Quando a geração terminar, salve os arquivos e abra cada um para verificar se cobrem todo o período. Guarde apenas os dados pessoais necessários e limite o acesso à equipe responsável.
+
+## O que fazer com os pedidos dos últimos dias?
+
+Separe os pedidos em andamento, os reembolsos e as cobranças em discussão. Para pedidos finalizados no Brasil desde 7 de agosto de 2026, a contestação pelo sistema fica aberta por até 72 horas após a conclusão.
+
+Confira cada prazo em “Regras de Contestação”. Se o acesso for terminar antes, registre a contestação enquanto o painel estiver disponível. Para pedidos ainda em aberto, pergunte por escrito qual canal poderá usar depois da saída. Guarde a resposta e mantenha o contato cadastrado atualizado.
+
+## Como fechar a conta quando cair o depósito?
+
+O restaurante ainda precisa concluir os pedidos em andamento e acertar os pagamentos pendentes. A 99Food prevê o repasse do saldo devido, descontadas as taxas aplicáveis e eventuais compensações.
+
+Compare o último demonstrativo com as vendas da unidade encerrada. Se houver diferença, peça a identificação e o cálculo de cada desconto antes de misturar esse saldo com os depósitos da outra loja.
+
+## Continue a leitura
+
+- A 99Food pagou os cartões. Onde está o Pix? (https://rumosadv.com.br/artigos/99food-faltou-pix-repasse-restaurante/)
+- Um pedido reaberto pode contar duas vezes para a multa? (https://rumosadv.com.br/artigos/99food-multa-reclamacao-pedido-reaberto/)
+- Guia completo sobre os descontos no repasse da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/)
+
+## Fontes para consulta
+
+- 99Food, Termos para estabelecimentos parceiros, itens 13, 15, 16.2, 16.2.1 e 16.4 (https://99app.com/legal/termos/99food-estabelecimentos-parceiros/)
+- 99Food, Download de faturas e notas fiscais em massa (https://99app.com/99food/restaurantes/guias/download-de-faturas-e-notas-fiscais-em-massa/)
+- 99Food, Prazo de contestação pós-venda no Brasil (https://99app.com/99food/restaurantes/guias/notificacao-de-alteracao-no-prazo-de-contestacao-pos-venda/)
+- Lei Geral de Proteção de Dados Pessoais, arts. 6º, III, e 46 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/abrir-loja-campinas/
 Atualizado em: 2026-12-17
 Resumo: Sete dúvidas sobre a escolha do ponto em Campinas, do sinal e do zoneamento às vagas, ao Habite-se e ao pedido de alvará.
@@ -4899,6 +5323,59 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/amazon-duas-transferencias-banco-nao-localizou/
+Atualizado em: 2026-12-17
+Resumo: Reconstrua o caminho de cada remessa e identifique o que o banco consegue localizar quando o crédito ainda não apareceu.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+# A Amazon tentou pagar duas vezes e o banco não localizou nenhuma remessa. Que comprovante pedir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Peça à Amazon o registro de cada tentativa, com data, valor, final da conta e motivo da falha. Se a ordem chegou a sair, peça também a referência que o banco pode usar para rastreá-la. Dois chamados de suporte podem tratar de uma única transferência.
+
+Imagine que a loja espere R$ 9.400. Na segunda-feira, recebe um aviso de devolução e corrige os dados bancários. Na quinta, o suporte confirma uma nova tentativa e logo depois informa outra falha. O gerente do banco pesquisa o extrato da semana e não encontra crédito nem estorno.
+
+## O que aconteceu na segunda e na quinta?
+
+Comece pela área de pagamentos do Seller Central. Localize o período em que a Amazon apurou os R$ 9.400 e guarde o relatório de liquidação. Anote o código do fechamento, o valor líquido e a data indicada para o depósito.
+
+Agora confira os horários. A segunda tentativa ocorreu antes ou depois de a Amazon confirmar a nova conta? Qual banco e qual final de conta aparecem em cada ordem? Peça ao suporte que identifique quem registrou a recusa e em que etapa isso ocorreu.
+
+Se um envio aparecer como concluído, procure o identificador de rastreamento, que a Amazon chama de Trace ID. Apresente esse dado ao banco e peça que pesquise a transferência. Guarde a resposta com a indicação do que foi consultado.
+
+## E se a segunda tentativa não tiver código?
+
+Pergunte à Amazon se a ordem chegou a ser transmitida à instituição pagadora. Uma falha anterior ao envio pode deixar o banco de destino sem registro para localizar.
+
+A documentação técnica da Amazon separa a situação do fechamento da situação da transferência. Ela prevê uma referência para pesquisa externa, mas isso não garante que toda tentativa frustrada gere um código visível ao vendedor.
+
+## Onde os R$ 9.400 reapareceram?
+
+Confira se a Amazon voltou a incluir a quantia no saldo da loja e em qual fechamento. Se as duas mensagens disserem respeito à mesma venda ou ao mesmo lote, registre uma única pendência de R$ 9.400.
+
+Se a divergência persistir, anote qual documento falta, que fato ele ajudaria a esclarecer e por que a loja acredita que determinada instituição o possui. Esses dados ajudam a avaliar um pedido judicial de exibição de documentos, inclusive quando os registros estão com um terceiro.
+
+## Continue a leitura
+
+- Posso dar quitação antes do reenvio do repasse? (https://rumosadv.com.br/artigos/amazon-quitacao-antes-reenvio-repasse/)
+- O banco devolveu R$ 8 mil e só entraram R$ 7.700. E os R$ 300? (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-diferenca-conta-nova/)
+- Guia completo sobre os repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+## Fontes para consulta
+
+- Amazon Brasil, orientação da equipe no fórum sobre rastreamento de pagamentos (https://sellercentral.amazon.com.br/seller-forums/discussions/t/45c37707-eb8c-415c-a02e-2934712c7a75?mons_sel_locale=pt_BR)
+- Amazon, relatório de liquidação V2 e campos disponíveis (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Amazon, consulta aos grupos de transações financeiras em integrações (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
+- Código de Processo Civil, arts. 396, 397 e 401 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/amazon-fba-conta-desativada-retirar-estoque/
 Atualizado em: 2026-12-16
 Resumo: Veja como conferir cada lote, localizar o pedido de remoção e agir se a nota fiscal for rejeitada ou houver aviso de descarte no FBA Brasil.
@@ -4975,6 +5452,361 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/amazon-fba-duas-tarifas-armazenagem/
+Atualizado em: 2026-12-17
+Resumo: Compare a armazenagem mensal e o adicional de longo prazo por produto, período e quantidade antes de apontar uma duplicidade.
+
+Artigos (https://rumosadv.com.br/artigos/) · Estoque no FBA (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+# A Amazon cobrou duas armazenagens no FBA. Como conferir a conta do estoque antigo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+No FBA brasileiro, unidades armazenadas há mais de 365 dias podem gerar um adicional além da tarifa mensal. Confira quantas unidades entraram nessa segunda conta e se alguma já tinha pedido de remoção enviado antes da data de limpeza do inventário.
+
+Imagine que a loja mantenha em média 40 caixas de um único produto no centro de distribuição. Cada caixa pronta para envio mede 20 cm por 25 cm por 10 cm. São 5.000 cm³ por caixa, ou 0,005 m³. O relatório aponta 12 unidades sujeitas ao adicional.
+
+## Quanto custam as 40 caixas?
+
+Pela tabela brasileira consultada em dezembro de 2026, sem descontos ou isenções, a tarifa mensal para produtos com menos de 10.000 cm³ é de R$ 75 por metro cúbico. A partir de 10.000 cm³ por unidade, inclusive, a tarifa mensal indicada é de R$ 37,50 por metro cúbico.
+
+No exemplo, as 40 caixas ocupam em média 0,20 m³. A R$ 75 por metro cúbico, a armazenagem mensal custa R$ 15.
+
+Para o adicional de longo prazo, entram as 12 caixas antigas. Juntas, ocupam 0,06 m³. A tarifa de R$ 525 por metro cúbico resulta em R$ 31,50. Somadas as duas parcelas, o custo é de R$ 46,50.
+
+Se o financeiro aplicar o adicional às 40 caixas, vai encontrar R$ 105 só de longo prazo. Antes de contestar a Amazon, vale olhar quais unidades a planilha incluiu.
+
+## Como descobrir de onde veio a diferença?
+
+As duas cobranças aparecem no mês seguinte ao uso do espaço. Consulte o mês de referência e as dimensões que a Amazon adotou para a unidade embalada. Se o volume cadastrado pela loja for diferente, peça a medição usada na cobrança.
+
+Para o adicional, confirme a data de apuração, a idade atribuída aos itens e o código do produto. Se sua integração fornecer o relatório de cobranças de longo prazo, compare a quantidade e o valor cobrados com o extrato. A projeção de uma cobrança futura pode mudar com as vendas.
+
+A orientação brasileira prevê dispensa do adicional para os produtos cujo pedido de remoção tenha sido enviado antes da próxima limpeza do inventário. Se for o seu caso, envie ao suporte a ordem com data e quantidades, junto da linha do extrato que pretende corrigir.
+
+## Continue a leitura
+
+- Pedi a retirada antes dos 365 dias. Por que veio o adicional? (https://rumosadv.com.br/artigos/amazon-fba-retirada-antes-365-dias-tarifa/)
+- A Amazon mudou o estoque de galpão. Como conferir a tarifa? (https://rumosadv.com.br/artigos/amazon-fba-estoque-transferido-loja-suspensa/)
+- Guia completo sobre a retirada de estoque no FBA da Amazon (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+## Fontes para consulta
+
+- Amazon Seller Central Brasil, tarifas de armazenamento de inventário e regra de limpeza (https://sellercentral.amazon.com.br/help/hub/reference/external/G200612770?locale=pt-BR)
+- Amazon Brasil, tarifas do FBA para remoção e armazenagem (https://venda.amazon.com.br/precos)
+- Amazon, documentação técnica dos relatórios do FBA na Selling Partner API (https://developer-docs.amazon.com/sp-api/docs/report-type-values-fba)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/
+Atualizado em: 2026-12-17
+Resumo: Veja como conferir pedidos de remoção, tarifas de armazenagem, transferências entre galpões e reembolsos por produtos perdidos.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Estoque no FBA
+
+# A Amazon suspendeu a loja. Como retirar o estoque e conferir as cobranças do FBA?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Escolha um produto e confira quantas unidades a Amazon tem, quantas já entraram em uma ordem de remoção e quais continuam gerando tarifa. Guarde a data do pedido, a situação da ordem e o relatório de estoque daquele período.
+
+A loja parou de vender e chegou mais uma cobrança de armazenagem. O pedido de retirada foi feito há semanas. Antes de repetir a solicitação, descubra se as caixas estão aguardando envio, se houve uma transferência entre galpões ou se o pedido foi cancelado.
+
+## Preciso tirar as mercadorias do galpão
+
+Se eu pagar o saldo negativo, consigo retirar o estoque? (https://rumosadv.com.br/artigos/amazon-fba-saldo-negativo-retirada-estoque/) Confira se existe uma ordem válida e qual restrição impede a retirada.
+
+A tela travou na retirada. Como comprovar a tentativa? (https://rumosadv.com.br/artigos/amazon-fba-remocao-sem-protocolo/) Se a página travou, procure os registros da tentativa e verifique se o sistema chegou a criar a ordem.
+
+## O estoque mudou e a cobrança continuou
+
+A Amazon mudou o estoque de galpão. Como conferir a tarifa? (https://rumosadv.com.br/artigos/amazon-fba-estoque-transferido-loja-suspensa/) Compare o movimento de saída de um centro de distribuição com a entrada no outro.
+
+Por que a Amazon cobrou duas tarifas de armazenagem? (https://rumosadv.com.br/artigos/amazon-fba-duas-tarifas-armazenagem/) Separe a tarifa mensal do adicional de longo prazo para o mesmo produto.
+
+Pedi a retirada antes dos 365 dias. Por que veio o adicional? (https://rumosadv.com.br/artigos/amazon-fba-retirada-antes-365-dias-tarifa/) Confira a data em que a ordem foi enviada e a data usada pela Amazon para apurar o adicional.
+
+## A Amazon confirmou que perdeu unidades
+
+A Amazon reconheceu a perda. Por que o crédito foi menor que a nota? (https://rumosadv.com.br/artigos/amazon-fba-reembolso-valor-menor-nota/) Veja o que foi reposto em mercadoria e como conferir o valor pago em dinheiro.
+
+Se você pediu a retirada de 40 unidades e recebeu 32, mantenha as oito restantes em aberto até localizar o destino de cada uma. A prova de entrega de uma caixa pode esclarecer só parte da questão.
+
+Depois de identificar o ajuste no estoque, veja como localizar o crédito no repasse da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/).
+Veja também as orientações da Rumos sobre suspensão de lojas em marketplaces (https://rumosadv.com.br/marketplace/).
+
+## Fontes para consulta
+
+- Amazon Brasil, tarifas do FBA e custos de armazenagem (https://venda.amazon.com.br/precos)
+- Amazon, documentação dos relatórios de estoque e remoção em integrações (https://developer-docs.amazon.com/sp-api/docs/report-type-values-fba)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-fba-estoque-transferido-loja-suspensa/
+Atualizado em: 2026-12-17
+Resumo: Acompanhe a saída e a entrada das unidades nos centros de distribuição para conferir a armazenagem durante a suspensão da loja.
+
+Artigos (https://rumosadv.com.br/artigos/) · Estoque no FBA (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+# A Amazon transferiu meu estoque e suspendeu a loja. Como conferir a armazenagem?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Compare o mês cobrado com as datas da transferência e da suspensão. A armazenagem mensal do FBA considera o espaço médio ocupado por dia. Para localizar uma diferença, acompanhe as mesmas unidades na saída de um galpão e na entrada do outro.
+
+Imagine que sua loja tente retirar 120 mochilas no dia 6. O painel indica uma transferência entre centros de distribuição. A Amazon suspende a conta no dia 9 e o acesso ao estoque só volta no dia 26. No novo galpão aparecem 80 mochilas. Onde estão as outras 40?
+
+## Comece pelo código da mochila
+
+Procure o FNSKU, o código que identifica o produto no estoque do FBA. Se sua loja usa um sistema integrado à Amazon, peça o relatório detalhado de movimentações daquele código. Para cada transferência, anote a data, a quantidade, o centro de distribuição e a referência da operação.
+
+Confira se houve vendas, devoluções ou ajustes entre os dias 6 e 26. Veja também se alguma unidade ficou reservada para um pedido de cliente. Uma transferência pode aparecer em dois registros, um em cada galpão. Contar os dois como mercadoria armazenada no mesmo dia pode inflar a sua planilha.
+
+## O pedido de retirada chegou a existir?
+
+Procure o número da ordem de remoção. A orientação da Amazon para o Brasil é que a devolução alcance as unidades disponíveis para retirada e livres de outra operação no momento do pedido. Peça a posição das 120 mochilas naquela data.
+
+Se a tela travou antes da confirmação, guarde a mensagem que apareceu e o contato feito com o suporte. Se o acesso continua suspenso, peça por escrito os registros por produto, período e galpão.
+
+## Qual período vale contestar?
+
+A cobrança mensal pode aparecer só no mês seguinte. Confira o mês de uso, o volume por mochila e a quantidade média em cada centro. O relatório técnico de armazenagem traz uma estimativa. Procure o débito efetivo no extrato.
+
+Anote quando terminou a transferência e quando a retirada voltou a ser possível. Se a suspensão e a transferência coincidiram, conte os dias em comum uma única vez. Para discutir o custo de uma demora, identifique qual impedimento prolongou a permanência das mochilas, o que o contrato previa e quanto a loja efetivamente pagou a mais.
+
+## Continue a leitura
+
+- Por que a Amazon cobrou duas tarifas de armazenagem? (https://rumosadv.com.br/artigos/amazon-fba-duas-tarifas-armazenagem/)
+- A tela travou na retirada. Como comprovar a tentativa? (https://rumosadv.com.br/artigos/amazon-fba-remocao-sem-protocolo/)
+- Guia completo sobre a retirada de estoque no FBA da Amazon (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+## Fontes para consulta
+
+- Amazon Brasil, tarifas do FBA para remoção e armazenagem (https://venda.amazon.com.br/precos)
+- Amazon Seller Central Brasil, como retirar o inventário de um centro de distribuição (https://sellercentral.amazon.com.br/help/hub/reference/external/201436560?locale=pt-BR)
+- Amazon Seller Central Brasil, relatório de inventário reservado (https://sellercentral.amazon.com.br/gp/help/external/201723860)
+- Amazon, documentação técnica dos relatórios do FBA na Selling Partner API (https://developer-docs.amazon.com/sp-api/docs/report-type-values-fba)
+- Código Civil, arts. 113, 403 e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-fba-reembolso-valor-menor-nota/
+Atualizado em: 2026-12-17
+Resumo: Separe as unidades repostas dos créditos em dinheiro e veja que dados pedir para conferir o cálculo do reembolso da Amazon.
+
+Artigos (https://rumosadv.com.br/artigos/) · Estoque no FBA (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+# A Amazon reconheceu a perda no FBA e creditou menos que o valor da nota. Por quê?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Para uma perda no centro de distribuição, a política brasileira do FBA prevê uma estimativa do valor do produto, com desconto das tarifas de venda e de logística. A nota de compra ajuda na revisão, mas o valor dela pode ser diferente do crédito.
+
+Imagine que a Amazon reconheça a perda de quatro peças que custaram R$ 100 cada. A loja espera receber R$ 400. O extrato mostra um crédito de R$ 180. Antes de pedir os R$ 220 que parecem faltar, confira a quantidade considerada no reembolso.
+
+## As quatro peças foram pagas em dinheiro?
+
+Se a loja usa um sistema integrado à Amazon, procure o relatório de reembolsos do FBA. A documentação técnica prevê campos separados para unidades reembolsadas em dinheiro e em estoque. Confira se esses campos aparecem no arquivo da sua conta.
+
+Suponha que constem duas unidades repostas em estoque e duas pagas a R$ 90 cada. Localize a reposição no histórico de movimentações e confira se as peças voltaram em condições de venda. Se isso aconteceu, a diferença em relação ao custo de compra das duas peças pagas em dinheiro é de R$ 20. Ainda falta saber como a Amazon chegou aos R$ 90.
+
+Se a reposição não aparecer, peça a identificação do lançamento que devolveu as unidades ao saldo da loja. Uma revisão só do preço deixaria essa questão de fora.
+
+## Como a Amazon estima o valor?
+
+Entre os fatores previstos para a estimativa estão o histórico de vendas da loja e do produto e os preços anunciados pelo vendedor e por outros lojistas. Se faltarem dados, a Amazon pode usar produtos semelhantes. Do valor apurado saem a comissão de venda e as tarifas aplicáveis do FBA.
+
+A etapa em que houve a perda importa. Para um produto perdido pela transportadora durante o pedido de um cliente, por exemplo, a política brasileira indica o preço de venda como ponto de partida.
+
+## O que juntar para pedir a revisão?
+
+Envie o número do caso, o identificador do reembolso, a nota de aquisição com os itens destacados e o histórico do estoque. Peça a quantidade reconhecida, o valor atribuído a cada peça, as tarifas descontadas e a explicação de eventual ajuste posterior.
+
+Se a loja também perdeu vendas, guarde os pedidos cancelados e os registros de margem e de custos. Para discutir uma indenização, é preciso avaliar a responsabilidade pela perda e demonstrar o prejuízo. O preço anunciado, isoladamente, não mede o lucro que a loja razoavelmente deixou de obter.
+
+## Continue a leitura
+
+- A Amazon mudou o estoque de galpão. Como conferir a tarifa? (https://rumosadv.com.br/artigos/amazon-fba-estoque-transferido-loja-suspensa/)
+- Por que a Amazon cobrou duas tarifas de armazenagem? (https://rumosadv.com.br/artigos/amazon-fba-duas-tarifas-armazenagem/)
+- Guia completo sobre a retirada de estoque no FBA da Amazon (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+## Fontes para consulta
+
+- Amazon Seller Central Brasil, política de reembolso por inventário perdido ou danificado no FBA (https://sellercentral.amazon.com.br/help/hub/reference/external/G200213130)
+- Amazon, documentação técnica dos relatórios do FBA na Selling Partner API (https://developer-docs.amazon.com/sp-api/docs/report-type-values-fba)
+- Código Civil, arts. 402, 403 e 421-A (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-fba-remocao-sem-protocolo/
+Atualizado em: 2026-12-17
+Resumo: Veja quais registros ajudam a descobrir se a Amazon recebeu a solicitação de remoção e a discutir os dias de armazenagem.
+
+Artigos (https://rumosadv.com.br/artigos/) · Estoque no FBA (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+# Tentei retirar o estoque da Amazon e a tela travou. Como discutir a armazenagem sem protocolo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Mesmo sem protocolo, você pode pedir a revisão com a imagem do erro, o horário da tentativa e os registros da sua equipe. Antes de repetir o pedido, confira se a Amazon já abriu uma ordem de remoção para os mesmos produtos.
+
+Suponha que uma loja tente retirar 80 ventiladores em 8 de março. A tela trava na confirmação. No dia 15, a equipe consegue um número de pedido. Até o fim do mês, recebe 65 caixas. Em abril, chega a cobrança de armazenagem.
+
+## O sistema aceitou a primeira tentativa?
+
+No Seller Central, abra Inventário e procure os pedidos de remoção pendentes ou em processamento. Um pedido duplicado pode causar conflito na reserva das unidades e até cancelamento.
+
+Se a loja usa uma integração com a Amazon, peça o relatório detalhado das ordens. Procure a data da solicitação, o código de cada ventilador e as quantidades pedidas, canceladas, enviadas ou em processamento.
+
+O relatório de remessas serve para rastrear o que saiu. Ele deixa de fora devoluções canceladas e itens descartados. A ausência de remessa em 8 de março, por si só, não esclarece o que aconteceu na tela.
+
+Se não localizar a ordem, procure a conversa com o suporte e o registro da operação no sistema da loja. Informe a conta, o produto, a hora e a etapa que falhou. Peça que a Amazon confirme se recebeu a solicitação e se havia alguma restrição naquela data.
+
+## Quanto da cobrança pode estar em discussão?
+
+A armazenagem mensal do FBA considera o volume médio diário e é cobrada no mês seguinte. A fatura de abril pode incluir os dias de março anteriores à falha.
+
+Confira quantos ventiladores chegaram nas 65 caixas e quando cada grupo saiu. Suponha que 15 unidades de 0,04 m³ cada tenham ocupado espaço por sete dias além do previsto. Juntas, ocupam 0,6 m³. Multiplicando esse volume por sete e dividindo pelos 31 dias de março, o acréscimo na média mensal é de aproximadamente 0,135 m³.
+
+Para pedir a revisão, compare esse volume com o cálculo da plataforma. Explique por que atribui a semana extra à falha. O período entre as duas tentativas pode incluir tempo normal de processamento ou uma pendência de endereço. Guarde a resposta e separe a tarifa de remoção do custo da armazenagem.
+
+## Continue a leitura
+
+- Pedi a retirada antes dos 365 dias. Por que veio o adicional? (https://rumosadv.com.br/artigos/amazon-fba-retirada-antes-365-dias-tarifa/)
+- Se eu pagar o saldo negativo, consigo retirar o estoque? (https://rumosadv.com.br/artigos/amazon-fba-saldo-negativo-retirada-estoque/)
+- A Amazon mudou o estoque de galpão. Como conferir a tarifa? (https://rumosadv.com.br/artigos/amazon-fba-estoque-transferido-loja-suspensa/)
+- Guia completo sobre a retirada de estoque no FBA da Amazon (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+## Fontes para consulta
+
+- Amazon Seller Central Brasil, como retirar o inventário de um centro de distribuição (https://sellercentral.amazon.com.br/help/hub/reference/external/201436560?locale=pt-BR)
+- Amazon Brasil, tarifas do FBA para remoção e armazenagem (https://venda.amazon.com.br/precos)
+- Amazon, documentação técnica dos relatórios do FBA na Selling Partner API (https://developer-docs.amazon.com/sp-api/docs/report-type-values-fba)
+- Código Civil, arts. 113, 389, 403 e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-fba-retirada-antes-365-dias-tarifa/
+Atualizado em: 2026-12-17
+Resumo: Veja como comparar a data de envio da solicitação de remoção com a apuração da tarifa de estoque antigo pela Amazon.
+
+Artigos (https://rumosadv.com.br/artigos/) · Estoque no FBA (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+# Pedi a retirada antes dos 365 dias. Por que a Amazon cobrou a tarifa de estoque antigo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+A Amazon Brasil informa que o pedido de remoção enviado antes da próxima limpeza do inventário dispensa o adicional de longo prazo para os produtos incluídos. Compare a data de envio da ordem com a da limpeza, mesmo que a mercadoria tenha saído depois.
+
+Suponha que a loja tenha pedido a devolução de 60 ventiladores. Quando chega a cobrança, todos já voltaram ao depósito. A fatura traz três lançamentos, um de armazenagem mensal, outro de longo prazo e um de remoção.
+
+## Qual data interessa para o adicional?
+
+O adicional se aplica ao estoque com mais de 365 dias nos centros de distribuição. Para conferir a dispensa, localize o número da ordem e a data em que a Amazon recebeu o pedido. Solicite ao suporte a data de limpeza considerada naquela cobrança e a relação de unidades incluídas.
+
+Se a loja apenas salvou uma tela de preparação do pedido, procure a confirmação de envio. Se a primeira ordem foi cancelada e outra foi aberta, guarde os dois registros e peça que a Amazon identifique qual deles considerou para cada unidade.
+
+## E se os ventiladores saíram em duas remessas?
+
+Imagine que, na data de limpeza, 45 ventiladores já tivessem saído e 15 aguardassem embarque. Se os 60 constavam da ordem enviada a tempo, confira a dispensa para o conjunto inteiro. O fato de 15 ainda estarem no galpão não basta para explicar o adicional.
+
+No relatório de cobranças de longo prazo, se disponível para a conta, confira a data de referência, o código do produto, a quantidade cobrada, a faixa de idade e o volume por unidade. Reposições recentes podem ter colocado no mesmo saldo produtos de idades diferentes.
+
+## O que ainda pode aparecer na fatura?
+
+A dispensa trata do adicional de longo prazo. A armazenagem mensal considera o volume médio diário ocupado. As duas tarifas de armazenagem são lançadas no mês seguinte ao uso do espaço. Já a remoção tem cobrança por unidade retirada.
+
+Ao contestar, destaque a linha do adicional e identifique os produtos abrangidos pela ordem. Junte o comprovante de envio e a regra vigente no período. Peça a memória de cálculo e o motivo específico de eventual recusa da dispensa.
+
+## Continue a leitura
+
+- A tela travou na retirada. Como comprovar a tentativa? (https://rumosadv.com.br/artigos/amazon-fba-remocao-sem-protocolo/)
+- Por que a Amazon cobrou duas tarifas de armazenagem? (https://rumosadv.com.br/artigos/amazon-fba-duas-tarifas-armazenagem/)
+- Guia completo sobre a retirada de estoque no FBA da Amazon (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+## Fontes para consulta
+
+- Amazon Seller Central Brasil, tarifas de armazenamento de inventário e regra de limpeza (https://sellercentral.amazon.com.br/help/hub/reference/external/G200612770?locale=pt-BR)
+- Amazon Brasil, tarifas do FBA para remoção e armazenagem (https://venda.amazon.com.br/precos)
+- Amazon Seller Central Brasil, como retirar o inventário de um centro de distribuição (https://sellercentral.amazon.com.br/help/hub/reference/external/201436560?locale=pt-BR)
+- Amazon, documentação técnica dos relatórios do FBA na Selling Partner API (https://developer-docs.amazon.com/sp-api/docs/report-type-values-fba)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-fba-saldo-negativo-retirada-estoque/
+Atualizado em: 2026-12-17
+Resumo: Verifique a restrição da conta, a situação dos produtos e o que falta para a Amazon processar a remoção do estoque.
+
+Artigos (https://rumosadv.com.br/artigos/) · Estoque no FBA (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+# Minha loja foi suspensa na Amazon. Se eu pagar o saldo negativo, o estoque sai?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Zerar o saldo não confirma a saída das mercadorias. Antes de pagar, peça o detalhamento da dívida e confira se existe uma ordem de remoção válida para cada unidade. Se a ordem foi cancelada, pergunte como pedir a retirada durante a suspensão.
+
+Suponha que sua loja tenha solicitado a devolução de 80 mochilas. A Amazon registrou o envio de 50 e cancelou a retirada das outras 30. A conta foi suspensa quando a equipe tentava refazer o pedido. No fechamento seguinte, o suporte informou um valor para regularizar o saldo.
+
+## O que aconteceu com as 30 mochilas?
+
+No Seller Central, procure a área de pedidos de remoção, dentro de Inventário. Abra a ordem pelo número e confira a última atualização. Se estiver sem acesso, peça ao suporte a posição por produto. Quem usa um sistema integrado também pode consultar os relatórios de ordens de remoção e de remessas, se disponíveis.
+
+Confira as quantidades solicitadas, enviadas, canceladas e em processamento. Use o rastreamento para comparar as 50 mochilas expedidas com o que chegou ao seu depósito.
+
+Para as 30 restantes, peça o motivo do cancelamento e confirme se existe outra ordem em andamento. Confira se o endereço de devolução está no mesmo estado do endereço do CNPJ e se houve rejeição da nota fiscal eletrônica de remoção.
+
+Se a Amazon notificou a loja de que essa nota foi rejeitada, dê prioridade ao aviso. A orientação brasileira prevê 30 dias a partir da notificação para resolver o problema de emissão, sob risco de descarte sem reembolso. Esse prazo trata da rejeição da nota, não da suspensão em geral.
+
+## Quais despesas o pagamento cobre?
+
+Na tabela brasileira do FBA, a armazenagem comum é mensal e considera o volume médio diário. Desde 1º de março de 2026, a Amazon informa que cobra a remoção de cada unidade quando ela é retirada. Compare as datas com o extrato e verifique eventuais isenções.
+
+Se receber uma proposta de acordo, peça que ela identifique as tarifas, os meses quitados e a providência prevista para o estoque restante. Se as 30 mochilas continuarem no galpão, pode haver nova cobrança de armazenagem. Antes de aceitar uma quitação ampla, confira se ela inclui valores que você ainda pretende discutir.
+
+## Continue a leitura
+
+- A tela travou na retirada. Como comprovar a tentativa? (https://rumosadv.com.br/artigos/amazon-fba-remocao-sem-protocolo/)
+- Pedi a retirada antes dos 365 dias. Por que veio o adicional? (https://rumosadv.com.br/artigos/amazon-fba-retirada-antes-365-dias-tarifa/)
+- Guia completo sobre a retirada de estoque no FBA da Amazon (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/)
+
+## Fontes para consulta
+
+- Amazon Seller Central Brasil, como retirar o inventário de um centro de distribuição (https://sellercentral.amazon.com.br/help/hub/reference/external/201436560?locale=pt-BR)
+- Amazon Seller Central Brasil, tarifas de pedidos de remoção do FBA (https://sellercentral.amazon.com.br/help/hub/reference/external/G200685050?locale=pt-BR)
+- Amazon Brasil, tarifas do FBA para remoção e armazenagem (https://venda.amazon.com.br/precos)
+- Amazon, documentação técnica dos relatórios do FBA na Selling Partner API (https://developer-docs.amazon.com/sp-api/docs/report-type-values-fba)
+- Código Civil, arts. 113, 320, 422 e 843 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/amazon-loja-reativada-repasse-vendas-nao-caiu/
 Atualizado em: 2026-12-16
 Resumo: Localize a venda no Seller Central e descubra se o valor está adiado, em reserva ou em uma transferência que o banco ainda não identificou.
@@ -5042,6 +5874,254 @@ Separe o aviso de reativação, dois extratos de pagamentos, a movimentação ba
 
 - Quando a Amazon recusa a nota fiscal usada para comprovar a origem do produto (https://rumosadv.com.br/artigos/amazon-seller-nota-fiscal-recusada-autenticidade-asin/)
 - O que conferir se a Amazon apontou vínculo com outra loja (https://rumosadv.com.br/artigos/amazon-seller-conta-relacionada-desconhecida/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-pedidos-mesmo-valor-identificar-repasse/
+Atualizado em: 2026-12-17
+Resumo: Compare os identificadores dos pedidos com as linhas do relatório para localizar a venda incluída no repasse da Amazon.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+# Dois pedidos da Amazon têm o mesmo valor. Qual deles entrou no repasse desta semana?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Abra o relatório de liquidação do repasse e procure o número de cada pedido. Se o crédito vier sem essa identificação, peça à Amazon a origem do lançamento. O extrato bancário pode confirmar o depósito total sem indicar quais vendas entraram na conta.
+
+Imagine uma papelaria com dois pedidos de R$ 148 líquidos cada, um de outubro e outro de novembro. Na mesma semana em que chega o aviso de liberação de uma venda antiga, aparece um crédito de R$ 148 no relatório. O programa da loja marca novembro como pago e deixa outubro em aberto. Como conferir essa escolha?
+
+## Siga o número do pedido
+
+Na área de pagamentos do Seller Central, procure o extrato do período e o detalhe das transações. Comece pelo pedido de outubro. Veja se houve um lançamento anterior, quanto ficou pendente e em que data o valor foi liberado. Repita a busca para novembro.
+
+Se a loja recebe o relatório de liquidação no formato V2 da Amazon, procure a coluna order-id, que identifica o pedido. O campo settlement-id indica o lote em que o lançamento aparece. Os nomes das colunas podem mudar no programa que importa os dados da loja.
+
+Um pedido pode ocupar várias linhas. Confira a descrição de cada valor e some os lançamentos respeitando os sinais positivos e negativos. Se uma tarifa já aparece como valor negativo, descontá-la outra vez vai criar uma diferença na planilha.
+
+## E se nenhum dos pedidos aparecer ao lado dos R$ 148?
+
+Confira se a linha traz um número de ajuste no campo adjustment-id. Um crédito daquele valor também pode ser a devolução de uma tarifa cobrada a mais, sem quitar nenhuma das vendas.
+
+Ao abrir o chamado, informe o lote, a data, o texto que acompanha o crédito e os dois números de pedido. Pergunte a qual operação correspondem os R$ 148 e peça a situação de cada venda separadamente.
+
+Se a resposta confirmar que o crédito era de outubro, corrija o registro da loja e volte a acompanhar novembro. Se o pagamento já estava lançado no mês certo, guarde a confirmação junto ao relatório.
+
+Por fim, compare o total do lote com o depósito no banco. Essa última conta pode fechar até quando o sistema dá baixa no pedido errado.
+
+## Continue a leitura
+
+- A venda sumiu do relatório importado. Faltou dinheiro? (https://rumosadv.com.br/artigos/amazon-venda-ausente-relatorio-importado/)
+- Posso usar um crédito a mais para baixar a venda do mês passado? (https://rumosadv.com.br/artigos/amazon-repasse-maior-venda-pendente/)
+- Guia completo sobre os repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+## Fontes para consulta
+
+- Amazon Brasil, orientação da equipe sobre extrato e transações no Seller Central (https://sellercentral.amazon.com.br/seller-forums/discussions/t/bc2cc2b4-20d0-403f-9aa5-f99473594241)
+- Amazon, relatório de liquidação V2 e identificação de pedidos e ajustes (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-quitacao-antes-reenvio-repasse/
+Atualizado em: 2026-12-17
+Resumo: Confira o alcance do recibo pedido pela Amazon e como registrar a diferença entre confirmar a conta nova e reconhecer o pagamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+# A Amazon vai reenviar o repasse depois de duas falhas. Posso dar quitação agora?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se o dinheiro ainda não entrou, evite assinar uma declaração de recebimento. Proponha que a quitação valha quando a loja puder confirmar o crédito e que alcance apenas o valor identificado no acordo.
+
+Imagine que a Amazon informe ter enviado R$ 14.600 para a conta antiga da loja. O banco devolve o dinheiro e o lojista atualiza o cadastro. A segunda tentativa também falha. Agora o suporte propõe incluir os R$ 14.600 no próximo repasse, junto com R$ 3.200 de vendas novas.
+
+## O que a loja está aceitando?
+
+Leia o trecho que diz quando a obrigação se encerra. A loja pode concordar com o envio para a conta nova e ainda precisar conferir o pagamento. Uma declaração de que já recebeu tudo, especialmente se abranger outras vendas, pode dificultar uma cobrança posterior.
+
+O Código Civil dá a quem paga o direito de obter quitação. Uma forma de proteger os dois lados é prever a entrega do recibo na confirmação do crédito, com identificação do devedor, do valor, da dívida paga, da data e do local do pagamento e assinatura de quem recebe ou de seu representante.
+
+Se o acordo disser que a dívida anterior se extingue já na assinatura e outra nasce no lugar dela, examine o efeito dessa cláusula antes de aceitar. O nome jurídico dessa troca é novação. Ela exige intenção inequívoca, que pode ser expressa ou resultar dos termos e das circunstâncias do acordo.
+
+## Como conferir o próximo depósito?
+
+Peça o registro da primeira devolução e uma explicação sobre onde a segunda tentativa falhou. Confira a data em que a conta nova ficou habilitada. Na proposta de reenvio, procure o final da conta, a data prevista e a identificação das duas parcelas.
+
+Sem outros lançamentos, a soma dá R$ 17.800. Se entrarem apenas R$ 3.200, verifique no relatório quais vendas compõem esse crédito antes de cobrar o restante.
+
+E se, depois dos R$ 17.800, entrar mais um depósito de R$ 14.600? Compare as referências bancárias e os relatórios das duas contas. Pode haver outra venda de mesmo valor. Se a loja realmente recebeu em duplicidade, documente o ocorrido com a plataforma e confira o procedimento de restituição pelos canais oficiais.
+
+## Continue a leitura
+
+- A Amazon tentou pagar duas vezes. Qual comprovante pedir? (https://rumosadv.com.br/artigos/amazon-duas-transferencias-banco-nao-localizou/)
+- O banco devolveu R$ 8 mil e só entraram R$ 7.700. E os R$ 300? (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-diferenca-conta-nova/)
+- Guia completo sobre os repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+## Fontes para consulta
+
+- Código Civil, arts. 319, 320, 360, I, 361, 843, 876 e 877 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Amazon Brasil, como acompanhar os pagamentos e consultar a liquidação (https://sellercentral.amazon.com.br/seller-forums/discussions/t/914ec6505ad19754396325f268e2b284?postId=4589032b796559840704cb2d293a4d99)
+- Amazon, consulta aos grupos de transações financeiras em integrações (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
+- Amazon, relatório de liquidação V2 (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-repasse-devolvido-diferenca-conta-nova/
+Atualizado em: 2026-12-17
+Resumo: Compare os dois repasses da Amazon com ajustes e lançamentos intermediários antes de atribuir a diferença a uma tarifa do banco.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+# O banco devolveu R$ 8 mil à Amazon e a conta nova recebeu R$ 7.700. Onde ficou a diferença?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Confira o valor da segunda ordem de transferência. Se a Amazon enviou R$ 7.700, examine os lançamentos que formaram esse total. Se enviou R$ 8 mil, peça ao banco da conta nova que localize a ordem e esclareça o crédito menor.
+
+Suponha que a loja tenha em mãos dois comprovantes. Um mostra a devolução integral de R$ 8 mil pelo banco antigo. O outro registra a entrada de R$ 7.700 na conta nova, na mesma semana. Antes de atribuir os R$ 300 a uma tarifa, descubra o que aconteceu entre esses dois registros.
+
+## A Amazon recebeu de volta os R$ 8 mil?
+
+Compare o comprovante de devolução com a referência do primeiro envio. Se os dois documentos identificam a mesma operação e o banco devolveu tudo, peça à Amazon a data em que reconheceu a devolução e onde lançou o valor no saldo da loja.
+
+Confira também o final da conta usada em cada tentativa. A data em que o lojista alterou o cadastro pode ser diferente da data em que a conta nova ficou disponível para receber pagamentos.
+
+## O segundo depósito já incluía outras vendas?
+
+Na área de pagamentos, abra o relatório de liquidação correspondente ao segundo envio. Confira o período, o saldo trazido do fechamento anterior, as novas vendas e os descontos. Se o saldo inicial aparecer como uma cifra única, peça sua composição.
+
+Imagine que a loja encontre R$ 8 mil de saldo anterior, R$ 900 de novas vendas líquidas e R$ 1.200 em reembolsos. Os créditos somam R$ 8.900. Descontados os reembolsos, sobram exatamente R$ 7.700.
+
+Nesse cenário, a conta fecha. Ainda vale conferir os pedidos que deram origem aos R$ 1.200 em reembolsos. Uma cobrança errada nessa parcela pode passar despercebida se o financeiro procurar apenas um débito de R$ 300.
+
+## E se o comprovante do segundo envio mostrar R$ 8 mil?
+
+Use a referência dessa segunda ordem ao falar com o banco da conta nova. Pergunte quanto ele recebeu, quanto creditou e se houve outro lançamento no mesmo dia. Verifique o valor de cada lançamento no extrato, porque o aumento do saldo da conta pode refletir também débitos sem relação com a Amazon.
+
+Se a diferença persistir, reúna os comprovantes das duas contas e a resposta da plataforma. Indique em qual etapa os valores deixam de coincidir.
+
+## Continue a leitura
+
+- A Amazon tentou pagar duas vezes. Qual comprovante pedir? (https://rumosadv.com.br/artigos/amazon-duas-transferencias-banco-nao-localizou/)
+- Posso usar um crédito a mais para baixar a venda do mês passado? (https://rumosadv.com.br/artigos/amazon-repasse-maior-venda-pendente/)
+- Posso dar quitação antes do reenvio do repasse? (https://rumosadv.com.br/artigos/amazon-quitacao-antes-reenvio-repasse/)
+- Guia completo sobre os repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+## Fontes para consulta
+
+- Amazon Brasil, acompanhamento de pagamentos por período de liquidação (https://sellercentral.amazon.com.br/seller-forums/discussions/t/914ec6505ad19754396325f268e2b284?postId=4589032b796559840704cb2d293a4d99)
+- Amazon, consulta aos grupos de transações financeiras em integrações (https://developer-docs.amazon.com/sp-api/reference/listfinancialeventgroups)
+- Amazon, relatório de liquidação V2 e campos de valor (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-repasse-maior-venda-pendente/
+Atualizado em: 2026-12-17
+Resumo: Veja como identificar a origem dos R$ 420 adicionais no repasse da Amazon antes de dar por encerrada uma venda antiga.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+# Entraram R$ 420 a mais no repasse da Amazon. Posso baixar a venda que ficou aberta no mês passado?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Mantenha os R$ 420 em conferência até identificar a origem do crédito. Uma venda antiga e um acerto de tarifas ou devoluções podem explicar exatamente a mesma diferença. Peça a composição do repasse antes de marcar o pedido como pago.
+
+Imagine que o financeiro esperava R$ 8 mil líquidos e o banco recebeu R$ 8.420. A loja ainda tem R$ 420 a receber por uma venda de outubro. Em novembro, porém, pediu a revisão de uma tarifa de R$ 500 sobre o estoque. Há também uma devolução de R$ 80 que ainda não apareceu no extrato da plataforma.
+
+Se a Amazon liberou a venda de outubro, a diferença está explicada. Se devolveu a tarifa e descontou os R$ 80, o depósito chega aos mesmos R$ 8.420 e a venda pode continuar pendente.
+
+## O programa da loja parou de importar os relatórios. Onde procuro?
+
+Guarde a data, o valor, a moeda e a referência bancária do depósito. Na área de pagamentos do Seller Central, procure o período de liquidação correspondente. Compare o que aparece ali com o último arquivo completo que o programa da loja recebeu.
+
+Se a equipe usa a integração oficial da Amazon para obter os relatórios de liquidação, peça que consulte os arquivos já gerados com a operação getReports. A própria Amazon agenda esses relatórios. Essa consulta ajuda a localizá-los e não cria um novo fechamento.
+
+## Que informação distingue as duas possibilidades?
+
+No arquivo de liquidação V2, o campo settlement-id identifica o lote. Procure o pedido de outubro na coluna order-id. Se houver um número de ajuste, confira também a coluna adjustment-id. Leia a descrição e o sinal de cada lançamento, pois o mesmo pedido pode ocupar várias linhas.
+
+Se o arquivo estiver incompleto, envie ao suporte o período, o número do pedido antigo e as referências da revisão da tarifa e da devolução. Pergunte quais desses lançamentos efetivamente entraram no depósito.
+
+## O que encaminhar à contabilidade?
+
+Envie o extrato com os R$ 420 sinalizados e explique as duas hipóteses. Quando a Amazon identificar a operação, acrescente o relatório e os documentos correspondentes. Assim, o contador poderá distinguir o recebimento de uma venda já registrada da recuperação de uma despesa.
+
+## Continue a leitura
+
+- Dois pedidos têm o mesmo valor. Qual deles foi pago? (https://rumosadv.com.br/artigos/amazon-pedidos-mesmo-valor-identificar-repasse/)
+- O banco devolveu R$ 8 mil e só entraram R$ 7.700. E os R$ 300? (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-diferenca-conta-nova/)
+- Guia completo sobre os repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+## Fontes para consulta
+
+- Amazon Brasil, rastreador de pagamentos e relatório de liquidação (https://sellercentral.amazon.com.br/seller-forums/discussions/t/914ec6505ad19754396325f268e2b284?postId=4589032b796559840704cb2d293a4d99)
+- Amazon, consulta dos relatórios de liquidação e formato V2 (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Código Civil, art. 1.179, escrituração e documentação das operações (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/
+Atualizado em: 2026-12-17
+Resumo: Aprenda a ligar um pedido ao relatório de pagamentos e à transferência bancária, inclusive quando houve devolução ou crédito a menor.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Repasses da Amazon
+
+# A Amazon informou o pagamento, mas o dinheiro não chegou. Onde procurar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Procure o número do pedido no relatório original da Amazon e identifique em qual repasse entrou. Depois, compare o total enviado com o crédito bancário. Se o banco devolveu o dinheiro, acompanhe separadamente a primeira remessa e o reenvio.
+
+Dois clientes compraram o mesmo produto pelo mesmo preço. Uma das vendas continua em aberto e o banco mostra um único depósito com dezenas de pedidos. Começar pelo valor deixa duas respostas possíveis. O número de cada pedido ajuda a desfazer a dúvida.
+
+## A venda ficou em aberto no sistema da loja
+
+Dois pedidos têm o mesmo valor. Qual deles foi pago? (https://rumosadv.com.br/artigos/amazon-pedidos-mesmo-valor-identificar-repasse/) Siga uma das vendas até o grupo de transações em que ela entrou.
+
+A venda sumiu do relatório importado. Faltou dinheiro? (https://rumosadv.com.br/artigos/amazon-venda-ausente-relatorio-importado/) Volte ao arquivo original antes de concluir que faltou pagamento. Uma linha pode ter ficado de fora na importação.
+
+## O banco não encontrou o depósito
+
+A Amazon tentou pagar duas vezes. Qual comprovante pedir? (https://rumosadv.com.br/artigos/amazon-duas-transferencias-banco-nao-localizou/) Peça a identificação de cada tentativa e confirme em que etapa a transferência parou.
+
+Posso dar quitação antes do reenvio do repasse? (https://rumosadv.com.br/artigos/amazon-quitacao-antes-reenvio-repasse/) Leia o que a Amazon pede para você confirmar antes de assinar um recibo.
+
+## O crédito chegou com outro valor
+
+O banco devolveu R$ 8 mil e só entraram R$ 7.700. E os R$ 300? (https://rumosadv.com.br/artigos/amazon-repasse-devolvido-diferenca-conta-nova/) Veja em qual das duas transferências o total mudou e quem pode explicar a diferença.
+
+Posso usar um crédito a mais para baixar a venda do mês passado? (https://rumosadv.com.br/artigos/amazon-repasse-maior-venda-pendente/) Procure a origem do crédito adicional antes de fechar a venda antiga.
+
+Na solicitação de esclarecimento, junte o pedido, a identificação do repasse e o trecho do extrato correspondente. Oculte as movimentações de outros clientes que não têm relação com o caso.
+
+Se a diferença apareceu depois de uma mudança de galpão, confira também as tarifas e os reembolsos do FBA (https://rumosadv.com.br/artigos/amazon-fba-estoque-loja-suspensa/).
+Veja também as orientações da Rumos sobre suspensão de lojas em marketplaces (https://rumosadv.com.br/marketplace/).
+
+## Fontes para consulta
+
+- Amazon, documentação do relatório de liquidação de pagamentos para integrações (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -5141,6 +6221,54 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/amazon-venda-ausente-relatorio-importado/
+Atualizado em: 2026-12-17
+Resumo: Compare o arquivo original da Amazon com a importação do sistema da loja para identificar uma linha perdida ou um pagamento pendente.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+# Uma venda da Amazon sumiu do relatório importado. Faltou dinheiro no repasse?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Ainda é cedo para concluir. Procure o número do pedido nos registros de pagamento da Amazon e compare o resultado com a planilha da loja. Uma falha na importação pode deixar de fora uma venda que entrou no repasse.
+
+Imagine que uma loja venda na segunda e que o lançamento financeiro ocorra exatamente à meia-noite de quarta. O programa faz uma consulta que termina às 00h00 de quarta e outra que começa às 00h01. Dependendo de como a integração trata o primeiro e o último instante, esse minuto basta para o pedido sumir das duas buscas.
+
+## O que perguntar a quem cuida do sistema?
+
+Primeiro, descubra como a loja recebe os dados. Se o fornecedor consulta a operação listTransactions da API financeira da Amazon, na versão de 19 de junho de 2024, vale conferir três pontos. Quem baixa um arquivo pronto ou usa outro sistema precisa verificar as regras daquele formato.
+
+O primeiro ponto é o horário do lançamento financeiro. Na consulta por período, o limite inicial, chamado postedAfter, entra no resultado. O limite final, postedBefore, fica de fora. No exemplo, a segunda busca deveria começar às 00h00 de quarta, no mesmo fuso. Confira também o tamanho do intervalo. Se os dois limites estiverem separados por mais de 180 dias, a Amazon informa que a resposta virá vazia.
+
+O segundo ponto é a continuação da consulta. Uma página pode vir sem movimentos e ainda indicar que há outra. Enquanto a resposta trouxer o código nextToken, o programa deve usá-lo para buscar a próxima página, mantendo os demais parâmetros.
+
+Por fim, confira a data da venda. Os registros financeiros consultados por essa operação podem ainda não incluir os pedidos das últimas 48 horas. Esse intervalo diz respeito à atualização dos dados. O prazo do depósito bancário é outra questão.
+
+## Como saber se o valor entrou no repasse?
+
+No relatório de liquidação, localize as linhas com o número do pedido e confira vendas, tarifas, reembolsos e ajustes. Anote o código do lote e compare o total com o extrato bancário. Se o pedido entrou no lote e o banco recebeu o valor correto, peça a correção da importação.
+
+Se ainda faltar dinheiro, guarde o relatório original, os filtros da consulta, as datas com fuso e o extrato. Ao abrir o chamado, informe o pedido e o valor que ficou sem explicação. Confira também se o contrato com o fornecedor do programa prevê prazo para comunicar falhas.
+
+## Continue a leitura
+
+- Dois pedidos têm o mesmo valor. Qual deles foi pago? (https://rumosadv.com.br/artigos/amazon-pedidos-mesmo-valor-identificar-repasse/)
+- Posso usar um crédito a mais para baixar a venda do mês passado? (https://rumosadv.com.br/artigos/amazon-repasse-maior-venda-pendente/)
+- Guia completo sobre os repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
+
+## Fontes para consulta
+
+- Amazon, consulta de transações financeiras listTransactions, versão 2024-06-19 (https://developer-docs.amazon.com/sp-api/reference/listtransactions)
+- Amazon, campos do relatório de liquidação V2 (https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement)
+- Amazon Brasil, acompanhamento de pagamentos e relatórios de liquidação (https://sellercentral.amazon.com.br/seller-forums/discussions/t/914ec6505ad19754396325f268e2b284?postId=4589032b796559840704cb2d293a4d99)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/analise-juridica-cof-contrato-franquia-antes-assinar/
 Atualizado em: 2026-12-13
 Resumo: Recebeu a Circular de Oferta de Franquia (COF)? Veja o prazo legal de 10 dias (Lei 13.966/2019), os 7 pontos críticos para revisar na COF e no contrato antes de pagar a taxa de franquia.
@@ -5214,6 +6342,54 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 ## Fontes
 
 - Lei de Franquias (Lei nº 13.966/2019) (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13966.htm), arts. 2º, 3º e 7º.
+
+---
+
+URL: https://rumosadv.com.br/artigos/antecipacao-cartao-banco-reteve-dinheiro/
+Atualizado em: 2026-12-17
+Resumo: Confira quando o dinheiro da antecipação chegou ao banco e que parte do valor pode estar comprometida com a operação de crédito.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas da maquininha (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+# Antecipei as vendas da maquininha. Quanto tempo o banco do empréstimo pode segurar o dinheiro?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se você pediu à operadora da maquininha que antecipasse vendas no cartão já feitas e dadas em garantia, o banco pode reter o dinheiro por até dois dias úteis, sem ultrapassar o saldo devedor. Depois, deve liberar o valor à empresa ou usá-lo para reduzir a dívida.
+
+Para descobrir onde o dinheiro foi parar, abra dois extratos. Um é o da conta indicada para receber as vendas. O outro é o do empréstimo. Às vezes o valor que você procurava na conta aparece como uma redução da dívida.
+
+## Entraram R$ 18 mil. O banco pode reter tudo?
+
+Imagine que a credenciadora tenha repassado R$ 18 mil ao banco, já descontado o custo da antecipação. Naquela data, a loja precisaria de R$ 13 mil para quitar o empréstimo inteiro. Esse é o saldo devedor para efeito da regra.
+
+Se o banco reteve os R$ 18 mil, faltam R$ 5 mil para explicar. Pergunte qual contrato ou outra obrigação justificaria a retenção dessa diferença. Confira também se o banco está usando o saldo da data certa.
+
+Peça à credenciadora o comprovante do repasse, com data, destino e identificação das vendas. A data em que você apertou o botão para antecipar pode ser diferente daquela em que os recursos chegaram ao banco.
+
+## O banco diz que abateu o valor da dívida. Como confirmar?
+
+Procure no extrato do empréstimo o valor abatido, a data e o saldo depois do lançamento. Se houver mais de uma operação ligada às vendas, peça a divisão do dinheiro entre elas. Se a resposta foi que o valor voltou para a loja, peça a identificação da conta de destino e o comprovante da transferência.
+
+## E se a maquininha sempre paga antes?
+
+O prazo de dois dias úteis do art. 4º, § 4º, da Resolução CMN 4.734 vale para a antecipação que a empresa pede à credenciadora ou subcredenciadora sobre um conjunto de vendas já realizadas e dadas em garantia do crédito bancário. A norma chama essa operação de antecipação pós-contratada.
+
+Se o contrato já prevê o pagamento antecipado de todas as vendas, a modalidade é outra. Confira no contrato de crédito as condições de liberação e a instituição indicada para receber os recursos antes de contar o prazo.
+
+## Continue a leitura
+
+- Usei R$ 30 mil do limite de R$ 100 mil. Quanto pode ficar preso? (https://rumosadv.com.br/artigos/limite-credito-garantia-vendas-cartao/)
+- Preciso esperar o fim do mês para discutir o excesso? (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-conferencia-mensal/)
+- Guia completo sobre as vendas da maquininha em garantia (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+## Fontes para consulta
+
+- Banco Central, Resolução CMN 4.734/2019, arts. 1º, 2º, IV e VII, e 4º, IV a VI e § 4º, sobre antecipação e retenção (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -9399,6 +10575,260 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 
 ---
 
+URL: https://rumosadv.com.br/artigos/conta-pj-cliente-pagou-boleto-no-encerramento/
+Atualizado em: 2026-12-17
+Resumo: Compare o comprovante do cliente com o retorno do banco para distinguir agendamento, pagamento e crédito na conta da empresa.
+
+Artigos (https://rumosadv.com.br/artigos/) · Encerramento de conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+# A conta PJ fechou no dia em que o cliente pagou o boleto. Posso mandar outro?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Antes de enviar outro boleto, confira se o cliente já pagou a quem podia receber. Se pagou, o crédito que falta no extrato pode ser um repasse pendente do banco. Uma nova cobrança da mesma parcela pode fazer o cliente pagar duas vezes.
+
+Imagine que uma distribuidora feche a conta na sexta-feira e receba o saldo em outro banco. Um cliente manda o comprovante de um boleto pago naquela tarde. O valor confere com a venda, mas ficou de fora da transferência. Por onde começar?
+
+## O comprovante mostra pagamento concluído?
+
+Confira o beneficiário, o pagador, o valor, a data e a autenticação. Se o documento indicar apenas que o pagamento foi agendado, peça ao cliente que consulte o resultado da operação no banco dele.
+
+Localize a cobrança no sistema da distribuidora. O identificador bancário, muitas vezes chamado de “nosso número”, ajuda a distinguir o boleto de outros com o mesmo valor. Se o beneficiário for diferente do esperado, verifique se houve mudança legítima de credor antes de confirmar a quitação.
+
+## O banco deu baixa ou recebeu o dinheiro?
+
+Se a empresa usa o arquivo de retorno CNAB 240, procure o movimento desse título. No padrão da Febraban, o código 06 indica liquidação. O código 09 indica baixa e, sozinho, não comprova pagamento. Confira o motivo e os registros seguintes no manual do banco.
+
+Há ainda duas datas que podem explicar a diferença. No segmento U do arquivo, o campo C056 registra o dia da ocorrência e o C057 informa quando o crédito fica disponível. Assim, o extrato da sexta-feira pode contar apenas parte da história.
+
+Com a liquidação confirmada, peça ao banco o valor líquido, a data do crédito, a conta de destino e o comprovante do repasse. Compare esses dados com o extrato de encerramento e com o valor que entrou na conta nova. Se houver ordem automática de protesto, peça a conferência imediata e acompanhe a resposta.
+
+## E se o cliente deixou a próxima parcela agendada?
+
+O agendamento fica no banco do cliente. Encerrar a conta de quem recebe não confirma o cancelamento da ordem de quem paga. A distribuidora deve verificar se a cobrança continua válida e o cliente pode consultar o agendamento.
+
+Se for necessário substituir o boleto, combine a troca pelo canal habitual. Antes de mandar o novo documento, confirme a baixa do antigo e peça ao pagador que verifique se ainda há uma ordem pendente para a mesma parcela.
+
+## Continue a leitura
+
+- O que faço com os boletos que ainda vão vencer? (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-a-vencer/)
+- O protesto automático das duplicatas continua ativo? (https://rumosadv.com.br/artigos/conta-pj-encerrada-protesto-automatico-duplicatas/)
+- Guia completo sobre o encerramento da conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+## Fontes para consulta
+
+- Febraban, padrão CNAB 240, cobrança, campo C044 e segmento U, campos C056 e C057 (https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Layout%20padrao%20CNAB240%20V%2010%2011%20-%2021_08_2023.pdf)
+- Banco Central, registro, pagamento e compensação de boletos (https://www.bcb.gov.br/meubc/faqs/s/boleto)
+- Resolução CMN 4.753/2019, art. 5º, II, IV e V (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+- Código Civil, arts. 308, 319 e 320 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-a-vencer/
+Atualizado em: 2026-12-17
+Resumo: Antes de emitir outro boleto, descubra quais títulos continuam registrados e para onde o banco vai mandar os pagamentos dos clientes.
+
+Artigos (https://rumosadv.com.br/artigos/) · Encerramento de conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+# O banco encerrou a conta da empresa. Preciso emitir de novo os boletos que ainda vão vencer?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Não reemita todos os boletos de uma vez. Peça ao banco a situação de cada cobrança. Pode haver cliente que já pagou, boleto que continua válido e parcela que só a instituição que antecipou o dinheiro pode alterar.
+
+Imagine que uma distribuidora receba na quarta-feira o aviso de que o banco vai fechar sua conta corrente. Três clientes têm boletos vencendo na sexta. Antes de trocar a conta de recebimento, a equipe liga para o setor de cobrança do banco.
+
+## O que acontece com os três boletos?
+
+O primeiro cliente já pagou. O comprovante mostra a operação concluída, mas o crédito ainda não apareceu no extrato. Confira o beneficiário, o valor e o número do boleto. Peça ao banco a confirmação do pagamento e o destino do repasse. Se o documento mostrar só um agendamento, a operação ainda precisa ser confirmada.
+
+O segundo cliente ainda vai pagar. Pergunte se o boleto continua válido e até quando o banco vai processá-lo. Se for preciso substituir a cobrança, confirme a baixa da anterior e vincule a nova à mesma parcela no sistema da empresa. Avise o cliente pelo canal comercial que ele já conhece e peça que confira o beneficiário antes de pagar.
+
+No terceiro caso, a distribuidora já recebeu o valor adiantado por uma financeira. Leia o contrato da antecipação e confira quem pode receber o dinheiro e alterar as instruções. Se a empresa cedeu o crédito, mudar de banco não desfaz a cessão. Confira também o que foi comunicado ao comprador antes de indicar outra conta.
+
+## O que pedir se o acesso ao banco já acabou?
+
+Ao encerrar uma conta de depósitos, o banco deve informar quais serviços continuam ativos e quais terminam. O artigo 5º da Resolução CMN 4.753 não determina a baixa automática dos boletos nem o redirecionamento dos pagamentos para a conta nova.
+
+Envie ao setor de cobrança o número do convênio e a relação dos títulos mais próximos do vencimento. Peça a data final de processamento, o destino dos pagamentos recebidos depois do encerramento e a situação de eventuais ordens de protesto. Guarde o protocolo.
+
+Se ainda puder baixar os arquivos de retorno do banco, salve-os com a relação de valores, vencimentos e identificadores de cada título. Esses registros ajudam a conferir o que mudou na carteira. Restrinja o acesso aos dados pessoais dos pagadores a quem precisa fazer a conferência.
+
+## Continue a leitura
+
+- O cliente pagou no dia em que a conta fechou. Posso cobrar de novo? (https://rumosadv.com.br/artigos/conta-pj-cliente-pagou-boleto-no-encerramento/)
+- O protesto automático das duplicatas continua ativo? (https://rumosadv.com.br/artigos/conta-pj-encerrada-protesto-automatico-duplicatas/)
+- Guia completo sobre o encerramento da conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+## Fontes para consulta
+
+- Resolução CMN 4.753/2019, art. 5º, II, IV e V (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+- Banco Central, registro e informações obrigatórias do boleto (https://www.bcb.gov.br/meubc/faqs/s/boleto)
+- Código Civil, arts. 286, 290, 292, 308 e 320 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Lei Geral de Proteção de Dados Pessoais, arts. 6º e 46 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/
+Atualizado em: 2026-12-17
+Resumo: Organize as cobranças dos clientes e os pagamentos da empresa para evitar uma segunda cobrança ou um protesto de quem já pagou.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Encerramento de conta PJ
+
+# O banco encerrou a conta PJ. O que fazer com os boletos, cheques e parcelas?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Peça ao banco a data efetiva do encerramento e a posição dos serviços de cobrança. Separe os boletos pagos, os que ainda vão vencer e as parcelas que a empresa deve. Confira cada grupo antes de enviar novos boletos aos clientes.
+
+Na mesma manhã em que o banco encerra a conta, um cliente manda o comprovante de pagamento e outro pede uma segunda via. A saída mais rápida parece ser trocar todos os boletos. Comece pelo cliente que já pagou. Pode haver uma instrução de protesto correndo em paralelo.
+
+## O cliente diz que pagou
+
+O cliente pagou no dia em que a conta fechou. Posso cobrar de novo? (https://rumosadv.com.br/artigos/conta-pj-cliente-pagou-boleto-no-encerramento/) Confira se o documento mostra pagamento concluído ou agendamento e procure o mesmo título no arquivo de retorno.
+
+O protesto automático das duplicatas continua ativo? (https://rumosadv.com.br/artigos/conta-pj-encerrada-protesto-automatico-duplicatas/) Se houver aviso do cartório, identifique quem está com a cobrança e o prazo que consta na intimação.
+
+## O vencimento se aproxima
+
+O que faço com os boletos que ainda vão vencer? (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-a-vencer/) Peça ao banco a relação de títulos que continuam ativos e confirme o destino dos próximos créditos.
+
+A prestação pode cair no débito automático depois que chegou o boleto? (https://rumosadv.com.br/artigos/conta-pj-encerrada-parcela-debito-automatico/) Para a prestação que a empresa deve, verifique se outra conta já está autorizada a receber o débito.
+
+## O banco fez uma exigência
+
+Preciso retirar a sustação dos cheques para fechar a conta? (https://rumosadv.com.br/artigos/encerramento-conta-pj-cheques-sustados/) Registre a orientação recebida sobre os cheques e peça a situação de cada folha.
+
+Receber por outras lojas pode levar ao encerramento da conta? (https://rumosadv.com.br/artigos/conta-pj-recebimentos-outras-lojas-encerramento/) Se o banco questionou pagamentos de terceiros, explique quem vendeu, quem recebeu e para onde foi cada valor.
+
+Deixe com a equipe uma lista única dos boletos e anote quem ficou de confirmar cada baixa. Antes de mandar um novo código de barras ao cliente, informe por um canal conhecido da empresa o que aconteceu com a cobrança anterior.
+
+Se parte do faturamento vem do cartão, veja como conferir os repasses previstos na maquininha (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/).
+Veja também as orientações da Rumos sobre dinheiro retido em contas e plataformas (https://rumosadv.com.br/dinheiro-retido/).
+
+## Fontes para consulta
+
+- Conselho Monetário Nacional, Resolução 4.753 sobre contas de depósitos (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/conta-pj-encerrada-parcela-debito-automatico/
+Atualizado em: 2026-12-17
+Resumo: Confira a autorização de débito, o vencimento e a forma de pagamento da parcela antes de correr o risco de pagar duas vezes.
+
+Artigos (https://rumosadv.com.br/artigos/) · Encerramento de conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+# O banco fechou a conta da empresa e mandou um boleto. A parcela ainda pode cair em débito automático?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Pode, se outra conta aberta estiver na autorização de débito desse financiamento. O simples fato de a empresa ter uma segunda conta no banco não basta. Antes de pagar o boleto, confirme se há lançamento previsto para a mesma parcela.
+
+Imagine uma indústria que tomou capital de giro no banco onde mantém duas contas correntes. Ela autorizou o banco a debitar primeiro a conta da matriz e, se necessário, a usada para pagar a folha. O banco fechou a primeira. Na véspera do vencimento, chegou um boleto da prestação.
+
+## A autorização ainda vale para a conta da folha?
+
+Pode continuar valendo. Quando a empresa dá a autorização diretamente ao banco que mantém as contas, pode indicar mais de uma e escolher a ordem de preferência. Nas operações de crédito, essa autorização deve estar vinculada a cada contrato.
+
+No exemplo, o financeiro precisa conferir se a conta da folha ainda consta da autorização vigente. Se todas as contas indicadas tiverem sido encerradas e a empresa não tiver apontado uma substituta, o artigo 10 da Resolução CMN 4.790 considera cancelada a autorização. A dívida continua e o banco deve orientar a empresa sobre como pagar os compromissos assumidos com ele.
+
+## Como evitar dois pagamentos no mesmo dia?
+
+Entre pelo aplicativo ou pelo site que a empresa já usa. Confira se o boleto é autêntico e se o número do contrato e a prestação coincidem. Consulte as autorizações vigentes e os débitos já processados para lançamento futuro. Para microempresas e empresas de pequeno porte, essas informações devem estar em extrato próprio ou em uma seção específica do extrato.
+
+A consulta deve mostrar os valores já processados para, no mínimo, os próximos dois dias úteis. Na segunda-feira, a prestação de sexta ainda pode ficar fora da tela. Confira de novo perto do vencimento.
+
+Se o débito estiver programado, peça confirmação por escrito de qual forma de pagamento o banco vai usar. Se a orientação for pagar o boleto, confirme antes que o lançamento foi interrompido. Guarde o comprovante e os extratos. O protocolo da consulta, sozinho, não adia o vencimento.
+
+## E se a parcela aumentar?
+
+Alguns contratos dão desconto nos juros pelo débito em conta. A norma admite cláusula que retire o desconto se o próprio titular cancelar a autorização sem substituí-la. Se foi o banco que fechou a conta, peça que explique por que aplicou essa cláusula. Compare as taxas e o custo efetivo total com e sem o desconto.
+
+Este exemplo trata de financiamento pago ao próprio banco em conta corrente. O Pix Automático tem regras próprias. Para débitos a partir de 1º de julho de 2027, confira a regulamentação aplicável nessa data. A Resolução CMN 5.299 prevê a revogação da 4.790 a partir desse dia.
+
+## Continue a leitura
+
+- O que faço com os boletos que ainda vão vencer? (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-a-vencer/)
+- O cliente pagou no dia em que a conta fechou. Posso cobrar de novo? (https://rumosadv.com.br/artigos/conta-pj-cliente-pagou-boleto-no-encerramento/)
+- Guia completo sobre o encerramento da conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+## Fontes para consulta
+
+- Resolução CMN 4.790/2020, arts. 1º, 2º-A, 3º, 4º, 10, 12 e 14 (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50957/Res_4790_v6_L.pdf)
+- Resolução CMN 4.753/2019, art. 5º, IV, alíneas b e c (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+- Resolução CMN 5.299/2026, arts. 6º, I, e 7º, I, Diário Oficial da União de 4 de maio de 2026 (https://sintse.tse.jus.br/documentos/2026/Mai/5/diario-oficial-da-uniao-secao-1-edicao-extra/conselho-monetario-nacional-resolucao-conjunta-no-20-de-4-de-maio-de-2026-altera-a-resolucao#page=1)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/conta-pj-encerrada-protesto-automatico-duplicatas/
+Atualizado em: 2026-12-17
+Resumo: Veja como localizar a instrução de protesto e o que perguntar ao banco e ao cartório se o cliente já pagou a duplicata.
+
+Artigos (https://rumosadv.com.br/artigos/) · Encerramento de conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+# O banco encerrou a conta da empresa. O protesto automático das duplicatas continua?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Pode continuar. Fechar a conta não confirma que o banco interrompeu as ordens de protesto. Pergunte se o convênio de cobrança segue ativo e confira cada duplicata. Se o cliente já recebeu uma intimação, verifique a situação no cartório ainda hoje.
+
+Imagine que uma distribuidora combine novo vencimento com o comprador na semana em que o banco encerra sua conta corrente. Ela pede que o banco interrompa o protesto automático. O sistema confirma o recebimento da instrução. No dia seguinte, o comprador envia uma foto da intimação com a data antiga.
+
+## O banco confirmou o pedido ou retirou a duplicata?
+
+No encerramento de uma conta de depósitos, o banco deve informar quais serviços continuam ativos. A resposta sobre o convênio de cobrança, porém, pode deixar de fora uma duplicata que já seguiu para o cartório.
+
+Peça a intimação completa. Anote o tabelionato, o número do protocolo e o prazo informado. Confira o valor, a duplicata e quem apresentou o título. Encaminhe a cópia e o acordo ao setor de cobrança do banco e peça o comprovante do que foi feito perante o cartório.
+
+A resposta pode estar no arquivo de retorno, que registra os movimentos da cobrança. No padrão CNAB 240 da Febraban, o código 20 confirma que o banco recebeu uma instrução para sustar ou cancelar o protesto. Por si só, esse registro não comprova a retirada.
+
+No mesmo padrão, o código 23 indica envio ao cartório. O 24 informa que o título saiu do cartório e continua na carteira de cobrança. O 25 merece especial atenção. Nesse caso, houve baixa na carteira porque o título foi protestado. Consulte a sequência dos registros e o manual adotado pelo banco.
+
+## Quem pode resolver enquanto o prazo está correndo?
+
+Antes de o tabelião lavrar o protesto, quem apresentou a duplicata pode retirá-la mediante pagamento dos emolumentos e das demais despesas. Confirme a retirada com o cartório. A expressão “sustação” na tela do banco não significa que um juiz deu ordem para suspender o protesto.
+
+Se a empresa antecipou o valor da duplicata, confira se ainda tinha poderes para mudar o vencimento. O banco pode ter apenas recebido uma ordem de cobrança ou ter adquirido o crédito. Essa diferença importa para saber de quem depende a alteração.
+
+## E se o protesto já foi registrado?
+
+Nesse estágio, é preciso tratar do cancelamento do registro. Se houve pagamento, confira com o tabelionato qual documento apresentar e de quem deve vir a anuência, se necessária. Se o fundamento for outro, como a disputa sobre o vencimento, a Lei de Protestos prevê determinação judicial. Leve a intimação, o acordo e os protocolos para avaliação sem esperar o extrato final da conta.
+
+## Continue a leitura
+
+- O que faço com os boletos que ainda vão vencer? (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-a-vencer/)
+- O cliente pagou no dia em que a conta fechou. Posso cobrar de novo? (https://rumosadv.com.br/artigos/conta-pj-cliente-pagou-boleto-no-encerramento/)
+- Guia completo sobre o encerramento da conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+## Fontes para consulta
+
+- Resolução CMN 4.753/2019, art. 5º, IV, alínea c, e V (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+- Febraban, padrão CNAB 240, cobrança, campo C044 de movimentos de retorno (https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Layout%20padrao%20CNAB240%20V%2010%2011%20-%2021_08_2023.pdf)
+- Lei 9.492/1997, arts. 14, 16, 17, 20 e 26 (https://www2.camara.leg.br/legin/fed/lei/1997/lei-9492-10-setembro-1997-349402-normaatualizada-pl.html)
+- Código Civil, arts. 286, 290 e 308 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/conta-pj-encerrada-saldo-nao-chegou/
 Atualizado em: 2026-12-15
 Resumo: Como localizar o saldo de uma conta PJ encerrada, conferir o destino da TED e entender o prazo de 30 dias para as providências de encerramento.
@@ -9452,6 +10882,59 @@ Se o banco diz que a transferência saiu, mas não apresenta o comprovante, ou s
 - Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
 
 - Banco executou capital de giro ou travou recebíveis da empresa: o que fazer (https://rumosadv.com.br/artigos/execucao-capital-de-giro-bloqueio-recebiveis-empresa/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/conta-pj-recebimentos-outras-lojas-encerramento/
+Atualizado em: 2026-12-17
+Resumo: Contratos, notas e registros dos repasses ajudam a explicar ao banco por que a empresa recebe pagamentos de outros estabelecimentos.
+
+Artigos (https://rumosadv.com.br/artigos/) · Encerramento de conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+# A empresa recebe por outras lojas. O banco pode encerrar a conta por isso?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Pode. Se a instituição constatar que a empresa presta serviços financeiros ou de pagamento sem amparo legal ou em desacordo com a regulamentação, o encerramento é obrigatório. Um Pix isolado em nome de outra pessoa, por si só, não demonstra essa situação.
+
+Imagine uma feira com três lojas independentes. A organizadora recebe todas as vendas em sua conta, desconta as despesas comuns e transfere o saldo de cada loja na segunda-feira. No extrato aparecem centenas de pagamentos e apenas três repasses.
+
+Um comprador devolve o produto e pede o dinheiro de volta. Quem fez a venda? De qual loja saiu o valor do reembolso? Se a organizadora só tem o total arrecadado no fim de semana, pode ser difícil responder até a essas duas perguntas.
+
+## Quando o banco deve encerrar a conta?
+
+Desde 1º de dezembro de 2025, as normas para contas de depósitos e contas de pagamento tratam expressamente dessa hipótese. A obrigação de encerrar se aplica quando a instituição verifica que o titular presta serviços financeiros ou de pagamento, no âmbito do Sistema Financeiro Nacional ou do Sistema de Pagamentos Brasileiro, sem base legal ou fora das regras aplicáveis.
+
+Um exemplo é usar a conta para receber ou pagar em nome de terceiros de um modo que permita ocultar ou substituir as obrigações financeiras deles e impeça identificar a quem pertencem. O banco adota critérios próprios para avaliar a operação. A quantidade de transferências, sozinha, diz pouco sobre o papel que a empresa exerce.
+
+## Como explicar os repasses ao banco?
+
+Escolha uma venda e refaça o percurso do dinheiro. Mostre o pedido, a nota da loja e o crédito correspondente. Se a organizadora descontou parte do aluguel do espaço, indique a cláusula que permite o desconto, o cálculo e a transferência do saldo. Faça a mesma conferência com uma venda cancelada.
+
+A documentação ajuda a explicar quem vendeu, recebeu e pagou. Ainda é preciso verificar se a organizadora pode prestar esse serviço da forma contratada. Um acordo entre as lojas não substitui eventual autorização exigida pela regulamentação.
+
+## Recebi o aviso. Ainda tenho 30 dias para movimentar a conta?
+
+Não conte com esse período de funcionamento. Os 30 dias corridos são o limite para as providências de encerramento, contados da comunicação da intenção de encerrar. Se o motivo for a prestação irregular desses serviços, a instituição deve informá-lo no aviso.
+
+Indique o destino do saldo e confirme como pagar compromissos pendentes e quais serviços continuam ativos. Ao final do prazo informado, confira a data de encerramento ou os motivos que impediram a conclusão. Antes de transferir as cobranças para outra conta, reveja a forma de receber e repassar o dinheiro das lojas.
+
+## Continue a leitura
+
+- O que faço com os boletos que ainda vão vencer? (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-a-vencer/)
+- O cliente pagou no dia em que a conta fechou. Posso cobrar de novo? (https://rumosadv.com.br/artigos/conta-pj-cliente-pagou-boleto-no-encerramento/)
+- Guia completo sobre o encerramento da conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+## Fontes para consulta
+
+- Resolução CMN 4.753/2019, contas de depósitos, arts. 5º e 6º (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+- Resolução CMN 5.261/2025, arts. 1º e 2º (https://bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5261&tipo=Resolu%C3%A7%C3%A3o+CMN)
+- Resolução BCB 96/2021, contas de pagamento, arts. 12 e 13 (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=96&tipo=Resolu%C3%A7%C3%A3o+BCB)
+- Resolução BCB 518/2025, arts. 1º e 2º (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=518&tipo=Resolu%C3%A7%C3%A3o+BCB)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -9886,6 +11369,59 @@ Antes de transferir qualquer valor, confirme a cobrança pelos canais oficiais d
 Na Rumos Advocacia, o Dr. Rodrigo Moura Silva conduz pessoalmente o atendimento e explica o escopo do trabalho proposto. Conheça a página de atendimento de inventário em Campinas e região (https://rumosadv.com.br/inventario/) para enviar um resumo da situação.
 
 Conteúdo informativo. Referências e valores conferidos em 29 de outubro de 2026. A estimativa de despesas depende dos documentos, da legislação aplicável e dos atos necessários em cada caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/demora-liberacao-vendas-custo-credito/
+Atualizado em: 2026-12-17
+Resumo: Compare datas, despesas e alternativas de financiamento para demonstrar quanto a demora na liberação das vendas custou à empresa.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas da maquininha (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+# O banco demorou a liberar as vendas no cartão. Posso cobrar o custo do crédito mais caro?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Pode caber ressarcimento se um atraso atribuível ao banco impediu a empresa de obter o crédito mais barato e causou uma despesa extra. Guarde a proposta, o motivo da recusa e a posição das vendas na data em que o novo banco fez a consulta.
+
+Imagine uma loja que quitou o empréstimo de capital de giro e precisa de R$ 40 mil líquidos por 30 dias. Outro banco ofereceu antecipar vendas de cartão, desde que a loja tivesse R$ 45 mil livres para receber dentro de certo período.
+
+Na consulta, o novo banco encontrou R$ 32 mil que atendiam a essas condições. Outros R$ 18 mil ainda apareciam vinculados ao empréstimo anterior.
+
+## O atraso explica por que faltaram R$ 13 mil?
+
+Peça à instituição financeira autorizada a consultar a agenda os valores livres e comprometidos por data de pagamento. Compare os vencimentos com o período aceito pelo novo banco.
+
+Suponha que apenas R$ 8 mil dos R$ 18 mil em garantia vencessem dentro desse período. Mesmo com a liberação em dia, a loja chegaria a R$ 40 mil em vendas aproveitáveis. Ainda faltariam R$ 5 mil para cumprir a exigência do novo banco.
+
+Agora suponha que os R$ 18 mil atendessem a todos os critérios. A loja teria R$ 50 mil disponíveis para a operação. Nesse caso, procure uma confirmação de que a proposta ainda estava válida e de que a aprovação dependia apenas da baixa da garantia.
+
+## Quando o banco anterior deveria ter liberado as vendas?
+
+Nas operações de crédito garantidas por recebíveis de cartão abrangidas pela Resolução CMN 4.734, o banco beneficiário tem até dois dias úteis depois de cumpridas as obrigações do empréstimo para providenciar a baixa da garantia restante.
+
+Confira o termo de quitação, a data da ordem de baixa e o horário da consulta do novo banco. Se havia outro contrato sobre as mesmas vendas, descubra que parte ficaria livre de fato.
+
+## Quanto custou a alternativa?
+
+Compare as duas operações pelo mesmo valor líquido, prazo e forma de pagamento. Se a antecipação custaria R$ 900 e o empréstimo substituto custou R$ 1.600, a diferença inicial é de R$ 700.
+
+Guarde o contrato assinado, os comprovantes dos encargos e a conta que a loja precisava pagar naquele dia. Para cobrar a diferença, é preciso ligar o gasto adicional ao atraso do banco. Uma simulação de taxa, sozinha, não demonstra que a loja conseguiria contratar nas condições oferecidas.
+
+## Continue a leitura
+
+- O prazo para responder à contestação é o mesmo para liberar o dinheiro? (https://rumosadv.com.br/artigos/maquininha-contestacao-trava-prazo-resposta/)
+- Quitei o empréstimo. Como liberar as vendas da maquininha? (https://rumosadv.com.br/artigos/emprestimo-quitado-vendas-maquininha-presas/)
+- Guia completo sobre as vendas da maquininha em garantia (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+## Fontes para consulta
+
+- Banco Central, Resolução CMN 4.734/2019, arts. 1º, 2º, 5º, 6º, I, e 7º, sobre garantia e consulta dos recebíveis (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
+- Código Civil, arts. 389, 395, 396, 402 e 403, sobre atraso e perdas e danos (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
 
@@ -11531,6 +13067,112 @@ Para uma consulta de Direito Bancário e Empresarial em Campinas (https://rumosa
 
 - O banco cobrou uma tarifa para quitar o capital de giro da empresa. Pode? (https://rumosadv.com.br/artigos/tarifa-quitacao-antecipada-capital-giro-me-epp/)
 - A dívida paga ainda aparece no SCR. O que conferir? (https://rumosadv.com.br/artigos/divida-paga-scr-registrato-credito-empresa/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/emprestimo-quitado-vendas-maquininha-presas/
+Atualizado em: 2026-12-17
+Resumo: Compare o comprovante de quitação com o registro da garantia e descubra a quem pedir a liberação das vendas ainda vinculadas ao banco.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas da maquininha (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+# Quitei o empréstimo. Por que ainda há vendas presas na maquininha?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Parte das vendas pode garantir outro contrato. O banco tem até dois dias úteis depois que você cumpre todas as obrigações do empréstimo para providenciar a baixa da garantia sobre as vendas no cartão vinculadas a ele.
+
+Antes de contar com o dinheiro para pagar um fornecedor, abra a agenda de recebíveis. É ali que aparecem as vendas já feitas que a loja ainda vai receber. A quitação mostra qual dívida foi paga. A agenda ajuda a conferir sobre quais parcelas a garantia ainda está valendo.
+
+## Dos R$ 9 mil comprometidos, quanto falta liberar?
+
+Imagine uma loja com R$ 19 mil a receber. Desse total, R$ 5 mil garantem o empréstimo A e outros R$ 6 mil garantem o empréstimo B. Sobram R$ 8 mil livres para negociação.
+
+A loja quita o empréstimo A. Suponha que nada mais mude entre as duas consultas. Com a baixa completa dessa garantia, a loja teria R$ 13 mil livres. A tela mostra apenas R$ 10 mil.
+
+Dos R$ 9 mil ainda comprometidos, R$ 6 mil têm explicação. O empréstimo B continua em vigor. A diferença a investigar é de R$ 3 mil.
+
+## Em que dia aparece a diferença?
+
+No exemplo, o empréstimo A tinha como garantia R$ 3 mil com repasse previsto para o dia 18 e R$ 2 mil para o dia 21. Só a segunda parcela ficou livre. Agora o financeiro pode perguntar ao banco o que aconteceu com os R$ 3 mil do dia 18.
+
+A instituição financeira autorizada a consultar a agenda deve mostrar, por data de pagamento, quanto está livre e quanto já foi negociado ou dado em garantia. No canal eletrônico da credenciadora, confira também quem está do outro lado de cada contrato e quais valores ele compromete.
+
+Guarde as duas consultas com data e hora. Envie ao banco o comprovante de quitação, identifique o contrato e peça a data da ordem de baixa e o retorno do sistema de registro. Se o banco disser que as mesmas vendas garantem outra dívida, peça a cláusula e o registro dessa vinculação.
+
+## A parcela liberada já deveria estar na conta?
+
+A baixa da garantia não adianta o repasse. Se o dia 18 já passou, peça à credenciadora o comprovante com o destino do pagamento e compare com o extrato do empréstimo.
+
+A Resolução CMN 4.734 trata, nesse caso, de crédito bancário garantido por vendas com cartões de crédito ou débito em arranjos que integram o Sistema de Pagamentos Brasileiro. Se você apenas zerou o saldo usado de um limite ainda vigente ou vendeu os recebíveis em definitivo ao banco, confira o contrato antes de aplicar essa regra.
+
+## Continue a leitura
+
+- O banco liberou as vendas futuras. E as desta semana? (https://rumosadv.com.br/artigos/maquininha-vendas-futuras-repasse-atual/)
+- O prazo para responder à contestação é o mesmo para liberar o dinheiro? (https://rumosadv.com.br/artigos/maquininha-contestacao-trava-prazo-resposta/)
+- Posso cobrar os juros do empréstimo que precisei tomar? (https://rumosadv.com.br/artigos/demora-liberacao-vendas-custo-credito/)
+- Guia completo sobre as vendas da maquininha em garantia (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+## Fontes para consulta
+
+- Banco Central, Resolução CMN 4.734/2019, arts. 1º a 7º, sobre crédito, baixa da garantia e consulta da agenda (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
+- Banco Central, Resolução BCB 264/2022, art. 13, sobre as informações disponíveis na credenciadora (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=264&tipo=Resolu%C3%A7%C3%A3o+BCB)
+- Código Civil, arts. 319 e 320, sobre a quitação da dívida (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/encerramento-conta-pj-cheques-sustados/
+Atualizado em: 2026-12-17
+Resumo: Veja que registro pedir sobre cada cheque sustado e como documentar a exigência do banco antes de mudar uma instrução.
+
+Artigos (https://rumosadv.com.br/artigos/) · Encerramento de conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+# O banco só encerra a conta PJ se eu retirar a sustação dos cheques. Preciso aceitar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Você pode pedir o encerramento da conta corrente mantendo a sustação. A Resolução CMN 4.753 permite fechar uma conta de depósitos mesmo com cheques sustados, revogados ou cancelados. Se essa for a única objeção do banco, peça a justificativa por escrito.
+
+Imagine uma gráfica que esteja mudando de banco. Restam seis folhas em branco no talão. A empresa sustou dois cheques por causa de uma disputa com um fornecedor. Um terceiro foi entregue à assistência técnica e ainda não apareceu no extrato.
+
+## O que fazer com cada cheque?
+
+Devolva ao banco as seis folhas que ficaram em branco ou peça que a instituição as cancele. Guarde a relação dos números e a confirmação do procedimento. Assim fica claro quais folhas estavam com a gráfica no dia do encerramento.
+
+Para os dois cheques sustados, separe os protocolos e a documentação da disputa. Se a sustação foi provisória, confirme o pedido até o fim do expediente bancário ao público do segundo dia útil seguinte ao registro. Sem a confirmação, o banco considera o pedido inexistente.
+
+Mesmo com a sustação confirmada e a conta encerrada, a discussão sobre o serviço continua. O fornecedor pode tentar cobrar a dívida original se demonstrar que ela existe e ficou sem pagamento.
+
+Já o cheque da assistência pode ter passado para outra pessoa. Antes de substituir o pagamento por transferência, confirme quem está com o título e quem tem direito de receber. Na troca, recupere o original e peça recibo que identifique a dívida quitada. Se o cheque tiver sido perdido, esclareça a situação antes de pagar de outra forma.
+
+## Como formalizar o pedido de encerramento?
+
+Use um canal que o banco ofereça para essa finalidade e guarde o protocolo em nome da empresa. Se a gráfica pediu a abertura pelo aplicativo e esse canal ainda está disponível, deve poder usá-lo para solicitar o encerramento. A resolução exclui o pedido por telefonia de voz.
+
+Indique o destino do saldo e pergunte como pagar compromissos pendentes e quais serviços continuarão ativos. O banco deve informar o prazo para as providências de encerramento, limitado a 30 dias corridos desde a comunicação da intenção de fechar a conta.
+
+Ao fim desse prazo, procure a confirmação da data de encerramento ou a comunicação do que impediu a conclusão. A simples passagem dos 30 dias não comprova que a conta foi fechada.
+
+## Continue a leitura
+
+- A prestação pode cair no débito automático depois que chegou o boleto? (https://rumosadv.com.br/artigos/conta-pj-encerrada-parcela-debito-automatico/)
+- Receber por outras lojas pode levar ao encerramento da conta? (https://rumosadv.com.br/artigos/conta-pj-recebimentos-outras-lojas-encerramento/)
+- Guia completo sobre o encerramento da conta PJ (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/)
+
+## Fontes para consulta
+
+- Resolução CMN 4.753/2019, arts. 3º e 5º, inclusive §§ 1º e 2º (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+- Lei do Cheque, arts. 35, 36 e 62 (https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7357-2-setembro-1985-356973-normaatualizada-pl.html)
+- Banco Central, sustação ou revogação de cheque e confirmação do pedido provisório (https://www.bcb.gov.br/meubc/faqs/p/sustacao-ou-revogacao-de-cheque)
+- Código Civil, arts. 319 a 321 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -13626,6 +15268,369 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 
 ---
 
+URL: https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/
+Atualizado em: 2026-12-17
+Resumo: Confira a data da solicitação, o envio dos documentos e a situação da transferência antes de calcular o prazo de pagamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Saques da Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+# A Hotmart pediu documentos no dia do saque. Preciso esperar 30 dias para receber?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Você pode enviar os documentos assim que confirmar o pedido e o canal de envio. Os 30 dias para corrigir o cadastro contam da notificação. Esse prazo não indica quando a Hotmart vai concluir a análise ou depositar o dinheiro.
+
+Imagine que uma produtora de cursos precise pagar os professores hoje. O painel mostra R$ 12 mil disponíveis. Ao tentar sacar, a administradora recebe um pedido de comprovação da titularidade bancária. A tela fecha sem mostrar o número do saque.
+
+A primeira pergunta ao suporte é se chegou a existir uma ordem de transferência. Se o pedido parou antes da confirmação, pergunte se será preciso refazê-lo após a validação. Se houver um número de transação, consulte o andamento antes de repetir a operação.
+
+## Por que verificar uma conta já aprovada?
+
+A Política Geral de Pagamentos permite à Hotmart pedir nova confirmação de dados, inclusive antes de autorizar um resgate. Entre os documentos previstos estão comprovantes de titularidade da conta bancária e extratos.
+
+Abra a plataforma pelo acesso habitual e confirme a solicitação no painel ou na Central de Ajuda. Veja se o aviso identifica um problema no cadastro da empresa ou pede informações de uma venda específica.
+
+## De quando se contam os 30 dias?
+
+Para o cadastro, procure a primeira notificação. Ela pode ter chegado antes da tentativa de saque. Pelo item 13.1 da política, a Hotmart pode bloquear saques e suspender o acesso aos links de venda se o usuário deixar de fazer os ajustes em 30 dias.
+
+A plataforma também prevê bloqueios preventivos a qualquer momento em situações como a falta de informações sobre uma transação. Por isso, um saque pode ficar indisponível antes do fim dos 30 dias.
+
+Há ainda um prazo para cada venda ficar disponível. O item 12.1 prevê, como padrão, 30 dias a partir da confirmação de aprovação recebida pela Hotmart. Criadores e coprodutores podem ter outro prazo acordado. Confira o detalhamento das vendas se o valor disponível estiver abaixo do total.
+
+## Como responder sem perder o histórico
+
+Confira quem pode representar a empresa. Se o extrato expõe dados pessoais de terceiros, pergunte qual período a plataforma precisa analisar e se aceita outro comprovante. Envie pelo canal confirmado e guarde o original, o aviso e o protocolo de entrega.
+
+A pessoa física pode pedir a correção dos próprios dados inexatos. A validação da conta empresarial pode exigir outras providências. Se o cadastro já aparece regular e o saque continua bloqueado, peça ao suporte que identifique a restrição restante, a quantia afetada e a próxima etapa.
+
+## Continue a leitura
+
+- Qual prazo vale para o saldo retido na Hotmart? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
+- A conta bancária fechou. Para onde vai o último pagamento? (https://rumosadv.com.br/artigos/hotmart-ultimo-repasse-conta-bancaria-encerrada/)
+- Guia completo sobre o saque e o saldo final na Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 2.2, 6.1.2, 12.1 e 13.1 a 13.4 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Código Civil, art. 47 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Lei Geral de Proteção de Dados Pessoais, arts. 6º, III, 18, III, e 46 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-encerramento-saldo-abaixo-minimo/
+Atualizado em: 2026-12-17
+Resumo: Confira o tipo de conta, o saldo disponível e as condições para pedir o valor residual antes do encerramento da Hotmart.
+
+Artigos (https://rumosadv.com.br/artigos/) · Saques da Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+# A Hotmart vai encerrar a conta e meu saldo ficou abaixo do saque mínimo. Perco o dinheiro?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+O botão de saque bloqueado, por si só, não elimina o saldo disponível. Se a Hotmart vai encerrar sua conta de pagamento em reais no Brasil, peça o procedimento para retirar o valor restante, mesmo que o saque comum tenha sido recusado.
+
+Imagine um afiliado que recebeu o aviso de encerramento e tentou sacar tudo no mesmo dia. Faltou R$ 1 para atingir a soma do saque mínimo com a tarifa. O painel recusou o pedido. O que ele pode fazer antes de perder o acesso?
+
+## Guarde o aviso e a tela da recusa
+
+A regra do saque comum exige saldo para cobrir o valor mínimo e a tarifa da operação. Registre os dois valores exibidos no dia da tentativa. Veja também se a tela mostra dinheiro disponível ou se inclui vendas em liquidação, contestações e valores retidos.
+
+Para a conta de pagamento brasileira, a política da Hotmart prevê aviso de encerramento com pelo menos sete dias de antecedência. A comunicação deve indicar o motivo, o saldo e, quando houver valores, os prazos e procedimentos para a retirada.
+
+O item 6.4 menciona expressamente o criador e o coprodutor ao tratar da retirada nesse intervalo. Se você é afiliado e não recebeu instruções claras, leve a dúvida à Central de Atendimento assim que receber o aviso. Passado o prazo indicado, a orientação de pedir o dinheiro diretamente à central inclui também o afiliado.
+
+## Quem mantém a conta de pagamento?
+
+A política identifica a LaunchPad Sociedade de Crédito S.A. como a instituição que mantém a conta de pagamento pré-paga para as transações em reais entre usuários com domicílio declarado no Brasil. Confira o nome da instituição e o titular nos seus documentos.
+
+A Resolução BCB 96/2021 prevê, no encerramento, a transferência do saldo remanescente para conta indicada pelo titular ou, à escolha dele, a disponibilização dos recursos para retirada posterior em espécie. Se a conta pré-paga fechar com saldo disponível, a instituição deve manter controle individualizado até liquidar a obrigação.
+
+## E se o atendimento repetir o valor mínimo?
+
+No exemplo do afiliado, vale enviar o aviso e a imagem da recusa no mesmo chamado. Pergunte à instituição quanto está disponível, se pretende descontar alguma tarifa, qual a base do desconto e por qual meio o valor líquido será entregue. Guarde o protocolo.
+
+Confira também se o aviso encerra o contrato da plataforma e menciona retenção por determinadas vendas. Nesse caso, peça o cálculo dessas retenções separado da quantia livre para retirada.
+
+## Continue a leitura
+
+- A conta bancária fechou. Para onde vai o último pagamento? (https://rumosadv.com.br/artigos/hotmart-ultimo-repasse-conta-bancaria-encerrada/)
+- Qual prazo vale para o saldo retido na Hotmart? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
+- Guia completo sobre o saque e o saldo final na Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 1.1, 6.1 a 6.4, 6.9, 6.10 e 12.1 a 12.1.3 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Banco Central, Resolução BCB 96/2021, arts. 12, II, e 15 (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=96&tipo=Resolu%C3%A7%C3%A3o+BCB)
+- Hotmart, Termos Gerais de Uso de 21/09/2026, itens 11.4.4 e 11.4.6 a 11.4.7 (https://hotmart.com/pt-br/legal/termos-de-uso)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/
+Atualizado em: 2026-12-17
+Resumo: Identifique a data de cada transação e o motivo informado pela plataforma para entender as referências a 30 e a 180 dias.
+
+Artigos (https://rumosadv.com.br/artigos/) · Saques da Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+# A Hotmart encerrou a conta. O saldo sai em 30 dias ou pode ficar retido por 180?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Os termos da Hotmart preveem até 30 dias a partir do pedido de transferência no fim do contrato. Se houver retenção, o limite de 180 dias vale em certas condições para pagamentos processados no Brasil e conta do último pagamento processado pela plataforma.
+
+Imagine que a última venda de um curso tenha ocorrido em 2 de março. No dia 18, a Hotmart processou a mensalidade de um aluno antigo. No dia 20, a empresa pediu a transferência do saldo. Qual dessas datas o financeiro deve marcar no calendário?
+
+## O que terminou?
+
+Comece pelo aviso. Uma suspensão preventiva pode impedir saques enquanto a plataforma examina a situação. Nesse caso, o contrato pode continuar em vigor.
+
+Se o aviso trata do encerramento da conta de pagamento brasileira, a Política Geral de Pagamentos prevê comunicação com pelo menos sete dias de antecedência. Procure o motivo, o saldo e, se houver dinheiro, as instruções e o prazo para retirada. Se o prazo passou, a política orienta pedir os valores à Central de Atendimento.
+
+Já a transferência em até 30 dias está nos Termos Gerais de Uso, entre os efeitos do encerramento do contrato da plataforma pela Hotmart. Guarde o comprovante da solicitação. O e-mail que anuncia o encerramento, sozinho, deixa em aberto se houve pedido de transferência.
+
+## A venda do dia 2 ou a mensalidade do dia 18?
+
+Os termos permitem à Hotmart continuar processando cobranças de assinaturas. No exemplo, se a mensalidade do dia 18 foi o último pagamento processado, essa é a referência para a retenção. O protocolo do dia 20 marca o pedido de transferência. Somar 30 dias aos 180 pode levar a uma previsão errada.
+
+A cláusula dos 180 dias se aplica a transações processadas no Brasil quando o encerramento não envolve indícios de crime, fraude ou violação grave dos termos e políticas. Para pagamentos processados fora do país, os termos admitem retenção mais longa, mesmo se o produtor está no Brasil.
+
+## Quanto está livre hoje?
+
+A Hotmart prevê retenções para cobrir, entre outros valores, obrigações com compradores e despesas pelas quais o produtor, coprodutor ou afiliado responda. Peça ao suporte que separe o saldo disponível, as vendas em liquidação, os reembolsos, as contestações e o valor retido.
+
+Se a resposta mencionar apenas os 180 dias, peça a identificação do último pagamento considerado, o local de processamento, o motivo da retenção e o cálculo de cada parcela. Confira a versão do contrato aplicável à conta e a data prevista para liberar a parte disponível.
+
+## Continue a leitura
+
+- A Hotmart pediu documentos no dia do saque. Quando recebo? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
+- Como conferir o repasse sem acesso ao extrato da Hotmart? (https://rumosadv.com.br/artigos/hotmart-sem-acesso-extrato-ultimo-repasse/)
+- O saldo ficou abaixo do mínimo de saque. Perco o dinheiro? (https://rumosadv.com.br/artigos/hotmart-encerramento-saldo-abaixo-minimo/)
+- Guia completo sobre o saque e o saldo final na Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+## Fontes para consulta
+
+- Hotmart, Termos Gerais de Uso de 21/09/2026, itens 10.2 e 11.4.3 a 11.4.7 (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 6.3, 6.4, 6.10 e 12.1 a 12.1.2 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/
+Atualizado em: 2026-12-17
+Resumo: Identifique o motivo da retenção, acompanhe o último pagamento e recupere os registros que faltam para conferir o saldo da Hotmart.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Saques da Hotmart
+
+# A Hotmart bloqueou o saque ou fechou a conta. Como conferir o saldo final?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Localize o último pagamento processado, o pedido de saque e o aviso recebido da Hotmart. Confira se a plataforma pediu documentos, reteve parte do saldo ou já enviou o dinheiro ao banco. Cada situação pede uma providência diferente.
+
+Você abre o painel para pagar a equipe que trabalhou no lançamento do curso. O saldo aparece, mas o saque parou. Antes de prometer uma data à equipe, veja se existe uma transferência em andamento ou se a plataforma espera uma resposta sua.
+
+## O pedido de saque parou
+
+A Hotmart pediu documentos no dia do saque. Quando recebo? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/) Identifique qual documento falta e guarde o comprovante de envio pelo canal da plataforma.
+
+Qual prazo vale para o saldo retido na Hotmart? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/) Compare a data do pedido de transferência e a do último pagamento processado. Veja a qual delas se refere o aviso que você recebeu.
+
+## A conta vai fechar
+
+O saldo ficou abaixo do mínimo de saque. Perco o dinheiro? (https://rumosadv.com.br/artigos/hotmart-encerramento-saldo-abaixo-minimo/) Se o botão de saque ficou indisponível, peça orientação sobre o saldo residual.
+
+A conta bancária fechou. Para onde vai o último pagamento? (https://rumosadv.com.br/artigos/hotmart-ultimo-repasse-conta-bancaria-encerrada/) Confira se houve envio ao banco antigo antes de indicar outra conta para o pagamento.
+
+## A conta final não bateu
+
+Como conferir o repasse sem acesso ao extrato da Hotmart? (https://rumosadv.com.br/artigos/hotmart-sem-acesso-extrato-ultimo-repasse/) Reconstrua o período que falta com os registros das vendas e os créditos bancários.
+
+Antecipei a venda e o aluno contestou a compra. Quem me cobra? (https://rumosadv.com.br/artigos/hotmart-venda-antecipada-aluno-contestou/) Se uma venda antecipada voltou como cobrança, confira quem antecipou o valor e qual operação o aluno contestou.
+
+Se a equipe do curso inclui afiliados ou coprodutores, identifique a participação de cada um antes de comparar o valor pago pelos alunos com o saldo da sua conta. Guarde os registros disponíveis enquanto ainda consegue entrar no painel.
+
+Se o banco encerrou a conta de destino, veja também como organizar os outros pagamentos da empresa (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/).
+Veja também as orientações da Rumos sobre dinheiro retido em contas e plataformas (https://rumosadv.com.br/dinheiro-retido/).
+
+## Fontes para consulta
+
+- Hotmart, termos de uso (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Hotmart, políticas de pagamento (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-sem-acesso-extrato-ultimo-repasse/
+Atualizado em: 2026-12-17
+Resumo: Organize os comprovantes disponíveis e peça à plataforma os registros que explicam o saldo final, os descontos e o que falta pagar.
+
+Artigos (https://rumosadv.com.br/artigos/) · Saques da Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+# A Hotmart encerrou a conta antes de eu baixar o extrato. Como conferir o último repasse?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Compare o último relatório salvo com o aviso de encerramento e peça à Hotmart os lançamentos do período que ficou sem extrato. Você pode solicitar esse detalhamento mesmo sem pedir a reativação do painel.
+
+Imagine que uma escola salvou na sexta-feira um relatório com saldo de R$ 5.000. Na segunda, o aviso de encerramento indica R$ 3.800. A exportação já não funciona. No banco, nenhum repasse aparece entre as duas datas.
+
+## De onde saíram os R$ 1.200?
+
+Antes de cobrar a diferença, veja o título da coluna de sexta. Era o saldo total ou o disponível para saque? Se um dos valores inclui uma reserva e o outro a exclui, a comparação muda.
+
+Procure as confirmações de vendas, reembolsos, tarifas e pedidos de saque. Confira a data em que cada venda ficou disponível. Uma nova matrícula no domingo, por exemplo, pode aparecer no relatório de vendas enquanto o dinheiro ainda aguarda liberação.
+
+## Como pedir os lançamentos sem o painel
+
+A Política Geral de Pagamentos prevê demonstrativos eletrônicos pela plataforma. Já os Termos Gerais de Uso afastam o direito contratual à restauração da conta quando a Hotmart encerra o contrato. Identifique no aviso se houve também encerramento da conta de pagamento brasileira. Nesse caso, procure o motivo, o saldo e as instruções de retirada.
+
+No exemplo da escola, o financeiro pode identificar a conta, substituir os dias da semana pelas datas exatas e enviar ao suporte um pedido como este.
+
+“Na sexta-feira, o painel mostrava R$ 5.000. O aviso de segunda informa R$ 3.800. Poderiam detalhar o saldo inicial e final, os créditos e débitos por transação e as reservas em aberto nesse intervalo? Se houve transferência, precisamos da data e da referência bancária.”
+
+Anexe o relatório e a comunicação de encerramento. Se houver dinheiro disponível, siga também as instruções de retirada. Passado o prazo do aviso da conta de pagamento, a política orienta solicitar os valores à Central de Atendimento. Guarde os protocolos.
+
+## E se a resposta trouxer só o total?
+
+Um extrato que a empresa já consultava e a explicação de como outra parte administrou os recursos são pedidos diferentes. Se a discussão chegar à Justiça, essa diferença ajuda a escolher o caminho.
+
+Para pedir a exibição de documentos, descreva os registros, os fatos que eles esclareceriam e os indícios de que existem e estão com a outra parte. Para exigir contas, é preciso explicar a origem desse dever, detalhar a necessidade das contas e juntar os comprovantes disponíveis. A falha na exportação, sozinha, deixa essas questões em aberto.
+
+## Continue a leitura
+
+- A conta bancária fechou. Para onde vai o último pagamento? (https://rumosadv.com.br/artigos/hotmart-ultimo-repasse-conta-bancaria-encerrada/)
+- Antecipei a venda e o aluno contestou a compra. Quem me cobra? (https://rumosadv.com.br/artigos/hotmart-venda-antecipada-aluno-contestou/)
+- Qual prazo vale para o saldo retido na Hotmart? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
+- Guia completo sobre o saque e o saldo final na Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+## Fontes para consulta
+
+- Hotmart, Termos Gerais de Uso de 21/09/2026, itens 11.4.1, 11.4.4, 11.4.6 e 11.4.7 (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 6.3 a 6.5, 6.13 e 12.1 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Código de Processo Civil, arts. 396, 397, 550 e 551 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-ultimo-repasse-conta-bancaria-encerrada/
+Atualizado em: 2026-12-17
+Resumo: Descubra se a transferência saiu, se houve devolução e como pedir à Hotmart que confirme os dados da nova conta bancária.
+
+Artigos (https://rumosadv.com.br/artigos/) · Saques da Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+# A Hotmart encerrou minha conta e a conta bancária cadastrada já fechou. Como pedir o último pagamento?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Peça à Central de Atendimento da Hotmart a referência da última transferência e o procedimento para validar outra conta da mesma empresa. Se o dinheiro já saiu, confirme com o banco se ele foi creditado ou devolvido antes de pedir novo envio.
+
+Considere uma empresa brasileira ainda ativa, com o mesmo CNPJ e domicílio. Na terça-feira, ela pediu ao banco o encerramento da conta corrente. Na quinta, recebeu o aviso de fim do contrato com a Hotmart e solicitou o saldo. Na sexta, o banco confirmou o fechamento. No recibo do saque aparecem os últimos dígitos da conta antiga.
+
+## Qual das duas contas fechou primeiro?
+
+Procure a data efetiva de encerramento no aviso do banco. Compare o extrato final com a data, o valor e a referência da ordem que a Hotmart informar. A data do pedido de saque pode ser anterior à do envio do dinheiro.
+
+Se a Hotmart ainda não enviou o valor, pergunte como cadastrar a nova conta e se vale o pedido original. Se o banco devolveu o dinheiro, peça a identificação da devolução e confira onde a plataforma registrou o crédito antes de confirmar o novo destino.
+
+Se o dinheiro entrou antes do fechamento, confira com o banco o destino que a empresa indicou para o saldo final. O repasse do curso pode ter saído junto com o restante do dinheiro, numa única transferência.
+
+## Posso indicar a conta do sócio?
+
+Para o cadastro brasileiro, os termos da Hotmart exigem conta corrente da própria titular e no mesmo domicílio. A conta pessoal de um sócio não atende a essa condição. Se a Hotmart encerrou o contrato da plataforma, os termos também vedam abrir outra conta na plataforma ou usar o acesso de outra pessoa.
+
+Separe um comprovante da nova conta da empresa e confirme o canal seguro para apresentá-lo. Se passou o prazo de retirada indicado no aviso de encerramento da conta de pagamento, a política orienta pedir os valores diretamente à Central de Atendimento.
+
+## Qual protocolo guardar?
+
+Guarde tanto o da transferência inicial quanto o da correção bancária. No encerramento contratual pela Hotmart, os termos preveem até 30 dias a partir do pedido de transferência e regras próprias para retenções. Peça à plataforma que informe qual solicitação reconheceu, a data considerada e se ainda existe alguma restrição ao pagamento.
+
+Se a empresa também encerrou as atividades ou mudou de domicílio, confira a titularidade do crédito e as condições aplicáveis antes de indicar a nova conta.
+
+## Continue a leitura
+
+- Como conferir o repasse sem acesso ao extrato da Hotmart? (https://rumosadv.com.br/artigos/hotmart-sem-acesso-extrato-ultimo-repasse/)
+- O saldo ficou abaixo do mínimo de saque. Perco o dinheiro? (https://rumosadv.com.br/artigos/hotmart-encerramento-saldo-abaixo-minimo/)
+- A Hotmart pediu documentos no dia do saque. Quando recebo? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
+- Guia completo sobre o saque e o saldo final na Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+## Fontes para consulta
+
+- Hotmart, Termos Gerais de Uso de 21/09/2026, itens 2.8, 11.4.1, 11.4.4, 11.4.6 e 11.4.7 (https://hotmart.com/pt-br/legal/termos-de-uso)
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 6.1.2, 6.3, 6.4 e 12.2 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Resolução CMN 4.753/2019, art. 5º, II e V, sobre o encerramento da conta de depósitos (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hotmart-venda-antecipada-aluno-contestou/
+Atualizado em: 2026-12-17
+Resumo: Localize o contrato de antecipação e identifique a venda, o desconto e a empresa que passou a cobrar o valor contestado.
+
+Artigos (https://rumosadv.com.br/artigos/) · Saques da Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+# Antecipei a venda na Hotmart e o aluno contestou a compra. Quem pode me cobrar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+A cobrança pode partir da Hotmart, de quem adquiriu o crédito ou de quem adiantou o dinheiro. Peça o termo de antecipação, a identificação do credor e o cálculo das parcelas afetadas antes de fazer uma transferência.
+
+Suponha que a escola veja um desconto no extrato e receba, no mesmo dia, um pedido de devolução por transferência. Os dois lançamentos têm o código da mesma matrícula. A pergunta para o financeiro é quanto o desconto já cobriu e quem ainda tem direito a receber.
+
+## Como a escola recebeu antes do prazo?
+
+Para vendas parceladas no cartão, em reais, entre usuários com domicílio declarado no Brasil, a Política Geral de Pagamentos da Hotmart prevê diferentes formas de antecipação. Entre elas estão o pré-pagamento, a cessão do crédito e o pagamento com sub-rogação. Procure no termo qual delas valeu para a venda contestada.
+
+Na cessão, o produtor transfere o direito de receber as parcelas a outro titular. A política prevê que, em situações como estorno, contestação ou cancelamento, o criador e o coprodutor podem ter de reembolsar a Hotmart, o adquirente do crédito ou ambos, conforme a operação.
+
+Se a cobrança trouxer a expressão “preço de resolução”, peça que identifiquem a hipótese de desfazimento da cessão prevista no contrato e o valor que o adquirente deixou de receber. Para uma cessão ao fundo Hotfund, confira também o Apêndice I indicado pela política.
+
+No pagamento com sub-rogação, a LaunchPad ou outro terceiro indicado paga o produtor e assume o crédito que ele tinha perante a Hotmart. A política menciona a própria Hotmart, a LaunchPad e o terceiro indicado entre os possíveis destinatários do reembolso.
+
+## O que acontece com as parcelas já pagas?
+
+Imagine um curso vendido em oito vezes no cartão. A escola recebeu as oito parcelas antecipadamente por sub-rogação. As três primeiras já foram liquidadas quando o aluno contestou a compra. Nesse exemplo, a contestação impede o pagamento apenas das cinco seguintes.
+
+Para essa modalidade, o item 11.8.1.5 prevê reembolso proporcional às parcelas que deixarão de ser pagas em razão da contestação ou do cancelamento. Confira o valor líquido recebido na antecipação, as cinco parcelas atingidas e os descontos já lançados.
+
+Se a conta continuar sem fechar, informe os códigos do desconto e da cobrança pelo canal oficial. Peça o saldo atualizado, a identificação do beneficiário e a confirmação de como a escola deve fazer a devolução.
+
+## Continue a leitura
+
+- Como conferir o repasse sem acesso ao extrato da Hotmart? (https://rumosadv.com.br/artigos/hotmart-sem-acesso-extrato-ultimo-repasse/)
+- Qual prazo vale para o saldo retido na Hotmart? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
+- Guia completo sobre o saque e o saldo final na Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
+
+## Fontes para consulta
+
+- Hotmart, Política Geral de Pagamentos de 21/09/2026, itens 11.2.1 a 11.8.1.5, em especial 11.5.1.6 e 11.8.1.5 (https://hotmart.com/pt-br/legal/politicas-de-pagamento)
+- Código Civil, arts. 295, 296, 347, I, e 349 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/ifood-entrega-propria-pedido-cancelado-sem-contestacao/
 Atualizado em: 2026-12-15
 Resumo: Veja como verificar se o iFood validou o código na entrega própria e distinguir a devolução da comissão do pagamento da refeição.
@@ -15302,6 +17307,58 @@ Conteúdo informativo. A análise depende dos documentos e das circunstâncias d
 
 ---
 
+URL: https://rumosadv.com.br/artigos/limite-credito-garantia-vendas-cartao/
+Atualizado em: 2026-12-17
+Resumo: Identifique a modalidade do crédito e veja como conferir a garantia quando a empresa usou só uma parte do limite contratado.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas da maquininha (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+# Uso R$ 30 mil de um limite de R$ 100 mil. Quanto das vendas no cartão pode ficar em garantia?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Em regra, o teto para manter em garantia as vendas já feitas é o saldo para quitar a dívida na data. Se o banco não puder cancelar o limite por conta própria a qualquer momento e sem condições, o teto pode chegar aos R$ 100 mil concedidos.
+
+Imagine uma loja de roupas que usa R$ 30 mil no primeiro pedido da coleção. A dona quer guardar o restante do limite para repor os tamanhos mais vendidos. Para pagar a folha, conta com as parcelas de cartão das vendas do mês passado.
+
+Antes de assinar, vale pedir ao banco uma simulação que mostre quanto dessas parcelas ficará livre e quanto a loja ainda poderá sacar se pedir a liberação da garantia.
+
+## O que procurar na cláusula de cancelamento?
+
+Veja em que situações o banco pode cancelar o limite sem a concordância da loja. A regra especial da Resolução CMN 4.734 vale para a linha que o banco não pode cancelar de forma incondicional e unilateral. Confira também o valor que o contrato permite manter em garantia durante a operação.
+
+O teto se refere às vendas já realizadas e ainda por receber, chamadas de recebíveis constituídos. O saldo devedor é o valor necessário para quitar toda a operação na data da consulta. Ele pode ser diferente dos R$ 30 mil que a loja sacou.
+
+## Quanto a loja pode pedir de volta?
+
+Suponha que a linha siga a regra especial, o banco mantenha R$ 100 mil em vendas já feitas como garantia e o saldo para quitação seja exatamente R$ 30 mil. A loja pode pedir a retirada da garantia sobre os R$ 70 mil que excedem o saldo.
+
+Se a loja pedir diretamente ao banco beneficiário, ele tem até um dia útil após a solicitação para providenciar a baixa desse excesso. O prazo é de até dois dias úteis se a loja autorizar o pedido por meio da credenciadora ou subcredenciadora responsável ou do sistema em que os recebíveis estão registrados.
+
+Guarde o protocolo. Se o vencimento de uma parcela é no mês que vem, a baixa de hoje deixa a venda livre dessa garantia. O pagamento continua previsto para o mês que vem.
+
+## E quando chegar a hora de repor a coleção?
+
+Peça ao banco que confirme por escrito quanto crédito continuará disponível depois da baixa e se será necessário oferecer nova garantia para usar o limite outra vez.
+
+Se a loja vende em seis parcelas e pretende encerrar a linha em três meses, confira também quais vendas futuras o contrato alcança. A norma exige compatibilidade entre os prazos e valores da garantia e os da operação de crédito.
+
+## Continue a leitura
+
+- Preciso esperar o fim do mês para discutir o excesso? (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-conferencia-mensal/)
+- Antecipei as vendas. Quanto tempo o banco pode segurar o valor? (https://rumosadv.com.br/artigos/antecipacao-cartao-banco-reteve-dinheiro/)
+- Guia completo sobre as vendas da maquininha em garantia (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+## Fontes para consulta
+
+- Banco Central, Resolução CMN 4.734/2019, arts. 1º, 2º, 4º, II e § 2º, e 6º, II e § 1º, sobre limites de crédito e liberação do excedente (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/linkedin-pagina-empresa-sem-superadministrador/
 Atualizado em: 2026-12-13
 Resumo: Como distinguir o perfil pessoal do ex-funcionário da administração da Página institucional.
@@ -15639,6 +17696,112 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/maquininha-contestacao-trava-prazo-resposta/
+Atualizado em: 2026-12-17
+Resumo: Saiba o que cobrar após contestar o registro da garantia e como verificar se a resposta do banco resolveu a retenção de vendas.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas da maquininha (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+# Contestei a trava na maquininha. O banco tem três dias para liberar as vendas?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Não. O banco tem até três dias úteis para tratar e responder à contestação. O prazo começa quando ele recebe do sistema de registro a demanda sobre sua operação com recebíveis de cartão. A resposta pode explicar por que a garantia continua ativa.
+
+Uma mensagem ao gerente e uma contestação registrada no canal da maquininha podem ter datas diferentes. Para saber se o prazo começou, descubra quando o sistema de registro encaminhou a contestação e quando o banco a recebeu.
+
+## Onde localizar o pedido?
+
+No aplicativo ou site da credenciadora, abra a agenda de recebíveis, onde aparecem as vendas de cartão que a empresa ainda vai receber. Localize o contrato que compromete as parcelas e procure o canal de contestação dos efeitos desse contrato.
+
+Se você já contestou, guarde o protocolo. Peça a identificação do sistema de registro, do destinatário e a confirmação da data de recebimento pelo banco. Se ainda vai contestar, identifique o contrato e as parcelas e anexe os comprovantes que mostram por que aquele vínculo precisa ser revisto.
+
+## Qual é o prazo de cinco dias úteis?
+
+O procedimento do sistema de registro deve prever até cinco dias úteis para atender às contestações dos seus participantes. Já o prazo de três dias úteis do banco se refere às demandas sobre as próprias operações que o sistema lhe encaminha.
+
+Somar os dois prazos não permite calcular quando a venda cairá na conta.
+
+## O banco confirmou a quitação. Quando a garantia sai da agenda?
+
+Imagine que a loja receba hoje uma resposta confirmando que o empréstimo está quitado. Antes de começar uma nova contagem, confira a data em que a empresa cumpriu todas as obrigações daquela operação.
+
+No crédito bancário garantido por recebíveis de cartão abrangido pela Resolução CMN 4.734, o banco beneficiário tem até dois dias úteis após esse cumprimento para providenciar a baixa da garantia restante. O prazo pode até ter terminado antes de chegar a resposta.
+
+Se a garantia ainda aparece, peça a data da ordem de baixa e o retorno do sistema de registro. Se a parcela já venceu, confira também o comprovante do repasse para saber quem recebeu o dinheiro.
+
+## Continue a leitura
+
+- Preciso esperar o fim do mês para discutir o excesso? (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-conferencia-mensal/)
+- Quitei o empréstimo. Como liberar as vendas da maquininha? (https://rumosadv.com.br/artigos/emprestimo-quitado-vendas-maquininha-presas/)
+- Posso cobrar os juros do empréstimo que precisei tomar? (https://rumosadv.com.br/artigos/demora-liberacao-vendas-custo-credito/)
+- Guia completo sobre as vendas da maquininha em garantia (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+## Fontes para consulta
+
+- Banco Central, Resolução CMN 4.734/2019, arts. 1º, 5º, 6º, I, e 7º-C, sobre baixa da garantia e resposta do banco (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
+- Banco Central, Resolução BCB 264/2022, arts. 12, 13 e 15, IX e § 7º, sobre o canal e o procedimento de contestação (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=264&tipo=Resolu%C3%A7%C3%A3o+BCB)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/maquininha-garantia-excesso-conferencia-mensal/
+Atualizado em: 2026-12-17
+Resumo: Veja o que a credenciadora confere diariamente e o que cabe ao banco verificar na conciliação dos contratos de crédito.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas da maquininha (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+# O banco só confere a garantia da maquininha no fim do mês. Preciso esperar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Se o banco já encontrou um erro ao comparar os dados do contrato com os do sistema de registro, tem até dois dias úteis a partir da identificação para corrigi-lo. Você também pode contestar a divergência antes da próxima conferência mensal.
+
+Imagine que sua empresa renegociou o capital de giro. Pelo aditivo, só as vendas de uma filial ficaram em garantia. Na tela da maquininha, porém, o mesmo contrato continua comprometendo as vendas de duas filiais.
+
+O gerente diz que a conferência é mensal. Para decidir o que cobrar agora, vale descobrir se o banco já encontrou o erro e se a credenciadora está mostrando os valores certos.
+
+## O que o banco já conferiu?
+
+Pelo menos uma vez por mês, o banco compara os próprios dados com os dos sistemas de registro com que trabalha. Ele confere as autorizações para consultar as agendas de recebíveis de cartão e os contratos que afetam essas agendas. Essa conferência se chama conciliação.
+
+Se o banco reconheceu que encontrou uma inconsistência na conciliação, peça a data da identificação e o registro corrigido. O prazo de dois dias úteis conta dessa data, mesmo que a empresa só tenha reclamado depois. Uma mensagem confirmando que o banco recebeu o pedido ainda deixa em aberto o resultado da conferência.
+
+## O que aparece na maquininha da segunda filial?
+
+A credenciadora tem uma rotina própria. Pelo menos uma vez por dia, ela confere com o sistema de registro o valor das vendas de cartão ainda a receber e quanto os contratos comprometem de cada unidade de recebíveis.
+
+Se essa conferência apontar inconsistências, a credenciadora e o sistema de registro também devem corrigi-las em até dois dias úteis da identificação. Por isso, peça a posição das duas filiais na mesma data e compare com o aditivo.
+
+## Como contestar enquanto isso?
+
+Use o canal eletrônico da credenciadora para contestar o efeito do contrato sobre as vendas. Identifique as filiais pelos respectivos CNPJs, indique a data em que o aditivo passou a valer e mostre quais parcelas continuam vinculadas.
+
+Guarde o protocolo e confirme quando o banco recebeu a contestação enviada pelo sistema de registro. O banco tem até três dias úteis desse recebimento para tratar e responder à demanda sobre sua operação.
+
+Depois da correção, confira o repasse seguinte. Se alguma venda já foi paga em outra conta, peça o comprovante de destino para apurar a diferença.
+
+## Continue a leitura
+
+- Usei R$ 30 mil do limite de R$ 100 mil. Quanto pode ficar preso? (https://rumosadv.com.br/artigos/limite-credito-garantia-vendas-cartao/)
+- Antecipei as vendas. Quanto tempo o banco pode segurar o valor? (https://rumosadv.com.br/artigos/antecipacao-cartao-banco-reteve-dinheiro/)
+- O prazo para responder à contestação é o mesmo para liberar o dinheiro? (https://rumosadv.com.br/artigos/maquininha-contestacao-trava-prazo-resposta/)
+- Guia completo sobre as vendas da maquininha em garantia (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+## Fontes para consulta
+
+- Banco Central, Resolução CMN 4.734/2019, arts. 1º, 7º-C e 7º-D, sobre a resposta e a conciliação pelo banco (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
+- Banco Central, Resolução BCB 264/2022, arts. 11 a 13 e 15, IX, sobre a conciliação pela credenciadora e as contestações (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=264&tipo=Resolu%C3%A7%C3%A3o+BCB)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/maquininha-garantia-excesso-recebiveis-apos-amortizacao/
 Atualizado em: 2026-12-16
 Resumo: Aprenda a conferir o teto da garantia depois de uma amortização, calcular o excesso e pedir a liberação das vendas de cartão ao banco.
@@ -15781,6 +17944,57 @@ Para delimitar a análise do contrato e dos repasses (https://rumosadv.com.br/co
 - A garantia continua alta mesmo depois de a empresa pagar parte do capital de giro (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-recebiveis-apos-amortizacao/)
 - O banco usou o limite da empresa para pagar uma parcela atrasada (https://rumosadv.com.br/artigos/banco-usou-limite-conta-pj-parcela-capital-giro/)
 - PagBank bloqueou uma venda ou uma transferência? (https://rumosadv.com.br/artigos/pagbank-saldo-bloqueado-venda-maquininha-ou-transferencia/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/maquininha-vendas-futuras-repasse-atual/
+Atualizado em: 2026-12-17
+Resumo: A data da venda e a data do repasse ajudam a localizar a parcela que ficou presa. Veja o que pedir sobre o pagamento desta semana.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas da maquininha (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+# O banco liberou as vendas de fevereiro. E o repasse desta semana?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Ao liberar o excesso de vendas no cartão dadas em garantia, o banco deve priorizar as parcelas que não usará para abater a dívida e as que vencem mais cedo. Pergunte se o repasse desta semana já estava destinado a pagar o empréstimo.
+
+Imagine uma loja em dezembro, a poucos dias de pagar a folha. O teto da garantia para vendas de cartão já realizadas é de R$ 50 mil, de acordo com o contrato de crédito. A empresa consulta a agenda de recebíveis e encontra R$ 56 mil vinculados a esse contrato.
+
+O banco libera R$ 6 mil que só seriam pagos em fevereiro. A conta volta aos R$ 50 mil previstos, mas os R$ 6 mil que a loja esperava receber na sexta-feira continuam comprometidos.
+
+## Por que o banco escolheu fevereiro?
+
+Peça o cronograma de pagamento do empréstimo e a relação das vendas que o banco pretende usar para reduzir a dívida. Se o repasse de sexta já estava reservado para essa finalidade, a proximidade da data, sozinha, não resolve a questão.
+
+Se nenhuma das duas parcelas serviria para abater a dívida, peça que o banco explique por que liberou a mais distante. O art. 6º, § 3º, da Resolução CMN 4.734 prevê as duas prioridades para a retirada desse excesso. Elas também valem se o sistema de registro fizer a liberação por ordem do banco.
+
+## Quando o excesso deveria ter sido liberado?
+
+No exemplo, os R$ 6 mil excedentes correspondem a 12% do teto de R$ 50 mil. Como o excesso supera 5%, o banco deve providenciar a baixa no mesmo dia em que o verificar. A parcela liberada continua com a data de pagamento original.
+
+Guarde a posição de antes e a de depois. A instituição financeira autorizada a consultar a agenda deve informar os valores comprometidos e os livres para negociação por data de pagamento.
+
+## Qual teto vale para o seu contrato?
+
+Confira o valor máximo que o banco pode manter em garantia e se houve alguma mudança autorizada pelo contrato. Se o máximo inicial era menor que o saldo devedor, a norma permite elevá-lo até esse saldo em caso de inadimplência ou de outra situação prevista no contrato que autorize o aumento.
+
+O exemplo trata de vendas dadas em garantia de crédito bancário. A venda definitiva dos recebíveis e o pedido para liberar parte da garantia de certos limites de crédito seguem regras próprias.
+
+## Continue a leitura
+
+- Quitei o empréstimo. Como liberar as vendas da maquininha? (https://rumosadv.com.br/artigos/emprestimo-quitado-vendas-maquininha-presas/)
+- Antecipei as vendas. Quanto tempo o banco pode segurar o valor? (https://rumosadv.com.br/artigos/antecipacao-cartao-banco-reteve-dinheiro/)
+- O prazo para responder à contestação é o mesmo para liberar o dinheiro? (https://rumosadv.com.br/artigos/maquininha-contestacao-trava-prazo-resposta/)
+- Guia completo sobre as vendas da maquininha em garantia (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/)
+
+## Fontes para consulta
+
+- Banco Central, Resolução CMN 4.734/2019, arts. 1º, 2º, 4º, II e §§ 2º e 3º, 6º, II e III e §§ 2º e 3º, e 7º (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -21855,6 +24069,55 @@ Separe os recibos por mês e marque a data em que a compradora recebeu as chaves
 - Código Civil, arts. 264, 265, 299 e 389 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 - Lei 8.245/1991, arts. 2º e 13 (https://www2.camara.leg.br/legin/fed/lei/1991/lei-8245-18-outubro-1991-322506-normaatualizada-pl.html)
 - TJPR, 17ª Câmara Cível, Agravo de Instrumento 0122613-30.2025.8.16.0000, Maringá, publicação de 25/09/2026 (https://portal.tjpr.jus.br/jurisprudencia/j/4100000035639151/Ac%C3%B3rd%C3%A3o-0122613-30.2025.8.16.0000)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/
+Atualizado em: 2026-12-17
+Resumo: Veja como conferir o contrato, a agenda de recebíveis e o extrato quando o dinheiro das vendas em cartão faz falta no caixa da empresa.
+
+Artigos (https://rumosadv.com.br/artigos/) · Guia · Vendas da maquininha
+
+# O banco segurou as vendas da maquininha. Como descobrir o que falta liberar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+
+Escolha um repasse que deveria ter entrado hoje. Na agenda da maquininha, confira o valor, a data, o destino do dinheiro e o contrato que aparece ligado àquelas vendas. Com esses dados, peça ao banco que explique o valor mantido em garantia.
+
+O fornecedor espera receber na sexta. Na quinta, o gerente confirma que a garantia foi liberada, mas a previsão de depósito continua baixa. Peça que ele indique quais vendas foram liberadas e a partir de que data. A resposta pode mudar a conversa com o fornecedor.
+
+## O que o banco ainda pode segurar?
+
+Quitei o empréstimo. Como liberar as vendas da maquininha? (https://rumosadv.com.br/artigos/emprestimo-quitado-vendas-maquininha-presas/) Localize o contrato quitado entre as operações da loja e confira se ainda há vendas vinculadas a ele.
+
+Usei R$ 30 mil do limite de R$ 100 mil. Quanto pode ficar preso? (https://rumosadv.com.br/artigos/limite-credito-garantia-vendas-cartao/) Se a garantia cobre uma linha de crédito, abra o contrato na parte que descreve o limite e o uso do dinheiro.
+
+Antecipei as vendas. Quanto tempo o banco pode segurar o valor? (https://rumosadv.com.br/artigos/antecipacao-cartao-banco-reteve-dinheiro/) Veja o que muda quando a credenciadora já enviou ao banco o dinheiro da antecipação.
+
+## Quanto vai entrar esta semana?
+
+O banco liberou as vendas futuras. E as desta semana? (https://rumosadv.com.br/artigos/maquininha-vendas-futuras-repasse-atual/) Compare duas parcelas com datas de pagamento diferentes na agenda de recebíveis.
+
+Preciso esperar o fim do mês para discutir o excesso? (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-conferencia-mensal/) Se a conta ficou maior do que o combinado, descubra quem tem os dados necessários para conferir a diferença.
+
+## Já pedi a correção e o dinheiro continua preso
+
+O prazo para responder à contestação é o mesmo para liberar o dinheiro? (https://rumosadv.com.br/artigos/maquininha-contestacao-trava-prazo-resposta/) Confira quando a contestação chegou ao banco e o que ele respondeu sobre a operação.
+
+Posso cobrar os juros do empréstimo que precisei tomar? (https://rumosadv.com.br/artigos/demora-liberacao-vendas-custo-credito/) Guarde a proposta de financiamento, o custo efetivo e os comprovantes das despesas que venciam naquele período.
+
+Na próxima conversa, leve uma pergunta com valores e datas. “Dos R$ 9 mil previstos para sexta, quais parcelas vão para a conta da loja e qual contrato justifica o restante?” Guarde a resposta junto com a agenda daquele dia.
+
+Se a conta que recebia as vendas foi encerrada, confira também o destino das cobranças da empresa (https://rumosadv.com.br/artigos/conta-pj-encerrada-boletos-cobrancas/).
+Veja também as orientações da Rumos sobre dinheiro retido em contas e plataformas (https://rumosadv.com.br/dinheiro-retido/).
+
+## Fontes para consulta
+
+- Conselho Monetário Nacional, Resolução 4.734 sobre garantias de recebíveis de cartão (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
