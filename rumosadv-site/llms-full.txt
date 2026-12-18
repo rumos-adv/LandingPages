@@ -13849,6 +13849,49 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/asaas-pix-em-analise-repetir/
+Atualizado em: 2026-12-18
+Resumo: Veja como conferir o Pix enviado pelo Asaas e o que fazer quando a primeira ordem continua em análise ou já foi reprovada por segurança.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos da empresa
+
+# Meu Pix pelo Asaas ficou em análise. Se eu mandar de novo, posso pagar duas vezes?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Sim. Se houver saldo para as duas transferências e ambas forem aprovadas, o fornecedor pode receber duas vezes. “Em análise” significa que a verificação de segurança ainda não terminou.
+
+O caminhão está no depósito. O fornecedor só libera a carga quando o dinheiro entrar, e o Pix da empresa aparece em análise. Alguém sugere pagar por outro banco e acertar depois. O problema é que a primeira ordem ainda pode ser concluída.
+
+## Antes de autorizar uma segunda saída
+
+Confira o horário da ordem, o destinatário e o valor. Para o Pix enviado que aparece em análise, o Asaas informa prazo de até 30 minutos em dias úteis, das 8h às 20h, e de até 60 minutos à noite, nos fins de semana e nos feriados. Esses prazos são da verificação de segurança.
+
+Avise o fornecedor e combine quando vão conferir o crédito novamente. Uma mensagem simples ajuda a evitar que outra pessoa do financeiro faça um segundo pagamento.
+
+“O Pix de hoje está em análise. Vamos acompanhar a primeira ordem e confirmar com você assim que houver resultado. Por favor, avise se o crédito entrar nesse intervalo.”
+
+## Quando a situação mudar
+
+Se a transferência for concluída, confira o comprovante e peça a baixa do pedido. Em caso de reprovação por segurança, o Asaas informa que o valor retorna ao saldo e que envia um e-mail com detalhes. Confira o extrato antes de decidir por uma nova tentativa.
+
+Se o prazo passar sem definição, abra atendimento pelo canal oficial e peça a situação da ordem original. Se a empresa já pagou pelos dois bancos, reúna os dois comprovantes e confirme os créditos com o fornecedor antes de combinar a devolução. Guarde o acerto junto à compra.
+
+## Continue a leitura
+
+- O fornecedor mudou de conta na véspera do vencimento. Como confirmar a quem pagar? (https://rumosadv.com.br/artigos/fornecedor-mudou-conta-boleto-pix-confirmar/)
+
+## Fontes para consulta
+
+- Asaas, Pix enviado com status “Em análise” (https://central.ajuda.asaas.com/hc/pt-br/articles/52771423502747-O-que-significa-o-Pix-com-status-Em-an%C3%A1lise)
+- Asaas, reprovação por segurança e novas tentativas (https://central.ajuda.asaas.com/hc/pt-br/articles/35981863171227-Minha-transfer%C3%AAncia-Pix-foi-reprovada-por-seguran%C3%A7a-O-que-isso-significa)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/assembleia-comprar-elevadores-evitar-locacao/
 Atualizado em: 2026-12-17
 Resumo: Registre como e quando os equipamentos passam a pertencer ao condomínio.
@@ -23708,6 +23751,7 @@ Compare o resultado com o contrato. Se a loja só assumiu o risco dos produtos q
 
 ## Continue a leitura
 
+- Se a plataforma processou a venda pelo Pagar.me, veja onde conferir a responsabilidade no split. (https://rumosadv.com.br/artigos/pagarme-split-chargeback-plataforma/)
 - Vendi só um dos produtos. Por que o marketplace descontou de mim toda a compra contestada? (https://rumosadv.com.br/artigos/marketplace-chargeback-toda-compra-um-produto/)
 - Um funcionário retirou a compra de duas lojas com um código só. Quem responde ao chargeback? (https://rumosadv.com.br/artigos/retirada-funcionario-duas-lojas-codigo-chargeback/)
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
@@ -46743,6 +46787,7 @@ Na papelaria, o próximo passo é medir o kit embalado e o caderno avulso separa
 
 ## Continue a leitura
 
+- Dois kits iguais na Shopee e só um ajuste de frete. Como conferir as caixas usadas em cada despacho? (https://rumosadv.com.br/artigos/shopee-frete-kits-iguais/)
 - O frete da loja inteira subiu após um ajuste de peso. Quem confere a cobrança? (https://rumosadv.com.br/artigos/ajuste-peso-frete-loja-inteira-responsavel/)
 - Como evitar que a diferença de frete apareça só quando já é tarde para medir a caixa? (https://rumosadv.com.br/artigos/registrar-peso-embalagem-antes-postagem/)
 - A transportadora reteve minha mercadoria por uma dívida que não reconheço. Como pedir a liberação? (https://rumosadv.com.br/artigos/transportadora-carga-retida-pendencia-financeira-outro-frete/)
@@ -59364,6 +59409,61 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/marketplace-penalidade-indevida-lucros-cessantes/
+Atualizado em: 2026-12-18
+Resumo: Veja como comparar períodos equivalentes, descontar vendas recuperadas, estimar o lucro perdido e documentar custos provocados pela penalidade.
+
+Artigos (https://rumosadv.com.br/artigos/) · Prejuízo da loja
+
+# A penalidade do marketplace era indevida e as vendas caíram. Como calcular o prejuízo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Compare o resultado da loja com o de um período equivalente sem a restrição. Separe as despesas extras do lucro que a loja provavelmente deixou de obter. Para cada valor, guarde os documentos que ligam a perda à penalidade.
+
+Uma loja de brinquedos teve a participação em campanhas suspensa por quatro semanas. Continuou vendendo, mas o faturamento caiu de R$ 40 mil para R$ 26 mil. Depois de rever os comprovantes de despacho, a plataforma retirou a penalidade. A loja agora precisa explicar quanto da queda de R$ 14 mil veio daquela restrição.
+
+## O que teria acontecido sem a penalidade?
+
+Comece pelas datas em que a campanha ficou indisponível e pelo conjunto de produtos que poderiam participar. Salve o aviso, a regra aplicável, o recurso e a decisão. A retirada da penalidade ajuda a contar a história, mas não estabelece o valor da perda.
+
+Use semanas com duração e procura semelhantes. Se as vendas dependem do Dia das Crianças, por exemplo, compare também o período correspondente do ano anterior. Confira se os brinquedos estavam em estoque, se o preço mudou e se o investimento em anúncios continuou parecido.
+
+Compare visitas, pedidos e conversão dos produtos atingidos com os de itens que continuaram nas campanhas. Se a queda ocorreu na loja inteira, investigue o que mais mudou antes de atribuir toda a diferença à penalidade.
+
+## Dos R$ 14 mil de queda ao resultado da loja
+
+Verifique se parte dos pedidos migrou para outro canal. Se dos R$ 14 mil que faltaram no marketplace a loja recuperou R$ 2 mil pelo site próprio, restam R$ 12 mil em vendas a explicar. Isso pressupõe que os R$ 2 mil correspondam às mesmas vendas e que não tenham entrado na comparação inicial.
+
+Suponha que a cada R$ 100 de venda a loja gastasse R$ 80 com mercadoria, tributos sobre a venda, comissão e frete que deixou de pagar. Se os R$ 12 mil restantes forem atribuíveis à restrição, a margem de contribuição perdida seria de R$ 2.400. Esse valor é uma estimativa inicial. Confira as margens por produto e as diferenças de custo nas vendas recuperadas.
+
+## Onde entram as despesas extras?
+
+Se a loja precisou gastar mais para anunciar ou pagar um frete antes subsidiado, registre apenas o acréscimo comprovado. Confira se ele já reduziu a margem usada na conta. Uma despesa lançada duas vezes aumenta artificialmente a perda.
+
+Mantenha separado o saldo que ficou temporariamente retido. Se o dinheiro foi liberado, registre a data e identifique eventual custo financeiro adicional com o respectivo comprovante.
+
+## Como apresentar a conta
+
+Os arts. 402 e 403 do Código Civil distinguem o que se perdeu do que razoavelmente se deixou de lucrar e exigem relação direta e imediata com o descumprimento. É preciso demonstrar também por que a penalidade foi indevida. O cálculo, sozinho, não garante indenização.
+
+Envie à plataforma a linha do tempo, os relatórios originais e uma planilha que mostre como cada parcela foi calculada. Guarde o protocolo e a resposta. Se houver divergência relevante, leve a regra da campanha, o contrato e os dados de vendas para análise jurídica e contábil.
+
+## Continue a leitura
+
+- A Avaliação do Estado da Conta caiu no TikTok Shop e o saque travou. O que fazer? (https://rumosadv.com.br/artigos/tiktok-shop-avaliacao-estado-conta-saque-bloqueado/)
+- Quanto a loja deixou de ganhar com o bloqueio? (https://rumosadv.com.br/ferramentas/prejuizo-conta-bloqueada/)
+
+## Fontes para consulta
+
+- Código Civil, arts. 402 e 403, perdas e danos e efeitos diretos da inexecução (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/marketplace-preco-erp-cancelamento-campanha/
 Atualizado em: 2026-12-17
 Resumo: Recupere o arquivo enviado pelo ERP e compare com o preço que chegou ao comprador.
@@ -64986,6 +65086,48 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/pagarme-split-chargeback-plataforma/
+Atualizado em: 2026-12-18
+Resumo: Entenda onde conferir, no split do Pagar.me, quem assumiu o chargeback e como comparar a autorização original com o contrato da plataforma.
+
+Artigos (https://rumosadv.com.br/artigos/) · Divisão de pagamentos
+
+# A loja recebeu 90% da venda. Por que o chargeback apareceu na conta da plataforma no Pagar.me?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+A divisão da receita não basta para descobrir quem responde pelo chargeback. No split da API V5 do Pagar.me para clientes PSP, procure a opção de responsabilidade de cada recebedor na autorização da venda.
+
+Uma plataforma intermediou uma venda de R$ 1.000. A loja ficou com R$ 900 e a plataforma com R$ 100, antes das tarifas. Quando a compra foi contestada, o financeiro procurou na planilha uma divisão de 90% e 10% para o prejuízo. Falta conferir uma escolha feita quando a venda foi autorizada.
+
+## Qual regra foi enviada naquela transação?
+
+Na documentação do Pagar.me para clientes PSP, a integração identifica cada recebedor e informa como dividir os valores. A opção options.liable indica se aquele recebedor é responsável pela transação em caso de chargeback. Outra opção, options.charge_processing_fee, trata das taxas da transação.
+
+Peça à equipe técnica o registro da autorização original, com os identificadores dos recebedores, os valores ou percentuais e as opções de responsabilidade. A documentação orienta enviar o split na autorização. Uma captura da configuração atual pode mostrar uma regra que só entrou em vigor depois da venda.
+
+Se a plataforma aparece como a única responsável naquela autorização, isso pode explicar por que a contestação chegou a ela mesmo tendo recebido apenas R$ 100. Confira também quanto o titular contestou e se houve alteração posterior na divisão.
+
+## Antes de descontar do lojista
+
+Compare o registro técnico com o lançamento no extrato. Veja se houve uma retenção provisória, um débito efetivo ou outro ajuste. Depois, consulte a versão do contrato comercial vigente na data da venda. O que o processador lançou e o que as empresas combinaram entre si precisam ser conferidos separadamente.
+
+Se os registros divergirem, peça ao suporte a memória do lançamento pelo identificador da transação. Um desconto automático no repasse seguinte pode levar o problema a outro pedido e tornar a conciliação ainda mais difícil.
+
+## Continue a leitura
+
+- PagBank · Uma compra, duas lojas e um chargeback. Como conferir de quem saiu o dinheiro? (https://rumosadv.com.br/artigos/chargeback-compra-duas-lojas-divisao-pagbank/)
+
+## Fontes para consulta
+
+- Pagar.me, API V5, regras de split e responsabilidade por chargeback (https://docs.pagar.me/reference/split-1)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/pagbank-cartao-passado-duas-vezes-completar-preco/
 Atualizado em: 2026-12-17
 Resumo: Demonstre o preço combinado e a finalidade de cada débito.
@@ -65120,6 +65262,7 @@ O limite técnico da consulta não define a prescrição da dívida. Antes de re
 
 ## Continue a leitura
 
+- No Asaas, o Pix ainda está em análise. Há risco de pagar duas vezes se a empresa repetir a ordem? (https://rumosadv.com.br/artigos/asaas-pix-em-analise-repetir/)
 - Posso pedir o número do cartão pelo WhatsApp para localizar um estorno? (https://rumosadv.com.br/artigos/localizar-estorno-whatsapp-sem-numero-cartao/)
 - Onde está a autorização do cartão que não veio no CSV da Shopify? (https://rumosadv.com.br/artigos/shopify-csv-autorizacao-cartao-evento-pagamento/)
 - Cliente PJ não pagou contrato ou nota fiscal: notificação extrajudicial, protesto ou execução? (https://rumosadv.com.br/artigos/cliente-pj-nao-pagou-notificacao-protesto-execucao/)
@@ -78616,6 +78759,55 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/shopee-frete-kits-iguais/
+Atualizado em: 2026-12-18
+Resumo: Compare a embalagem, a etiqueta e o valor de cada remessa. Veja o que guardar antes de alterar o peso ou as dimensões dos kits no anúncio.
+
+Artigos (https://rumosadv.com.br/artigos/) · Frete e expedição
+
+# Vendi dois kits iguais na Shopee e só um teve desconto extra de frete. Mudo o cadastro?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Antes de mudar o cadastro, salve a versão usada na venda e compare os dois pacotes fechados. Mesmo kit e mesma quantidade de peças podem ter pesos e dimensões diferentes depois da embalagem.
+
+A caixa de costume acabou na sexta. Para despachar os últimos pedidos, a equipe usou outra um pouco maior, com mais papel de proteção. Dias depois, o financeiro percebeu um desconto de frete em parte das vendas. Quem confere apenas o código do kit vê dois produtos idênticos.
+
+## O que mudou de uma remessa para a outra?
+
+Separe um pedido com ajuste e outro sem ajuste. Confira a quantidade, o destino, a modalidade de envio e a transportadora de cada um. Compare primeiro o valor estimado e o lançamento final de cada pedido. Só depois coloque os dois resultados lado a lado.
+
+Suponha que, no primeiro pedido, o frete previsto fosse de R$ 18 e o valor final também. No segundo, a previsão era de R$ 23 e a cobrança chegou a R$ 27. O ajuste a explicar é de R$ 4. Dos R$ 9 de diferença entre os dois fretes finais, R$ 5 já apareciam antes da postagem. Procure então outro envio pela mesma modalidade, para o mesmo destino e com a mesma embalagem do segundo pedido.
+
+Nas encomendas nacionais dos Correios, por exemplo, o preço varia conforme peso, dimensões e CEPs de origem e destino, com cálculo que considera o volume. Se o envio foi feito por outro operador, consulte os critérios dele. Uma simulação avulsa dos Correios não demonstra quanto a Shopee poderia descontar daquela venda.
+
+## Refaça a embalagem sem perder a prova original
+
+Procure a etiqueta, o recibo da postagem, o registro de pesagem e as fotos feitas na expedição. O art. 743 do Código Civil inclui peso e quantidade entre os dados que identificam a carga entregue para transporte. Confira se os dados disponíveis pertencem àquela remessa específica.
+
+Monte os kits com as embalagens usadas em cada data. Pese o pacote fechado, meça a caixa e fotografe o resultado. Se for uma reconstrução, identifique a data do teste. A foto de hoje tem valor diferente de uma pesagem feita no despacho original.
+
+## Quando corrigir o anúncio
+
+Se a diferença acompanhar a caixa maior, confira qual embalagem a equipe vai usar daqui em diante e corrija apenas as medidas que deixaram de representar o kit. Se foi uma troca pontual, vale rever primeiro a rotina de expedição.
+
+Se o peso registrado destoar até do pacote mais pesado, encaminhe ao atendimento os números dos pedidos, as etiquetas e as medições. Peça a identificação da remessa, o peso e as dimensões usados no ajuste, a data da conferência e a regra de cobrança aplicada à venda. Guarde a resposta junto com o cadastro anterior.
+
+## Continue a leitura
+
+- O frete veio mais caro em toda a loja. Vale mudar o peso de todos os produtos? (https://rumosadv.com.br/artigos/frete-aumentou-alterar-peso-catalogo/)
+
+## Fontes para consulta
+
+- Correios, preços, peso e dimensões em encomendas nacionais (https://www.correios.com.br/enviar/encomendas/nacional)
+- Código Civil, arts. 743 e 744, identificação da carga no transporte (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/shopee-pedido-pago-sem-nota-olist-envio/
 Atualizado em: 2026-12-17
 Resumo: Compare duas vendas e verifique se a autorização ocorreu antes de a Shopee recusar os dados da nota.
@@ -82087,6 +82279,58 @@ Ver todos os artigos (https://rumosadv.com.br/artigos/)
 
 ---
 
+URL: https://rumosadv.com.br/artigos/tiktok-shop-avaliacao-estado-conta-saque-bloqueado/
+Atualizado em: 2026-12-18
+Resumo: Confira as restrições por pontuação, o prazo que aparece na notificação e a data de liquidação dos pedidos no TikTok Shop.
+
+Artigos (https://rumosadv.com.br/artigos/) · TikTok Shop
+
+# A Avaliação do Estado da Conta caiu no TikTok Shop e o saque travou. O que fazer?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Abra a notificação da violação e confira o prazo de resposta antes de esperar o saque voltar. Em alguns casos, há só 12 a 72 horas para recorrer antes da medida. Depois, verifique se o saldo já estava disponível para retirada.
+
+Uma loja de cosméticos que vende por transmissões ao vivo recebe dois avisos. Um aponta problema na descrição de um produto e o outro indica atraso nos envios. A pontuação cai de 200 para 150. A loja continua recebendo pedidos, mas não consegue sacar nem entrar na próxima megacampanha.
+
+## Qual medida aparece no painel?
+
+A Avaliação do Estado da Conta reúne pontos ganhos e perdidos nos últimos 180 dias. Na política de fiscalização do TikTok Shop, os marcos de 150, 100 e 50 pontos afetam três ações distintas. A loja fica temporariamente impedida de sacar, de se inscrever em novas megacampanhas e de criar novas listagens de produtos.
+
+Ao atingir 150 pontos, a restrição prevista é de sete dias. Aos 100 pontos, passa a 14 dias. Aos 50, dura 28 dias e também há limite no volume de pedidos pelo mesmo período. Chegar a zero tem outra consequência. A política prevê a desativação permanente da conta, com eventual reativação a critério da plataforma.
+
+Salve a tela com a pontuação, as violações, a data de início e o alcance de cada medida. A restrição a novas listagens, por exemplo, não permite concluir que todos os anúncios existentes foram retirados.
+
+## Quanto tempo há para recorrer?
+
+Na Central do Vendedor, abra cada violação. Para algumas medidas que ainda não entraram em vigor, a política prevê uma janela de 12 a 72 horas. Veja o prazo exato do aviso e se existe a opção de corrigir a irregularidade.
+
+Quando couber o recurso pelo procedimento geral, são até 30 dias do recebimento da notificação para o primeiro e até 15 dias da rejeição para o segundo. Não espere 30 dias se o aviso oferecer uma oportunidade de resposta mais curta.
+
+No exemplo da loja, preserve a versão do anúncio na data da notificação. Para os atrasos, reúna a relação dos pedidos e os comprovantes de postagem com horários. Envie a prova correspondente a cada motivo e guarde os protocolos.
+
+## O prazo terminou e o dinheiro ainda não entrou
+
+Para vendas domésticas, confira também o período de pagamento em “Saúde da Loja” e o de cada pedido em “Finanças”, “Transações”, “Para Pagar”. A ausência de medidas por marco é uma das condições para a liquidação expressa.
+
+A restrição ao saque pode terminar antes da liquidação de uma venda recente. Se o valor já constava como disponível e continua inacessível, envie ao suporte a decisão do recurso, a data de encerramento da medida e a relação dos pedidos afetados. Peça que identifique a restrição que resta.
+
+## Continue a leitura
+
+- A penalidade do marketplace era indevida e as vendas caíram. Como calcular o prejuízo? (https://rumosadv.com.br/artigos/marketplace-penalidade-indevida-lucros-cessantes/)
+- Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse? (https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/)
+
+## Fontes para consulta
+
+- TikTok Shop Brasil, política de fiscalização e Avaliação do Estado da Conta (https://seller-br.tiktok.com/university/essay?knowledge_id=1444948508641040&lang=pt-BR)
+- TikTok Shop, política de pagamentos para vendas domésticas (https://seller-br.tiktok.com/university/essay?knowledge_id=1442971112769281&lang=pt-BR)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/tiktok-shop-comissao-apos-reembolso-cliente/
 Atualizado em: 2026-12-17
 Resumo: Separe a devolução ao cliente do acerto financeiro da comissão.
@@ -82331,6 +82575,7 @@ Quando procurar um advogado para recuperar uma conta empresarial? (https://rumos
 
 ## Guias relacionados
 
+- A pontuação caiu e o saque travou? Confira o prazo de recurso e os efeitos de cada marco do TikTok Shop. (https://rumosadv.com.br/artigos/tiktok-shop-avaliacao-estado-conta-saque-bloqueado/)
 - TikTok Shop sinalizou produto original por violação de marca. Que provas reunir? (https://rumosadv.com.br/artigos/tiktok-shop-violacao-marca-produto-original/)
 - Saldo retido no Mercado Livre ou na Shopee: por que acontece, o que reunir e quando procurar orientação (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 - A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
@@ -87335,6 +87580,7 @@ Associe cada proposta ao desfecho que a equipe comercial conseguiu confirmar. Id
 
 ## Continue a leitura
 
+- A loja continuou vendendo, mas perdeu acesso a uma campanha. Veja como estimar o prejuízo de uma restrição parcial. (https://rumosadv.com.br/artigos/marketplace-penalidade-indevida-lucros-cessantes/)
 - Só um atendente viu o WhatsApp falhar. Como provar que a loja não conseguia confirmar as entregas? (https://rumosadv.com.br/artigos/whatsapp-atendente-falha-confirmar-pedidos/)
 - A Justiça mandou reativar o WhatsApp e a loja continua sem receber pedidos. Como provar o que falta? (https://rumosadv.com.br/artigos/whatsapp-decisao-reativacao-pedidos-nao-chegam/)
 - WhatsApp Business banido: quais provas guardar e quando cabe liminar (https://rumosadv.com.br/artigos/whatsapp-business-banido-provas-tutela-urgencia/)
