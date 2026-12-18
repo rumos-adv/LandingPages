@@ -41577,6 +41577,7 @@ O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parc
 
 ## Antes de fazer outro pagamento
 
+Cancelei o pedido na VTEX e o estorno falhou. Quem devolve o dinheiro? (https://rumosadv.com.br/artigos/vtex-pedido-cancelado-pos-captura-estorno-falhou-conector/) Na VTEX, a tarefa de estorno manual ajuda a distinguir uma recusa de uma solicitação em andamento.
 Desfiz a venda no caixa. Como saber se a Cielo cancelou a cobrança? (https://rumosadv.com.br/artigos/cielo-venda-desfeita-caixa-confirmar-cancelamento/) Localize a carta de cancelamento da Cielo antes de devolver o dinheiro por outro meio.
 
 A Stone não cancelou a venda por falta de saldo. Posso devolver por Pix? (https://rumosadv.com.br/artigos/stone-cancelamento-sem-saldo-devolver-pix/) Verifique se a tentativa anterior ficou pendente e pode gerar outra devolução.
@@ -51994,6 +51995,48 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/infinitepay-repasse-retido-analise-contestacao-vendas-futuras/
+Atualizado em: 2026-12-18
+Resumo: Aprenda a distinguir uma retenção para análise de uma venda contestada na InfinitePay e a reunir as provas da entrega e da montagem.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# InfinitePay aprovou a venda e reteve o repasse. É chargeback?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+A aprovação do cartão não identifica o motivo da retenção. Procure a venda em Contestações no aplicativo da InfinitePay. Se não houver disputa identificada, peça a razão da análise, os valores atingidos e o que falta apresentar.
+
+Uma loja de móveis vende um armário planejado por R$ 9.500. O cartão passa, o cliente assina o pedido e a fábrica começa a cortar as peças. Na data prevista para o repasse, o dinheiro não entra. O recibo da maquininha prova a aprovação. Para entender a falta dos R$ 9.500, o financeiro precisa de outro registro.
+
+## Há uma contestação vinculada à venda?
+
+No aplicativo InfinitePay, abra Ajustes e entre em Contestações. Confira o identificador, o motivo e o prazo do caso. A plataforma informa que o valor contestado deixa de ser repassado. Se a loja já o antecipou, o desconto pode aparecer nos recebíveis de vendas futuras.
+
+Se o aviso mencionar apenas análise, peça a identificação das operações retidas e o fundamento aplicado. A cláusula 10.8 do contrato prevê retenção em hipóteses como suspeita de fraude ou irregularidade, durante a apuração. Pergunte quais documentos estão pendentes e quando haverá nova posição.
+
+## O armário foi vendido, entregue ou montado?
+
+Se a alegação for falta de entrega, junte ao pedido a nota, o comprovante de recebimento e, se contratada, a ordem de montagem concluída. Se o móvel ainda está em fabricação, apresente a data de entrega combinada e as comunicações sobre o andamento. A assinatura no orçamento prova outra etapa.
+
+Em caso de disputa, abra a venda, escolha “Recorrer”, explique os fatos e anexe o material solicitado. Conclua em “Enviar documentos” dentro do prazo exibido e guarde a confirmação. Volte à agenda de recebíveis para conferir o efeito da decisão.
+
+## Continue a leitura
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+## Fontes para consulta
+
+- InfinitePay, contrato de afiliação, cláusula 10.8 sobre retenções (https://www.infinitepay.io/contrato-de-afiliacao)
+- InfinitePay, efeito da venda contestada nos repasses e nas antecipações (https://ajuda.infinitepay.io/pt-BR/articles/3944818-o-que-acontece-se-meu-estabelecimento-tiver-uma-venda-contestada)
+- InfinitePay, acompanhamento, prazo e envio dos documentos de defesa (https://ajuda.infinitepay.io/pt-BR/articles/5832039-como-acompanhar-as-contestacoes-recebidas-pelo-meu-estabelecimento)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/inpi-cancelou-marca-apos-cessao-recurso/
 Atualizado em: 2026-12-17
 Resumo: Identifique o despacho a contestar, a empresa atingida e quem pode apresentar o acordo de convivência.
@@ -58806,6 +58849,7 @@ Para delimitar a análise do contrato e dos repasses (https://rumosadv.com.br/co
 
 ## Guias relacionados
 
+- InfinitePay aprovou a venda e reteve o repasse. É chargeback? (https://rumosadv.com.br/artigos/infinitepay-repasse-retido-analise-contestacao-vendas-futuras/)
 - Como verificar e cancelar uma antecipação automática (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/)
 - A garantia continua alta mesmo depois de a empresa pagar parte do capital de giro (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-recebiveis-apos-amortizacao/)
 - O banco usou o limite da empresa para pagar uma parcela atrasada (https://rumosadv.com.br/artigos/banco-usou-limite-conta-pj-parcela-capital-giro/)
@@ -64984,6 +65028,7 @@ Se outra parcela foi paga durante a espera, refaça a conta com o saldo atualiza
 
 ## Continue a leitura
 
+- Fiz um Pix por fora da Pagaleve e as parcelas continuam. Como corrigir? (https://rumosadv.com.br/artigos/pagaleve-pix-parcelado-devolucao-fora-painel-parcelas/)
 - A loja já devolveu parte da venda. Por que a última parcela ainda aparece no marketplace? (https://rumosadv.com.br/artigos/marketplace-devolucao-parcial-ultima-parcela/)
 - O cliente parcelou em quatro vezes e o marketplace descontou tudo de uma vez. Como descubro se paguei duas vezes? (https://rumosadv.com.br/artigos/reembolso-quatro-parcelas-debito-duplicado/)
 
@@ -64991,6 +65036,48 @@ Se outra parcela foi paga durante a espera, refaça a conta com o saldo atualiza
 
 - Pagaleve, Central de Ajuda, seção Pedidos, cancelamento e reembolso (https://www.pagaleve.com.br/ajuda)
 - Pagaleve, canais oficiais de suporte (https://www.pagaleve.com.br/suporte)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/pagaleve-pix-parcelado-devolucao-fora-painel-parcelas/
+Atualizado em: 2026-12-18
+Resumo: Veja como conciliar uma devolução direta com as parcelas da Pagaleve, documentar o dinheiro já enviado e evitar dois reembolsos.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# Fiz um Pix por fora da Pagaleve e as parcelas continuam. Como corrigir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+O Pix que a loja enviou ao cliente não registra, por si só, o cancelamento na Pagaleve. Confira o pedido no Painel do Lojista e leve o comprovante ao suporte antes de repetir o pagamento. Peça a confirmação do destino de cada parcela.
+
+Uma cliente devolve o calçado comprado por R$ 480 em quatro vezes. Ela tinha pago só a primeira parcela de R$ 120. Ao receber a caixa, o financeiro da loja envia R$ 480 por Pix. Dias depois, a cliente recebe o aviso da segunda parcela.
+
+## Quanto saiu de cada conta?
+
+Separe o comprovante do Pix da loja, com o identificador da transferência, do histórico da compra parcelada. Anote o número do pedido, a data da devolução, o que a cliente já pagou à Pagaleve e o próximo vencimento. Os R$ 480 enviados pela loja e os R$ 120 pagos pela cliente são operações diferentes.
+
+No reembolso total pelo fluxo da Pagaleve, a cliente recebe o que já pagou e as parcelas futuras são canceladas. A empresa informa que o lojista pode solicitar o reembolso no painel em até 90 dias da compra. Esse prazo diz respeito ao uso do painel.
+
+## Como encaminhar o acerto se já houve um Pix?
+
+Informe ao suporte o valor enviado por fora e pergunte se há reembolso em processamento. Peça instruções para registrar o cancelamento, acertar o repasse da loja e tratar os R$ 120 sem duplicar a devolução. Se a parcela vence amanhã, destaque a data no chamado e dê à cliente o protocolo no mesmo dia.
+
+Confira o novo calendário com ela antes de afirmar que a cobrança cessou. Se sobrar uma diferença depois do acerto, mostre a conta à cliente e documente a solução combinada. Evite cobrar o valor todo de volta enquanto os lançamentos ainda divergem.
+
+## Continue a leitura
+
+- O cliente devolveu um item. O que acontece com as parcelas do Pix na Pagaleve? (https://rumosadv.com.br/artigos/pagaleve-devolucao-parcial-pix-parcelas-restantes/)
+
+## Fontes para consulta
+
+- Pagaleve, reembolso total e parcial no Painel do Lojista e prazo para solicitar (https://www.pagaleve.com.br/varejistas/ajuda)
+- Pagaleve, acompanhamento das parcelas e da devolução pelo comprador (https://www.pagaleve.com.br/ajuda)
+- Pagaleve, canais de atendimento (https://www.pagaleve.com.br/suporte)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
@@ -65347,6 +65434,50 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/pagarme-estorno-pix-90-dias-cartao-parcial-api-v5/
+Atualizado em: 2026-12-18
+Resumo: Veja o prazo para devolver o Pix e como conferir o valor de um estorno parcial na API v5 do Pagar.me sem reenviar a operação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# Pagar.me recusou o Pix após 90 dias e o cartão ainda mostra “paid”. O que conferir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Com 95 dias, o Pix já passou da janela de 90 dias para devolver pela transação original. No cartão, antes de repetir um estorno parcial, confronte o valor cancelado e o histórico da cobrança com a resposta da API. A palavra “paid” sozinha não resolve a dúvida.
+
+O financeiro abriu dois chamados na mesma manhã. Um cliente aguarda o Pix de uma devolução aceita pela loja. Outro devolveu uma peça de R$ 200 de um pedido de R$ 800 no cartão. Em qual caso a equipe precisa buscar outra forma de pagamento?
+
+## O Pix foi feito há 95 dias
+
+Conte a partir da transação original, mesmo que a mercadoria tenha voltado ontem. Guarde o comprovante do Pix, a resposta de recusa e o acordo com o comprador. Se a devolução é devida, o fim da janela técnica não desfaz esse compromisso.
+
+Confira se nada saiu da conta e confirme os dados do beneficiário por um canal conhecido. Documente com o cliente a alternativa escolhida e vincule o novo comprovante ao pedido original.
+
+## E os R$ 200 no cartão?
+
+Peça à equipe de integração que consulte a cobrança pelo ID e compare o valor pago, o valor cancelado e a última transação com o pedido de R$ 200. Procure o registro de estorno parcial, que pode aparecer como “partial_refunded”. Se os R$ 200 já foram devolvidos, a parcela da compra que ficou com o cliente soma R$ 600.
+
+Se a venda voltou a “Pago” depois da tentativa, o Pagar.me orienta investigar falha no estorno. Leve ao suporte o horário, o ID e a resposta recebida, sem expor chaves de acesso. Na API v5, omitir o campo “amount” no cancelamento faz o sistema considerar o total da cobrança. Reenviar o comando para testar pode transformar a dúvida em um estorno maior que o combinado.
+
+## Continue a leitura
+
+- Mercado Pago ainda mostra o pagamento aprovado. Devo repetir o reembolso parcial? (https://rumosadv.com.br/artigos/mercado-pago-aprovado-reembolso-parcial/)
+
+## Fontes para consulta
+
+- Pagar.me 2.0, prazo do Pix e identificação de falhas no estorno (https://pagarme.helpjuice.com/pt_BR/seu-guia-pagarme-20/estorno-de-vendas-como-funciona-prazos-e-principais-duvidas)
+- Banco Central, Guia do MED, seção 3.1 sobre devoluções do Pix (PDF) (https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf)
+- Pagar.me, cancelamento de cobrança e parâmetro de valor na API v5 (https://docs.pagar.me/reference/cancelar-cobran%C3%A7a)
+- Pagar.me, consulta de cobrança por identificador (https://docs.pagar.me/reference/obter-cobran%C3%A7a)
+- Pagar.me, estados da transação de cobrança (https://docs.pagar.me/docs/cobran%C3%A7a)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/pagarme-split-chargeback-plataforma/
 Atualizado em: 2026-12-18
 Resumo: Entenda onde conferir, no split do Pagar.me, quem assumiu o chargeback e como comparar a autorização original com o contrato da plataforma.
@@ -65379,6 +65510,7 @@ Se os registros divergirem, peça ao suporte a memória do lançamento pelo iden
 
 ## Continue a leitura
 
+- Pagar.me recusou o Pix após 90 dias e o cartão ainda mostra “paid”. O que conferir? (https://rumosadv.com.br/artigos/pagarme-estorno-pix-90-dias-cartao-parcial-api-v5/)
 - PagBank · Uma compra, duas lojas e um chargeback. Como conferir de quem saiu o dinheiro? (https://rumosadv.com.br/artigos/chargeback-compra-duas-lojas-divisao-pagbank/)
 
 ## Fontes para consulta
@@ -65703,6 +65835,7 @@ Antes de repetir a tentativa, confirme os estornos que já constam na cobrança,
 
 ## Continue a leitura
 
+- Wake Commerce mostra “Estornado” no status 6. O dinheiro já voltou? (https://rumosadv.com.br/artigos/wake-commerce-status-6-estornado-quando-falha-adquirente/)
 - A loja tem saldo e o PagBank recusou o estorno. Pode faltar dinheiro na conta de outro recebedor? (https://rumosadv.com.br/artigos/pagbank-estorno-recusado-saldo-outro-recebedor/)
 - O cliente parcelou no marketplace e cancelou só o meu produto. O estorno pode sair inteiro do meu saldo? (https://rumosadv.com.br/artigos/cancelamento-produto-multivendedor-estorno-inteiro/)
 - O marketplace pode usar o dinheiro de vendas novas para cobrir uma dívida antiga? (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
@@ -67627,6 +67760,50 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB. A estrat
 
 ---
 
+URL: https://rumosadv.com.br/artigos/picpay-empresas-debito-preventivo-agenda-chargeback-vs-med/
+Atualizado em: 2026-12-18
+Resumo: Confira o lançamento na agenda de recebíveis, o aviso de Pix em análise e onde apresentar documentos no PicPay Empresas.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# PicPay Empresas descontou uma contestação. Foi chargeback ou MED do Pix?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Procure o meio de pagamento da venda. Uma contestação de cartão pode gerar débito preventivo na agenda de recebíveis. No Pix, o PicPay identifica o bloqueio do MED no extrato como “Pix em análise de segurança”. Cada caso tem um registro próprio.
+
+Na quinta-feira, a dona de uma clínica encontra um desconto de R$ 600. Na semana anterior, houve duas consultas desse valor, uma paga no cartão e outra por Pix. Para responder à contestação certa, ela precisa cruzar o código da venda e a data com o aviso do PicPay.
+
+## O desconto apareceu na agenda do cartão
+
+Confira a comunicação de mudança das regras recebida pela empresa. Quando a regra de débito preventivo já vale para a conta, o PicPay informa que desconta o valor assim que o chargeback é comunicado. Se a decisão favorecer o estabelecimento, o débito é estornado. Se for desfavorável, o desconto permanece.
+
+Para vendas na PicPay Mini, entre em Menu e depois em Contestações no aplicativo. No painel web, o caminho passa por Financeiro e Contestações. Selecione a transação, leia o motivo e envie no prazo indicado os comprovantes solicitados. Para um serviço, procure o registro de comparecimento e de execução. Evite expor informações clínicas sem necessidade.
+
+## O extrato menciona o Mecanismo Especial de Devolução
+
+No aplicativo, entre em Contestações, escolha “Verificar Status de contestações” e filtre as recebidas. Localize o Pix pelo identificador do comprovante. Guarde a mensagem de bloqueio e o andamento da análise.
+
+O MED contempla situações como suspeita de fraude e falha operacional. Uma divergência comercial sobre a qualidade do serviço, por si só, fica fora desse procedimento. Se houver reclamação do cliente em paralelo, registre o atendimento e confira o saldo bloqueado antes de combinar outro pagamento.
+
+## Continue a leitura
+
+- O Pix veio em outro nome e foi contestado depois da retirada. Como a loja responde ao banco? (https://rumosadv.com.br/artigos/pix-contestado-med-loja-pagador-diferente/)
+
+## Fontes para consulta
+
+- PicPay Empresas, regra de débito preventivo em contestações de cartão (https://ajudaempresas.picpay.com/hc/pt-br/articles/55728214981915-Quando-o-valor-contestado-ser%C3%A1-debitado)
+- PicPay Empresas, envio de comprovantes em contestação da PicPay Mini (https://ajudaempresas.picpay.com/hc/pt-br/articles/53747690337691-Como-enviar-comprovantes-em-caso-de-contesta%C3%A7%C3%A3o)
+- PicPay Empresas, identificação e acompanhamento de MED em Pix recebido (https://ajudaempresas.picpay.com/hc/pt-br/articles/56293538459035-Como-eu-acompanho-um-MED-aberto-contra-um-Pix-que-recebi)
+- PicPay Empresas, situações que ficam fora do MED (https://ajudaempresas.picpay.com/hc/pt-br/articles/56293550829979-Quais-situa%C3%A7%C3%B5es-n%C3%A3o-se-encaixam-no-Mecanismo-Especial-de-Devolu%C3%A7%C3%A3o-MED)
+- Banco Central, guia de devoluções e funcionamento do MED (PDF) (https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/pintura-sem-origem-infiltracao-quitacao/
 Atualizado em: 2026-12-17
 Resumo: Confira se a pintura resolve a causa ou cobre apenas a mancha.
@@ -67945,6 +68122,8 @@ Se o bloqueio alcançou outras vendas, identifique cada lançamento. Para avalia
 Se outros compradores passaram a receber avisos de risco ao tentar pagar a loja, confira como perguntar ao banco sobre uma possível marcação de fraude no CNPJ (https://rumosadv.com.br/artigos/pix-cnpj-marcacao-suspeita-fraude-pedido-revisao/). A apuração desse alerta é diferente da conferência do dinheiro devolvido.
 
 ## Guias relacionados
+
+- PicPay Empresas descontou uma contestação. Foi chargeback ou MED do Pix? (https://rumosadv.com.br/artigos/picpay-empresas-debito-preventivo-agenda-chargeback-vs-med/)
 
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
 
@@ -87686,6 +87865,7 @@ Mantenha um atendimento para acompanhar o caso. Informe qual item foi cancelado,
 
 ## Continue a leitura
 
+- Reembolso parcial na VTEX pode voltar só para o vale-presente? (https://rumosadv.com.br/artigos/vtex-reembolso-parcial-cartao-vale-presente-prioridade/)
 - O cliente parcelou no marketplace e cancelou só o meu produto. O estorno pode sair inteiro do meu saldo? (https://rumosadv.com.br/artigos/cancelamento-produto-multivendedor-estorno-inteiro/)
 - O cliente parcelou em quatro vezes e o marketplace descontou tudo de uma vez. Como descubro se paguei duas vezes? (https://rumosadv.com.br/artigos/reembolso-quatro-parcelas-debito-duplicado/)
 
@@ -87695,6 +87875,89 @@ Mantenha um atendimento para acompanhar o caso. Informe qual item foi cancelado,
 - VTEX, diferenças entre divisão de recebíveis e divisão de transações (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tutorials/pagamentos/marketplace/split-de-pagamento.md)
 - VTEX, cancelamento de pedido e restrições de faturamento (https://help.vtex.com/pt/docs/tutorials/como-cancelar-pedido)
 - VTEX, estorno ao devolver itens depois da captura (https://help.vtex.com/pt/docs/tutorials/como-funciona-estorno-quando-ha-devolucao-do-item)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/vtex-pedido-cancelado-pos-captura-estorno-falhou-conector/
+Atualizado em: 2026-12-18
+Resumo: Veja onde localizar a tarefa de estorno manual na VTEX e como distinguir a recusa do conector de um cancelamento ainda sem resposta.
+
+Artigos (https://rumosadv.com.br/artigos/) · Comércio eletrônico
+
+# Cancelei o pedido na VTEX e o estorno falhou. Quem devolve o dinheiro?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Se o pagamento já foi capturado e o conector recusou o estorno automático, a loja precisa providenciar a devolução manual com o provedor que processou a venda. Antes, confirme se ele já recebeu ou executou outra solicitação.
+
+Faltou estoque para entregar um pedido de R$ 2.400. A loja de roupas cancelou a venda no dia seguinte e avisou a compradora. Duas semanas depois, ela envia a fatura com o valor integral. O atendente encontra a palavra “sucesso” numa mensagem da VTEX. O que exatamente deu certo?
+
+## Pode ter sido apenas o envio do e-mail
+
+No Admin, abra Pedidos e consulte Transações. Se o histórico mostrar “gateway-estorno-manual-requerido” com a confirmação de envio, o sistema conseguiu despachar um aviso. Quem precisa agir agora é a equipe da loja.
+
+Segundo a VTEX, quando o conector informa que não autorizou o estorno automático, há um aviso ao e-mail cadastrado nas notificações de pagamentos e uma tarefa no VTEX DO. Localize a tarefa, confira o valor capturado e procure a mesma transação no provedor.
+
+## E se a tela ainda mostrar “Cancelando”?
+
+Pode estar faltando uma resposta válida do provedor. Envie a ele o identificador da transação e o trecho do histórico com data, horário e resposta. Peça a confirmação de eventual estorno em curso antes de usar o comando manual.
+
+Se houve recusa e nada foi devolvido, providencie o estorno com o provedor e guarde o comprovante. Se ele já processou a devolução, peça a referência que a cliente pode levar ao emissor do cartão. Registre no pedido quem fez o acerto e quando. Assim, a próxima pessoa que abrir o atendimento saberá em que ponto a cobrança ficou.
+
+## Continue a leitura
+
+- Um dos vendedores cancelou a venda na VTEX. Quem cuida do estorno? (https://rumosadv.com.br/artigos/vtex-cancelamento-parcial-pedido-varios-vendedores-estorno/)
+
+## Fontes para consulta
+
+- VTEX, cobrança após cancelamento e tarefa de estorno manual (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/faq/payments/por-que-meu-pedido-cancelado-foi-cobrado-na-fatura-do-cliente.md)
+- VTEX, transação que permanece em cancelamento (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/faq/payments/por-que-o-pagamentos-nao-finaliza-o-cancelamento-da-transacao.md)
+- VTEX, detalhes e histórico da transação (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tracks/m%C3%B3dulos-vtex-primeiros-passos/pagamentos/ver-detalhes-da-transacao.md)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/vtex-reembolso-parcial-cartao-vale-presente-prioridade/
+Atualizado em: 2026-12-18
+Resumo: Uma peça de R$ 180 voltou à loja, mas a fatura ficou igual. Veja como conferir a prioridade entre o cartão e o vale-presente na VTEX.
+
+Artigos (https://rumosadv.com.br/artigos/) · Comércio eletrônico
+
+# Reembolso parcial na VTEX pode voltar só para o vale-presente?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Sim. Se o cliente pagou R$ 200 com o vale e R$ 700 no cartão, ambos já capturados, os R$ 180 da peça devolvida podem voltar inteiros para o vale. A regra padrão da VTEX começa pelo meio com o menor valor liquidado.
+
+Na compra de R$ 900, o cliente devolveu uma única peça. Ao ver os mesmos R$ 700 na fatura, pede que a loja faça um Pix de R$ 180. Antes de autorizar a transferência, procure a movimentação do vale na data da devolução.
+
+## O que aparece em cada extrato?
+
+No Admin VTEX, abra Pedidos, entre em Transações e localize o pedido. Confira quanto já tinha sido capturado em cada meio quando a equipe pediu o reembolso. Compare os eventos da transação com o extrato do vale, inclusive os usos posteriores.
+
+Se os R$ 180 entraram no vale e o comprador gastou R$ 50 depois, o saldo de hoje pode mostrar só R$ 130. Para explicar a devolução, mostre a linha do crédito, com valor e data. Uma foto do saldo atual deixa a dúvida em aberto.
+
+## E se a loja tiver escolhido cartão primeiro?
+
+Com essa prioridade, a VTEX usa o valor já liquidado no cartão. Se havia apenas R$ 100 disponíveis para devolver por ali, os R$ 80 restantes podem sair pelo vale. Quando ainda não houve captura no cartão, o sistema começa pelo vale e pode aguardar a liquidação para completar o que faltar.
+
+Se o histórico indicar crédito no vale e o emissor não localizar o lançamento, abra um chamado com os dois extratos e o identificador do pedido. Confira também o que a loja combinou com o cliente. A prioridade técnica, sozinha, não resolve uma divergência sobre a forma de devolução prometida.
+
+## Continue a leitura
+
+- Um dos vendedores cancelou a venda na VTEX. Quem cuida do estorno? (https://rumosadv.com.br/artigos/vtex-cancelamento-parcial-pedido-varios-vendedores-estorno/)
+
+## Fontes para consulta
+
+- VTEX, prioridade do reembolso e exemplos de liquidação com duas formas de pagamento (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tutorials/pagamentos/transa%C3%A7%C3%B5es-e-opera%C3%A7%C3%B5es/cancelamentos-e-reembolsos/reembolso-de-pagamentos.md)
+- VTEX, consulta aos detalhes da transação no Admin (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tracks/m%C3%B3dulos-vtex-primeiros-passos/pagamentos/ver-detalhes-da-transacao.md)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
@@ -87747,6 +88010,49 @@ Se a loja usa outro sistema de balcão, procure nele o comprovante e o registro 
 - VTEX Pick and Pack, confirmação de retirada na loja e histórico no Last Mile (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tutorials/envio/vtex-pick-and-pack/vtex-pick-and-pack-last-mile.md)
 - VTEX, divisão de pedidos e de entregas (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tutorials/checkout/configura%C3%A7%C3%B5es-do-checkout/divisao-de-pedidos-e-divisao-de-entregas.md)
 - Lei Geral de Proteção de Dados, art. 6º, necessidade e segurança (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/wake-commerce-status-6-estornado-quando-falha-adquirente/
+Atualizado em: 2026-12-18
+Resumo: Confira o conector, o prazo configurado e a resposta da adquirente antes de confirmar ao cliente o estorno de um pedido na Wake.
+
+Artigos (https://rumosadv.com.br/artigos/) · Comércio eletrônico
+
+# Wake Commerce mostra “Estornado” no status 6. O dinheiro já voltou?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+O status 6 no pedido, sozinho, não comprova a devolução. Para o estorno automático pelo painel, a Wake exige o conector Wake Gateway, a opção de estorno total ativa e um prazo preenchido. Se o campo ficar vazio ou em zero, mudar o status não devolve o dinheiro.
+
+A loja cancelou uma venda de R$ 1.950. O comprador vê “Estornado” na conta dele, o atendimento vê a mesma palavra no painel e ninguém consegue apresentar o comprovante. O primeiro lugar para procurar é o histórico do pagamento que passou pela adquirente.
+
+## A venda podia usar o estorno automático?
+
+Confira qual conector processou a venda e como estavam os campos “Permitir estorno total” e “Tempo limite para estorno automático” quando a equipe agiu. Se a loja definiu sete dias, uma tentativa no oitavo dia já fica fora da janela configurada.
+
+Os limites máximos informados pela Wake são de 180 dias corridos para cartão e 90 para Pix. Eles delimitam o funcionamento do recurso. Para saber o que a loja deve ao comprador, verifique o motivo da devolução e o compromisso assumido na venda.
+
+## O pedido tinha mais de um pagamento?
+
+A função do painel é de estorno total. Para devolver só parte dos R$ 1.950, confirme o procedimento específico com o provedor. A Wake também aponta restrições para compras com carteira de crédito e para certas combinações com divisão de pagamentos. Em uma compra mista, procure os registros de cada parte.
+
+## Onde está o comprovante?
+
+A resposta pode chegar depois da ação no painel. Separe as notificações da Wake e consulte a adquirente pelo identificador da transação. Se não houver estorno em curso, combine o caminho de devolução com o provedor. Se ele já foi processado, envie a referência ao comprador e guarde o resultado junto do pedido.
+
+## Continue a leitura
+
+- O cliente desistiu da compra pelo site e o estorno travou. O que a loja precisa confirmar agora? (https://rumosadv.com.br/artigos/arrependimento-compra-online-estorno-travado/)
+
+## Fontes para consulta
+
+- Wake, requisitos, prazos e notificações do estorno total via painel administrativo (https://atendimento.wake.tech/hc/pt-br/articles/38986187865623-Estorno-Total-Autom%C3%A1tico-via-Painel-Administrativo)
+- Wake, estorno de pedidos com múltiplas formas de pagamento (https://atendimento.wake.tech/hc/pt-br/articles/41403560389143-Estorno-de-Pedidos-com-M%C3%BAltiplas-Formas-de-Pagamento)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
@@ -89115,6 +89421,9 @@ A exclusão de um pedido local, por si só, não cancela a NF-e na Fazenda. A po
 
 ## Continue a leitura
 
+- Estornei um Pix no Yampi Pay. Por que a tarifa ficou no extrato? (https://rumosadv.com.br/artigos/yampi-pay-estorno-pix-tarifa-nao-revertida/)
+
+- A Yampi aprovou no segundo gateway. Onde estornar ou responder ao chargeback? (https://rumosadv.com.br/artigos/yampi-retentativa-transparente-segundo-gateway-estorno-chargeback/)
 - O sistema emitiu duas notas para a mesma venda. Qual NF-e a loja deve cancelar? (https://rumosadv.com.br/artigos/duas-nfe-mesma-venda-cancelamento-sp/)
 - O ERP processou a venda duas vezes e vai apagar os registros. O que salvar antes de refazer a fila? (https://rumosadv.com.br/artigos/erp-venda-processada-duas-vezes-preservar-fila/)
 - Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável? (https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/)
@@ -89129,6 +89438,91 @@ A exclusão de um pedido local, por si só, não cancela a NF-e na Fazenda. A po
 - CONFAZ, Ajuste SINIEF 07/05, cláusulas décima segunda e décima terceira (https://www.confaz.fazenda.gov.br/legislacao/ajustes/2005/AJ_007_05)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/yampi-pay-estorno-pix-tarifa-nao-revertida/
+Atualizado em: 2026-12-18
+Resumo: Entenda quais taxas permanecem no estorno de Pix pelo Yampi Pay, o que muda no cartão e como identificar um débito adicional.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# Estornei um Pix no Yampi Pay. Por que a tarifa ficou no extrato?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+O Yampi Pay informa que não cobra uma taxa para fazer o reembolso. No Pix, porém, as taxas do Yampi Pay e a taxa da Yampi da venda original ficam com as empresas. No estorno integral, o cliente recebe de volta o valor bruto.
+
+Ao fechar o mês, o financeiro encontra duas vendas canceladas de mesmo valor. A taxa do cartão foi revertida. A do Pix continuou no extrato. Para saber se há algo a contestar, vale reconstruir uma única venda do início ao fim.
+
+## O dinheiro que entrou e o que saiu
+
+Pense em um Pix de R$ 300. Se a loja recebeu um valor líquido menor por causa das tarifas, mas devolveu os R$ 300 completos, a diferença já aparece no caixa. Para descobrir se houve uma segunda cobrança, procure outro débito de tarifa, com data e identificação próprias.
+
+No cartão de crédito, a regra divulgada pelo Yampi Pay prevê o cancelamento das taxas do próprio serviço sobre o pagamento original estornado. Usar essa linha do cartão como referência para o Pix levaria a uma conta errada.
+
+## Quando levar a diferença ao suporte?
+
+Abra os detalhes da transação e guarde o valor bruto, o líquido, os descontos e a confirmação do estorno. Compare com as condições do plano vigentes no dia da venda, incluindo alguma oferta específica que a loja tenha recebido.
+
+Se o extrato trouxer uma tarifa adicional de reembolso, ou se o percentual divergir do contratado, envie ao suporte o ID, as duas linhas do extrato e a condição comercial aplicável. Peça que identifique o serviço cobrado em cada lançamento. Essa conferência entre loja e plataforma pode seguir separada da restituição integral devida ao cliente.
+
+## Continue a leitura
+
+- O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parcial? (https://rumosadv.com.br/artigos/pagbank-segundo-estorno-parcial-recusado/)
+
+## Fontes para consulta
+
+- Yampi Pay, regras de devolução das taxas por meio de pagamento (https://help.yampi.com.br/pt-BR/articles/9061673-como-estornar-pagamentos-realizados-pelo-yampi-pay)
+- Yampi Pay, taxas e condições de recebimento (https://help.yampi.com.br/pt-BR/articles/8167876-quais-as-taxas-e-o-tempo-de-recebimento-do-yampi-pay)
+- Yampi Pay, consulta de status e detalhes da transação (https://help.yampi.com.br/pt-BR/articles/9006297-como-verificar-o-status-e-detalhes-das-transacoes-no-yampi-pay)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/yampi-retentativa-transparente-segundo-gateway-estorno-chargeback/
+Atualizado em: 2026-12-18
+Resumo: Ache a afiliação e o ID que receberam a venda na Retentativa Transparente da Yampi antes de pedir o estorno ou responder à contestação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# A Yampi aprovou no segundo gateway. Onde estornar ou responder ao chargeback?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Siga a transação que foi capturada. Se o segundo gateway processou a venda, é nessa operação que a loja deve procurar o estorno. Se chegar uma contestação, confira o ID e use o canal e o prazo indicados no aviso do provedor.
+
+Uma loja de suplementos recebe um pedido de cancelamento de R$ 620. No painel que o financeiro usa todo dia, a venda aparece como recusada. No pedido da Yampi, aparece como paga. É possível que as duas telas estejam certas.
+
+## Qual tentativa passou?
+
+Com a Retentativa Transparente, uma recusa no checkout pode levar a uma nova tentativa em outra afiliação de pagamento ativa. Essa regra vale para a recusa antes da criação do pedido. Se a negativa veio depois, investigue o histórico da transação sem presumir que a Yampi tentou outro caminho.
+
+Abra o pedido e entre em Pagamento. Para cada tentativa, anote a afiliação, o ID no gateway, a data, a hora e o valor. Busque o ID aprovado no painel correspondente e confira se houve captura. Uma autorização ainda pendente de captura exige checar as opções de cancelamento daquela operação.
+
+## E se o comprador já contestou no banco?
+
+Compare o aviso de chargeback com a transação capturada. Se o ID for diferente, peça ao provedor que relacione o código da disputa à venda. A ordem das afiliações no checkout não indica, por si só, onde chegará o aviso.
+
+Se a loja já estornou, envie o comprovante vinculado àquela cobrança junto com a resposta. Se ainda vai devolver, informe a existência da disputa ao provedor antes de fazer outra saída de caixa. Um estorno feito no Yampi Pay só resolve uma venda que passou por esse serviço.
+
+## Continue a leitura
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+## Fontes para consulta
+
+- Yampi, regras da Retentativa Transparente no checkout (https://help.yampi.com.br/pt-BR/articles/6067082-como-configurar-a-retentativa-transparente-no-checkout)
+- Yampi, dados de identificação de cada transação (https://help.yampi.com.br/pt-BR/articles/6067053-o-que-sao-transacoes)
+- Yampi, captura e cancelamento na aba Pagamento (https://help.yampi.com.br/pt-BR/articles/6067135-como-capturar-ou-cancelar-uma-transacao)
+- Yampi Pay, estorno de pagamentos processados pelo serviço (https://help.yampi.com.br/pt-BR/articles/9061673-como-estornar-pagamentos-realizados-pelo-yampi-pay)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
