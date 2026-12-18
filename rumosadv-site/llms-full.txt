@@ -23977,6 +23977,56 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/cielo-venda-desfeita-caixa-confirmar-cancelamento/
+Atualizado em: 2026-12-18
+Resumo: Localize a venda pelo NSU ou código de autorização, confira o status do cancelamento no portal Cielo e saiba qual comprovante entregar ao cliente.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas com cartão
+
+# Desfiz a venda no caixa. Como saber se a Cielo cancelou a cobrança?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Procure a transação original no portal Cielo e confira se o cancelamento aparece como “Efetivado”, no valor correto. Baixe a carta de cancelamento. O registro do caixa demonstra o que a loja fez no sistema interno, mas não confirma o estorno no cartão.
+
+No fim do dia, o caixa tem dois comprovantes de R$ 89. Uma venda foi desfeita porque o cliente trocou o produto e passou o cartão outra vez. Para descobrir se ficou uma cobrança a mais, comece por separar as duas transações.
+
+## Como localizar a compra certa
+
+Pegue o comprovante da primeira venda, o registro de cancelamento no caixa e o comprovante da nova compra. Compare hora, valor e identificação do estabelecimento. No portal Cielo, procure Vendas e depois Cancelamento de Vendas.
+
+Na pesquisa individual, use a data da autorização e o valor da venda. Para distinguir operações iguais, informe o NSU/DOC que consta do comprovante ou o código de autorização. A Cielo também admite a pesquisa pelos quatro últimos dígitos do cartão. Evite pedir foto do cartão, senha ou código de segurança.
+
+## O que consta no resultado?
+
+Se estiver “Em análise”, guarde o protocolo e acompanhe a solicitação. Diga ao cliente o que ainda está pendente. Repetir a operação ou fazer um Pix enquanto o pedido está em análise pode devolver o valor duas vezes.
+
+Se estiver “Rejeitado”, confira o motivo e procure o suporte da Cielo. Se não encontrar nenhuma solicitação, peça à equipe do caixa o retorno da maquininha ou do sistema integrado. Confirme com a Cielo se o pedido chegou antes de tentar novamente.
+
+Se estiver “Efetivado”, abra os detalhes e confira se o valor cancelado é o total da venda ou apenas uma parte. Baixe a carta de cancelamento e associe o documento à operação original. No exemplo, confirme também que a segunda venda, de mesmo valor, continua válida.
+
+## O cliente ainda vê a compra na fatura
+
+Entregue o comprovante do cancelamento pelo canal combinado. No cartão de crédito, o banco emissor faz o ajuste na fatura. Dependendo da data de fechamento, ele pode aparecer em outro ciclo. Se a divergência persistir, a carta ajuda o titular a localizar o crédito com o banco.
+
+Para fechar o caixa da loja, confira o efeito na agenda financeira e no extrato da Cielo. Conserve juntos o comprovante inicial, o registro do caixa, a carta e o lançamento correspondente. Assim, quem fizer a conciliação consegue explicar qual dos dois pagamentos de R$ 89 permaneceu na venda.
+
+## Continue a leitura
+
+- Posso pedir o número do cartão pelo WhatsApp para localizar um estorno? (https://rumosadv.com.br/artigos/localizar-estorno-whatsapp-sem-numero-cartao/)
+
+## Fontes para consulta
+
+- Cielo, consulta da venda, situação do cancelamento e emissão da carta (https://blog.cielo.com.br/produtos-e-servicos/como-fazer-estorno/)
+- Cielo, extrato das vendas e dos recebíveis (https://blog.cielo.com.br/produtos-e-servicos/extrato-cielo/)
+- Lei Geral de Proteção de Dados, art. 6º, necessidade e segurança (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/citacao-execucao-banco-prazos/
 Atualizado em: 2026-12-07
 Resumo: A empresa foi citada pelo banco? Veja como saber se é execução, monitória ou cobrança, quando correm os prazos de 3 e 15 dias e o que pode ser alegado na defesa.
@@ -39845,6 +39895,55 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/enjoei-devolucao-peca-sinais-de-uso/
+Atualizado em: 2026-12-18
+Resumo: Compare a mesma área da peça antes da postagem e na abertura da devolução. Saiba o que enviar ao Enjoei e quando apresentar a contestação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Devoluções no Enjoei
+
+# A peça voltou do Enjoei com sinais de uso. Como mostrar o que mudou?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Compare a mesma parte da peça nas imagens de antes do envio e da abertura da devolução. Se houver diferença, peça a contestação ao Enjoei em até três dias corridos, incluindo o dia em que a devolução chegou. Envie as provas já na abertura do pedido.
+
+Uma jaqueta de segunda mão voltou com uma mancha no punho direito. No anúncio, a loja avisou que os punhos estavam gastos. Para quem vai analisar a devolução, a pergunta é bem concreta. A marca escura já fazia parte daquele desgaste?
+
+## Procure o mesmo detalhe nas três etapas
+
+Comece pelo anúncio salvo na data da venda. Confira o texto, as imagens ampliadas e o que a loja já havia explicado nas mensagens. Uma foto da frente da jaqueta pode mostrar o corte e esconder justamente a parte interna do punho.
+
+Depois, volte ao arquivo feito antes da postagem. Os termos do Enjoei pedem fotos e vídeos detalhados da peça e da embalagem nesse momento. No vídeo, procure o instante em que a costura, o botão e a borda do punho aparecem juntos. Guarde a gravação inteira e indique o minuto e o segundo desse trecho.
+
+Na volta, preserve a gravação da abertura, a embalagem e as etiquetas de ida e volta. Antes de lavar ou tentar tirar a mancha, faça uma foto da peça inteira e outra do mesmo punho, pelo mesmo lado, com iluminação parecida. Envie os arquivos separados e identifique a data de cada um. Uma montagem pode esconder o que ficou fora do recorte.
+
+## E se a foto antiga não mostrar a mancha?
+
+Se a manga estava dobrada, explique que aquela área não ficou visível. Se a foto mostra uma marca pequena no mesmo ponto, descreva o que mudou no tamanho ou no contorno. Evite afirmar que o comprador usou a peça só porque ela voltou com uma marca. Examine também se a embalagem chegou molhada ou rasgada.
+
+## Qual prazo anotar?
+
+Se recebeu a devolução na sexta-feira, sexta é o primeiro dia, sábado é o segundo e domingo é o terceiro. Pelo prazo da central de ajuda, abra a contestação até domingo. Envie a comparação, as etiquetas e as imagens da embalagem pelo atendimento do Enjoei. Proteja dados de outros clientes que apareçam ao fundo.
+
+Se o Enjoei solicitar fotos e vídeos, os termos preveem 48 horas corridas a partir do contato para enviá-los. Esse prazo tem outro ponto de partida. Guarde os originais e a confirmação da entrega dos arquivos. A falta dos registros ou o atraso pode levar a plataforma a considerar a descrição da outra parte.
+
+## Continue a leitura
+
+- Abri a devolução sem filmar e o Enjoei pediu o vídeo. O que ainda posso enviar? (https://rumosadv.com.br/artigos/enjoei-contestar-devolucao-sem-video-abertura/)
+- O Enjoei pediu o vídeo da devolução na sexta. Posso responder na segunda? (https://rumosadv.com.br/artigos/enjoei-pediu-video-sexta-prazo-fim-semana/)
+
+## Fontes para consulta
+
+- Enjoei, como contestar uma devolução e quais imagens enviar (https://www.enjoei.com.br/ajuda/para-vendedores/sobre-devolucao/como-contestar-uma-devolucao)
+- Enjoei, termos de uso e registros necessários no envio e no recebimento (https://www.enjoei.com.br/ajuda/sobre-o-enjoei/sobre-os-termos-de-uso/termos-de-uso-do-enjoei)
+- Lei Geral de Proteção de Dados, art. 6º, necessidade e segurança (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/enjoei-encomenda-voltou-loja-nao-recebeu/
 Atualizado em: 2026-12-17
 Resumo: Descubra onde procurar a caixa que não chegou ao comprador nem ao vendedor.
@@ -39912,6 +40011,8 @@ Uma câmera voltou com outra etiqueta sobre a original. A loja precisa comparar 
 
 ## Antes e depois da postagem
 
+O Enjoei cancelou a venda depois da postagem. Onde está a encomenda? (https://rumosadv.com.br/artigos/enjoei-venda-cancelada-apos-postagem-localizar-encomenda/) Descubra se houve só o cancelamento da venda ou se a caixa já mudou de destino.
+
 Vendi no Enjoei e ainda não postei. Dá para ativar o envio protegido agora? (https://rumosadv.com.br/artigos/enjoei-ativar-envio-protegido-apos-venda/) Verifique a opção contratada quando o produto já foi vendido, mas continua na loja.
 
 Postei a venda do Enjoei e o rastreio não começou. O comprovante por SMS serve? (https://rumosadv.com.br/artigos/enjoei-postagem-sms-rastreio-nao-iniciou/) Veja o que preservar se o comprovante chegou por mensagem.
@@ -39919,6 +40020,8 @@ Postei a venda do Enjoei e o rastreio não começou. O comprovante por SMS serve
 O Enjoei confirmou o extravio. Por que o crédito veio menor que o preço da venda? (https://rumosadv.com.br/artigos/enjoei-credito-extravio-menor-preco-venda/) Compare a cobertura da venda com o valor líquido que entrou na conta.
 
 ## O produto voltou
+
+A peça voltou do Enjoei com sinais de uso. Como mostrar o que mudou? (https://rumosadv.com.br/artigos/enjoei-devolucao-peca-sinais-de-uso/) Compare marcas antigas e novas com fotos da mesma parte da peça.
 
 A encomenda do Enjoei voltou e a loja também não recebeu. Onde buscar a caixa? (https://rumosadv.com.br/artigos/enjoei-encomenda-voltou-loja-nao-recebeu/) Descubra onde procurar a caixa que não chegou ao comprador nem ao vendedor.
 
@@ -40088,6 +40191,59 @@ Ultrapassado o intervalo indicado, peça a abertura da reclamação com a transp
 - Código Civil, arts. 743, 744 e 750 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/enjoei-venda-cancelada-apos-postagem-localizar-encomenda/
+Atualizado em: 2026-12-18
+Resumo: Use a etiqueta, o recibo de postagem e o histórico da transportadora para descobrir se o pacote ainda vai ao comprador ou já está voltando.
+
+Artigos (https://rumosadv.com.br/artigos/) · Envios no Enjoei
+
+# O Enjoei cancelou a venda depois da postagem. Onde está a encomenda?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Consulte o código da etiqueta na transportadora e avise o Enjoei pelo pedido, com o comprovante de postagem. Peça a localização do volume e a confirmação do destino. A tela de venda cancelada, sozinha, não diz se a encomenda voltou.
+
+Às dez da manhã, o ponto de postagem recebeu o vestido. À tarde, chegou o aviso de cancelamento. Quando a loja abriu o aplicativo, a venda já tinha saído da lista de pendências. Vale procurar o recibo antes de pôr a peça à venda de novo.
+
+## A caixa entrou na rede da transportadora?
+
+Na conta do Enjoei, abra a venda e copie o código de rastreio. Se a venda não estiver mais visível, recupere o número do pedido no aviso original e a etiqueta usada no pacote. Procure a via física do comprovante ou a mensagem de confirmação no celular que a loja usou na postagem.
+
+Compare a hora do recebimento no ponto com a do cancelamento. Guarde o histórico da transportadora, inclusive se ele mostrar só a emissão da etiqueta. Uma leitura pode chegar ao sistema depois que a encomenda já saiu do balcão.
+
+Avise o atendimento do Enjoei da divergência assim que a identificar. Informe onde entregou a peça, em que horário e sob qual código. Anexe o recibo e a tela do cancelamento. Peça que verifiquem a última leitura física com a transportadora e informem se ainda é possível interromper a entrega.
+
+## Qual foi a última movimentação?
+
+Se a encomenda está a caminho do comprador, pergunte se foi expedida alguma instrução de retorno. Continue acompanhando até aparecer a mudança de destino. Evite prometer que o pacote vai voltar só porque houve um pedido de interrupção.
+
+Se o rastreio indica devolução à origem, peça o código de volta, caso tenha mudado. Confira o endereço de destino e a unidade de retirada. Se a peça ficar disponível em um ponto, confirme o último dia de guarda com o operador e organize a retirada enquanto o chamado estiver aberto.
+
+Se consta entrega, peça o comprovante e confira a data e o local. Os termos do Enjoei tratam o produto que o comprador já recebeu pelo procedimento de devolução. Informe no chamado que o cancelamento já constava da venda e peça orientação para esse caso antes de emitir outra etiqueta.
+
+## Quando encerrar a ocorrência
+
+Anote no mesmo registro o destino confirmado da peça, o resultado do chamado e o lançamento financeiro da venda. Se o Enjoei informar extravio, guarde a confirmação e confira a cobertura que valia para o envio. Um rastreio parado ainda deixa em aberto o paradeiro da encomenda.
+
+## Continue a leitura
+
+- Postei a venda do Enjoei e o rastreio não começou. O comprovante por SMS serve? (https://rumosadv.com.br/artigos/enjoei-postagem-sms-rastreio-nao-iniciou/)
+- A encomenda do Enjoei voltou e a loja também não recebeu. Onde buscar a caixa? (https://rumosadv.com.br/artigos/enjoei-encomenda-voltou-loja-nao-recebeu/)
+- A encomenda chegou depois do reembolso no Enjoei. Posso aceitar o Pix que o comprador ofereceu? (https://rumosadv.com.br/artigos/enjoei-pix-oferecido-comprador-entrega-tardia/)
+
+## Fontes para consulta
+
+- Enjoei, envio, código de rastreio e acompanhamento do pedido (https://www.enjoei.com.br/ajuda/sobre-envios-e-entregas-no-enjoei/sobre-envios-e-entregas-no-enjoei)
+- Enjoei, comprovante de postagem e histórico sem atualização (https://www.enjoei.com.br/ajuda/para-vendedores/sobre-a-entrega-do-produto/o-que-fazer-caso-o-produto-nao-tenha-atualizacao-de-postagem-ou-do-rastreio)
+- Enjoei, termos de uso sobre envio, cancelamento e devolução (https://www.enjoei.com.br/ajuda/sobre-o-enjoei/sobre-os-termos-de-uso/termos-de-uso-do-enjoei)
+- Enjoei, pacote aguardando retirada na agência ou ponto de postagem (https://www.enjoei.com.br/ajuda/para-vendedores/sobre-a-entrega-do-produto/o-que-fazer-caso-o-produto-fique-aguardando-retirada-no-ponto-de-postagem-ou-agencia-do-correios)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -41409,6 +41565,8 @@ O comprador devolveu uma peça de um pedido com dois vendedores. Se a primeira d
 
 ## A compra teve mais de um recebedor
 
+Um dos vendedores cancelou a venda na VTEX. Quem cuida do estorno? (https://rumosadv.com.br/artigos/vtex-cancelamento-parcial-pedido-varios-vendedores-estorno/) Verifique qual empresa processou o pagamento do item cancelado no marketplace VTEX.
+
 O cliente cancelou R$ 150 de uma compra parcelada. Por que o marketplace tirou os R$ 150 só da loja? (https://rumosadv.com.br/artigos/compra-parcelada-estorno-parcial-debito-uma-loja/) Verifique como a plataforma indicou quem arcaria com o valor devolvido.
 
 O cliente parcelou no marketplace e cancelou só o meu produto. O estorno pode sair inteiro do meu saldo? (https://rumosadv.com.br/artigos/cancelamento-produto-multivendedor-estorno-inteiro/) Relacione a parte cancelada à quantia que saiu do saldo do vendedor.
@@ -41418,6 +41576,8 @@ A loja tem saldo e o PagBank recusou o estorno. Pode faltar dinheiro na conta de
 O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parcial? (https://rumosadv.com.br/artigos/pagbank-segundo-estorno-parcial-recusado/) Recupere o formato usado no primeiro cancelamento antes de tentar de novo.
 
 ## Antes de fazer outro pagamento
+
+Desfiz a venda no caixa. Como saber se a Cielo cancelou a cobrança? (https://rumosadv.com.br/artigos/cielo-venda-desfeita-caixa-confirmar-cancelamento/) Localize a carta de cancelamento da Cielo antes de devolver o dinheiro por outro meio.
 
 A Stone não cancelou a venda por falta de saldo. Posso devolver por Pix? (https://rumosadv.com.br/artigos/stone-cancelamento-sem-saldo-devolver-pix/) Verifique se a tentativa anterior ficou pendente e pode gerar outra devolução.
 
@@ -57929,6 +58089,57 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/magalu-devolucao-numero-serie-divergente/
+Atualizado em: 2026-12-18
+Resumo: Veja como ligar o aparelho recebido ao protocolo e à remessa reversa do Magalu, comparar as séries e conferir se os arquivos chegaram ao atendimento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pós-venda no Magalu
+
+# O produto voltou pelo Magalu com outro número de série. Como contestar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Separe o aparelho do estoque e localize a remessa de devolução no atendimento da venda. Compare a série gravada na unidade que voltou com a registrada na saída. Peça ao suporte do Magalu a revisão da divergência e guarde o protocolo.
+
+Duas caixas de celulares do mesmo modelo chegaram juntas. A loja leu a série do primeiro aparelho e a etiqueta da segunda caixa. O sistema apontou uma troca. Antes de enviar a reclamação, confira se a equipe consegue refazer cada par sem misturar os volumes.
+
+## O que identifica a venda e o que identifica o aparelho?
+
+Fotografe cada volume com a etiqueta legível. Guarde os registros da abertura, a embalagem interna e as marcas de reetiquetagem. Se as caixas já foram abertas, registre como encontrou os itens e quais ligações ainda consegue demonstrar.
+
+Abra o histórico da venda e procure o protocolo da devolução. Na integração do SAC do Magalu, uma remessa de retorno pode ser consultada pelos identificadores do protocolo e da remessa. Se o sistema da loja exibir só o pedido, peça ao responsável pela integração que recupere esses dois números e o rastreio correspondente.
+
+Agora compare o mesmo campo na mesma parte do produto. A série do aparelho pode ser diferente da série de um acessório. Procure a leitura feita na expedição ou a foto da unidade separada para o pedido. Uma nota que traz só marca, modelo e quantidade deixa essa identificação em aberto.
+
+## Como levar a diferença ao atendimento
+
+Relate o que a loja conseguiu verificar. Informe o número do pedido, o protocolo, o código do pacote e a série de saída e de retorno. No canal reservado de suporte ao vendedor, peça a conferência do vínculo entre a etiqueta e a venda e a revisão de eventual débito. Anexe os registros originais pertinentes. Confira o prazo mostrado no caso e guarde a confirmação.
+
+Se o atendimento aberto for uma conversa com o cliente, não publique ali registros de outras vendas. Se o sistema integrado exibir apenas uma notificação de envio do tipo shipping_notification, ela é informativa e não aceita resposta. Procure o atendimento do vendedor para registrar o problema.
+
+## A integração devolveu um número. O Magalu já aceitou?
+
+Se a resposta veio com um identificador de transação, peça à equipe que confira o resultado do envio. Uma mensagem pode ficar na fila ou falhar. Mesmo quando o envio termina com sucesso, falta verificar a resposta sobre a divergência e, se houver ajuste, o lançamento no repasse. Mantenha o aparelho separado até saber qual destino dar a ele.
+
+## Continue a leitura
+
+- Saíram duas etiquetas e a devolução chegou à loja errada. Qual frete posso contestar? (https://rumosadv.com.br/artigos/devolucao-duas-etiquetas-destino-errado/)
+- O Magalu recusou a coleta e prometeu devolver o frete. Como conferir o repasse? (https://rumosadv.com.br/artigos/magalu-coleta-recusada-reembolso-frete-repasse/)
+
+## Fontes para consulta
+
+- Magalu, protocolos e mensagens do SAC do marketplace (https://developers.magalu.com/docs/apis/sac/overview)
+- Magalu, consulta da remessa reversa pelo protocolo e pelo identificador da devolução (https://developers.magalu.com/docs/apis/sac/ref/sac-v-0-seller-get-ticket-return-item)
+- Magalu, quando o aviso de envio não aceita respostas na integração (https://developers.magalu.com/docs/apis/sac/ref/sac-v-1-seller-create-ticket-message)
+- Magalu, acompanhamento da operação enviada pelo sistema da loja (https://developers.magalu.com/docs/apis/sac/async)
+- Código de Processo Civil, arts. 369 e 422, provas e registros fotográficos (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/magalu-repasse-vendas-mesma-data/
 Atualizado em: 2026-12-18
 Resumo: Compare a logística, a confirmação de entrega e a etapa financeira de duas vendas no Magalu antes de questionar o banco.
@@ -59638,6 +59849,8 @@ O produto custava R$ 600 e o marketplace descontou R$ 648 no reembolso. A loja p
 O cliente parcelou em quatro vezes e o marketplace descontou tudo de uma vez. Como descubro se paguei duas vezes? (https://rumosadv.com.br/artigos/reembolso-quatro-parcelas-debito-duplicado/) Refaça a conta com e sem os repasses futuros para localizar a diferença.
 
 ## A última parcela ainda está na tela
+
+O cliente devolveu um item. O que acontece com as parcelas do Pix na Pagaleve? (https://rumosadv.com.br/artigos/pagaleve-devolucao-parcial-pix-parcelas-restantes/) Veja como o abatimento no Pix parcelado afeta os vencimentos do comprador.
 
 A loja já devolveu parte da venda. Por que a última parcela ainda aparece no marketplace? (https://rumosadv.com.br/artigos/marketplace-devolucao-parcial-ultima-parcela/) Compare o total dos produtos que ficaram com o cliente com o saldo da venda.
 
@@ -64735,6 +64948,54 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/pagaleve-devolucao-parcial-pix-parcelas-restantes/
+Atualizado em: 2026-12-18
+Resumo: Compare o valor devolvido com o saldo em aberto para explicar qual parcela muda, quando há depósito e em qual conta o cliente pode procurar o crédito.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pix parcelado
+
+# O cliente devolveu um item. O que acontece com as parcelas do Pix na Pagaleve?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+A loja informa o cancelamento parcial à Pagaleve. Se o valor for menor que o saldo a pagar, o abatimento começa pela última parcela em aberto. Se for maior, a Pagaleve cancela as parcelas abertas e devolve a diferença ao cliente.
+
+A loja aceitou a devolução de uma camiseta de R$ 65. No dia seguinte, o cliente abriu o aplicativo e encontrou a próxima parcela de R$ 100 intacta. Antes de concluir que o estorno falhou, peça que ele confira também o último vencimento.
+
+## Por que a próxima parcela pode continuar igual?
+
+Considere uma compra de R$ 400 no Pix parcelado da Pagaleve, em quatro parcelas de R$ 100, sem outros encargos. O cliente pagou duas. Quando a loja informa o cancelamento parcial, há R$ 200 em aberto.
+
+Com a devolução de R$ 65, o saldo cai para R$ 135. A terceira parcela continua em R$ 100 e a quarta passa a R$ 35. Nessa situação, o comprador recebe o desconto no que ainda vai pagar. Não há um Pix de R$ 65 para procurar no banco.
+
+Agora imagine que o item devolvido custava R$ 240. Com os mesmos R$ 200 ainda em aberto, as duas parcelas restantes são canceladas e sobram R$ 40 para devolver ao cliente.
+
+## Onde o cliente procura o dinheiro?
+
+Segundo a Pagaleve, o valor volta para a conta de onde saiu o pagamento. Quem pagou parcelas em bancos diferentes deve conferir as contas de origem. O estorno aparece em nome de PAGALEVE TECNOLOGIA. Confira também o e-mail de confirmação e a atualização da compra no aplicativo.
+
+## A peça já chegou ao estoque, mas nada mudou no aplicativo
+
+Confira se a equipe comunicou o cancelamento parcial à Pagaleve. A entrada da peça no estoque pode ter sido registrada sem que o financeiro concluísse essa etapa. Localize o identificador da compra, o valor informado, a data da confirmação e os pagamentos feitos até aquele momento.
+
+Se outra parcela foi paga durante a espera, refaça a conta com o saldo atualizado. Informe ao cliente o que a loja já confirmou e evite orientá-lo a ignorar um vencimento que continua aparecendo. Se os valores divergirem, leve o comprovante do cancelamento ao suporte da Pagaleve e peça a discriminação dos abatimentos antes de enviar um Pix por fora.
+
+## Continue a leitura
+
+- A loja já devolveu parte da venda. Por que a última parcela ainda aparece no marketplace? (https://rumosadv.com.br/artigos/marketplace-devolucao-parcial-ultima-parcela/)
+- O cliente parcelou em quatro vezes e o marketplace descontou tudo de uma vez. Como descubro se paguei duas vezes? (https://rumosadv.com.br/artigos/reembolso-quatro-parcelas-debito-duplicado/)
+
+## Fontes para consulta
+
+- Pagaleve, Central de Ajuda, seção Pedidos, cancelamento e reembolso (https://www.pagaleve.com.br/ajuda)
+- Pagaleve, canais oficiais de suporte (https://www.pagaleve.com.br/suporte)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/pagamento-agendado-empresa-troca-administrador/
 Atualizado em: 2026-12-17
 Resumo: Veja como distinguir uma ordem em aprovação de um agendamento confirmado e como evitar atraso ou duplicidade na transição.
@@ -66694,6 +66955,8 @@ Uma caixa sem marcas por fora pode esconder uma peça quebrada. O comprovante de
 
 ## Atendimento ao comprador
 
+Vendi um kit na Shopee e só uma peça voltou. Como provar o que enviei? (https://rumosadv.com.br/artigos/shopee-devolucao-kit-uma-peca-prova-envio/) Compare os registros da montagem e da postagem com o que o comprador deveria devolver.
+
 O modelo com defeito saiu de linha. A loja pode cobrar a diferença pelo novo? (https://rumosadv.com.br/artigos/produto-defeito-fora-linha-diferenca-modelo-novo/) Confira quando cabe discutir a diferença de preço na substituição.
 
 Faltou uma peça do kit no Mercado Livre. Envio a peça ou ofereço um abatimento? (https://rumosadv.com.br/artigos/mercado-livre-kit-incompleto-peca-abatimento/) Compare a reposição do item com as alternativas que dependem da escolha do comprador.
@@ -66701,6 +66964,8 @@ Faltou uma peça do kit no Mercado Livre. Envio a peça ou ofereço um abatiment
 O cliente assinou o canhoto dos Correios e diz que faltou uma peça. A assinatura prova que a caixa estava completa? (https://rumosadv.com.br/artigos/correios-canhoto-assinado-caixa-peca-faltante/) Confira o que a assinatura comprova e como documentar a falta percebida depois.
 
 ## Prazo e modalidade do envio
+
+O produto voltou pelo Magalu com outro número de série. Como contestar? (https://rumosadv.com.br/artigos/magalu-devolucao-numero-serie-divergente/) Associe o número gravado no aparelho à remessa de retorno e ao protocolo do Magalu.
 
 O cliente abriu a caixa e encontrou o produto quebrado. A loja tem sete ou dez dias para reclamar? (https://rumosadv.com.br/artigos/produto-quebrado-olist-sete-dez-dias-reclamar/) Relacione o prazo do canal ao momento em que a avaria foi descoberta.
 
@@ -70036,6 +70301,61 @@ Guarde a data da reclamação, as ordens de serviço, a resposta sobre a disponi
 - Código de Defesa do Consumidor, art. 18, caput e §§ 1º a 4º (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/produto-personalizado-compra-online-desistencia-reembolso/
+Atualizado em: 2026-12-18
+Resumo: Entenda quando devolver o preço e o frete, como avaliar uma peça feita sob medida e o que muda se a loja errou a personalização.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito do consumidor
+
+# O cliente desistiu de um produto personalizado comprado on-line. Preciso devolver tudo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Se o arrependimento for aplicável e estiver no prazo, devolva integralmente os valores pagos, inclusive o frete. O art. 49 do CDC não exclui expressamente produtos personalizados. Antes de negar o pedido, confira o que a loja fez sob medida e quando o cliente desistiu.
+
+Uma cliente encomendou duas toalhas pelo site. Para a primeira, escolheu o azul do catálogo. Na segunda, pediu que a loja bordasse o nome completo da filha. Agora quer desistir da compra. Antes de responder, descubra se o bordado chegou a ser feito.
+
+## O que a escolha da cliente mudou na peça?
+
+Escolher uma cor que a loja já vende é diferente de pedir um bordado que torna difícil vender a toalha a outra pessoa. Se o pedido de desistência chegou antes de a máquina começar a trabalhar, suspenda a produção enquanto confere a solicitação. Registre o horário da mensagem e o da ordem de serviço.
+
+Se a peça já estiver pronta, guarde a oferta, as medidas, a arte enviada, a aprovação e as fotos do resultado. A aprovação ajuda a demonstrar o que foi combinado. Por si só, ela não significa que a cliente abriu mão dos direitos previstos no Código de Defesa do Consumidor.
+
+Há uma dificuldade real nas encomendas sem possibilidade de revenda. O Procon de Santa Catarina cita um móvel feito sob encomenda que não poderia ser revendido como exemplo em que entende inaplicável o arrependimento. Essa orientação estadual não cria uma exceção geral no texto do CDC para qualquer produto chamado de personalizado.
+
+Se a loja pretende recusar a devolução por esse motivo, vale examinar juridicamente a encomenda concreta antes da resposta. Mostre o que foi produzido exclusivamente para aquela pessoa, em que data e por que a peça não pode ser reaproveitada. Evite negar o pedido apenas com base em um aviso no site.
+
+## Como calcular o que volta para a cliente?
+
+Na relação de consumo contratada fora do estabelecimento, o art. 49 prevê sete dias a partir da assinatura do contrato ou do recebimento do produto ou serviço. Na venda on-line de mercadoria entregue em casa, confira a data do recebimento e a da primeira manifestação de desistência. O consumidor também pode avisar antes de a encomenda chegar.
+
+Se o arrependimento alcançar a compra inteira, o CDC determina a devolução imediata dos valores pagos, com atualização monetária. Se as toalhas custaram R$ 160, o bordado R$ 30 e o frete R$ 20, a base da devolução é R$ 210. Não desconte automaticamente o fio ou a mão de obra. Combine a devolução das peças sem custo para a cliente. No REsp 1.340.604/RJ, o Superior Tribunal de Justiça decidiu que, exercido o direito de arrependimento, o fornecedor não pode repassar ao consumidor a despesa postal da devolução. O julgamento tratou desse custo, sem decidir a questão da personalização.
+
+Confirme de imediato o recebimento do pedido pelo canal de atendimento. A cliente pode usar a mesma ferramenta da compra. Comunique imediatamente a instituição financeira ou a administradora do cartão, conforme o caso, para evitar o lançamento ou efetivar o estorno. Guarde o protocolo e acompanhe a conclusão.
+
+## E se o nome saiu errado?
+
+Compare a grafia aprovada com a peça entregue. Se a loja bordou outro nome, a reclamação envolve o cumprimento da oferta. Se o tecido tem defeito, há regras próprias para o vício do produto. Em nenhum desses casos basta responder que já passaram os sete dias do arrependimento.
+
+## Continue a leitura
+
+- O cliente desistiu da compra pelo site e o estorno travou. O que a loja precisa confirmar agora? (https://rumosadv.com.br/artigos/arrependimento-compra-online-estorno-travado/)
+- O comprador falou em desistência e marcou defeito. Isso muda quem paga o frete da devolução? (https://rumosadv.com.br/artigos/devolucao-motivo-defeito-desistencia-frete/)
+
+## Fontes para consulta
+
+- Código de Defesa do Consumidor, arts. 18, 30, 35, 49 e 51 (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
+- Decreto 7.962/2013, arts. 4º a 6º, atendimento e arrependimento na venda on-line (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html)
+- Procon de Santa Catarina, orientação sobre arrependimento e o exemplo do móvel sob encomenda (https://www.procon.sc.gov.br/procon-sc-explica-direito-de-arrependimento-vale-por-7-dias-para-compras-online/)
+- Procon de São Paulo, perguntas frequentes sobre compras pela internet e desistência (https://www.procon.sp.gov.br/perguntas-frequentes/)
+- STJ, REsp 1.340.604/RJ, custo postal da devolução em caso de arrependimento, inteiro teor em PDF (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=201201416908&dt_publicacao=22%2F08%2F2013)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -75853,6 +76173,8 @@ O funcionário de uma empresa chega ao balcão com um código e sai com duas cai
 
 ## No balcão da loja
 
+O cliente já retirou a compra e a VTEX mostra uma pendência. Como evitar um segundo envio? (https://rumosadv.com.br/artigos/vtex-retirada-loja-sem-baixa-evitar-novo-envio/) Confira o que ficou registrado na retirada antes de liberar outra saída do estoque.
+
 Vou deixar terceiros retirarem compras na loja. O que o caixa precisa conferir? (https://rumosadv.com.br/artigos/retirada-terceiros-loja-caixa-autorizacao-recibo/) Defina o que conferir e como registrar a retirada sem guardar dados em excesso.
 
 Um funcionário da empresa compradora mostrou o código e retirou a mercadoria. O que prova que ela recebeu? (https://rumosadv.com.br/artigos/funcionario-empresa-retirou-mercadoria-codigo-prova/) Relacione o código à autorização dada pela empresa para receber a compra.
@@ -78756,6 +79078,57 @@ Para avaliar uma divergência que continua sem resposta, separe as duas listas d
 - Vendas novas sendo usadas para cobrir uma dívida antiga (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/shopee-devolucao-kit-uma-peca-prova-envio/
+Atualizado em: 2026-12-18
+Resumo: Confira o que a devolução incluía e ligue a separação das peças à etiqueta de saída. Veja até onde a pesagem e o recibo ajudam.
+
+Artigos (https://rumosadv.com.br/artigos/) · Devoluções na Shopee
+
+# Vendi um kit na Shopee e só uma peça voltou. Como provar o que enviei?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Confira primeiro se a devolução era do kit inteiro. Se era, ligue a lista das peças à caixa que saiu da loja e compare com o pacote que voltou. O recibo de postagem identifica o volume, mas sozinho não mostra o que havia dentro.
+
+Imagine uma loja que vende uma furadeira com bateria e carregador. Na ficha de separação consta “1 kit”. A caixa de volta traz só a furadeira. Duas perguntas vêm antes de calcular o prejuízo. O comprador informou que nunca recebeu os acessórios? A devolução que aparece no pedido abrangia quais peças?
+
+## Uma unidade na nota pode significar três peças na caixa
+
+Recupere a variação do anúncio na data da compra e a composição do kit naquela data. Se a bateria era opcional, confira a escolha do cliente. Guarde também o motivo da devolução e as mensagens sobre o que deveria voltar. Procure uma segunda etiqueta ou um segundo volume ainda em trânsito.
+
+Em seguida, procure um registro que acompanhe a montagem até a expedição. Se a equipe leu os códigos das três peças, salve o histórico com o número do pedido. Se montou kits em lote, veja qual identificação da bancada ou do pacote liga aquela montagem à etiqueta usada na venda.
+
+Uma foto de vinte kits prontos sobre a mesa mostra como a loja trabalha. Para identificar o kit dessa venda, faz diferença encontrar a imagem em que a etiqueta e os itens aparecem juntos ou a sequência original até o fechamento da caixa.
+
+## A diferença de peso ajuda?
+
+Na Agência Shopee, a SPX orienta o ponto a ler os pacotes, armazená-los e aguardar a coleta. A leitura do volume não atesta a presença da bateria. Peso e quantidade ajudam a identificar uma remessa, como indicam os arts. 743 e 744 do Código Civil.
+
+Separe o peso informado no cadastro daquele medido no despacho. Compare duas pesagens reais, se houver, e leve em conta a troca da caixa e da proteção interna. Pesar hoje outro kit com e sem a bateria pode ajudar a avaliar a diferença. Identifique o teste como uma simulação.
+
+## O que mandar à Shopee
+
+Preserve a embalagem recebida, a etiqueta de retorno e os arquivos originais da abertura. No atendimento da venda, informe o que deveria voltar, o que chegou e qual registro liga cada peça ao envio. Observe o prazo e os formatos de arquivo mostrados na própria operação.
+
+Peça a conferência dos volumes, de eventuais pesagens e do valor descontado. Se só houver prova de que a caixa saiu, diga isso. A diferença no retorno, sozinha, não mostra em que momento o acessório se perdeu nem quem ficou com ele.
+
+## Continue a leitura
+
+- Vendi dois kits iguais na Shopee e só um teve desconto extra de frete. Mudo o cadastro? (https://rumosadv.com.br/artigos/shopee-frete-kits-iguais/)
+- O cliente assinou o canhoto dos Correios e diz que faltou uma peça. A assinatura prova que a caixa estava completa? (https://rumosadv.com.br/artigos/correios-canhoto-assinado-caixa-peca-faltante/)
+
+## Fontes para consulta
+
+- SPX Express, recebimento e leitura de pacotes nas Agências Shopee (https://spx.com.br/br/shopee-agency/seja-uma-agencia-shopee.html)
+- Código Civil, arts. 743 e 744, identificação da carga entregue para transporte (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Código de Processo Civil, arts. 369 e 422, provas e registros fotográficos (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -85899,6 +86272,8 @@ Uma conversa pode desaparecer antes de a operadora responder. Para atender o cli
 
 ## O que fica registrado na conversa
 
+O cliente desistiu de um produto personalizado comprado on-line. Preciso devolver tudo? (https://rumosadv.com.br/artigos/produto-personalizado-compra-online-desistencia-reembolso/) Confira o que a aprovação da arte demonstra e quando a devolução inclui o frete.
+
 A loja fecha pedidos por mensagens que desaparecem. O cliente precisa receber uma cópia do contrato? (https://rumosadv.com.br/artigos/whatsapp-mensagens-temporarias-copia-contrato-venda/) Veja o que o cliente deve conseguir guardar quando a conversa se apaga sozinha.
 
 O cliente pediu na loja para parar de receber ofertas no WhatsApp. Precisa escrever “sair” também? (https://rumosadv.com.br/artigos/whatsapp-parar-ofertas-pedido-balcao/) Confira como impedir que uma nova importação de contatos desfaça o pedido feito na loja.
@@ -87270,6 +87645,110 @@ O cálculo muda se os votos tiverem pesos diferentes. Na falta de regra diversa 
 - Código Civil, arts. 654, 662, 1.335, III, e 1.352 a 1.354-A (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/vtex-cancelamento-parcial-pedido-varios-vendedores-estorno/
+Atualizado em: 2026-12-18
+Resumo: Veja quando acompanhar a devolução com o marketplace e quando procurar o provedor do vendedor. Confira o valor capturado antes de repetir o estorno.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos na VTEX
+
+# Um dos vendedores cancelou a venda na VTEX. Quem cuida do estorno?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Descubra quem processou o pagamento do item cancelado. Se foi o marketplace, acompanhe a devolução com ele. Se a sua loja processou a cobrança, confira a transação com o seu provedor. O vendedor que despacharia o produto nem sempre é quem recebeu o pagamento do cliente.
+
+Um cliente comprou uma mochila de R$ 180 da sua loja e uma garrafa de R$ 60 de outro vendedor. A mochila saiu para entrega. A garrafa acabou no estoque e teve a venda cancelada. O comprador vê R$ 240 no cartão e procura a sua equipe.
+
+Comece pelo número do pedido da garrafa e pelo valor que o cartão efetivamente cobrou. A autorização que aparece no aplicativo do banco pode corresponder a uma reserva. Confira se o pagamento foi capturado e por quanto. No exemplo, vamos deixar frete e descontos de fora.
+
+## Quem processou os R$ 60?
+
+Na VTEX, as lojas que vendem no Brasil podem trabalhar com o pagamento processado pelo marketplace ou pelo próprio vendedor, conforme o acordo e a integração.
+
+Quando o marketplace processa uma única cobrança e distribui os valores, a VTEX chama o modelo de split de recebíveis. Se os R$ 240 foram capturados, peça à equipe do marketplace o registro da devolução dos R$ 60 nessa transação. Se a captura ficou em R$ 180, peça a confirmação do que aconteceu com a reserva restante antes de transferir dinheiro ao cliente.
+
+No split de transação, cada vendedor pode ter uma cobrança própria. Localize o pagamento da garrafa. Se ele passou pelo provedor desse vendedor, é nessa operação que a equipe dele deve verificar o cancelamento ou estorno. A devolução integral dos R$ 60 da garrafa, nesse exemplo, deixa a venda da mochila intacta.
+
+## O item foi cancelado ou já tinha sido faturado?
+
+Abra o pedido correspondente. Um cancelamento solicitado pode ainda estar pendente. A VTEX também restringe o cancelamento de pedidos já faturados, inclusive os que tiveram faturamento parcial. Se o item já foi faturado, confira o registro da devolução e o valor associado a ele.
+
+Na devolução de um item pago com cartão e já capturado, a VTEX tenta o estorno com a adquirente. Se a tentativa falhar, quem administra a transação precisa verificar a notificação e tratar a pendência com o provedor antes de fazer outra devolução.
+
+## O que responder ao comprador
+
+Mantenha um atendimento para acompanhar o caso. Informe qual item foi cancelado, quanto foi cobrado e qual valor está em conferência. Peça ao responsável o identificador e o resultado da operação. Um desconto no repasse do vendedor ainda deixa em aberto a pergunta do cliente sobre a fatura.
+
+## Continue a leitura
+
+- O cliente parcelou no marketplace e cancelou só o meu produto. O estorno pode sair inteiro do meu saldo? (https://rumosadv.com.br/artigos/cancelamento-produto-multivendedor-estorno-inteiro/)
+- O cliente parcelou em quatro vezes e o marketplace descontou tudo de uma vez. Como descubro se paguei duas vezes? (https://rumosadv.com.br/artigos/reembolso-quatro-parcelas-debito-duplicado/)
+
+## Fontes para consulta
+
+- VTEX, quem pode processar pagamentos em marketplaces no Brasil (https://help.vtex.com/pt/docs/tutorials/pagamentos-em-marketplaces-vtex)
+- VTEX, diferenças entre divisão de recebíveis e divisão de transações (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tutorials/pagamentos/marketplace/split-de-pagamento.md)
+- VTEX, cancelamento de pedido e restrições de faturamento (https://help.vtex.com/pt/docs/tutorials/como-cancelar-pedido)
+- VTEX, estorno ao devolver itens depois da captura (https://help.vtex.com/pt/docs/tutorials/como-funciona-estorno-quando-ha-devolucao-do-item)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/vtex-retirada-loja-sem-baixa-evitar-novo-envio/
+Atualizado em: 2026-12-18
+Resumo: Localize o serviço de retirada no VTEX Pick and Pack, compare o registro do balcão com o da expedição e descubra o que ainda falta confirmar.
+
+Artigos (https://rumosadv.com.br/artigos/) · Retirada na loja
+
+# O cliente já retirou a compra e a VTEX mostra uma pendência. Como evitar um segundo envio?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Avise a expedição para segurar uma segunda saída do mesmo item enquanto confere o pedido. No VTEX Pick and Pack, procure o serviço de retirada e a data de confirmação. Se a compra tinha mais de um pacote, verifique qual deles o cliente levou.
+
+O cliente saiu com o tênis de manhã. À tarde, a equipe encontrou uma etiqueta com o nome dele na fila de expedição. A compra também incluía uma mochila para entrega em casa. Interromper todo o pedido pode atrasar justamente o pacote que precisa sair.
+
+## A etiqueta é de qual item?
+
+Confira o código do produto, a variação, a quantidade, a loja e o volume. Compare esses dados com o comprovante do balcão e com a ordem que chegou à expedição. Se a etiqueta é da mochila, verifique se o envio está correto e deixe a entrega seguir. Se é do mesmo par de tênis, separe a caixa e avise quem libera a coleta.
+
+Anote a hora da retirada, a identificação do atendimento e o movimento do estoque. Se a segunda caixa já saiu, localize o rastreio e peça ao responsável pelo transporte que verifique a possibilidade de interromper a entrega. Guarde a resposta.
+
+## Onde conferir a retirada na VTEX?
+
+Se a loja usa o Pick and Pack, abra Envio, Pick and Pack e Pedidos no Admin. Procure o pedido e confira o tipo de envio, os itens e a unidade responsável. No Last Mile, consulte a aba Retirada na loja e abra o serviço correspondente.
+
+Nesse fluxo, o operador valida o código apresentado pelo cliente. Quando conclui a retirada, o serviço passa para “Entregue” e a linha do tempo registra a data da confirmação. O faturamento pode ser acionado a partir desse evento, conforme a integração.
+
+Se o serviço já consta como entregue, guarde a confirmação e peça a quem mantém a integração que compare esse horário com o da nova ordem no sistema da loja. Uma pendência de faturamento, por exemplo, exige outra providência. Evite repetir a entrega para tentar corrigir a tela.
+
+## O cliente foi embora sem a confirmação
+
+Se o serviço continua aberto, preserve o recibo, confira a saída no estoque e peça à supervisão que apure a retirada real com o suporte. Registre a falha e solicite a correção pelo procedimento autorizado. Não invente um código, não peça que ele seja publicado no chamado e não registre uma segunda retirada fictícia.
+
+Se a loja usa outro sistema de balcão, procure nele o comprovante e o registro enviado à VTEX. Antes de liberar a fila, confirme com a expedição quais volumes ainda são devidos ao comprador.
+
+## Continue a leitura
+
+- A loja fechou e o cliente contestou a retirada de duas encomendas. Posso encerrar o caso com um recibo só? (https://rumosadv.com.br/artigos/duas-encomendas-retiradas-recibo-unico-cartao/)
+- Vou deixar terceiros retirarem compras na loja. O que o caixa precisa conferir? (https://rumosadv.com.br/artigos/retirada-terceiros-loja-caixa-autorizacao-recibo/)
+
+## Fontes para consulta
+
+- VTEX Pick and Pack, consulta de pedidos, itens, instalação e tipo de envio (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tutorials/envio/vtex-pick-and-pack/vtex-pick-and-pack-pedidos.md)
+- VTEX Pick and Pack, confirmação de retirada na loja e histórico no Last Mile (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tutorials/envio/vtex-pick-and-pack/vtex-pick-and-pack-last-mile.md)
+- VTEX, divisão de pedidos e de entregas (https://github.com/vtexdocs/help-center-content/blob/923a7007af9ae696d0f7852101ca977ef49724f3/docs/pt/tutorials/checkout/configura%C3%A7%C3%B5es-do-checkout/divisao-de-pedidos-e-divisao-de-entregas.md)
+- Lei Geral de Proteção de Dados, art. 6º, necessidade e segurança (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
