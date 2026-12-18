@@ -13784,6 +13784,7 @@ O aviso à administradora do cartão serve para impedir que a compra entre na fa
 
 ## Continue a leitura
 
+- A loja usa WooCommerce? Veja como distinguir a troca de status de um estorno no cartão. (https://rumosadv.com.br/artigos/woocommerce-status-reembolsado-nao-estorna-gateway/)
 - A loja vendeu pelo WhatsApp. Pode exigir que o cliente telefone para desistir? (https://rumosadv.com.br/artigos/desistencia-compra-whatsapp-exigir-telefone/)
 - Posso pedir o número do cartão pelo WhatsApp para localizar um estorno? (https://rumosadv.com.br/artigos/localizar-estorno-whatsapp-sem-numero-cartao/)
 - A Shopify tirou a loja do ar com pedidos pendentes. O que conferir primeiro? (https://rumosadv.com.br/artigos/shopify-loja-indisponivel-pedidos-pendentes/)
@@ -23781,6 +23782,8 @@ A aprovação é um registro importante, mas pode haver uso indevido do cartão.
 Quando o desconto alcança vendas posteriores, confira também o guia sobre chargeback na SumUp e retenção de recebíveis futuros (https://rumosadv.com.br/artigos/sumup-chargeback-retem-vendas-futuras/).
 
 ## Leitura relacionada
+Na Loja Integrada, o pedido foi cancelado e a cobrança continuou no cartão. Veja onde conferir o estorno. (https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-pedido-cancelado-estorno/)
+O cliente reconheceu a compra. Ainda é preciso contestar na Conta Digital Olist? (https://rumosadv.com.br/artigos/olist-conta-digital-chargeback-engano-prazo-defesa/)
 Quando a plataforma reteve o saldo de várias vendas (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 Reserva de saldo em contas de pagamento encerradas (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
 Atuação da Rumos em retenção de valores (https://rumosadv.com.br/dinheiro-retido/)
@@ -57089,6 +57092,99 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-garantia-chargeback/
+Atualizado em: 2026-12-18
+Resumo: Confira o motivo do chargeback, a lista de documentos para cada venda e como preparar o arquivo exigido pelo Pagali V2.
+
+Artigos (https://rumosadv.com.br/artigos/) · Contestação de vendas
+
+# Contratei a garantia do Pagali V2. Por que a Loja Integrada ainda pede comprovantes?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+A garantia contratada se aplica a chargebacks classificados como fraude e depende da documentação enviada no prazo e validada. Desacordo comercial e erro de processamento seguem a disputa sem essa cobertura.
+
+A mercadoria saiu há dois meses. Hoje, parte do saldo ficou retida e o painel pediu documentos. O lojista lembra que contratou a garantia de chargeback e pensa em esperar a liberação. O risco está em deixar passar o prazo que aparece na tela.
+
+## Comece pelo motivo da contestação
+
+No Pagali V2, entre em “Pagamentos e Saques”, selecione a aba “Chargeback” e abra a venda. Anote o motivo, o valor e a data limite. Segundo o Pagali, o banco emissor define o prazo e a plataforma não pode prorrogá-lo.
+
+Se a discussão for sobre o produto entregue ou um erro de processamento, confira a disputa indicada para aquele motivo. Uma foto da caixa na portaria ajuda pouco quando o comprador alega ter sido cobrado duas vezes. Nesse caso, procure os registros das cobranças e de eventual estorno.
+
+## Como organizar o arquivo
+
+Selecione a categoria correta da venda. O painel diferencia produto físico, produto digital e serviço. Use a relação de documentos que aparecer ali. Na orientação do Pagali V2, o envio é feito em um único PDF de até 1 MB.
+
+Para uma entrega física, confira se é possível acompanhar o mesmo pedido da compra até o recebimento. Depois de reduzir o arquivo, abra o PDF e tente ler a data, o código de rastreio e os números do pedido. Evite enviar documentos de clientes a compressores públicos.
+
+## Se a cobertura for recusada
+
+Guarde a confirmação de envio e acompanhe a decisão no painel. Peça a indicação do requisito que ficou pendente e compare com o arquivo efetivamente transmitido. Confira também a versão das condições da garantia que valia na data da venda.
+
+## Continue a leitura
+
+- Cancelei o pedido na Loja Integrada. Por que o Pagali ainda cobra o cliente? (https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-pedido-cancelado-estorno/)
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+## Fontes para consulta
+
+- Loja Integrada, garantia e envio de documentos no Pagali V2 (https://ajuda.lojaintegrada.com.br/pt-BR/articles/15453093-o-que-e-chargeback-e-como-funciona-no-pagali-v2)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-pedido-cancelado-estorno/
+Atualizado em: 2026-12-18
+Resumo: Veja onde devolver o pagamento no Pagali V2, como conferir uma solicitação pendente e por que a garantia pode recusar um desacordo comercial.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos e estornos
+
+# Cancelei o pedido na Loja Integrada. Por que o Pagali ainda cobra o cliente?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Marcar “Pedido Cancelado” na Loja Integrada não estorna uma venda aprovada. Localize a transação no Pagali V2 e confira se alguém já pediu a devolução antes de confirmar o valor.
+
+Uma loja cancelou o pedido antes de separar a mercadoria. O cliente ainda vê a parcela na fatura e pergunta pelo comprovante. Se a equipe só mudou a situação do pedido, a tela de vendas explica o que aconteceu com a encomenda, mas falta verificar o dinheiro.
+
+## Onde conferir a devolução
+
+No painel do Pagali V2, abra “Pagamentos e Saques” e procure a compra na aba “Pagamentos”. Compare o pedido, o meio de pagamento e o valor. Verifique o histórico antes de usar “Devolver pagamento”. A ajuda do Pagali informa que a solicitação não pode ser cancelada depois de confirmada.
+
+O sistema admite estorno total ou até três devoluções parciais por transação. Se a loja já fez ajustes, some os valores antes de calcular o restante. Para uma compra no cartão, verifique se há recebíveis de cartão suficientes e disponíveis para cobrir a devolução. Os previstos para o dia seguinte já podem estar comprometidos com a liquidação.
+
+## Quando aparece “Devolução Solicitada”
+
+No cartão, o Pagali informa que a confirmação do processamento pode levar até três dias úteis. Esse intervalo diz respeito à operação no Pagali. A exibição na fatura depende também do emissor. Se o status continuar igual depois desse prazo, abra um atendimento com a identificação da venda e a data da solicitação.
+
+Depois da confirmação, guarde o comprovante. Confira ainda se o item voltou fisicamente à loja antes de repor o estoque. A situação “Pagto Devolvido - Sem Retorno do Item” não devolve as unidades ao estoque automaticamente.
+
+## O comprador também abriu uma contestação?
+
+Confira o motivo registrado na aba “Chargeback” e comunique qualquer devolução já feita. A garantia do Pagali V2 se destina às contestações classificadas como fraude. Desacordo comercial e erro de processamento ficam fora da cobertura, embora a loja ainda possa apresentar defesa dentro do prazo informado.
+
+## Continue a leitura
+
+- Contratei a garantia do Pagali V2. Por que a Loja Integrada ainda pede comprovantes? (https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-garantia-chargeback/)
+- O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parcial? (https://rumosadv.com.br/artigos/pagbank-segundo-estorno-parcial-recusado/)
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+## Fontes para consulta
+
+- Loja Integrada, cancelamento de pedido e retorno ao estoque (https://ajuda.lojaintegrada.com.br/pt-BR/articles/3482968-como-cancelar-um-pedido)
+- Pagali V2, como estornar uma venda (https://ajuda.lojaintegrada.com.br/pt-BR/articles/15452980-como-estornar-uma-venda-no-pagali-v2)
+- Pagali V2, cobertura da garantia de chargeback (https://ajuda.lojaintegrada.com.br/pt-BR/articles/15453093-o-que-e-chargeback-e-como-funciona-no-pagali-v2)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/loja-medidor-sem-luz-troca-religacao/
 Atualizado em: 2026-12-17
 Resumo: Confira a situação da instalação antes de escolher o serviço.
@@ -57676,6 +57772,52 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/magalu-cancelamentos-acima-5-desbloqueio-recebiveis/
+Atualizado em: 2026-12-18
+Resumo: Confira quais pedidos entraram no índice de reputação do Magalu e como verificar se a mudança afetou o desbloqueio de recebíveis.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses do marketplace
+
+# Os cancelamentos passaram de 5% no Magalu e o dinheiro demorou a liberar. O que dá para revisar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Confira o índice de cancelamentos da Reputação. Se ele passar de 5%, o Magalu pode ampliar o prazo de desbloqueio dos recebíveis. O percentual geral de pedidos cancelados não permite concluir que essa medida foi aplicada.
+
+Uma loja de cosméticos ficou sem um batom em plena promoção e precisou cancelar quatro pedidos. Na mesma semana, duas clientes desistiram das compras e outras entregas atrasaram. No mês seguinte, a loja viu datas de liberação mais distantes. Somar todos os cancelamentos da semana não explica a mudança.
+
+## Quais pedidos pesaram no índice?
+
+O Magalu considera os cancelamentos atribuídos à operação do vendedor. Entre os exemplos estão falta de estoque, erro de preço e atraso crítico na postagem que provocou o cancelamento. A plataforma distingue esses casos do arrependimento do cliente dentro do prazo legal.
+
+Abra a Reputação e confira o período, o total de pedidos usado como base e a lista dos cancelamentos incluídos. No caso do batom, verifique o estoque na hora de cada venda. Para as desistências, compare as mensagens das clientes com o motivo lançado. Se havia atraso antes do pedido de cancelamento, a sequência dos fatos importa.
+
+## A coleta atrasou. De quem era a etapa?
+
+Identifique quem deveria retirar o pacote, se a logística era da plataforma ou da própria loja e quando o volume ficou pronto. Separe agendamento, romaneio, primeira leitura da etiqueta e chamados. Se o operador foi contratado pela loja, confira também o prazo assumido por ele. Guarde esses dados mesmo que ainda esteja discutindo a atribuição no marketplace.
+
+## Como verificar se houve mudança no prazo
+
+Compare as previsões de desbloqueio de vendas semelhantes antes e depois da alta no índice. Confira se o serviço de logística, a conta de recebimento e a situação da reputação eram os mesmos.
+
+Peça ao Magalu a relação dos pedidos computados e a regra aplicada a cada um. Aponte os casos que a documentação contradiz. Pergunte também se houve aumento do prazo de liberação, quais vendas foram atingidas e até quando a condição vale. Essa resposta ajuda a separar o efeito do índice de uma pendência isolada.
+
+## Continue a leitura
+
+- Duas vendas no Magalu foram entregues no mesmo dia. Por que só uma entrou no repasse? (https://rumosadv.com.br/artigos/magalu-repasse-vendas-mesma-data/)
+- O marketplace cancelou os pedidos por preço errado. Como descobrir qual valor saiu da loja? (https://rumosadv.com.br/artigos/marketplace-preco-erp-cancelamento-campanha/)
+
+## Fontes para consulta
+
+- Magalu, índice de cancelamentos e limite de 5% na Reputação (https://universo.magalu.com/blog/artigo/indicecancelamento)
+- Magalu, regra de repasse de recebíveis (https://universo.magalu.com/blog/artigo/regra-repasse)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/magalu-coleta-recusada-reembolso-frete-repasse/
 Atualizado em: 2026-12-17
 Resumo: Confira pedido, evento financeiro, subsídio de frete e cronograma de repasse quando a logística do Magalu orienta o envio por conta própria.
@@ -57732,11 +57874,56 @@ Se o saldo total da conta também ficou negativo, veja antes quais débitos est�
 
 ## Guias relacionados
 
+- O prazo de liberação aumentou? Confira o índice de cancelamentos da Reputação no Magalu. (https://rumosadv.com.br/artigos/magalu-cancelamentos-acima-5-desbloqueio-recebiveis/)
+- Duas entregas no mesmo dia e só uma venda no repasse do Magalu. Como comparar os pedidos? (https://rumosadv.com.br/artigos/magalu-repasse-vendas-mesma-data/)
 - Saldo negativo descontado das vendas seguintes (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
 - Pacote coletado que continuou como atrasado (https://rumosadv.com.br/artigos/mercado-livre-coleta-pacote-fora-romaneio-atraso/)
 - Repasse após troca de conta bancária (https://rumosadv.com.br/artigos/repasse-ifood-troca-conta-bancaria-nao-caiu/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/magalu-repasse-vendas-mesma-data/
+Atualizado em: 2026-12-18
+Resumo: Compare a logística, a confirmação de entrega e a etapa financeira de duas vendas no Magalu antes de questionar o banco.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses do marketplace
+
+# Duas vendas no Magalu foram entregues no mesmo dia. Por que só uma entrou no repasse?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Procure no relatório financeiro o pedido que ficou de fora. Se ainda aguarda desbloqueio, compare a logística e a confirmação de entrega. Se o pagamento já saiu, procure a referência do repasse e confira as vendas reunidas no mesmo crédito.
+
+Quando o dinheiro de um pedido entra e o do outro fica para trás, a primeira suspeita costuma ser o banco. Antes de trocar a conta de recebimento, procure o segundo pedido no relatório financeiro. Ele já foi liberado para pagamento ou ainda aguarda uma etapa dentro do marketplace?
+
+## Comece pelo que pode variar entre os pedidos
+
+O Magalu informa que o serviço de logística utilizado influencia a regra de repasse. Por isso, mesmo com entregas na mesma terça-feira, vale comparar como cada venda foi enviada, quando a entrega foi reconhecida no sistema e qual previsão aparece para cada pedido.
+
+A regra divulgada também considera se a conta digital MagaluPay está cadastrada como domicílio bancário e se a reputação do vendedor já foi calculada. Ter uma nota baixa e ainda não ter uma nota calculada são situações diferentes. Se as vendas pertencem à mesma loja e ao mesmo período, confira primeiro o que mudou de uma operação para a outra.
+
+## O que enviar ao suporte
+
+Em vez de mandar apenas o extrato do banco, envie os identificadores dos pedidos e as datas de cada etapa. Inclua os comprovantes das duas entregas e a previsão de liberação que aparecia para cada venda.
+
+“Os dois pedidos constam como entregues. Qual regra de repasse foi aplicada a cada um e qual evento ainda falta para liberar o segundo?”
+
+Se o relatório já apontar pagamento efetuado, peça a referência do repasse e confira o lote no extrato. Um único crédito pode reunir diversas vendas. Reconciliar o lote antes de alterar o cadastro reduz o risco de procurar no banco uma pendência que começou na logística.
+
+## Continue a leitura
+
+- Os cancelamentos passaram de 5% no Magalu e o dinheiro demorou a liberar. O que dá para revisar? (https://rumosadv.com.br/artigos/magalu-cancelamentos-acima-5-desbloqueio-recebiveis/)
+- O Magalu recusou a coleta e prometeu devolver o frete. Como conferir o repasse? (https://rumosadv.com.br/artigos/magalu-coleta-recusada-reembolso-frete-repasse/)
+
+## Fontes para consulta
+
+- Magalu, critérios de desbloqueio do saldo para repasse (https://universo.magalu.com/blog/artigo/regra-repasse)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -60463,6 +60650,49 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/mercado-pago-aprovado-reembolso-parcial/
+Atualizado em: 2026-12-18
+Resumo: Confira o valor já devolvido, a situação de cada reembolso e o que informar ao cliente quando o pedido continua aprovado no sistema da loja.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos e estornos
+
+# Mercado Pago ainda mostra o pagamento aprovado. Devo repetir o reembolso parcial?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Não repita o reembolso só porque a venda ainda aparece como aprovada. Consulte o pagamento original no Mercado Pago e confira quanto já foi devolvido e se há outra solicitação em andamento.
+
+Uma cliente pagou R$ 480 por três peças e devolveu uma de R$ 90. O atendimento solicitou o reembolso. No dia seguinte, o sistema da loja continuava mostrando “aprovado”. A cliente pediu uma posição. Quem está no caixa faria bem em procurar o registro dos R$ 90 antes de clicar de novo.
+
+## O que pedir a quem mantém a integração
+
+Se a tela da loja importa apenas a situação do pagamento original, a equipe pode estar vendo uma informação verdadeira e incompleta. Na integração de pagamentos do Mercado Pago, peça a consulta pelo identificador da transação. Confira o estado do pagamento, o detalhe desse estado e o valor acumulado das devoluções, identificado como transaction_amount_refunded.
+
+Peça também a lista dos reembolsos vinculados ao pagamento. Cada devolução pode ter identificação própria, data, valor e situação. Se houve duas tentativas, peça os registros de ambas. Uma solicitação em processamento ainda precisa de acompanhamento.
+
+## Feche a conta por pedido
+
+No exemplo, um reembolso concluído de R$ 90 deixa R$ 390 da venda original, antes das tarifas. Se os registros confirmarem isso, encaminhe à cliente a referência disponível e acompanhe com ela a visualização do crédito. A data em que ele aparece para a cliente pode ser diferente da data da solicitação.
+
+Se o sistema interno registrou a devolução da peça, mas a consulta financeira não localizou o reembolso, abra um atendimento com os dois registros. Enquanto a divergência estiver em análise, deixe uma pessoa responsável pelo caso. Assim, o caixa e o atendimento evitam devolver a mesma parcela em canais diferentes.
+
+## Continue a leitura
+
+- Mudei o pedido para “Reembolsado” no WooCommerce. O dinheiro voltou ao cartão? (https://rumosadv.com.br/artigos/woocommerce-status-reembolsado-nao-estorna-gateway/)
+- O Mercado Pago bloqueou o saldo e depois descontou o reembolso. Paguei duas vezes? (https://rumosadv.com.br/artigos/mercado-pago-saldo-bloqueado-reembolso-desconto-duplo/)
+
+## Fontes para consulta
+
+- Mercado Pago, dados do pagamento e valor acumulado de reembolsos (https://github.com/mercadopago/sdk-nodejs/blob/5215c03d77573ca6ae746ced6a3faab48ad299a3/src/clients/payment/commonTypes.ts)
+- Mercado Pago, consulta dos reembolsos de um pagamento (https://github.com/mercadopago/sdk-nodejs/blob/5215c03d77573ca6ae746ced6a3faab48ad299a3/src/clients/paymentRefund/list/index.ts)
+- Mercado Pago, valor e situação de cada reembolso (https://github.com/mercadopago/sdk-nodejs/blob/5215c03d77573ca6ae746ced6a3faab48ad299a3/src/clients/paymentRefund/commonTypes.ts)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/mercado-pago-conta-encerrada-vendas-sem-repasse/
 Atualizado em: 2026-12-17
 Resumo: Peça um relatório que ligue as vendas aos valores pagos, bloqueados ou estornados.
@@ -60580,6 +60810,7 @@ Para entender o atendimento da Rumos em casos de saldo retido em marketplace (ht
 
 ## Guias relacionados
 
+- O pedido continua aprovado depois de um reembolso parcial. Devo repetir a operação? (https://rumosadv.com.br/artigos/mercado-pago-aprovado-reembolso-parcial/)
 - Como diferenciar retenção, disputa e prazo de liberação no Mercado Livre e na Shopee (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
 - O produto foi entregue e o comprador contestou a venda no cartão (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
 - O comprador foi reembolsado, mas o produto que voltou é outro (https://rumosadv.com.br/artigos/mercado-livre-devolucao-produto-diferente-reembolso/)
@@ -63523,6 +63754,51 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/olist-conta-digital-chargeback-engano-prazo-defesa/
+Atualizado em: 2026-12-18
+Resumo: Veja o prazo da Conta Digital Olist, o que incluir no PDF e por que a loja precisa se defender mesmo quando o titular reconhece a compra.
+
+Artigos (https://rumosadv.com.br/artigos/) · Contestação de vendas
+
+# O cliente abriu um chargeback por engano na Olist. Ainda preciso responder?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Sim. Para a venda no cartão tratada pela Conta Digital Olist, a orientação é contestar em dois dias corridos após receber o chargeback. O titular deve pedir o cancelamento ao emissor do cartão. A Olist não pode fazê-lo por ele.
+
+Na terça-feira chega a contestação de uma compra de R$ 1.420. Ao telefone, o cliente explica que estranhou o nome na fatura, mas já se lembra da compra. Ele promete ligar para o banco. Enquanto isso, o prazo da loja continua correndo.
+
+## Quem faz o quê depois da ligação?
+
+Peça ao titular que trate do cancelamento com o banco do cartão. Se ele já fez o pedido, guarde o protocolo ou a confirmação que puder fornecer. A orientação da Olist é apresentar a defesa mesmo que o cliente diga que já cancelou a contestação.
+
+Confira a data e a hora do recebimento e o limite indicado na notificação da venda. A contagem informada pela Olist é em dias corridos. Se o aviso divergir da ajuda, registre a diferença, procure o atendimento e trabalhe com o prazo mais curto enquanto pede esclarecimento.
+
+## O que cabe no arquivo da defesa
+
+Prepare uma carta curta com o pedido, o valor e a explicação do engano. Junte a nota fiscal, a prova de entrega ou de prestação do serviço e a mensagem em que o comprador reconheceu a operação. Se a conversa aconteceu apenas por telefone, procure obter uma confirmação por escrito sem atrasar o envio.
+
+A ajuda da Conta Digital orienta reunir os documentos em PDF com até dez páginas e no máximo 2 MB. Confira o que foi solicitado para o motivo específico e salve a cópia transmitida, com data e protocolo. Se o envio falhar, registre o erro e acione o suporte imediatamente.
+
+## A mensagem do cliente libera o saldo?
+
+Quem analisa a documentação é o banco emissor. Se a contestação da loja for rejeitada, o débito pode ocorrer mesmo depois da conversa com o cliente. Confira a decisão e o lançamento na conta antes de cobrar de novo ou de combinar outra devolução.
+
+## Continue a leitura
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+## Fontes para consulta
+
+- Conta Digital Olist, prazo, documentos e análise do chargeback (https://ajuda.olist.com/cartao/o-que-e-chargeback-e-o-que-devo-fazer-caso-receba-algum)
+- Olist, contestação aberta por engano pelo cliente (https://ajuda.olist.com/cartao/meu-cliente-solicitou-um-chargeback-por-engano-o-que-devo-fazer)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/olist-desconto-carteira-extravio-encomenda-encontrada/
 Atualizado em: 2026-12-17
 Resumo: Confira qual reembolso a Olist registrou e o motivo do débito posterior.
@@ -64790,6 +65066,7 @@ Confira tudo antes de enviar, pois o guia avisa que o arquivo não pode ser alte
 
 ## Continue a leitura
 
+- Para uma venda no Pagali V2, confira os documentos e o limite do arquivo exigido pela garantia. (https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-garantia-chargeback/)
 - Passei o cartão duas vezes para completar o preço. Como responder ao PagBank? (https://rumosadv.com.br/artigos/pagbank-cartao-passado-duas-vezes-completar-preco/)
 - Vendi só um dos produtos. Por que o marketplace descontou de mim toda a compra contestada? (https://rumosadv.com.br/artigos/marketplace-chargeback-toda-compra-um-produto/)
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
@@ -78385,6 +78662,51 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/shopify-brasil-chargeback-provedor-terceirizado-defesa/
+Atualizado em: 2026-12-18
+Resumo: Relacione o pedido da Shopify à transação no provedor externo, localize a contestação e confira o prazo e o efeito no repasse.
+
+Artigos (https://rumosadv.com.br/artigos/) · Contestação de vendas
+
+# Recebi um chargeback na Shopify. Onde envio a defesa se o pagamento foi feito por outro provedor?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Localize o provedor que processou a venda e siga o canal e o prazo que ele indica para a disputa. O número do pedido na Shopify ajuda a encontrar a compra, mas pode ser diferente do identificador que consta no aviso do provedor.
+
+Uma loja de cosméticos enviou pelos Correios um pedido de R$ 1.190. Chegou um aviso de contestação no cartão. O gerente procura na Shopify o botão que viu num tutorial de defesa e não o encontra. A primeira pista está no registro de quem processou o pagamento.
+
+## Como encontrar a venda contestada
+
+Abra o pedido na Shopify e confira a linha do tempo e os detalhes da transação. Anote o número do pedido, o provedor, a data e o valor. Se aparecer uma referência do pagamento, use-a para localizar a cobrança no provedor. Se houve mais de uma tentativa, confira em qual delas o valor foi efetivamente capturado.
+
+A documentação da Shopify informa que provedores terceiros podem ter procedimentos e prazos próprios. Entre no canal oficial do provedor e procure a contestação. Confira se há opção de defesa, o motivo registrado, o formato dos anexos e o horário limite. Se a disputa não aparecer, envie ao suporte do provedor as referências da transação e do aviso sem esperar o encerramento do prazo.
+
+## O que juntar à resposta
+
+Se o cliente alega que não recebeu o pacote, relacione o endereço do pedido, o rastreio e a prova de entrega. Se a questão é um crédito que não apareceu na fatura, procure o registro da devolução. Para uma compra não reconhecida, confira quais registros de autenticação e de contato o provedor solicita.
+
+Guarde o arquivo enviado e a confirmação do recebimento. Um chamado sobre a tela da loja, por si só, não comprova que o provedor recebeu a defesa.
+
+## Como conferir o repasse
+
+Relacione o aviso ao lançamento da venda no extrato. Separe a retenção provisória, eventual tarifa e o débito ou crédito após a decisão. Se a conta não fechar, peça ao provedor a identificação dos lançamentos e a data de cada ajuste.
+
+## Continue a leitura
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+- Onde está a autorização do cartão que não veio no CSV da Shopify? (https://rumosadv.com.br/artigos/shopify-csv-autorizacao-cartao-evento-pagamento/)
+
+## Fontes para consulta
+
+- Shopify, contestações de provedores de terceiros e provas por motivo (https://help.shopify.com/pt-BR/manual/payments/chargebacks/chargeback-process)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/shopify-csv-autorizacao-cartao-evento-pagamento/
 Atualizado em: 2026-12-17
 Resumo: Recupere no histórico da venda as referências que não vieram na planilha.
@@ -78417,6 +78739,7 @@ Se a loja já fechou o acesso ao painel, aproveite as referências salvas para b
 
 ## Continue a leitura
 
+- Se a transação virou um chargeback, veja onde responder quando o pagamento foi processado por outro provedor. (https://rumosadv.com.br/artigos/shopify-brasil-chargeback-provedor-terceirizado-defesa/)
 - Contratei a migração do catálogo e perdi acesso aos pedidos contestados. O que posso pedir à agência? (https://rumosadv.com.br/artigos/migracao-catalogo-agencia-pedidos-contestados/)
 - O PagBank não encontra mais o pagamento. O erro 404 permite cobrar o cliente de novo? (https://rumosadv.com.br/artigos/pagbank-erro-404-pagamento-cobrar-novamente/)
 - A agência entregou a nova loja sem os pedidos antigos. Uma planilha basta para encerrar a migração? (https://rumosadv.com.br/artigos/migracao-loja-planilha-pedidos-aceite-agencia/)
@@ -87877,6 +88200,55 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/woocommerce-cliente-pagou-gateway-pedido-cancelado-sozinho/
+Atualizado em: 2026-12-18
+Resumo: Compare a captura no provedor com a hora do cancelamento e a reserva de estoque antes de despachar o pedido ou devolver o pagamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos e estornos
+
+# O cliente pagou, mas o WooCommerce cancelou o pedido. Envio ou estorno?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Confirme primeiro se o provedor capturou o valor, se ainda há estoque e se o cliente mantém o pedido. O WooCommerce pode ter liberado a unidade enquanto aguardava a confirmação. O cancelamento no site não prova que o dinheiro voltou.
+
+Em uma sexta de promoção, o cliente recebe no celular um aviso de compra de R$ 1.850. A loja de eletrônicos encontra o pedido cancelado no WooCommerce. Ao abrir o painel de pagamentos, o financeiro vê que a transação foi capturada. A última unidade já voltou a aparecer à venda.
+
+## A reserva de estoque venceu?
+
+No WooCommerce, consulte em Produtos e Inventário a configuração de reserva de estoque em minutos, chamada “Hold stock”. Se ela estiver ativa, o sistema pode cancelar pedidos elegíveis feitos pelo checkout que continuem com “Pagamento pendente” quando o tempo acabar. Essa regra não vale para o estado “On hold”, em que o pedido aguarda confirmação.
+
+Compare os horários de criação, pagamento e cancelamento nas notas do pedido e no histórico do provedor. Peça à equipe técnica o registro da notificação enviada à loja e a resposta do site. Atraso na comunicação é uma hipótese. Um cancelamento manual ou uma segunda tentativa de pagamento também merecem conferência.
+
+## A mercadoria ainda pode sair?
+
+Se houve só autorização, confirme com o provedor se a cobrança foi capturada antes de liberar o envio ou pedir novo pagamento. Se houve captura, reserve a unidade disponível e confira se o sistema já gerou nota, etiqueta ou uma segunda ordem de envio.
+
+Se o comprador mantém a compra e a entrega é possível, confirme por escrito o prazo e regularize o pedido sem cobrar outra vez. Se a última unidade foi vendida, explique o ocorrido. Quando o fornecedor se recusa a cumprir a oferta, o art. 35 do Código de Defesa do Consumidor dá ao consumidor a escolha entre exigir o cumprimento, aceitar um equivalente ou rescindir com restituição do valor antecipado, atualizado, e eventuais perdas e danos.
+
+## Se a solução for devolver o valor
+
+Confira se o provedor já iniciou uma reversão. Quando houver estorno a fazer, use o fluxo financeiro adequado e guarde a confirmação. Trocar o status para “Reembolsado” por conta própria não movimenta o dinheiro.
+
+## Continue a leitura
+
+- Mudei o pedido para “Reembolsado” no WooCommerce. O dinheiro voltou ao cartão? (https://rumosadv.com.br/artigos/woocommerce-status-reembolsado-nao-estorna-gateway/)
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+- O cliente desistiu da compra pelo site e o estorno travou. O que a loja precisa confirmar agora? (https://rumosadv.com.br/artigos/arrependimento-compra-online-estorno-travado/)
+
+## Fontes para consulta
+
+- WooCommerce, situação do pedido e cancelamento automático (https://woocommerce.com/document/managing-orders/order-statuses/)
+- WooCommerce, configuração da reserva de estoque (https://woocommerce.com/document/configuring-woocommerce-settings/products/)
+- WooCommerce, registro e execução do reembolso (https://woocommerce.com/document/woocommerce-refunds/)
+- Código de Defesa do Consumidor, arts. 30 e 35 (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/woocommerce-migracao-fotos-clientes-encomendas/
 Atualizado em: 2026-12-17
 Resumo: Localize a imagem de cada item personalizado e confira se a equipe consegue produzir as encomendas já pagas.
@@ -87911,6 +88283,7 @@ Leia o orçamento junto com as mensagens sobre os pedidos em andamento. Uma prom
 
 ## Continue a leitura
 
+- O WooCommerce cancelou uma venda que aparece paga no provedor. O que conferir antes de despachar? (https://rumosadv.com.br/artigos/woocommerce-cliente-pagou-gateway-pedido-cancelado-sozinho/)
 - A agência entregou a planilha sem os anexos. Vale pagar para reabrir a loja antiga? (https://rumosadv.com.br/artigos/planilha-sem-anexos-reativar-loja-artes/)
 - A agência cobrou à parte para trazer os pedidos antigos. Preciso pagar se não aprovei o preço? (https://rumosadv.com.br/artigos/agencia-migracao-pedidos-cobranca-extra-sem-preco/)
 - O cliente pagou pela campanha. A agência precisa entregar os arquivos editáveis? (https://rumosadv.com.br/artigos/agencia-entregar-arquivos-editaveis-cliente/)
@@ -87924,6 +88297,54 @@ Leia o orçamento junto com as mensagens sobre os pedidos em andamento. Uma prom
 - LGPD, arts. 6º, 7º, 37, 39, 46 e 47 (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/woocommerce-status-reembolsado-nao-estorna-gateway/
+Atualizado em: 2026-12-18
+Resumo: Confira as notas do pedido, o comando usado pela equipe e o registro do provedor antes de prometer o crédito ou repetir um estorno.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos e estornos
+
+# Mudei o pedido para “Reembolsado” no WooCommerce. O dinheiro voltou ao cartão?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Alterar o status manualmente não devolve o dinheiro. Confira se a equipe usou a função de reembolso pelo provedor ou se apenas registrou a devolução dentro do WooCommerce.
+
+Um cliente cancela uma compra de R$ 740. A atendente abre o pedido, troca “Processando” por “Reembolsado” e avisa que a compra já foi estornada. Na fatura seguinte, o cliente encontra a parcela. Antes de devolver por Pix, vale reconstruir o que a loja fez.
+
+## Qual botão a equipe usou?
+
+Quando o meio de pagamento aceita reembolso automático, a equipe pode abrir o pedido, escolher os itens ou o valor e confirmar a devolução pela opção que indica o provedor. Procure nas notas do pedido a mensagem de processamento bem-sucedido e confira a transação no painel financeiro.
+
+A opção de reembolso manual registra o ajuste na loja. A equipe ainda precisa efetuar a devolução pelo meio de pagamento ou por outra forma adequada ao caso. Um reembolso parcial, por sua vez, pode ser concluído sem que o pedido inteiro mude para “Reembolsado”.
+
+## O que dizer ao cliente
+
+Localize o identificador do pagamento, o valor e o comprovante da devolução. Se o provedor confirmou o estorno dos R$ 740, envie a referência ao comprador. Se a única informação disponível for a alteração manual, corrija a comunicação e providencie a devolução devida assim que verificar que não há outra em curso.
+
+No comércio eletrônico, quando o consumidor exerce o direito de arrependimento, a loja deve confirmar imediatamente o recebimento do pedido de desistência e avisar de imediato a instituição financeira ou administradora para impedir a cobrança ou efetivar o estorno.
+
+## E se o cliente já contestou a compra?
+
+Consulte o responsável pelo pagamento antes de fazer uma transferência separada. Uma devolução por fora pode coincidir com o débito da contestação. Guarde as notas do pedido, a mensagem enviada ao cliente e o histórico do provedor. Se houve débito sem comprovante, peça ao suporte que localize a operação pelo identificador.
+
+## Continue a leitura
+
+- O cliente pagou, mas o WooCommerce cancelou o pedido. Envio ou estorno? (https://rumosadv.com.br/artigos/woocommerce-cliente-pagou-gateway-pedido-cancelado-sozinho/)
+- O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parcial? (https://rumosadv.com.br/artigos/pagbank-segundo-estorno-parcial-recusado/)
+- O cliente desistiu da compra pelo site e o estorno travou. O que a loja precisa confirmar agora? (https://rumosadv.com.br/artigos/arrependimento-compra-online-estorno-travado/)
+
+## Fontes para consulta
+
+- WooCommerce, reembolsos automáticos e manuais (https://woocommerce.com/document/woocommerce-refunds/)
+- Código de Defesa do Consumidor, art. 49 (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
+- Decreto 7.962/2013, art. 5º, comunicação do arrependimento (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
