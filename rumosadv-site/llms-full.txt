@@ -16674,6 +16674,8 @@ No exemplo, um pedido que se limitasse a liberar o saldo ainda deixaria a empres
 
 ## Guias relacionados
 
+- A conta PJ foi bloqueada. Os pagamentos agendados aos fornecedores ainda podem sair? (https://rumosadv.com.br/artigos/conta-pj-bloqueada-pagamentos-agendados-fornecedores/)
+
 - Conta da empresa bloqueada pelo SISBAJUD: o que mudou em 2026 e o que fazer nos primeiros 5 dias (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
 
 - O Pix veio em outro nome e foi contestado depois da retirada. Como a loja responde ao banco? (https://rumosadv.com.br/artigos/pix-contestado-med-loja-pagador-diferente/)
@@ -17874,6 +17876,67 @@ A análise jurídica começa pelo documento recebido e pela cronologia. O trabal
 - Defesa em execução (https://rumosadv.com.br/execucao/)
 - Matrícula, escritura e IPTU (https://rumosadv.com.br/artigos/matricula-escritura-iptu-diferencas/)
 Conteúdo informativo. A análise depende dos documentos e das circunstâncias do caso.
+
+---
+
+URL: https://rumosadv.com.br/artigos/binance-brasil-conta-empresa-saque-indisponivel/
+Atualizado em: 2026-12-18
+Resumo: Veja como distinguir uma pendência no cadastro empresarial, a habilitação para saques em reais e a manutenção de uma carteira de criptoativos.
+
+Artigos (https://rumosadv.com.br/artigos/) · Ativos digitais
+
+# Saque indisponível na conta da empresa na Binance. O que conferir no Brasil?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Confira se houve uma ordem de saque e qual aviso apareceu. Para um saque em reais, verifique se a conta da empresa tem acesso à moeda fiduciária. Se o pedido for de atualização cadastral, responda em nome da empresa pelo canal oficial.
+
+Uma empresa brasileira de tecnologia trocou de diretor. Na semana seguinte, o financeiro tentou transferir reais para a conta bancária da empresa e encontrou a opção de saque indisponível. A mudança de diretor é uma pista. Antes de enviar o contrato social inteiro, confira em que ponto a operação parou.
+
+## A conta foi verificada. Isso já habilita o saque em reais?
+
+A verificação da empresa, também chamada de KYB, identifica a pessoa jurídica e quem participa dela. No guia de contas empresariais, a Binance trata em separado a solicitação de acesso a moedas fiduciárias, como o real. A orientação é consultar “Identificação” na área da conta, dentro do perfil.
+
+Confira se houve aprovação desse acesso e quais métodos aparecem para o cadastro da empresa. Se a opção de saque em BRL nem chegou a abrir, registre a mensagem e o horário. Se a ordem foi aceita, guarde o número, o valor, o status e os dados da conta de destino. Compare a titularidade indicada com o CNPJ cadastrado.
+
+## Qual empresa deve responder pela operação?
+
+Leia o termo aplicável ao serviço e procure a razão social no comprovante ou no aviso de restrição. Se aparecerem nomes diferentes, peça ao suporte que identifique quem recebeu a ordem em reais, quem processa o pagamento e onde acompanhar a revisão. O nome da marca na tela pode ser o mesmo em todas essas etapas, mesmo quando os prestadores mudam.
+
+## Quem pode responder ao pedido de atualização?
+
+Confira o ato de nomeação, os poderes de assinatura e a autorização de quem opera a conta. O guia da Binance distingue diretores, beneficiários finais, controladores e titular principal da conta. Se o antigo diretor ainda aparece em alguma dessas funções, indique qual campo precisa de correção.
+
+A lista de documentos varia conforme país, tipo societário e atividade. Se a plataforma solicitar prova de origem dos recursos, separe os contratos, notas e lançamentos correspondentes aos valores questionados. Se pedir uma carta de autorização, confira os poderes dos signatários e se todos concluíram a assinatura.
+
+Use o canal de atendimento da conta empresarial. Não transfira a operação para a conta pessoal de um sócio, não compartilhe códigos de acesso e evite enviar dados de clientes sem relação com o pedido.
+
+## E se o saque for de criptoativos?
+
+Uma carteira em manutenção pode suspender temporariamente o saque daquele ativo. Confira a rede e o aviso. Se a transferência constar como concluída no histórico da Binance, localize o identificador da transação (TxID) e consulte a carteira ou plataforma de destino. Esse identificador se refere à operação na rede, e a transferência bancária em reais tem comprovante próprio.
+
+## O suporte recebeu os documentos. O que falta?
+
+Peça o protocolo, o serviço atingido, o documento ainda pendente e a próxima data de resposta. Se a restrição persistir sem explicação, preserve os termos aceitos, a posição do saldo e a sequência dos atendimentos para avaliar como cobrar uma resposta da empresa responsável.
+
+## Continue a leitura
+
+- O sócio saiu da empresa. Quem ainda pode movimentar a conta? (https://rumosadv.com.br/artigos/socio-saiu-conta-pj-poderes-procuracao/)
+- A empresa perdeu o acesso às contas digitais. Qual é o problema? (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
+
+## Fontes para consulta
+
+- Binance — verificação de empresa, partes relacionadas e acesso a moeda fiduciária (pergunta 7) (https://www.binance.com/pt-BR/support/faq/detail/360015552032)
+- Binance — assinaturas de documentos na verificação corporativa (https://www.binance.com/pt-BR/support/faq/detail/5f93f32905c0492eb36e908f26351178)
+- Binance — saque em reais e métodos disponíveis na conta (https://www.binance.com/pt-BR/fiat/withdraw/BRL)
+- Binance — suspensão por manutenção de carteira (https://www.binance.com/pt-BR/support/faq/detail/9d023829830a41a6b2782e69ef6fc053)
+- Binance — acompanhamento de saque de criptoativos pelo identificador da transação (https://www.binance.com/pt-BR/support/faq/detail/115003743192)
+- Binance — verificação de canais oficiais (https://www.binance.com/pt-BR/official-verification)
+- Código Civil — art. 47, poderes de representação da pessoa jurídica (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -29392,6 +29455,81 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/conta-pj-bloqueada-pagamentos-agendados-fornecedores/
+Atualizado em: 2026-12-18
+Resumo: Confira cada boleto antes de pagar em outra conta. Veja onde pedir a situação da remessa no Nu Empresas, Bradesco, Santander e CAIXA.
+
+Artigos (https://rumosadv.com.br/artigos/) · Conta bancária da empresa
+
+# A conta PJ foi bloqueada. Os pagamentos agendados aos fornecedores ainda podem sair?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Sim, uma ordem já autorizada ainda pode ser executada. O aviso de bloqueio, sozinho, não confirma o cancelamento. Peça ao banco a situação de cada pagamento antes de refazer qualquer um deles.
+
+Às 14h, o financeiro de uma distribuidora agenda oito boletos e o aluguel. Meia hora depois, o aplicativo bloqueia o acesso. Um fornecedor avisa que só libera a carga quando receber. Qual dos nove lançamentos a empresa pode repetir sem correr o risco de pagar duas vezes?
+
+## O banco recebeu o arquivo ou já pagou os boletos?
+
+Abra o último comprovante salvo. Se ele só registra a transmissão do arquivo, peça o retorno do banco por título. Anote beneficiário, valor, vencimento e identificador da ordem. Inclua o aluguel em uma linha própria, mesmo que tenha sido agendado por outro meio.
+
+- Pago ou liquidado. Peça o comprovante definitivo e encaminhe ao fornecedor apenas os dados daquele título.
+
+- Agendado ou aguardando assinatura. Confirme quem ainda precisa aprovar, se o banco mantém a ordem e até quando é possível cancelá-la.
+
+- Em processamento. Peça o horário da próxima consulta. Se o fornecedor disser que ainda não recebeu, o pagamento pode estar a caminho.
+
+- Rejeitado ou cancelado. Confira o motivo e se existe outra instrução ativa para o mesmo boleto. Com a baixa da ordem confirmada e a dívida em aberto, avalie como refazer o pagamento.
+
+## O que ficou bloqueado?
+
+Se for o acesso de um usuário, outro responsável já habilitado pode verificar a remessa com as próprias credenciais. No Bradesco Net Empresa, por exemplo, a administração dos usuários permite consultar e bloquear ou desbloquear acessos.
+
+Se a restrição atingir a movimentação da conta, pergunte quais ordens já autorizadas ela alcança. Se houver aviso de encerramento, peça a data de término, a situação de cada compromisso e o destino do saldo. No Nu Empresas, o contrato prevê, entre outras hipóteses, o encerramento por irregularidade do CNPJ.
+
+Se o banco informar ordem judicial pelo Sisbajud, peça a identificação do processo, o juízo e o valor atingido. A discussão sobre a liberação judicial deve ser levada ao processo.
+
+## Como falar com o banco se o aplicativo não abre?
+
+Em cada linha, o primeiro telefone atende capitais e regiões metropolitanas. O segundo atende as demais localidades. Tenha o protocolo e os dados da empresa à mão. Para fornecer informações da conta, o banco pode exigir a identificação do representante.
+
+- Nu Empresas — 4020 0185 ou 0800 591 2117.
+
+- Bradesco, Central de Relacionamento PJ — 3003 1000 ou 0800 202 1000.
+
+- Santander, Central de Atendimento Empresarial — 4004 2125 ou 0800 726 2125.
+
+- Alô CAIXA — 4004 0104 ou 0800 104 0104.
+
+Confira os números nos canais oficiais abaixo. Não forneça senha, token ou código recebido por mensagem a um atendente.
+
+## O caminhão ainda está esperando. O que pedir primeiro?
+
+Comece pelo boleto que libera a carga. Informe o identificador da ordem. Pergunte se ela ainda pode gerar débito hoje e, em caso de cancelamento, peça o registro que o confirma. Combine um horário de retorno com o fornecedor e guarde a resposta do banco junto da remessa.
+
+## Continue a leitura
+
+- Trocamos o administrador. Quem pode assinar pagamentos no Sicoob ou no Sicredi? (https://rumosadv.com.br/artigos/sicoob-sicredi-troca-administrador-assinatura-conta-pj/)
+- O banco encerrou a conta PJ e o saldo não chegou à outra conta. O que pedir? (https://rumosadv.com.br/artigos/conta-pj-encerrada-saldo-nao-chegou/)
+- O banco bloqueou a conta PJ depois que enviei a folha. Preciso esperar 72 horas? (https://rumosadv.com.br/artigos/banco-bloqueou-conta-pj-folha-pagamento-72-horas/)
+- Conta da empresa bloqueada pelo SISBAJUD: o que mudou em 2026 e o que fazer nos primeiros 5 dias (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
+
+## Fontes para consulta
+
+- Nubank — contatos oficiais (https://nubank.com.br/contatos)
+- Nubank — contrato da conta Nu Empresas (https://nubank.com.br/contratos/contrato-de-conta-nu-empresas)
+- Bradesco — atendimento à pessoa jurídica (https://banco.bradesco/html/pessoajuridica/atendimento/fale-conosco/index.shtm)
+- Bradesco Net Empresa — administração de usuários e perfis (https://banco.bradesco/html/pessoajuridica/net-empresa/index.shtm)
+- Santander — Central de Atendimento Empresarial (https://www.santander.com.br/atendimento-empresas)
+- CAIXA — telefones de atendimento e suporte (https://www.caixa.gov.br/atendimento/Paginas/default.aspx)
+- Código de Processo Civil — art. 854, indisponibilidade de dinheiro em depósito ou aplicação (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/conta-pj-cliente-pagou-boleto-no-encerramento/
 Atualizado em: 2026-12-17
 Resumo: Compare o comprovante do cliente com o retorno do banco para distinguir agendamento, pagamento e crédito na conta da empresa.
@@ -29802,6 +29940,8 @@ Se a resposta continuar vaga, leve à ouvidoria os protocolos e os trechos dos e
 Se o banco diz que a transferência saiu, mas não apresenta o comprovante, ou se as duas instituições dão respostas incompatíveis, organize os protocolos em ordem de data. Na consulta, um advogado que atue em direito bancário empresarial poderá examinar a destinação do saldo, a justificativa da retenção e o que ainda cabe exigir de cada instituição. Para essa análise, leve também o aviso de encerramento e a cláusula do contrato que trata da devolução dos recursos.
 
 ## Guias relacionados
+
+- Saque indisponível na conta da empresa na Binance. O que conferir no Brasil? (https://rumosadv.com.br/artigos/binance-brasil-conta-empresa-saque-indisponivel/)
 
 - Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
 
@@ -46894,6 +47034,69 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/fornecedor-pago-credito-recusado-serasa-protesto-scr/
+Atualizado em: 2026-12-18
+Resumo: Localize a pendência no CNPJ e veja quando acionar o fornecedor, a Serasa, o tabelionato ou a instituição que informou a operação ao SCR.
+
+Artigos (https://rumosadv.com.br/artigos/) · Crédito empresarial
+
+# A empresa pagou o fornecedor. Por que a compra a prazo ainda foi recusada?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Peça ao fornecedor que identifique a pendência usada na análise, com a data da consulta e o número do título. A quitação de uma duplicata pode exigir providências em mais de um lugar e não garante novo limite.
+
+Na segunda-feira, uma loja de materiais de construção quitou uma duplicata de R$ 14 mil. Dez dias depois, enviou novo pedido para pagar em 30 e 60 dias. O fornecedor respondeu que só venderia à vista. O que o financeiro precisa descobrir antes de mandar o comprovante de novo?
+
+## Qual é a origem da pendência no CNPJ?
+
+Peça o nome do credor, o vencimento, o valor e a fonte da consulta. Compare com a duplicata e o comprovante de liquidação. Se o fornecedor recebeu uma transferência que cobria várias notas, peça que discrimine quanto abateu de cada uma. Pode ter sobrado um saldo em outro título.
+
+## A Serasa ainda mostra a mesma dívida?
+
+Guarde uma consulta datada. Se a anotação for uma dívida negativada, peça ao credor a confirmação da quitação e da comunicação à Serasa. Para pagamentos feitos pelo Serasa Limpa Nome, a própria Serasa informa que a atualização no site ou aplicativo pode levar até cinco dias úteis.
+
+Se o registro persistir depois do contato com o credor, siga as instruções da Serasa para empresas. Separe o pedido assinado pelo representante, o contrato social e o comprovante. Confira as exigências de identificação no canal oficial.
+
+Se a anotação mencionar um cartório, siga o caminho do protesto. O prazo de atualização do aplicativo não resolve essa etapa.
+
+## O protesto continua na certidão?
+
+Quem pagou diretamente ao fornecedor depois do protesto deve verificar se houve o cancelamento no tabelionato. Pelo art. 26 da Lei 9.492, qualquer interessado pode solicitá-lo apresentando o documento protestado. Quando não for possível apresentar o original, a lei prevê declaração de anuência de quem consta como credor, observadas as regras de endosso.
+
+Peça ao tabelionato a identificação do título, a forma aceita para apresentar o documento ou a anuência e o valor dos emolumentos. Depois, confirme que o cancelamento foi registrado.
+
+## Faz sentido consultar o SCR para essa duplicata?
+
+O Sistema de Informações de Crédito do Banco Central reúne operações com bancos e outras instituições do Sistema Financeiro Nacional. Uma compra a prazo feita diretamente com o fornecedor, por si só, não significa que exista um empréstimo registrado no SCR.
+
+Se houve financiamento bancário, consulte o relatório da empresa no Registrato e confira o mês de referência. Uma dívida vencida em setembro e paga em outubro pode continuar no histórico de setembro. A posição de outubro fica disponível no mês seguinte. Se o saldo atual estiver errado, procure a instituição que enviou os dados.
+
+## E se o cadastro já estiver regular?
+
+Pergunte se houve redução do limite ou mudança nas condições comerciais. Confira o que o fornecedor já havia aceitado por escrito. Se for um pedido novo, proponha uma entrada ou uma compra menor. Se havia fornecimento a prazo já contratado, guarde o aceite e a recusa para avaliar o cumprimento do acordo.
+
+## Continue a leitura
+
+- Paguei o fornecedor e a carta de anuência não veio. Como tirar o protesto? (https://rumosadv.com.br/artigos/paguei-fornecedor-protesto-sem-carta-anuencia/)
+- Paguei a dívida da empresa e ela ainda aparece no SCR. Como corrigir? (https://rumosadv.com.br/artigos/divida-paga-scr-registrato-credito-empresa/)
+- Consigo parcelar a dívida no cartório e cancelar o protesto com a primeira parcela? (https://rumosadv.com.br/artigos/parcelamento-cartorio-cancelamento-protesto-primeira-parcela/)
+
+## Fontes para consulta
+
+- Serasa — dívida paga que continua negativada e documentos para pedidos de empresas (https://www.serasa.com.br/ajuda/negociacao-de-dividas/paguei-uma-divida-e-ela-ainda-esta-negativada-na-serasa-o-que-fazer/)
+- Lei 9.492/1997 — art. 26, cancelamento do protesto (https://www2.camara.leg.br/legin/fed/lei/1997/lei-9492-10-setembro-1997-349402-normaatualizada-pl.html)
+- Banco Central — operações que constam no relatório do SCR (https://www.bcb.gov.br/meubc/faqs/p/o-que-e-o-relatorio-de-emprestimos-e-financiamentos-scr1)
+- Banco Central — histórico do SCR depois da quitação (https://www.bcb.gov.br/meubc/faqs/p/paguei-a-divida-mas-ela-ainda-aparece-no-historico-do-relatorio1)
+- Banco Central — correção de informação no SCR (https://www.bcb.gov.br/meubc/faqs/p/correcao-de-informacoes-do-relatorio)
+- Código Civil — arts. 421, 421-A e 422, contratos empresariais e boa-fé (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/fornecedor-perdeu-titulo-recibo-quitacao/
 Atualizado em: 2026-12-17
 Resumo: Confira qual declaração substitui a devolução e se o fornecedor ainda pode receber.
@@ -53799,6 +54002,7 @@ A liminar caiu. Haverá nova intimação? (https://rumosadv.com.br/artigos/limin
 
 ## O protesto já aparece na certidão
 
+A empresa pagou o fornecedor. Por que a compra a prazo ainda foi recusada? (https://rumosadv.com.br/artigos/fornecedor-pago-credito-recusado-serasa-protesto-scr/) Veja como separar a anotação no cartório, a negativação na Serasa e o histórico bancário antes de pedir a revisão do limite.
 Posso cancelar o protesto com a primeira parcela do acordo? (https://rumosadv.com.br/artigos/parcelamento-cartorio-cancelamento-protesto-primeira-parcela/) Confira em São Paulo se o acordo seguiu o procedimento de renegociação do cartório e o que ficou acertado sobre o cancelamento.
 
 O banco devolveu parte do dinheiro. Como retirar o protesto? (https://rumosadv.com.br/artigos/boleto-falso-estorno-parcial-protesto-continua/) Identifique qual dívida aparece no registro e como o fornecedor contabilizou o que recebeu antes de pedir o cancelamento.
@@ -59475,6 +59679,8 @@ Para delimitar a análise do contrato e dos repasses (https://rumosadv.com.br/co
 - Banco Central, registro de operações de desconto e de garantia (https://www.bcb.gov.br/meubc/faqs/p/quais-os-deveres-das-instituicoes-financeiras-em-relacao-ao-registro-de-recebiveis-objeto-de-desconto-ou-de-garantia)
 
 ## Guias relacionados
+
+- A venda foi aprovada na maquininha Ton. Por que o dinheiro ainda não caiu? (https://rumosadv.com.br/artigos/ton-venda-aprovada-dinheiro-nao-caiu/)
 
 - InfinitePay aprovou a venda e reteve o repasse. É chargeback? (https://rumosadv.com.br/artigos/infinitepay-repasse-retido-analise-contestacao-vendas-futuras/)
 - Como verificar e cancelar uma antecipação automática (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/)
@@ -68661,8 +68867,70 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/pix-bloqueado-balcao-liberar-mercadoria/
+Atualizado em: 2026-12-18
+Resumo: Veja como decidir a entrega no balcão quando o Pix está agendado, o banco reteve o valor ou a própria conta da loja sofreu uma restrição.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pix e vendas no comércio
+
+# O cliente mostrou o comprovante, mas o Pix está bloqueado. Libero a mercadoria?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Em uma venda à vista, confirme o recebimento com o banco da loja antes de liberar o pedido. Se o Pix já foi pago e a restrição atinge apenas a conta da loja, cumpra a entrega combinada sem cobrar o cliente de novo.
+
+Sexta-feira, 17h40. No balcão de uma autopeças, o comprador mostra um comprovante de R$ 2.300. A transportadora fecha às 18h. A caixa está pronta para sair, mas o vendedor só consegue ver a palavra “bloqueado” no aplicativo. Antes de pedir outro Pix, vale descobrir o que o banco bloqueou.
+
+## O comprovante diz “agendado” ou “concluído”?
+
+Um agendamento programa a transferência para depois. Se a compra era à vista e só há o agendamento, a loja pode aguardar o pagamento para entregar a peça, conforme o art. 491 do Código Civil.
+
+Se o cliente mostra uma transferência concluída e o aplicativo da loja deixou de atualizar o saldo, consulte o extrato por outro canal oficial. Confira valor, horário e destinatário. O identificador da transação, chamado EndToEndId, ajuda o banco a localizar o Pix. Se o código não aparece na tela da loja, ainda é preciso confirmar com o banco o que ocorreu com a transferência.
+
+Diga ao comprador até que horas a peça ficará separada e como a loja dará retorno. Se ele afirma que o dinheiro saiu, peça que consulte a instituição de origem enquanto você verifica a entrada.
+
+## O valor entrou e ficou retido logo em seguida?
+
+No bloqueio cautelar por suspeita de fraude, a instituição da loja bloqueia os recursos ao mesmo tempo que faz o crédito e deve avisar o recebedor imediatamente. O bloqueio cautelar dura no máximo 72 horas. Se não encontrar indícios de fraude, a instituição deve encerrar o bloqueio de imediato.
+
+Com o comprador ainda no balcão, reserve a peça enquanto confirma com o banco qual transação foi atingida. As 72 horas não prorrogam automaticamente a entrega. Em uma relação de consumo, leve em conta o prazo oferecido ao cliente e combine com ele qualquer alteração.
+
+Se o aviso mencionar o Mecanismo Especial de Devolução (MED), peça a identificação da operação e a orientação para apresentar a prova da venda. O MED tem procedimento próprio e pode levar à devolução do valor. As 72 horas do bloqueio cautelar não são um prazo geral para resolver a contestação. Evite devolver por fora enquanto houver risco de devolução pelo próprio sistema.
+
+Antes de entregar a um terceiro, confira quem fez o pedido, quem pagou e quem recebeu autorização para retirar. Se os nomes divergirem, confirme a autorização pelo contato já conhecido do comprador. Registre a autorização e o horário da retirada.
+
+## O aviso apareceu só no celular do comprador?
+
+Um alerta de risco pode surgir antes da confirmação. Pergunte se o cliente conseguiu concluir o Pix. Se o aviso se repetir com outros clientes, registre a mensagem exata e peça ao banco da loja que verifique a chave e o CNPJ no diretório do Pix.
+
+## A loja também perdeu o acesso ao restante do saldo?
+
+Pergunte se a restrição é da conta ou se decorre de ordem judicial pelo Sisbajud. Se o banco confirma que os R$ 2.300 chegaram ao destinatário correto e foram atingidos apenas por uma ordem contra a loja, a indisponibilidade é assunto da empresa com o juízo. O comprador já pagou.
+
+Guarde o pedido, a confirmação do banco, a autorização para retirada e o protocolo. Ao registrar a tela, deixe de fora o saldo do cliente e as movimentações sem relação com a compra.
+
+## Continue a leitura
+
+- Clientes recebem alerta de fraude ao pagar a loja por Pix. Como verificar o CNPJ? (https://rumosadv.com.br/artigos/pix-cnpj-marcacao-suspeita-fraude-pedido-revisao/)
+- O Pix veio em outro nome e foi contestado depois da retirada. Como a loja responde ao banco? (https://rumosadv.com.br/artigos/pix-contestado-med-loja-pagador-diferente/)
+- Conta da empresa bloqueada pelo SISBAJUD: o que mudou em 2026 e o que fazer nos primeiros 5 dias (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
+
+## Fontes para consulta
+
+- Banco Central — Regulamento do Pix, arts. 8º, 9º, 39-B e 41-B (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=1&tipo=Resolu%C3%A7%C3%A3o+BCB)
+- Banco Central — Guia de devoluções no Pix e MED, glossário e procedimentos (https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf)
+- Código Civil — arts. 422 e 491, boa-fé e entrega na venda sem concessão de crédito (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+- Código de Defesa do Consumidor — arts. 30 e 35, cumprimento da oferta (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
+- Código de Processo Civil — art. 854, indisponibilidade de dinheiro em depósito ou aplicação (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/pix-cnpj-marcacao-suspeita-fraude-pedido-revisao/
-Atualizado em: 2026-12-16
+Atualizado em: 2026-12-18
 Resumo: Um aviso na tela do cliente pode ter várias causas. Saiba a quem pedir a verificação, como registrar a revisão e de quando contar o prazo de sete dias.
 
 Artigos (https://rumosadv.com.br/artigos/) · Pix e conta empresarial
@@ -68671,7 +68939,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Pix e conta empresarial
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 16 de dezembro de 2026.
+Publicado em 16 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
 
 Peça à instituição que atende a loja que verifique se existe uma marcação de fundada suspeita de fraude associada ao CNPJ ou à chave Pix. O alerta que aparece no celular de um comprador, sozinho, não confirma a marcação. Se houver registro indevido, peça a revisão e guarde o protocolo de recebimento.
 
@@ -68682,6 +68950,8 @@ Uma cliente desiste da compra depois de ler um aviso de risco no aplicativo do b
 Esse pagamento mostra que aquela transferência funcionou. Para entender o restante, registre o texto exato do aviso, o horário, a instituição do pagador e a forma de cobrança utilizada. Era um alerta que permitia prosseguir ou o banco impediu a transferência?
 
 O Banco Central informa que as instituições usam dados do Diretório de Identificadores de Contas Transacionais, o DICT, na análise de risco. Um banco pode avaliar uma operação de forma diferente de outro. A instituição que fez a marcação ativa deve impedir envios e recebimentos por Pix na situação abrangida pela restrição, ressalvadas as devoluções.
+
+Se o atendente disser que há uma “notificação de infração”, pergunte se ela ainda está em análise ou se já resultou em marcação no DICT. Um alerta pode vir da avaliação interna do banco do comprador. Quando um banco notifica outro, a marcação ocorre se a instituição do recebedor aceitar a notificação. A própria instituição também pode fazer uma marcação sobre seu cliente em relação a um Pix específico. Peça que o protocolo identifique qual dessas situações foi encontrada.
 
 Antes de procurar a causa no cadastro, confira se o nome e o CNPJ exibidos ao comprador correspondem ao recebedor esperado. Se aparecer um destinatário desconhecido, interrompa o uso daquela cobrança e acione a instituição pelo canal oficial.
 
@@ -68725,6 +68995,8 @@ Para uma análise jurídica da conta empresarial em Campinas (https://rumosadv.c
 
 ## Fontes para consulta
 
+- Banco Central — Guia de devoluções no Pix e MED, glossário e procedimentos (https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf)
+- Banco Central — Regulamento do Pix, arts. 78-G, 78-HA e 78-HB (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=1&tipo=Resolu%C3%A7%C3%A3o+BCB)
 - Banco Central, Resolução BCB 587/2026, arts. 2º e 5º, com os arts. 78-HB e 78-HC do Regulamento do Pix (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=587&tipo=Resolu%C3%A7%C3%A3o+BCB)
 - Banco Central, mudanças nas marcações e início de vigência, item 6 (https://www.bcb.gov.br/detalhenoticia/21262/nota)
 - Banco Central, marcação no CPF, CNPJ ou na chave Pix (https://bcb.gov.br/meubc/faqs/p/marcacaode-chave-pix)
@@ -68837,6 +69109,8 @@ Se o bloqueio alcançou outras vendas, identifique cada lançamento. Para avalia
 Se outros compradores passaram a receber avisos de risco ao tentar pagar a loja, confira como perguntar ao banco sobre uma possível marcação de fraude no CNPJ (https://rumosadv.com.br/artigos/pix-cnpj-marcacao-suspeita-fraude-pedido-revisao/). A apuração desse alerta é diferente da conferência do dinheiro devolvido.
 
 ## Guias relacionados
+
+- O cliente mostrou o comprovante, mas o Pix está bloqueado. Libero a mercadoria? (https://rumosadv.com.br/artigos/pix-bloqueado-balcao-liberar-mercadoria/)
 
 - PicPay Empresas descontou uma contestação. Foi chargeback ou MED do Pix? (https://rumosadv.com.br/artigos/picpay-empresas-debito-preventivo-agenda-chargeback-vs-med/)
 
@@ -80544,6 +80818,63 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/sicoob-sicredi-troca-administrador-assinatura-conta-pj/
+Atualizado em: 2026-12-18
+Resumo: Confira o cadastro da conta PJ, os poderes do novo administrador e a assinatura que falta para liberar uma remessa na cooperativa.
+
+Artigos (https://rumosadv.com.br/artigos/) · Representantes da conta PJ
+
+# Trocamos o administrador. Quem pode assinar pagamentos no Sicoob ou no Sicredi?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Compare a regra de assinatura da empresa com os usuários habilitados na cooperativa. Peça a retirada dos acessos que perderam a autorização e confirme quem já pode aprovar a remessa pendente.
+
+Na terça-feira, uma indústria familiar registra a troca de administrador na Junta Comercial. Na quinta, a nova administradora vê a remessa de fornecedores no computador, mas não consegue assiná-la. O financeiro percebe que o nome do antigo gestor ainda aparece na tela. Ele ainda pode aprovar pagamentos ou ficou apenas o registro de uma operação antiga?
+
+## O nome está no histórico ou na lista de quem pode assinar hoje?
+
+Confira a data e a hora da última autorização. Um registro antigo pode apenas identificar quem aprovou uma ordem antes da mudança. Já um perfil ativo com poderes que a pessoa perdeu exige comunicação imediata à cooperativa. Não use a senha do antigo gestor para testar o acesso.
+
+Na sociedade limitada, veja quem foi nomeado no contrato social ou em ato separado. A assinatura pode ser individual ou conjunta. Se a empresa outorgou procuração ao diretor financeiro, leia os poderes, o prazo e as condições do mandato antes de concluir que a troca de administrador o encerrou.
+
+## No Sicredi, quem substitui o usuário Master?
+
+O contrato de conta PJ do Sicredi distingue o Operador, que faz consultas, do Autorizador, que também pode fazer transações. O usuário Master pode conceder esses acessos eletronicamente, dentro dos poderes recebidos.
+
+Se o administrador que saiu era o Master e perdeu esses poderes, a empresa deve comunicar expressamente o cancelamento ao Sicredi. Para cadastrar o substituto, as cláusulas 13.8 e 13.9 preveem pedido formal à cooperativa acompanhado da prova dos poderes do novo Master. A revogação de procuração também deve ser comunicada formalmente.
+
+Peça confirmação separada do horário de retirada do acesso anterior e da habilitação do novo usuário. Confira ainda se é preciso colher a assinatura de outra pessoa.
+
+## No Sicoob, o que perguntar à cooperativa da conta?
+
+O Internet Banking Empresarial do Sicoob permite consultar contas e agendar transações. Se a remessa aparece na tela e falta a opção de aprovar, peça à cooperativa que identifique o perfil do usuário, o limite autorizado para aquele valor e as assinaturas exigidas para aquela operação.
+
+Informe qual ato foi registrado, a data e o que mudou na representação. Pergunte por qual canal enviar o ato, a identificação dos representantes e as procurações aplicáveis. Confirme se há formulário local ou validação do dispositivo antes de deslocar os dois administradores.
+
+## E a remessa de quinta-feira?
+
+Peça uma resposta sobre o número daquela remessa. É possível completar a assinatura com os novos responsáveis ou a cooperativa exige cancelar a ordem e emitir outra? Guarde o protocolo antes de reenviar o arquivo. Se surgir uma saída de dinheiro após a comunicação da perda de poderes, conteste o lançamento prontamente e preserve os horários da comunicação e do débito.
+
+## Continue a leitura
+
+- A transferência é amanhã e o administrador saiu. Como saber se o banco vai pagar? (https://rumosadv.com.br/artigos/pagamento-agendado-empresa-troca-administrador/)
+- O sócio saiu da empresa. Quem ainda pode movimentar a conta? (https://rumosadv.com.br/artigos/socio-saiu-conta-pj-poderes-procuracao/)
+- O administrador saiu e a procuração bancária ainda está no prazo. Preciso da assinatura dele? (https://rumosadv.com.br/artigos/procuracao-vigente-assinatura-administrador-destituido/)
+
+## Fontes para consulta
+
+- Sicredi — contrato de conta PJ, cláusulas 6.3 e 13.4 a 13.10 (PDF) (https://www.sicredi.com.br/media/produtos/filer_public/2026/08/20/contrato_pj_vigente_versao_site_28072026.pdf)
+- Sicoob — Internet Banking Empresarial e canais de atendimento (https://www.sicoob.com.br/web/sicoob/canais-atendimento)
+- Sicoob — contato com a central e a cooperativa (https://www.sicoob.com.br/web/sicoob/fale-conosco)
+- Código Civil — arts. 47, 682, 686, 1.060 e 1.063, representação, mandato e administração (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/simples-caixa-dezembro-2026-repasse-janeiro-2027/
 Atualizado em: 2026-12-17
 Resumo: Confira a transição específica do regime de caixa em dezembro de 2026 e evite contar a receita duas vezes.
@@ -82106,6 +82437,7 @@ O banco ainda pede a aprovação do ex-sócio. O BC PROTEGE+ pode impedir a troc
 
 ## Procurações e acessos
 
+Trocamos o administrador. Quem pode assinar pagamentos no Sicoob ou no Sicredi? (https://rumosadv.com.br/artigos/sicoob-sicredi-troca-administrador-assinatura-conta-pj/) Confira quem pode autorizar a remessa e como pedir a substituição do usuário responsável na cooperativa.
 O sócio que assinou a procuração saiu. Quem ele autorizou ainda pode movimentar a conta da empresa? (https://rumosadv.com.br/artigos/socio-saiu-procuracao-quem-movimenta-conta/) Identifique quem concedeu os poderes e se a saída afetou o mandato.
 
 O administrador saiu e a procuração bancária ainda está no prazo. Preciso da assinatura dele? (https://rumosadv.com.br/artigos/procuracao-vigente-assinatura-administrador-destituido/) Compare a destituição registrada com o pedido de nova assinatura.
@@ -84126,6 +84458,69 @@ Não deixe a troca de mensagens se arrastar depois do vencimento. Se o credor re
 - CPC, arts. 539, 540 e 547 (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/ton-venda-aprovada-dinheiro-nao-caiu/
+Atualizado em: 2026-12-18
+Resumo: Compare o prazo do plano com o saldo no app Ton e veja como responder a um bloqueio preventivo, uma contestação ou um aviso de descredenciamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito bancário empresarial
+
+# A venda foi aprovada na maquininha Ton. Por que o dinheiro ainda não caiu?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Confira o prazo da venda no aplicativo Ton e o valor líquido previsto. Se a data passou, veja se o dinheiro está em processamento, se houve bloqueio ou se existe uma contestação ligada àquela compra.
+
+A maquininha aprovou uma venda de R$ 3.800 no sábado. O cliente saiu com o produto. Na segunda-feira, às 9h, o lojista abre o aplicativo para pagar o fornecedor e não encontra o dinheiro disponível. Vale esperar até a tarde ou já é hora de pedir uma explicação?
+
+## O que muda se o plano for de um dia útil?
+
+Se a segunda for dia útil e esse for o prazo da venda, a central do Ton informa que o dinheiro pode ficar disponível até as 14h. Às 9h, o recebimento ainda está dentro do prazo.
+
+No modelo de recebimento no mesmo dia, o Ton informa até uma hora, inclusive no fim de semana. A exceção são as vendas feitas depois das 23h, com liberação ao longo do dia seguinte. Nos planos de 14 ou 30 dias, se a data cair em dia não útil, o pagamento passa para o primeiro dia útil seguinte.
+
+Confira a modalidade, o plano vigente no sábado, as taxas e eventual antecipação. Procurar exatamente R$ 3.800 no extrato pode esconder um crédito de valor menor, já descontadas as taxas.
+
+## Em qual saldo a venda aparece?
+
+No aplicativo, “a receber” indica vendas que ainda aguardam o repasse. O saldo em processamento já entrou na etapa de liberação e pode ficar disponível aos poucos. Compare o identificador da venda e a previsão no aplicativo.
+
+Se o valor já ficou disponível no Ton e foi transferido a outra conta, procure o comprovante dessa transferência. É ele que permite acompanhar o trecho entre a saída do Ton e o crédito no banco.
+
+## Chegou um pedido de documentos ou uma contestação?
+
+Uma operação fora do perfil da loja pode levar a um bloqueio preventivo. Confira o e-mail cadastrado e valide a mensagem pelo suporte oficial antes de enviar documentos. O Ton cita como exemplos a nota fiscal, o comprovante de venda, fotos do produto ou do estabelecimento e trechos da negociação.
+
+Se houver contestação da compra pelo titular do cartão, peça o motivo, o valor questionado e o prazo para responder. Se a alegação for falta de entrega, junte o pedido e a prova de quem retirou o produto. O comprovante da maquininha registra a operação no cartão. Para demonstrar a entrega, a loja precisa de outros elementos.
+
+Envie só o que se refere à venda pelo canal confirmado. Guarde a mensagem, os arquivos enviados e o protocolo.
+
+## Quando entram os 120 dias?
+
+A central do Ton informa esse prazo máximo para a liberação do saldo pendente em caso de descredenciamento, desde que não haja contestação. Se a conta segue ativa e o dinheiro de uma venda está em análise, peça a justificativa específica da retenção.
+
+Em caso de encerramento, confira no termo de adesão qual empresa responde pelo serviço contratado. Peça a data do descredenciamento, a relação das vendas em disputa e o cálculo do valor ainda a liberar. Se o prazo informado passou ou a retenção alcançou vendas sem relação com a disputa, esses documentos ajudam a avaliar a cobrança.
+
+## Continue a leitura
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+- Cancelei a antecipação automática da maquininha. Por que as vendas ainda chegam com desconto? (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/)
+
+## Fontes para consulta
+
+- Ton — horários e prazos de recebimento na maquininha (https://ajuda.ton.com.br/pt_BR/saldo-vendas/que-horas-meu-saldo-fica-dispon%C3%ADvel-)
+- Ton — saldo a receber (https://ajuda.ton.com.br/pt_BR/saldo-vendas/-o-que-%C3%A9-saldo-a-receber-)
+- Ton — saldo em processamento (https://ajuda.ton.com.br/pt_BR/saldo-vendas/o-que-%C3%A9-saldo-em-processamento-)
+- Ton — bloqueio preventivo de saldo (https://ajuda.ton.com.br/pt_BR/saldo-vendas/meu-saldo-pode-ser-bloqueado)
+- Ton — comunicação e documentos para análise do bloqueio (https://ajuda.ton.com.br/pt_BR/saldo-vendas/o-que-fazer-caso-meu-saldo-seja-bloqueado-)
+- Ton — descredenciamento e condição para o prazo de 120 dias (https://ajuda.ton.com.br/pt_BR/saldo-vendas/o-que-%C3%A9-descredenciamento)
+- Ton — termos de uso da plataforma e identificação das contratadas (PDF) (https://documentos.ton.com.br/termos-e-condicoes.pdf)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
