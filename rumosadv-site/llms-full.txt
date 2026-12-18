@@ -6513,6 +6513,7 @@ A licença do fotógrafo venceu e a Rappi ainda usa as fotos. O que a loja deve 
 
 ## O que a equipe consegue consultar
 
+Saí da agência e consigo entrar na Shopify. A loja já está no nome da empresa? (https://rumosadv.com.br/artigos/shopify-agencia-titular-loja/) Na Shopify, confira a função atribuída ao usuário que recebeu o acesso.
 A loja nova está no ar, mas os pedidos antigos sumiram. Assino o aceite da agência? (https://rumosadv.com.br/artigos/aceite-agencia-loja-nova-pedidos-antigos-sumiram/) Delimite o que foi recebido quando a equipe só conseguiu abrir o catálogo.
 
 A agência entregou uma planilha com 1.200 linhas. Quantos pedidos da loja antiga foram preservados? (https://rumosadv.com.br/artigos/planilha-shopify-contar-pedidos-distintos-migracao/) Identifique as linhas que representam itens da mesma venda.
@@ -9617,6 +9618,7 @@ Imagine esta sequência. O aviso de reembolso chega na segunda, o débito aparec
 
 ## Se a venda foi pelo Delivery by Amazon
 
+O selo Prime sumiu no DBA da Amazon. Como contestar os alertas e voltar? (https://rumosadv.com.br/artigos/amazon-dba-prime-perdeu-selo-alertas/) Se a dúvida for de desempenho, confira os alertas do DBA Prime e os pedidos que entraram na conta.
 A Amazon indica o SAFE-T para reivindicações sobre problemas com pedidos no DBA. Com o número da venda, confira a elegibilidade, o motivo aceito e a regra apresentada para aquele tipo de devolução. Veja se o reembolso foi feito pela plataforma ou por iniciativa da própria loja.
 
 Guarde a data do aviso e a da entrega registrada, mesmo que a equipe conteste o recebimento. Até hoje é possível encontrar um guia do DBA com a indicação de 2021 no rodapé. Usar esse calendário em um pedido atual pode levar a um erro. Confira nos termos em vigor qual evento conta e se a devolução feita diretamente pelo comprador tem uma janela própria.
@@ -10054,6 +10056,50 @@ Guarde os termos da edição aplicável e exporte os relatórios do mesmo perío
 - Amazon Brasil, origem e criação de envios FBA (https://venda.amazon.com.br/central-de-treinamento-fba/criacao-de-um-envio)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/amazon-dba-prime-perdeu-selo-alertas/
+Atualizado em: 2026-12-18
+Resumo: Veja como distinguir uma oferta sem selo da saída do DBA Prime, contar os alertas da semana e preparar o plano de ação com os pedidos afetados.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas na Amazon
+
+# O selo Prime sumiu no DBA da Amazon. Como contestar os alertas e voltar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Confira o painel e o e-mail de remoção. O selo pode variar com o destino da entrega. Se a Amazon retirou a loja do DBA Prime após três alertas, peça reativação com um plano de ação. A loja pode continuar vendendo pelo DBA sem o selo.
+
+Uma loja de eletroportáteis recebe um aviso de envios atrasados e cancelamentos na mesma semana. Já tinha um alerta anterior. Por que perdeu o Prime se o gerente só encontra dois e-mails?
+
+## Uma mensagem pode trazer dois alertas
+
+Primeiro, confira se houve remoção. A Amazon orienta verificar a oferta com uma conta de cliente com assinatura Prime ativa. A exibição do selo depende também do endereço de entrega e da velocidade disponível para aquele pedido.
+
+Para entrar no programa, a Amazon considera os últimos 30 dias de pedidos DBA, com até 1% de envios atrasados, até 0,5% de cancelamentos e manuseio no mesmo dia. Durante a participação, avalia semanalmente atraso e cancelamento nos pedidos das ofertas inscritas no Prime, nos últimos sete dias.
+
+Cada meta descumprida gera um alerta. Na mesma semana, duas falhas podem chegar em uma única notificação. Com o alerta anterior, a loja do exemplo soma três. A contagem volta a zero após 12 semanas consecutivas dentro dos dois limites.
+
+## A coleta atrasou. Ainda dá para contestar?
+
+Baixe o relatório de defeitos no painel de desempenho do Delivery by Amazon Prime, no Seller Central. Abra um caso em até três dias após receber o resumo semanal. Indique os IDs dos pedidos e junte os horários em que os volumes ficaram prontos, os comprovantes da coleta e os protocolos de atraso. A contestação também pode tratar de falha da Amazon.
+
+## Se a loja já saiu do Prime
+
+Envie ao Suporte ao Parceiro de Vendas um plano com a causa, a correção, as medidas de prevenção e o prazo de implantação. Se faltou estoque, por exemplo, explique como vai conferir a quantidade antes de aceitar novos pedidos. O retorno depende da aprovação do plano.
+
+## Continue a leitura
+
+- A Amazon reembolsou o comprador e o produto não voltou. Quando contestar? (https://rumosadv.com.br/artigos/amazon-comprador-reembolsado-produto-nao-voltou/)
+
+## Fontes para consulta
+
+- Amazon Brasil, termos do Delivery by Amazon Prime, métricas, contestação e reativação (PDF) (https://m.media-amazon.com/images/G/32/DBABR/Termos_do_programa_Delivery_by_Amazon_Prime.pdf)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -18970,6 +19016,51 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/booking-nota-genius-avaliacao-remocao/
+Atualizado em: 2026-12-18
+Resumo: Veja quando pedir revisão de avaliação na Booking, como provar um não comparecimento ou uma chantagem e onde conferir os requisitos do Genius.
+
+Artigos (https://rumosadv.com.br/artigos/) · Marketplaces e hospedagem
+
+# A nota da pousada caiu e perdi o Genius. A Booking pode excluir avaliações?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Uma nota baixa por si só não dá direito à exclusão. A Booking admite analisar, por exemplo, não comparecimento sem relato da experiência, avaliação da propriedade errada e chantagem documentada. Mesmo retirando o comentário, ela pode manter a nota.
+
+Uma pousada de Paraty passou de 7,6 para 7,4. Uma avaliação veio de um casal que reclamou do barulho da rua. A outra foi publicada por alguém que não apareceu e comentou apenas que o lugar parecia ruim nas fotos. Por qual delas começar?
+
+## O que o hóspede chegou a experimentar?
+
+Na segunda reserva, confira se a extranet registra o não comparecimento e guarde a conversa sobre a chegada. A Booking admite analisar a exclusão quando a reserva está marcada como não comparecimento e o texto não descreve a experiência do hóspede.
+
+Já o casal que passou a noite pode relatar o barulho. Mesmo quem chegou ao local, ficou insatisfeito e decidiu ir embora pode avaliar. Se o problema for uma ameaça de nota baixa em troca de dinheiro ou benefício, a plataforma exige comprovação por escrito. Preserve a conversa inteira.
+
+## Como pedir a análise
+
+Na extranet, abra Mensagens e depois Mensagens da Booking.com. Em “Ver opções de contato”, escolha “Avaliações de hóspedes”. Informe o número da reserva e explique qual condição se aplica. Anexe o registro do não comparecimento, a confirmação do cancelamento ou a mensagem com a exigência, conforme o caso.
+
+## A exclusão devolve o Genius?
+
+Confira em “Melhore sua performance”, na opção “Programa de parceiros Genius”. A Booking exige pelo menos três avaliações e nota mínima de 7,5 em 10. Também podem valer requisitos de preço, conforme as condições de paridade aplicáveis à propriedade.
+
+As avaliações mais recentes têm mais peso. Além disso, remover o texto pode preservar a pontuação. Por isso, confira a nota recalculada, a quantidade de avaliações válidas e a elegibilidade que a extranet mostra antes de contar com a volta ao programa.
+
+## Continue a leitura
+
+- Reservas concluídas e repasse zerado na Booking.com: o que a hospedagem deve conferir? (https://rumosadv.com.br/artigos/booking-repasse-reservas-concluidas-erro-extranet/)
+
+## Fontes para consulta
+
+- Booking.com para parceiros, condições e pedido de exclusão de avaliações (https://partner.booking.com/pt-br/ajuda/pagina-da-propriedade/geral/como-solicitar-exclus%C3%A3o-de-avalia%C3%A7%C3%B5es-de-h%C3%B3spedes)
+- Booking.com para parceiros, critérios de elegibilidade e permanência no Genius (https://partner.booking.com/pt-br/ajuda/expans%C3%A3o-dos-neg%C3%B3cios/ferramentas-programas/entenda-como-funciona-o-programa-genius)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/booking-repasse-reservas-concluidas-erro-extranet/
 Atualizado em: 2026-12-18
 Resumo: Veja como separar transferência bancária, cartão virtual, comissão, estorno e falha cadastral quando a Booking.com não repassa reservas concluídas.
@@ -19021,6 +19112,7 @@ Se o caixa do negócio foi afetado, registre os vencimentos empresariais corresp
 
 ## Guias relacionados
 
+- A nota da pousada caiu e perdi o Genius. A Booking pode excluir avaliações? (https://rumosadv.com.br/artigos/booking-nota-genius-avaliacao-remocao/)
 - Repasse do Airbnb após mudança bancária ou fiscal (https://rumosadv.com.br/artigos/airbnb-repasse-retido-conta-bancaria-dados-fiscais/)
 - Evento concluído e repasse da Sympla (https://rumosadv.com.br/artigos/sympla-evento-realizado-repasse-retido-produtor/)
 - Saldo negativo descontado de vendas seguintes (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
@@ -21657,6 +21749,7 @@ Guarde o original e limite o acesso às pessoas encarregadas da migração. Se f
 
 ## Continue a leitura
 
+- Cancelei a ordem de serviço no Omie. Por que a NFS-e segue ativa na prefeitura? (https://rumosadv.com.br/artigos/omie-ordem-servico-cancelada-nfse-ativa-prefeitura-iss/)
 - O contador pediu três meses. Preciso entregar o backup inteiro da Conta Azul? (https://rumosadv.com.br/artigos/conta-azul-backup-trimestre-enviar-contador/)
 - Cancelei a Conta Azul. Preciso pagar outra mensalidade para recuperar os dados? (https://rumosadv.com.br/artigos/conta-azul-cancelada-backup-sem-mensalidade/)
 - Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável? (https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/)
@@ -23959,6 +24052,8 @@ A aprovação é um registro importante, mas pode haver uso indevido do cartão.
 Quando o desconto alcança vendas posteriores, confira também o guia sobre chargeback na SumUp e retenção de recebíveis futuros (https://rumosadv.com.br/artigos/sumup-chargeback-retem-vendas-futuras/).
 
 ## Leitura relacionada
+
+Elo7 encerrou as atividades. Como cobrar repasses e resolver reembolsos? (https://rumosadv.com.br/artigos/elo7-encerrou-repasse-pendente-reembolso/) Veja como conferir os pedidos antigos e separar o repasse da devolução ao comprador.
 Na Loja Integrada, o pedido foi cancelado e a cobrança continuou no cartão. Veja onde conferir o estorno. (https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-pedido-cancelado-estorno/)
 O cliente reconheceu a compra. Ainda é preciso contestar na Conta Digital Olist? (https://rumosadv.com.br/artigos/olist-conta-digital-chargeback-engano-prazo-defesa/)
 Quando a plataforma reteve o saldo de várias vendas (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
@@ -28557,6 +28652,48 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/conta-azul-boleto-antecipado-cancelado-estorno-conta-pj/
+Atualizado em: 2026-12-18
+Resumo: Veja o que acontece ao cancelar uma cobrança antecipada e por que o caminho muda quando a empresa já pagou um boleto pela Conta PJ da ContaAzul IP.
+
+Artigos (https://rumosadv.com.br/artigos/) · Gestão financeira
+
+# Cancelei um boleto antecipado na Conta Azul. Por que descontaram outros recebimentos?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Ao cancelar um boleto que a empresa antecipou, ela precisa devolver o adiantamento. Se faltar saldo na Conta PJ da ContaAzul IP, os próximos recebimentos podem cobrir a diferença. Um boleto que a empresa pagou a um fornecedor segue outra regra.
+
+Na sexta, o cliente renegocia uma fatura de R$ 6.500. A empresa cancela o boleto antigo e emite outro. Na segunda, o dinheiro de duas vendas diferentes entra na Conta PJ e é debitado logo em seguida. A primeira pergunta é quando a empresa recebeu pela cobrança antiga.
+
+## A loja já tinha recebido o adiantamento
+
+Procure o boleto original no contrato de antecipação. Anote o valor antecipado, a data do crédito, as taxas e o vencimento original. A Conta Azul informa que, ao cancelar a parcela, debita o valor antecipado no saldo disponível e usa recebimentos seguintes se faltar dinheiro.
+
+Compare o extrato bancário com as contas a pagar da liquidação. Se o valor a devolver fosse R$ 6.500 e a conta tivesse coberto R$ 4 mil na sexta, sobrariam R$ 2.500 de principal. Se as baixas seguintes ultrapassarem a diferença, peça a discriminação de juros, multas ou outras parcelas. Informe ao suporte os códigos do boleto antigo e do novo.
+
+## E quando foi a empresa que pagou o boleto errado?
+
+Veja o status do pagamento na Conta PJ. Enquanto estiver agendado, pode ser possível cancelar antes do processamento. Depois de concluído, a ContaAzul IP informa que não consegue estornar o pagamento, inclusive se foi feito por DDA.
+
+Em caso de erro ou duplicidade, encaminhe o comprovante ao fornecedor e solicite a devolução. Se os dados do beneficiário forem suspeitos, acione imediatamente o suporte oficial da Conta Azul e preserve o boleto recebido. Cancelar uma cobrança em Contas a Receber não desfaz o pagamento feito ao fornecedor.
+
+## Continue a leitura
+
+- Cancelei a antecipação automática da maquininha. Por que as vendas ainda chegam com desconto? (https://rumosadv.com.br/artigos/cancelar-antecipacao-automatica-maquininha-recebiveis/)
+
+## Fontes para consulta
+
+- Conta Azul, cancelamento de parcelas antecipadas e utilização dos próximos recebimentos (https://ajuda.contaazul.com/hc/pt-br/articles/35874825628813-Cr%C3%A9dito-perguntas-frequentes-sobre-antecipa%C3%A7%C3%B5es-de-cr%C3%A9dito-das-Cobran%C3%A7as-da-Conta-Azul)
+- Conta Azul, consulta das contas a pagar da liquidação da antecipação (https://ajuda.contaazul.com/hc/pt-br/articles/44911197834637-Cr%C3%A9dito-Cobran%C3%A7as-como-consultar-as-contas-a-pagar-da-liquida%C3%A7%C3%A3o)
+- ContaAzul IP, cancelamento de agendamento e devolução de boleto já pago (https://ajuda.contaazul.com/hc/pt-br/articles/45115574642317-Conta-PJ-da-ContaAzul-IP-posso-cancelar-ou-estornar-um-boleto-pago)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/conta-azul-cancelada-backup-sem-mensalidade/
 Atualizado em: 2026-12-17
 Resumo: Confira a data do bloqueio e os documentos que ficam fora da cópia.
@@ -28593,6 +28730,7 @@ Se faltar um documento previsto no contrato, preserve o ZIP original, a orienta�
 
 ## Continue a leitura
 
+- Cancelei um boleto antecipado na Conta Azul. Por que descontaram outros recebimentos? (https://rumosadv.com.br/artigos/conta-azul-boleto-antecipado-cancelado-estorno-conta-pj/)
 - A Conta Azul está bloqueada. Como saber quais fornecedores ainda tenho de pagar? (https://rumosadv.com.br/artigos/conta-azul-bloqueada-fornecedores-contas-pagar/)
 - Agendei o backup da Conta Azul para o e-mail do antigo contador. Dá para mudar o destino? (https://rumosadv.com.br/artigos/conta-azul-backup-email-antigo-contador/)
 - Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável? (https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/)
@@ -30017,6 +30155,7 @@ Se o nome já estiver registrado por outra pessoa, a cláusula de registro inici
 
 ## Continue a leitura
 
+- Minha loja na Tray só abre com www. Já posso assinar a entrega da agência? (https://rumosadv.com.br/artigos/tray-loja-abre-so-com-www/)
 - A agência entregou o site. Quando cabe pedir a transferência do domínio pelo SACI-Adm? (https://rumosadv.com.br/artigos/entrega-site-transferencia-dominio-saci-adm/)
 - Comprei a loja e o domínio .br venceu durante a disputa. Aceito que a agência cancele o registro? (https://rumosadv.com.br/artigos/dominio-br-vencido-disputa-cancelamento-agencia/)
 - Paguei pelo site e o domínio ficou no CPF do prestador. Como regularizar? (https://rumosadv.com.br/artigos/dominio-registrado-cpf-agencia-prestador/)
@@ -30315,6 +30454,7 @@ Conteúdo informativo, publicado conforme o Provimento 205/2021 da OAB.
 
 ## Leituras sobre plataformas e contratos digitais
 
+- Desinstalei o aplicativo da Shopify. Por que ele apareceu de novo na fatura? (https://rumosadv.com.br/artigos/shopify-aplicativo-desinstalado-cobranca/)
 - A conta AWS ficou com o antigo responsável de TI. Como retomar a gestão? (https://rumosadv.com.br/artigos/aws-conta-raiz-ex-funcionario-prestador-acesso/)
 - Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável? (https://rumosadv.com.br/artigos/cancelamento-erp-saas-backup-incompleto-exportacao/)
 
@@ -37446,12 +37586,56 @@ Verifique o prazo na conta e reúna a oferta, o pedido, a entrega do acesso por 
 
 ## Continue a leitura
 
+- Fiquei com saldo negativo na Eduzz. Preciso pagar o Pix antes de conferir? (https://rumosadv.com.br/artigos/eduzz-saldo-negativo-reembolso-pix-regularizacao-encerramento/)
 - Antecipei a venda na Hotmart e o aluno contestou a compra. Quem pode me cobrar? (https://rumosadv.com.br/artigos/hotmart-venda-antecipada-aluno-contestou/)
 
 ## Fontes para consulta
 
 - Eduzz, responsabilidade de cada participante e compensação de saldo devedor (https://ajuda.eduzz.com/hc/pt-br/articles/1260807649349-o-que-%C3%A9-chargeback-e-como-funcionam-seus-%C3%ADndices)
 - Eduzz, prazo de defesa, provas de acesso e resultado da contestação (https://ajuda.eduzz.com/hc/pt-br/articles/1260807553610-o-que-fazer-quando-receber-um-e-mail-de-chargeback)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/eduzz-saldo-negativo-reembolso-pix-regularizacao-encerramento/
+Atualizado em: 2026-12-18
+Resumo: Veja como identificar o reembolso que gerou o QR Code da Eduzz, descontar créditos já usados e conferir as condições para encerrar a conta.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas digitais
+
+# Fiquei com saldo negativo na Eduzz. Preciso pagar o Pix antes de conferir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Confira primeiro a solicitação no MyEduzz e o que já foi abatido no extrato. O Pix aparece na moderação quando falta saldo para um reembolso. Para cancelar a conta, é preciso quitar o saldo devedor, mas o Pix daquela tela pode corresponder a uma única venda.
+
+Você tirou o curso de venda e sacou o que estava disponível. Semanas depois, ao tentar encerrar a conta, encontra um aviso de saldo negativo. Na página de reembolsos há um QR Code. Antes de pagar, veja se ele explica toda a diferença.
+
+## Qual pedido gerou o Pix?
+
+Entre diretamente no MyEduzz e abra Ações de Reembolso. Localize a fatura e registre o valor solicitado, o motivo e a data. Segundo a Eduzz, o sistema considera os saldos disponível, pendente e bloqueado. Quando o total é insuficiente, o fluxo de regularização pode apresentar um QR Code.
+
+Exporte o extrato financeiro e procure tanto o débito quanto os créditos que entraram depois. Se faltavam R$ 600 e o extrato já mostra R$ 250 usados para compensar essa dívida, peça a confirmação do saldo de R$ 350 antes de pagar um código antigo. Confira se há outra venda ou despesa na diferença.
+
+## Encerrar o curso encerra a conta?
+
+Parar de vender deixa em aberto as obrigações das vendas anteriores. Para cancelar a conta com saldo negativo, a Eduzz também menciona boleto emitido pela plataforma ou compensação por novas vendas. Se a operação terminou, peça ao suporte a forma de quitar o saldo atualizado e a confirmação da baixa.
+
+Não deixe o pedido do aluno sem resposta durante a conferência. Para o encerramento, verifique ainda os prazos de contestação e como os alunos com acesso de longa duração ou vitalício continuarão recebendo o conteúdo. Salve os extratos e o protocolo antes de perder o acesso ao painel.
+
+## Continue a leitura
+
+- Chargeback na Eduzz pode descontar vendas futuras do coprodutor? (https://rumosadv.com.br/artigos/eduzz-chargeback-desconto-saldo-coprodutor-vendas-futuras/)
+
+## Fontes para consulta
+
+- Eduzz, moderação do reembolso e regularização por Pix (https://ajuda.eduzz.com/hc/pt-br/articles/35337063047451-como-moderar-minhas-solicita%C3%A7%C3%B5es-de-reembolso-myeduzz)
+- Eduzz, saldos e exportação do extrato financeiro (https://ajuda.eduzz.com/hc/pt-br/articles/4402964669467-extrato-financeiro-%C3%B3rbita)
+- Eduzz, saldo negativo e condições para cancelar a conta (https://ajuda.eduzz.com/hc/pt-br/articles/4415540693531-como-fa%C3%A7o-para-excluir-cancelar-minha-conta-eduzz)
+- Eduzz, compensação do saldo devedor com créditos futuros (https://ajuda.eduzz.com/hc/pt-br/articles/1260807649349-o-que-%C3%A9-chargeback-e-como-funcionam-seus-%C3%ADndices)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
@@ -37655,6 +37839,48 @@ Leve as duas simulações à assembleia se a ata não autorizou esse compromisso
 - Código Civil, arts. 843, 1.341 e 1.348, II, IV a VI (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/elo7-encerrou-repasse-pendente-reembolso/
+Atualizado em: 2026-12-18
+Resumo: O que a Enjoei anunciou sobre as transações em andamento no Elo7 e como conferir o valor líquido de cada pedido sem duplicar uma devolução.
+
+Artigos (https://rumosadv.com.br/artigos/) · Marketplaces
+
+# Elo7 encerrou as atividades. Como cobrar repasses e resolver reembolsos?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Separe as vendas entregues sem repasse dos pedidos cancelados com reembolso pendente. Em 11 de maio de 2026, a Enjoei anunciou o fim de novos pedidos no Elo7 e assegurou o cumprimento das obrigações em curso. O comunicado não fixou calendário de pagamentos.
+
+Em maio, um ateliê de lembrancinhas entregou os últimos pedidos do Elo7. Meses depois, faltam depósitos no extrato. Então chega a mensagem de uma cliente que cancelou a compra e quer o dinheiro de volta. Como responder sem misturar o valor dessa encomenda com o de outras vendas?
+
+## Refaça o extrato por pedido
+
+Comece pelos e-mails de confirmação, notas, etiquetas, comprovantes de entrega e extratos bancários. Anote em cada linha o número do pedido, o valor pago, os descontos previstos, o líquido esperado e quanto entrou. Se um depósito reuniu várias vendas, peça a composição antes de cobrar cada uma delas.
+
+O fato relevante identifica a operadora como Elo7 Serviços de Informática Ltda. Confira nos seus documentos quem contratou o repasse e quem registrou os pagamentos. Encaminhe a cobrança por um canal confirmado dessa empresa. Identifique os pedidos em aberto, anexe os comprovantes e peça a data de liquidação ou a justificativa de cada desconto. Guarde o protocolo e as mensagens devolvidas.
+
+## E o dinheiro da cliente?
+
+Confira o motivo do cancelamento e se houve estorno na plataforma, no cartão ou pela própria loja. Se alguém informou que já pagou, peça a referência da devolução. Informe à cliente o que foi confirmado e qual providência você está tomando.
+
+Quando o fornecedor se recusa a cumprir a oferta, o art. 35 do CDC permite ao consumidor escolher, entre outras saídas, desfazer a compra e recuperar o valor antecipado. Resolva a devolução devida sem condicioná-la ao recebimento de outros pedidos. Registre o comprovante na mesma linha da venda e atualize a cobrança ao responsável pelo repasse.
+
+## Continue a leitura
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+## Fontes para consulta
+
+- Enjoei, fato relevante de 11 de maio de 2026 sobre a descontinuidade do Elo7 (PDF) (https://api.mziq.com/mzfilemanager/v2/d/fd9cac18-f9b9-4ee5-876f-ac38c316a8bc/506fa401-0672-40ad-3905-8d2425e2e0ca?origin=2)
+- Código de Defesa do Consumidor, art. 35 sobre descumprimento da oferta (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
+- Código de Processo Civil, art. 369 sobre meios de prova (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -50141,6 +50367,7 @@ A pessoa física pode pedir a correção dos próprios dados inexatos. A valida�
 
 ## Continue a leitura
 
+- Hubla fez um reembolso preventivo e bloqueou o saque. Como provar a entrega? (https://rumosadv.com.br/artigos/hubla-reembolso-preventivo-reserva-4-saque-bloqueado-comunidade/)
 - Qual prazo vale para o saldo retido na Hotmart? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
 - A conta bancária fechou. Para onde vai o último pagamento? (https://rumosadv.com.br/artigos/hotmart-ultimo-repasse-conta-bancaria-encerrada/)
 - Guia completo sobre o saque e o saldo final na Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
@@ -50847,6 +51074,50 @@ Peça o histórico do estorno pelo código da venda. Separe o valor devolvido ao
 - Código Civil, arts. 286, 347, 349 e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/hubla-reembolso-preventivo-reserva-4-saque-bloqueado-comunidade/
+Atualizado em: 2026-12-18
+Resumo: Entenda a diferença entre a fatura reembolsada, a reserva de 4% e a análise do saque. Veja o que guardar se a comunidade funciona fora da Hubla.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas digitais
+
+# Hubla fez um reembolso preventivo e bloqueou o saque. Como provar a entrega?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+O reembolso preventivo é irreversível na Hubla. Já a reserva padrão de 4% limita o valor disponível. Se o botão de saque ficou indisponível para análise, responda à solicitação da equipe com provas de que os assinantes receberam acesso à comunidade.
+
+Depois de uma campanha de mentorias, a empresa abre a carteira e encontra uma fatura devolvida, parte do saldo em reserva e o botão “Solicitar saque” indisponível. O curso funciona em um grupo fechado. Que material o financeiro pode enviar sem expor a conversa dos participantes?
+
+## Mostre o caminho de um assinante
+
+Separe a página da oferta e o período contratado. Para as faturas que a equipe pediu, associe a data do pagamento ao envio do convite, ao registro de entrada no grupo e à disponibilização do conteúdo prometido. Se o convite expirou, inclua a mensagem de suporte e o novo acesso.
+
+O envio do link e a entrada do membro são etapas diferentes. Identifique qual delas você consegue comprovar. Oculte dados de outros participantes e use o canal oficial do atendimento. Guarde o protocolo e pergunte se falta algum período ou fatura.
+
+## Confira os 4% à parte
+
+A Hubla recalcula diariamente a reserva padrão sobre faturas pagas geradas nos últimos 30 dias. Na coprodução ou com afiliados, considera a comissão do criador. Se a parcela do criador nesse período foi de R$ 20 mil, a referência de 4% é R$ 800.
+
+## E a fatura que sumiu do saldo?
+
+Diante de uma contestação no cartão, a Hubla pode reembolsar a fatura preventivamente, antes do chargeback. A prova de entrega serve para analisar o saque e esclarecer a operação. Ela não desfaz aquele reembolso. Se o aviso apontar retenção por volume elevado de chargebacks, confira o percentual e a data de revisão no e-mail dessa medida específica.
+
+## Continue a leitura
+
+- A Hotmart encerrou a conta. O saldo sai em 30 dias ou pode ficar retido por 180? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
+
+## Fontes para consulta
+
+- Hubla, reembolso preventivo de faturas contestadas (https://help.hub.la/hc/pt-br/reembolso-preventivo)
+- Hubla, cálculo diário da reserva de segurança (https://help.hub.la/hc/pt-br/reserva-de-seguran%C3%A7a)
+- Hubla, bloqueio por chargeback, análise de segurança e prova de entrega (https://help.hub.la/hc/pt-br/parte-do-meu-saldo-est%C3%A1-bloqueado-por-qu%C3%AA)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -65041,6 +65312,48 @@ Se o anúncio ainda oferecia a luminária por R$ 150 e a compra foi confirmada n
 - Decreto 7.962/2013, arts. 2º, V e VI, e 6º (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/omie-ordem-servico-cancelada-nfse-ativa-prefeitura-iss/
+Atualizado em: 2026-12-18
+Resumo: Confira a resposta da prefeitura, a situação da nota e os documentos para o contador antes de fechar o ISS ou emitir uma segunda NFS-e.
+
+Artigos (https://rumosadv.com.br/artigos/) · Gestão fiscal
+
+# Cancelei a ordem de serviço no Omie. Por que a NFS-e segue ativa na prefeitura?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Consulte a NFS-e no portal da prefeitura. O Omie depende da integração que o município oferece para comunicar o cancelamento. Se ela não estiver disponível, será preciso providenciar o cancelamento pelo canal municipal e guardar a confirmação.
+
+Uma agência cancela uma ordem de serviço de R$ 12 mil para corrigir os dados do cliente. O cliente recebe a segunda nota. No fechamento do mês, o contador encontra as duas ativas. Antes de pedir que ele desconsidere a primeira, localize o retorno da prefeitura.
+
+## O que o município recebeu?
+
+Abra a ordem no módulo de Serviços e NFS-e do Omie. Separe o número da nota, a competência, o código de verificação, a data do comando e a resposta recebida. Compare com o documento no portal municipal. A tela da ordem cancelada é só uma parte dessa conferência.
+
+Se aparecer “Nota não pode ser cancelada”, a própria Omie orienta consultar a prefeitura para descobrir o motivo da rejeição. Com a contabilidade, verifique se o município admite o cancelamento no portal, exige substituição ou pede a abertura de processo. Confira o prazo local antes de emitir outro documento.
+
+## O serviço aconteceu?
+
+A Lei Complementar 116 liga o fato gerador do ISS à prestação de serviço previsto na lista da lei. Se a agência realizou o trabalho e corrigiu apenas o cadastro, relacione as duas notas à mesma entrega. Se o projeto terminou antes de começar, guarde o distrato e as mensagens sobre a ausência de execução.
+
+Envie ao contador o histórico e a situação das notas antes da apuração. Se o imposto já foi recolhido, peça que confira o procedimento cabível no município e no regime da empresa. Compartilhe com o cliente a confirmação do cancelamento ou da substituição assim que ela estiver disponível.
+
+## Continue a leitura
+
+- Cancelei a Conta Azul. Preciso pagar outra mensalidade para recuperar os dados? (https://rumosadv.com.br/artigos/conta-azul-cancelada-backup-sem-mensalidade/)
+
+## Fontes para consulta
+
+- Omie, cancelamento de ordem de serviço e comunicação com a prefeitura (https://ajuda.omie.com.br/pt-BR/articles/499097-cancelando-a-ordem-de-servico)
+- Omie, como tratar a rejeição de cancelamento da NFS-e (https://ajuda.omie.com.br/pt-BR/articles/7966625-rejeicao-nfs-e-nota-nao-pode-ser-cancelada)
+- Lei Complementar 116/2003, art. 1º e lista de serviços sujeitos ao ISS (https://www2.camara.leg.br/legin/fed/leicom/2003/leicomplementar-116-31-julho-2003-492028-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -79808,6 +80121,90 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/shopify-agencia-titular-loja/
+Atualizado em: 2026-12-18
+Resumo: Confira o titular da loja na Shopify, o aceite da transferência e os controles de domínio e pagamento antes de assinar a entrega da agência.
+
+Artigos (https://rumosadv.com.br/artigos/) · Comércio eletrônico
+
+# Saí da agência e consigo entrar na Shopify. A loja já está no nome da empresa?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+O acesso ao painel, mesmo amplo, não prova a transferência. Confira quem aparece como titular da loja na Shopify. Se a agência ainda ocupa essa função, peça a mudança para o responsável indicado pela empresa e confirme a conclusão com a sua própria conta.
+
+Você consegue mexer nos preços, atender pedidos e até convidar alguém da equipe. Na última reunião, a agência compartilha a tela, mostra tudo funcionando e pergunta se pode dar a entrega por encerrada. Falta um teste simples. Quem aparece como titular da loja?
+
+## Faça a conferência com a sua própria conta
+
+Entre com um usuário sob controle da empresa. Na Shopify, cada loja pode ter apenas um titular. Se fizer parte de uma organização, o titular da organização também pode ter acesso total. O nome empresarial na nota e a função atribuída no painel respondem a perguntas diferentes.
+
+Fora do Shopify Plus, a plataforma orienta usar Configurações e depois Usuários para mudar a titularidade para um usuário existente. Para transferir a alguém de fora da loja, o caminho passa por Configurações e Geral. Nesse caso, o novo titular recebe um convite por e-mail. Confira se houve aceite. No Plus, verifique o fluxo da organização e peça apoio ao suporte para transferências complexas.
+
+Terminada a transferência, volte ao painel sem depender do computador da agência. Registre a identificação da loja, o usuário responsável e a confirmação da mudança. Mantenha as senhas e os códigos de autenticação fora do termo de entrega.
+
+## O dinheiro e o endereço da loja
+
+Quem consegue renovar o domínio? Para qual conta vai a próxima venda? Confira o cadastro no provedor do domínio e os dados de recebimento de cada meio de pagamento ativo. Liste por escrito quais controles previstos no contrato foram entregues, o que falta e quem ficou de resolver.
+
+## Continue a leitura
+
+- A agência entregou o site. O que testar antes de assinar o aceite? (https://rumosadv.com.br/artigos/aceite-site-agencia-catalogo-dominio-pedidos/)
+- Como manter o domínio e os avisos da loja sob controle ao contratar uma agência? (https://rumosadv.com.br/artigos/contrato-agencia-dominio-br-renovacao-email/)
+
+## Fontes para consulta
+
+- Shopify, titularidade da loja e da organização, transferência e aceite (https://help.shopify.com/pt-BR/manual/your-account/manage-orgs-and-stores/change-transfer-ownership)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/shopify-aplicativo-desinstalado-cobranca/
+Atualizado em: 2026-12-18
+Resumo: Compare o ciclo de cobrança com a data da desinstalação e saiba quando é preciso cancelar uma assinatura diretamente com o desenvolvedor.
+
+Artigos (https://rumosadv.com.br/artigos/) · Comércio eletrônico
+
+# Desinstalei o aplicativo da Shopify. Por que ele apareceu de novo na fatura?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Uma cobrança que o aplicativo já gerou pode vir na fatura seguinte da Shopify. A desinstalação interrompe os próximos ciclos nesse sistema. Se o aplicativo fatura por fora, confira a assinatura diretamente com o desenvolvedor.
+
+A loja usou um aplicativo de avaliações durante a campanha de Natal. Na segunda-feira, você removeu o app. Na sexta, chegou uma cobrança com o nome dele. Antes de pedir o estorno, procure duas datas. Quando começou o período cobrado e quando o aplicativo saiu da loja?
+
+## Se a cobrança veio na fatura da Shopify
+
+No painel, entre em Configurações e depois em Faturamento. Abra “Ver cobranças atuais” para localizar o que ainda está pendente. Se já houve pagamento, consulte a fatura anterior e abra o detalhamento do aplicativo.
+
+Compare o período com a confirmação de desinstalação. A data em que a fatura chegou ao seu e-mail, sozinha, diz pouco sobre o uso. Se o valor parecer indevido, encaminhe ao desenvolvedor o identificador da loja, o lançamento e a data da remoção. Peça que identifique a que período a cobrança se refere e avalie o reembolso.
+
+## Se veio direto no cartão da empresa
+
+Procure o recibo original. Às vezes, a pessoa que instalou o aplicativo contratou o serviço no site do desenvolvedor. Nesse caso, pode existir uma assinatura externa ativa mesmo depois de o aplicativo desaparecer do painel.
+
+Entre na conta usada na contratação, confira como encerrar o plano e guarde a confirmação. Se o fornecedor voltar a cobrar, você terá como indicar exatamente qual assinatura cancelou e a partir de quando.
+
+Na próxima troca de aplicativo, exporte antes os dados que a loja ainda usa. Reinstalar o app pode não recuperar o histórico perdido.
+
+## Continue a leitura
+
+- Contratos de software, SaaS e IA para empresas: quais cláusulas revisar antes de assinar (https://rumosadv.com.br/artigos/contrato-software-saas-ia-clausulas-risco-empresas/)
+
+## Fontes para consulta
+
+- Shopify, cobranças pendentes, faturas pagas e reembolso de apps (https://help.shopify.com/pt-BR/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/app-charges)
+- Shopify, desinstalação, cópia de dados e cobranças externas (https://help.shopify.com/pt-BR/manual/apps/uninstalling-apps)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/shopify-brasil-chargeback-provedor-terceirizado-defesa/
 Atualizado em: 2026-12-18
 Resumo: Relacione o pedido da Shopify à transação no provedor externo, localize a contestação e confira o prazo e o efeito no repasse.
@@ -84397,6 +84794,49 @@ Documente também a data em que a empresa soube do dano. O art. 18 dessa lei pre
 - Código Civil, art. 132 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/tray-loja-abre-so-com-www/
+Atualizado em: 2026-12-18
+Resumo: Teste o endereço impresso na sacola, os links de produtos e o prazo de ativação da Tray antes de aceitar o domínio entregue pela agência.
+
+Artigos (https://rumosadv.com.br/artigos/) · Comércio eletrônico
+
+# Minha loja na Tray só abre com www. Já posso assinar a entrega da agência?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Se a entrega incluía o endereço sem www e ele falha, registre a pendência antes do aceite integral. A Tray orienta cadastrar o domínio com um prefixo. O acesso sem esse prefixo depende também do que foi configurado no provedor do domínio.
+
+No computador da agência, a loja abre e o carrinho funciona. No celular de um cliente, o endereço impresso na sacola dá erro. A diferença pode estar em três letras. A agência testou a versão com www, e a sacola traz o endereço sem esse prefixo.
+
+## Teste o endereço que o cliente recebeu
+
+Na orientação de inclusão de domínio da Tray, o cadastro utiliza uma entrada CNAME com prefixo, como www ou loja. Para saber o que acontece com o endereço sem prefixo, confira também a configuração no provedor do domínio e o redirecionamento previsto no projeto.
+
+Abra as duas versões em uma janela privada. Registre o endereço digitado, o endereço final, a hora e qualquer aviso de segurança. Faça o mesmo com um link antigo de produto usado numa campanha. Chegar à página inicial pode esconder a perda do caminho até o produto anunciado.
+
+A Tray informa até 12 horas para ativação após a configuração indicada no provedor. Esse prazo se refere à etapa descrita pela plataforma. Um redirecionamento que ficou fora da configuração precisa ser investigado separadamente.
+
+## O que registrar na entrega
+
+Volte à proposta da agência e procure quais endereços e redirecionamentos foram incluídos. Se o endereço da sacola fazia parte do combinado, descreva o teste que falhou, peça uma data para correção e marque uma nova conferência.
+
+Antes de assinar um aceite integral, leia o efeito previsto no contrato. Se houver entrega por etapas, identifique com precisão o que já foi testado e o que continua pendente.
+
+## Continue a leitura
+
+- A agência entregou o site. O que testar antes de assinar o aceite? (https://rumosadv.com.br/artigos/aceite-site-agencia-catalogo-dominio-pedidos/)
+- Como manter o domínio e os avisos da loja sob controle ao contratar uma agência? (https://rumosadv.com.br/artigos/contrato-agencia-dominio-br-renovacao-email/)
+
+## Fontes para consulta
+
+- Tray, inclusão de domínio, entrada CNAME com prefixo e ativação da loja (https://basedeconhecimento.tray.com.br/hc/pt-br/articles/6731342809243-Como-realizar-a-inclus%C3%A3o-de-dom%C3%ADnio)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
