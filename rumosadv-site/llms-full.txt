@@ -3975,6 +3975,7 @@ Se a equipe da 99Food confirmar violação das diretrizes de conteúdo, a polít
 
 ## Continue a leitura
 
+- Suspeito que um concorrente publicou avaliações falsas. Como reunir provas? (https://rumosadv.com.br/artigos/avaliacoes-falsas-concorrente-concorrencia-desleal/)
 - A entrega da 99Food atrasou e o restaurante levou uma estrela. Dá para tirar a nota da média? (https://rumosadv.com.br/artigos/99food-nota-atraso-entrega-contestar/)
 - A nota do restaurante caiu na 99Food, mas as avaliações do mês foram boas. Como conferir? (https://rumosadv.com.br/artigos/99food-nota-caiu-media-avaliacoes-90-dias/)
 - Guia completo sobre a revisão das avaliações na 99Food (https://rumosadv.com.br/artigos/99food-notas-avaliacoes-contestar-privacidade/)
@@ -8203,11 +8204,54 @@ Para operações com outra plataforma de hospedagem, veja o guia sobre reservas 
 
 ## Guias relacionados
 
+- Airbnb descontou a taxa de cancelamento do anfitrião. Posso pedir isenção? (https://rumosadv.com.br/artigos/airbnb-taxa-cancelamento-anfitriao-isencao/)
 - Booking.com: reservas concluídas e repasse zerado (https://rumosadv.com.br/artigos/booking-repasse-reservas-concluidas-erro-extranet/)
 - Conta PJ encerrada e saldo que não chegou (https://rumosadv.com.br/artigos/conta-pj-encerrada-saldo-nao-chegou/)
 - Reserva após encerramento de conta na Stripe ou PayPal (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
 
 Conteúdo informativo da Rumos Advocacia. A análise depende do cadastro, do contrato, do fluxo do pagamento e dos documentos de cada operação.
+
+---
+
+URL: https://rumosadv.com.br/artigos/airbnb-taxa-cancelamento-anfitriao-isencao/
+Atualizado em: 2026-12-18
+Resumo: Saiba como documentar um reparo de emergência, conferir o cálculo da taxa e separar o desconto de um ajuste no repasse da hospedagem.
+
+Artigos (https://rumosadv.com.br/artigos/) · Marketplaces e hospedagem
+
+# Airbnb descontou a taxa de cancelamento do anfitrião. Posso pedir isenção?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Sim. Se um problema fora do seu controle impediu a estadia, peça ao Airbnb a revisão com provas da ocorrência e das datas afetadas. Mesmo quando a taxa é dispensada, o anfitrião perde o pagamento da reserva cancelada e o calendário pode continuar bloqueado.
+
+Faltam três dias para o check-in quando um cano estoura no andar de cima e alaga o apartamento. A anfitriã avisa o hóspede e cancela. Semanas depois, o pagamento de outra reserva chega menor. Antes de questionar o total, abra os lançamentos ligados ao código da estadia cancelada.
+
+## Como demonstrar que não dava para receber o hóspede?
+
+O Airbnb cita o rompimento de encanamento entre os reparos emergenciais que podem justificar a isenção. Envie fotos, comunicação do condomínio e ordem de serviço com a data do dano e a previsão de liberação. Explique como o problema impedia a hospedagem naquele período.
+
+Comunique o impedimento assim que souber. Se faltarem 24 horas ou menos para o check-in ou a estadia já tiver começado, procure o atendimento do Airbnb para cancelar. Guarde a conversa e peça uma decisão sobre a cobrança e as datas do calendário.
+
+## O desconto bate com a política da acomodação?
+
+Para uma estadia curta, três dias antes da chegada, a faixa é de 25% do valor da reserva. Com mais de 30 dias de antecedência, é de 10%. Faltando 48 horas ou menos, ou depois do check-in, são 50% sobre as noites não utilizadas. A política indica mínimo de US$ 50 e cálculo próprio para reservas de 28 noites ou mais.
+
+Confira preço básico, limpeza e eventual taxa de animais. Impostos e taxas do hóspede ficam fora dessa base. Se a hospedagem cancelada já tinha sido paga ao anfitrião, o Airbnb pode recuperar esse pagamento nos repasses seguintes. Peça a discriminação dos dois valores para saber quanto corresponde à taxa cuja isenção você solicitou.
+
+## Continue a leitura
+
+- Airbnb pausou o repasse após mudança bancária ou fiscal: como localizar o bloqueio? (https://rumosadv.com.br/artigos/airbnb-repasse-retido-conta-bancaria-dados-fiscais/)
+
+## Fontes para consulta
+
+- Airbnb, política de cancelamento por anfitriões de acomodações e cálculo das taxas (https://www.airbnb.com.br/help/article/990)
+- Airbnb, motivos válidos e provas de reparos emergenciais (https://www.airbnb.com.br/help/article/2022)
+- Airbnb, cancelamento pelo anfitrião perto do check-in (https://www.airbnb.com.br/help/article/166)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -15706,6 +15750,51 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/avaliacoes-falsas-concorrente-concorrencia-desleal/
+Atualizado em: 2026-12-18
+Resumo: Veja como conferir uma acusação de produto vencido, contestar as avaliações e separar indícios de uma campanha de provas sobre a autoria.
+
+Artigos (https://rumosadv.com.br/artigos/) · Concorrência desleal
+
+# Suspeito que um concorrente publicou avaliações falsas. Como reunir provas?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Documente as avaliações e verifique o fato narrado antes de apontar o concorrente. Textos repetidos e elogios à loja vizinha podem justificar uma apuração. Para atribuir a campanha a alguém, é preciso demonstrar a ligação com as publicações.
+
+Duas lojas de suplementos ficam na mesma avenida. Em um mês, a primeira recebe doze avaliações dizendo que vendeu produto vencido. Três daqueles perfis elogiaram a vizinha. A dona quer publicar os nomes. Antes disso, há duas perguntas que a própria loja consegue investigar.
+
+## O produto citado estava à venda naquela data?
+
+Preserve o texto completo, o link, a data e o perfil público de cada avaliação. Separe por produto e período. Confronte a acusação com pedidos, lotes, notas de entrada, validade e atendimentos. Se houver risco real de venda de um item vencido, apure o lote imediatamente. A ausência do nome do avaliador no cadastro, sozinha, não descarta a compra.
+
+## O que liga a publicação ao concorrente?
+
+Uma mensagem oferecendo vantagem para postar críticas ou orientando o texto tem peso diferente de uma coincidência de frases. Guarde o original e a origem do material. No Google, denuncie a conduta específica. As regras do Maps proíbem publicar no espaço de um concorrente para prejudicar sua reputação. No marketplace, use a contestação da própria plataforma.
+
+A Lei de Propriedade Industrial trata da divulgação de informação falsa sobre concorrente com a finalidade de obter vantagem. Para avaliar eventual reparação, guarde também pedidos cancelados e mensagens de compradores que mencionam a acusação.
+
+## E quando a autoria é desconhecida?
+
+O art. 22 do Marco Civil permite pedir ao juiz registros de conexão ou de acesso a aplicações. O pedido deve demonstrar indícios fundados do ilícito, explicar a utilidade dos registros e delimitar o período. Mesmo um dado de conexão obtido judicialmente pode exigir outras provas para identificar quem escreveu a avaliação.
+
+## Continue a leitura
+
+- Várias notas negativas iguais na 99Food. Como contestar sem acusar os clientes? (https://rumosadv.com.br/artigos/99food-avaliacoes-negativas-iguais-revisao/)
+
+## Fontes para consulta
+
+- Google Maps, avaliações de concorrentes e conflito de interesses (https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR)
+- Google, denúncia e acompanhamento de avaliações no Perfil da Empresa (https://support.google.com/business/answer/4596773?hl=pt-BR)
+- Lei de Propriedade Industrial, arts. 195, I e II, e 209 (https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html)
+- Marco Civil da Internet, arts. 22 e 23 sobre obtenção judicial de registros (https://www2.camara.leg.br/legin/fed/lei/2014/lei-12965-23-abril-2014-778630-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/avalista-acordo-desconto-bloqueio-conta-empresa/
 Atualizado em: 2026-12-17
 Resumo: Verifique se a proposta já descontou o dinheiro retido da empresa.
@@ -22982,6 +23071,50 @@ Se o banco apontar rotativo apesar de a fatura ter sido paga por inteiro no praz
 - Banco Central, serviço Emitir Relatório de Empréstimos e Financiamentos (SCR) (https://www.gov.br/pt-br/servicos/obter-relatorio-do-sistema-de-informacoes-de-credito-scr)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/cartpanda-pay-reserva-garantia-chargeback-vendas-futuras/
+Atualizado em: 2026-12-18
+Resumo: Compare o valor reservado por pedido com a disputa de cartão e os descontos nos recebíveis futuros. Veja o que pedir ao Cartpanda Pay.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# Cartpanda Pay reteve a reserva e descontou vendas futuras. Cobrou duas vezes?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+A reserva e o desconto podem aparecer juntos. Para descobrir se a loja pagou duas vezes, identifique quanto da reserva foi efetivamente usado para quitar o chargeback e quanto ainda foi abatido dos repasses. Separe o saldo que continua apenas retido.
+
+Depois de uma campanha de fim de semana, o financeiro encontra R$ 500 na reserva do Cartpanda Pay e uma venda contestada de R$ 800. Na semana seguinte, R$ 800 deixam de entrar. Somar as duas linhas e concluir que a loja perdeu R$ 1.300 pode esconder o que aconteceu.
+
+## Os R$ 500 ainda estão reservados?
+
+A central descreve uma reserva padrão nacional de 5% por pedido, com liberação após 90 dias da entrada de cada valor. Uma venda de segunda-feira e outra de sexta têm datas próprias. Confira a condição negociada pela loja.
+
+A cláusula 4.13 dos termos para operações em reais prevê retenção de 20% por até 180 dias como garantia, com possibilidade de alteração do percentual e de extensão do prazo nas hipóteses descritas ali. Peça à Cartpanda que identifique qual regra aplicou e desde quando.
+
+## Qual venda quitou a dívida?
+
+O contrato prevê débito do valor contestado na Conta Virtual e, se faltar saldo, admite compensação em outras agendas financeiras da mesma titularidade. Para vendas antecipadas, há previsão específica de compensação com recebíveis futuros.
+
+Peça o extrato por ID da disputa. Se os R$ 500 continuarem na reserva, podem estar apenas indisponíveis. Se foram usados para abater a dívida de R$ 800, faltariam R$ 300 antes de eventuais encargos comprovados. Um desconto adicional de R$ 800 exige explicação.
+
+Envie a defesa dentro do prazo do caso, mesmo que a conta ainda esteja em discussão. Se a loja vencer, procure a liberação do valor bloqueado e guarde a decisão junto dos repasses.
+
+## Continue a leitura
+
+- Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva? (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+
+## Fontes para consulta
+
+- Cartpanda Pay, reserva por pedido e liberação do saldo (https://help.cartpanda.com/hc/cartpanda/articles/1793200518-o-que-e-a-reserva-no-cartpanda-pay)
+- Cartpanda Pay, termos em reais, cláusulas 4.13, 4.17, 4.18 e 4.20.7 (https://www.cartpanda.com.br/termos-de-uso-cartpanda-pay)
+- Cartpanda Pay, bloqueio e resultado da disputa de cartão (https://help.cartpanda.com/hc/cartpanda/articles/1793200515-chargeback-de-cartao-e-devolucoes-de-pix-med)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -37281,6 +37414,49 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/eduzz-chargeback-desconto-saldo-coprodutor-vendas-futuras/
+Atualizado em: 2026-12-18
+Resumo: Veja quando o saldo do coprodutor responde por contestação de cartão, como conferir a participação e quais provas de acesso ao curso reunir.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas digitais
+
+# Chargeback na Eduzz pode descontar vendas futuras do coprodutor?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Sim, se ficar saldo devedor. A Eduzz informa que usa primeiro, de preferência, o saldo do produtor. Pode atingir o do coprodutor, na proporção da participação, se faltar saldo do produtor ou se a contestação decorrer de conduta do próprio coprodutor.
+
+Uma agência tem participação de 40% em um curso. Dois meses depois do lançamento, três alunos contestam a compra no banco. A agência só percebe o problema quando o dinheiro de outro projeto entra na conta Eduzz e não fica disponível para saque.
+
+## Quanto cabe à agência?
+
+Confira se ela consta como coprodutora na venda contestada e qual percentual valia naquele dia. Em uma compra de R$ 1.000, uma participação de 40% equivale a R$ 400 sobre o principal. Faça a conta para cada venda e separe eventuais custos ou multas.
+
+A Eduzz informa que o débito pode ocorrer já na notificação da operadora. Se o extrato da agência mostrar os R$ 1.000 inteiros, peça a memória do cálculo, o motivo para usar o saldo do coprodutor e a parcela já coberta pelo produtor. Confira também o registro de participação válido na data da compra.
+
+## Por que o repasse de outro curso diminuiu?
+
+Quando o débito deixa saldo devedor, a Eduzz informa que o compensa automaticamente com créditos futuros na plataforma. Localize o saldo antes da contestação, a entrada seguinte e o que restou depois do abatimento. Esse confronto ajuda a distinguir uma dívida antiga de uma comissão calculada a menor.
+
+## A defesa ainda está aberta?
+
+Verifique o prazo na conta e reúna a oferta, o pedido, a entrega do acesso por e-mail e os registros das aulas acessadas. Responda ao motivo indicado pelo emissor. A plataforma pode encaminhar a defesa à operadora. Se a disputa for ganha, acompanhe o desbloqueio e a volta do valor ao fluxo normal de recebimento.
+
+## Continue a leitura
+
+- Antecipei a venda na Hotmart e o aluno contestou a compra. Quem pode me cobrar? (https://rumosadv.com.br/artigos/hotmart-venda-antecipada-aluno-contestou/)
+
+## Fontes para consulta
+
+- Eduzz, responsabilidade de cada participante e compensação de saldo devedor (https://ajuda.eduzz.com/hc/pt-br/articles/1260807649349-o-que-%C3%A9-chargeback-e-como-funcionam-seus-%C3%ADndices)
+- Eduzz, prazo de defesa, provas de acesso e resultado da contestação (https://ajuda.eduzz.com/hc/pt-br/articles/1260807553610-o-que-fazer-quando-receber-um-e-mail-de-chargeback)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/elevador-alugado-compra-obrigatoria-preco-final/
 Atualizado em: 2026-12-17
 Resumo: Localize a regra que define o preço de aquisição e confira se a compra ao fim do aluguel é uma escolha ou uma obrigação.
@@ -48729,6 +48905,51 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/google-avaliacoes-falsas-extorsao-empresa/
+Atualizado em: 2026-12-18
+Resumo: Guarde a cobrança e os links das avaliações. Veja como usar o formulário de extorsão do Google e acompanhar a denúncia de cada comentário.
+
+Artigos (https://rumosadv.com.br/artigos/) · Perfil da Empresa no Google
+
+# Pediram um Pix para apagar avaliações falsas no Google. O que fazer?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Não pague nem negocie. Salve a conversa com a exigência e os links das avaliações. O Google tem um formulário específico para denunciar extorsão contra empresas. Você também pode sinalizar os comentários que violam as políticas do Maps.
+
+Durante a madrugada, uma clínica veterinária recebe quinze notas de uma estrela. De manhã, alguém escreve no WhatsApp da recepção oferecendo apagar todas em troca de um Pix. Se a recepcionista guardar só a tela com a queda da nota média, a parte mais importante da história fica de fora.
+
+## Guarde a cobrança junto com as avaliações
+
+Preserve a conversa original. Faça capturas que mostrem o pedido de dinheiro, as datas, os horários e o contato do remetente. Se ele indicou quais comentários consegue apagar, guarde esse trecho inteiro. Registre também se exigiu um produto ou atendimento gratuito.
+
+Abra as avaliações no Maps e copie os links individuais. Anote quando começaram, quantas notas suspeitas de uma ou duas estrelas apareceram e quais nomes ou textos se repetem. Evite anexar prontuários ou conversas de clientes alheios ao caso.
+
+## Onde fazer a denúncia?
+
+Use o formulário de extorsão contra comerciantes indicado nas fontes abaixo. Identifique a empresa, informe o período e anexe a exigência recebida. Uma sequência de críticas sem pedido de dinheiro ou favor deve seguir o canal comum de avaliações.
+
+No Perfil da Empresa, use “Denunciar” ao lado das avaliações que violarem as regras. Guarde o protocolo e consulte o andamento na ferramenta de gerenciamento. Se o Google recusar a remoção, a ferramenta prevê uma contestação da decisão. Aproveite essa oportunidade para mostrar a ligação entre a cobrança e os comentários.
+
+Não prometa à equipe que a nota será restaurada. Registre o que saiu do ar e preserve a mensagem mesmo se as avaliações desaparecerem.
+
+## Continue a leitura
+
+- Várias notas negativas iguais na 99Food. Como contestar sem acusar os clientes? (https://rumosadv.com.br/artigos/99food-avaliacoes-negativas-iguais-revisao/)
+
+## Fontes para consulta
+
+- Google, formulário de denúncia de extorsão contra comerciantes (https://support.google.com/business/contact/merchant_extortion?hl=pt-BR)
+- Google, evidências para denunciar extorsão por avaliações negativas (https://support.google.com/business/answer/16404809?hl=pt-BR)
+- Google, denúncia e contestação de avaliações impróprias (https://support.google.com/business/answer/4596773?hl=pt-BR)
+- Google Maps, regras sobre engajamento falso e manipulação de notas (https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/google-merchant-center-suspenso-declaracoes-falsas/
 Atualizado em: 2026-12-14
 Resumo: Como conferir uma oferta e decidir entre corrigir o problema e contestar uma suspensão por declarações falsas no Google Merchant Center.
@@ -50312,6 +50533,9 @@ Se a resposta mencionar apenas os 180 dias, peça a identificação do último p
 
 ## Continue a leitura
 
+- Kiwify reembolsou por alerta de chargeback. Até quando fica a reserva? (https://rumosadv.com.br/artigos/kiwify-reembolso-alerta-chargeback-reserva-saldo/)
+
+- Monetizze aprovou o reembolso e o saque ficou em D+30. Como pedir revisão? (https://rumosadv.com.br/artigos/monetizze-reembolso-automatico-10-dias-saque-d30-fisico/)
 - A Hotmart pediu documentos no dia do saque. Quando recebo? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
 - Como conferir o repasse sem acesso ao extrato da Hotmart? (https://rumosadv.com.br/artigos/hotmart-sem-acesso-extrato-ultimo-repasse/)
 - O saldo ficou abaixo do mínimo de saque. Perco o dinheiro? (https://rumosadv.com.br/artigos/hotmart-encerramento-saldo-abaixo-minimo/)
@@ -50564,6 +50788,7 @@ Se a conta continuar sem fechar, informe os códigos do desconto e da cobrança 
 
 ## Continue a leitura
 
+- Chargeback na Eduzz pode descontar vendas futuras do coprodutor? (https://rumosadv.com.br/artigos/eduzz-chargeback-desconto-saldo-coprodutor-vendas-futuras/)
 - Como conferir o repasse sem acesso ao extrato da Hotmart? (https://rumosadv.com.br/artigos/hotmart-sem-acesso-extrato-ultimo-repasse/)
 - Qual prazo vale para o saldo retido na Hotmart? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
 - Guia completo sobre o saque e o saldo final na Hotmart (https://rumosadv.com.br/artigos/hotmart-saque-bloqueado-saldo-final/)
@@ -54394,6 +54619,49 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/iugu-subconta-bloqueada-reserva-financeira-pendencia-documental/
+Atualizado em: 2026-12-18
+Resumo: Confira o prazo contratual para responder à iugu, o documento recusado e a diferença entre pendência da subconta e reserva financeira.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# iugu bloqueou a subconta por falta de documentos. Quando pedir a liberação?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Responda à solicitação da iugu pelo canal indicado e guarde o protocolo. O contrato prevê até 24 horas corridas do envio do pedido para fornecer as informações. Esse prazo é para a empresa responder. A liberação do saldo depende da análise e do motivo do bloqueio.
+
+Um marketplace vai transferir R$ 34 mil a um parceiro e descobre que o saque da subconta está bloqueado. O parceiro diz que já mandou o contrato social. Antes de pedir tudo de novo, confira a quem a iugu dirigiu o pedido e qual arquivo foi recusado.
+
+## O que ainda falta comprovar?
+
+Localize o ID da subconta, o horário da solicitação e o código de rejeição. Se a pendência for cadastral, reenvie pelo painel o documento apontado, completo e legível. Se a dúvida for sobre uma venda, relacione pedido, nota fiscal e prova de entrega ou prestação do serviço. Um novo contrato social dificilmente esclarecerá essa operação.
+
+As cláusulas 4.16 e 4.18 admitem limitar ou bloquear saldos da conta mestre ou das subcontas quando a empresa deixa de atender à solicitação no prazo. Compare o horário do envio da iugu com o comprovante da resposta. Se o painel recusar o arquivo, registre o erro e comunique o suporte imediatamente.
+
+## A documentação foi aceita e o saque continua bloqueado
+
+Peça uma resposta por escrito sobre a pendência que ainda existe. Se houve atendimento tempestivo e aprovação, apresente as duas confirmações e peça revisão de uma trava atribuída somente à falta do documento.
+
+O contrato também prevê reserva financeira para riscos como cancelamentos e chargebacks. Se a iugu indicar esse outro motivo, peça o valor separado por subconta, a cláusula, o período de análise e a condição de liberação. Assim a empresa consegue questionar a diferença sem confundir a validação cadastral com a garantia.
+
+## Continue a leitura
+
+- A Hotmart pediu documentos no dia do saque. Preciso esperar 30 dias para receber? (https://rumosadv.com.br/artigos/hotmart-documentos-solicitados-dia-saque/)
+
+## Fontes para consulta
+
+- iugu, contrato de serviços, cláusulas 4.16 a 4.18, 5.10 e 5.10.1 (https://www.iugu.com/juridico/contrato)
+- iugu, códigos de rejeição e reenvio de documentos (https://support.iugu.com/hc/pt-br/articles/56628333604123-Reenvio-de-documentos-c%C3%B3digos-e-mensagens)
+- iugu, envio de documentos da empresa pelo painel (https://support.iugu.com/hc/pt-br/articles/360056474031-Como-enviar-os-documentos-da-empresa-pelo-painel-iugu)
+- iugu, verificação cadastral da subconta (https://support.iugu.com/hc/pt-br/articles/34119851970331-Como-criar-uma-subconta-via-Painel)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/jarinu-fabrica-congelados-quarenta-oito-horas-sem-energia/
 Atualizado em: 2026-12-17
 Resumo: Ligue a compra, a localização e o destino das mercadorias ao prejuízo alegado.
@@ -54700,6 +54968,94 @@ Se a proposta só diz “pedidos a partir de R$ 200”, peça a indicação da r
 - Código Civil, arts. 113, § 1º, I, 421-A e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/kiwify-coproducao-reembolso-7-dias-saldo-insuficiente/
+Atualizado em: 2026-12-18
+Resumo: Veja o que fazer quando o reembolso de um curso aparece como “Falhou”, mesmo com saldo na conta do produtor, e como acertar a comissão depois.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas digitais
+
+# Faltou saldo do coprodutor na Kiwify. Quem devolve o dinheiro ao aluno?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Se o aluno exerceu o direito de arrependimento no prazo, o produtor deve providenciar a devolução integral. A Kiwify informa que o reembolso marcado como “Falhou” não será repetido automaticamente. A parte do coprodutor pode ser acertada depois.
+
+O curso foi vendido pela internet e o aluno recebeu o acesso no dia da compra. No quinto dia, pediu a devolução. A divisão da venda era de 50% para cada parceiro. O produtor ainda tem dinheiro na carteira, mas o coprodutor já sacou sua parte.
+
+## A solicitação está pendente ou falhou?
+
+Em Vendas, abra Reembolsos e localize a compra. Salve a data do pedido do aluno e o estado da operação. A Kiwify pode usar o saldo a liberar do coprodutor quando ele não tem saldo disponível. Se também faltar dinheiro a liberar, o reembolso pode falhar.
+
+Confirme imediatamente ao aluno que recebeu o pedido. Na contratação de consumo a distância, o art. 49 do CDC prevê sete dias para desistir, contados da assinatura ou do recebimento do produto ou serviço, conforme o caso. Exercido o direito, os valores pagos devem ser restituídos de imediato, com atualização monetária.
+
+## Como resolver sem pagar duas vezes?
+
+Se ainda houver processamento, confirme o andamento com o suporte. Para a falha por falta de saldo, a Kiwify orienta o produtor a fazer a devolução, inclusive fora da plataforma. Em compra no cartão, comunique o arrependimento imediatamente à instituição financeira ou administradora e confira se há estorno em curso.
+
+Se for necessária a devolução externa, confira o destinatário por canal seguro, envie o comprovante e faça a baixa do acesso ao curso. Registre o pagamento junto ao ID da venda. Para acertar os 50% entre os parceiros, use o acordo de coprodução, o extrato da comissão e o comprovante integral, sem mandar o aluno cobrar metade de cada um.
+
+## Continue a leitura
+
+- O cliente desistiu da compra pelo site e o estorno travou. O que a loja precisa confirmar agora? (https://rumosadv.com.br/artigos/arrependimento-compra-online-estorno-travado/)
+
+## Fontes para consulta
+
+- Kiwify, falha do reembolso e responsabilidade do produtor pela devolução (https://ajuda.kiwify.com.br/pt-br/article/meu-reembolso-aparece-como-falhou-o-que-fazer-bpezf0/)
+- Kiwify, saldo a liberar de coprodutor ou afiliado e devolução externa (https://ajuda.kiwify.com.br/pt-br/article/estou-sem-saldo-como-fazer-um-reembolso-442cx1/)
+- Kiwify, consulta das solicitações de reembolso (https://ajuda.kiwify.com.br/pt-br/article/como-funciona-o-reembolso-na-kiwify-1wqksbr/)
+- Código de Defesa do Consumidor, art. 49 e parágrafo único (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
+- Decreto 7.962/2013, art. 5º sobre arrependimento no comércio eletrônico (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/kiwify-reembolso-alerta-chargeback-reserva-saldo/
+Atualizado em: 2026-12-18
+Resumo: Aprenda a separar a devolução preventiva, a reserva calculada sobre vendas recentes e o bloqueio de saldo por índice de chargeback na Kiwify.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas digitais
+
+# Kiwify reembolsou por alerta de chargeback. Até quando fica a reserva?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+O alerta pode gerar reembolso automático de uma venda. A reserva de segurança é calculada à parte, sobre a movimentação recente. Antes de contar um prazo, veja se o painel aponta reserva comum ou um bloqueio específico por chargebacks.
+
+Uma escola faturou R$ 48 mil no lançamento de um curso. Na segunda-feira, encontrou três reembolsos que ninguém da equipe autorizou e um saldo pendente maior do que esperava. Comece pelos códigos dessas três vendas.
+
+## Houve disputa no banco?
+
+A Kiwify informa que, ao receber um alerta de potencial chargeback, pode devolver o pagamento automaticamente para evitar a contestação. Guarde os avisos e compare cada ID com os reembolsos. Se o mesmo ID também tiver um débito de contestação, peça o histórico antes de considerar definitivas as duas saídas.
+
+## Quanto deveria ficar na reserva comum?
+
+A central indica 4% para quem recebe cartão em 15 dias e 10% para quem recebe em dois ou sete dias. Entram na conta vendas de cartão, Pix e boleto dos últimos 30 dias. Se os R$ 48 mil representarem toda essa base e a escola receber em dois dias, a referência de 10% dá R$ 4.800.
+
+Na explicação do cálculo de 4%, a Kiwify compara o percentual com a maior venda dos últimos 14 dias e usa o maior valor. Por isso, guarde também a lista de pedidos. Conforme novas vendas entram, a base muda. A reserva não tem necessariamente uma única data de liberação.
+
+## E se o aviso falar em bloqueio?
+
+A cláusula 14.4 prevê bloqueio total ou parcial por até 120 dias quando a taxa de chargeback da conta do criador supera 1,5%. Peça o índice apurado, o início da medida e o extrato das liberações. Se o período já passou, apresente a cronologia e solicite o fundamento para o saldo que permanece indisponível.
+
+## Continue a leitura
+
+- A Hotmart encerrou a conta. O saldo sai em 30 dias ou pode ficar retido por 180? (https://rumosadv.com.br/artigos/hotmart-saldo-retido-30-ou-180-dias/)
+
+## Fontes para consulta
+
+- Kiwify, reembolso automático em alerta de potencial chargeback (https://ajuda.kiwify.com.br/pt-br/article/em-que-situacoes-a-kiwify-pode-fazer-um-reembolso-da-minha-venda-wegfz8/)
+- Kiwify, cálculo da reserva de segurança por prazo de recebimento (https://ajuda.kiwify.com.br/pt-br/article/como-funciona-a-reserva-de-seguranca-do-saldo-frnn6u/)
+- Kiwify, termos de uso, cláusulas 10.1.13 e 14.4 sobre débitos e bloqueio (https://kiwify.com.br/termos-de-uso)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -61785,6 +62141,49 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/monetizze-reembolso-automatico-10-dias-saque-d30-fisico/
+Atualizado em: 2026-12-18
+Resumo: Confira os dez dias da solicitação de reembolso e os registros de postagem que mudam o prazo de liberação de uma venda física na Monetizze.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas online
+
+# Monetizze aprovou o reembolso e o saque ficou em D+30. Como pedir revisão?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+A Monetizze pode aceitar automaticamente um pedido de reembolso sem tratamento por dez dias corridos. Já o D+30 de uma venda física pode decorrer da transportadora ou do rastreio. Confira os dois históricos antes de atribuir o atraso do saque ao reembolso.
+
+Na segunda-feira, a equipe de uma loja de suplementos descobre que a Monetizze aceitou o reembolso de um pedido entregue. A solicitação estava aberta havia onze dias. Ao mesmo tempo, outros pedidos enviados na semana passada só aparecem para saque no mês seguinte.
+
+## Ainda dá para reverter o reembolso?
+
+Em Vendas, abra Solicitações de Reembolso. Anote a abertura, a primeira resposta, o estado atual e o horário da decisão. Atendimento por WhatsApp pode ajudar a explicar o caso, mas confira se a equipe também registrou a providência na plataforma.
+
+A opção de reverter uma solicitação em andamento não garante que um estorno concluído possa ser desfeito. Se houve resposta pelo painel antes do prazo ou se o pedido foi classificado incorretamente, envie o protocolo e o histórico ao suporte. O comprovante de entrega ajuda quando se discute o recebimento. Ele não resolve sozinho um pedido por outro motivo.
+
+## Por que os outros pedidos ficaram para D+30?
+
+Separe uma venda de cada transportadora. Para código válido em transportadora cadastrada, a Monetizze informa liberação em D+2 após identificar a postagem. Com transportadora externa, indica D+30. Compare quando o código entrou na plataforma e quando o pacote foi realmente postado.
+
+Há outro prazo de dez dias, agora de monitoramento da postagem. Se ela não ocorrer nesse período, a regra publicada prevê liberação em 30 dias corridos da venda. Se houve postagem a tempo, peça a conferência do código com o recibo da transportadora e o horário do primeiro evento. Use o ID dessa venda para que a análise não se misture com a do reembolso.
+
+## Continue a leitura
+
+- Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+
+## Fontes para consulta
+
+- Monetizze, fluxo de solicitações de reembolso e prazo de dez dias (https://ajuda.monetizze.com.br/gestao-da-venda/processo-de-reembolso-monetizze)
+- Monetizze, significado dos estados da solicitação (https://ajuda.monetizze.com.br/gestao-da-venda/status-da-solicitacao-de-reembolso)
+- Monetizze, liberação do saldo conforme a transportadora (https://ajuda.monetizze.com.br/saque-saldo-e-taxas/saque-liberacao-e-saldo)
+- Monetizze, prazo de postagem, monitoramento e liberação em D+2 (https://ajuda.monetizze.com.br/logistica-menu-transportadoras/prazo-para-postagem-dos-produtos-situacoes-que-podem-interferir-na-liberacao-d2)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/monitoramento-saida-video-dano-garagem/
 Atualizado em: 2026-12-17
 Resumo: Localize o trecho da garagem e organize a cópia antes da troca de empresa.
@@ -65706,6 +66105,7 @@ Enquanto isso, acompanhe o pedido do consumidor. Se ele exerceu validamente o di
 
 ## Continue a leitura
 
+- Faltou saldo do coprodutor na Kiwify. Quem devolve o dinheiro ao aluno? (https://rumosadv.com.br/artigos/kiwify-coproducao-reembolso-7-dias-saldo-insuficiente/)
 - O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parcial? (https://rumosadv.com.br/artigos/pagbank-segundo-estorno-parcial-recusado/)
 - O cliente cancelou R$ 150 de uma compra parcelada. Por que o marketplace tirou os R$ 150 só da loja? (https://rumosadv.com.br/artigos/compra-parcelada-estorno-parcial-debito-uma-loja/)
 - O Mercado Pago bloqueou o saldo e depois descontou o reembolso. Paguei duas vezes? (https://rumosadv.com.br/artigos/mercado-pago-saldo-bloqueado-reembolso-desconto-duplo/)
@@ -67483,6 +67883,8 @@ Na justificativa, indique quando a loja deixou de atender no ponto antigo, quand
 Antes do envio, a ferramenta pede que o responsável confirme que anexou todas as provas que deseja apresentar. Uma nova análise após a recusa só está disponível em alguns casos. Se ainda falta o alvará que esclarece a divergência, vale resolver essa pendência antes de marcar a caixa de confirmação.
 
 ## Guias relacionados
+
+- Pediram um Pix para apagar avaliações falsas no Google. O que fazer? (https://rumosadv.com.br/artigos/google-avaliacoes-falsas-extorsao-empresa/)
 
 - O antigo dono perdeu o acesso ao Perfil da Empresa no Google. E agora? (https://rumosadv.com.br/artigos/perfil-empresa-google-antigo-dono-sem-acesso/)
 
@@ -81728,6 +82130,7 @@ Para produtores de eventos, confira também prazo, conta bancária, prova de rea
 
 ## Guias relacionados
 
+- iugu bloqueou a subconta por falta de documentos. Quando pedir a liberação? (https://rumosadv.com.br/artigos/iugu-subconta-bloqueada-reserva-financeira-pendencia-documental/)
 - A Shopify tirou a loja do ar com pedidos pendentes. O que conferir primeiro? (https://rumosadv.com.br/artigos/shopify-loja-indisponivel-pedidos-pendentes/)
 - Quando procurar um advogado para recuperar uma conta empresarial? (https://rumosadv.com.br/artigos/advogado-recuperacao-ativos-digitais-empresa/)
 Todos os guias de ativos digitais (https://rumosadv.com.br/artigos/recuperar-acesso-ativos-digitais-empresa/)
@@ -81992,6 +82395,7 @@ Separe aviso e motivo do chargeback, contrato e versão dos termos, comprovantes
 
 ## Guias relacionados
 
+- Cartpanda Pay reteve a reserva e descontou vendas futuras. Cobrou duas vezes? (https://rumosadv.com.br/artigos/cartpanda-pay-reserva-garantia-chargeback-vendas-futuras/)
 - Chargeback de produto entregue (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
 - Saldo negativo descontado de vendas seguintes (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
 - Maquininha bloqueou o saldo da empresa (https://rumosadv.com.br/artigos/maquininha-bloqueou-saldo-empresa/)
