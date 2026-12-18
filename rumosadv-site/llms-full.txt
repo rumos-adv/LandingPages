@@ -8149,6 +8149,68 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/airbnb-repasse-retido-conta-bancaria-dados-fiscais/
+Atualizado em: 2026-12-18
+Resumo: Confira método de recebimento, dados fiscais no Brasil, liberação da reserva e processamento bancário antes de contestar um repasse pausado no Airbnb.
+
+Artigos (https://rumosadv.com.br/artigos/) · Marketplaces e hospedagem
+
+# Airbnb pausou o repasse após mudança bancária ou fiscal: como localizar o bloqueio?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Localize em qual etapa o dinheiro parou: liberação da reserva, verificação do método de recebimento, conferência fiscal no Brasil ou processamento do banco. Cada etapa tem prova e prazo próprios.
+
+O anfitrião trocou a conta bancária, atualizou CPF ou CNPJ e recebeu o hóspede normalmente. O painel mostra o ganho, mas o repasse não chega. Nessa situação, “Airbnb reteve” ainda é uma descrição ampla demais para orientar a providência.
+
+## O repasse da reserva já foi liberado?
+
+Abra o histórico de ganhos e anote o identificador da reserva, as datas da estadia, o valor e o status. Uma quantia ainda aguardando liberação não está na mesma fase de uma quantia já enviada ao método de recebimento.
+
+A central do Airbnb informa que o momento da liberação varia conforme o tipo e a duração da reserva. Depois da liberação, ainda existe o tempo de processamento do meio escolhido.
+
+## O método está “Padrão”, “Pendente” ou com “Erro”?
+
+O status do cadastro é uma prova central. Uma conta nova pode permanecer pendente durante a verificação; conta bancária, segundo a ajuda pública, costuma levar de três a cinco dias úteis para ficar pronta. Se houver erro, confira se nome e dados coincidem com os registros do banco.
+
+Quando o método fica apto e já foi definido como padrão, a plataforma informa que libera os repasses pausados em até 24 horas, desde que não exista outra restrição. Depois disso, o banco ainda pode levar tempo para processar ou devolver a operação.
+
+## Os dados fiscais brasileiros foram validados?
+
+Para anfitriões no Brasil, compare CPF ou CNPJ, nome, endereço e situação exibida no cadastro fiscal. A própria central prevê pausa de repasses — e até bloqueio de calendário — quando a informação tributária não foi fornecida ou precisa ser corrigida.
+
+Não trate essa validação como lançamento ou pagamento de um tributo específico. O primeiro objetivo é identificar qual campo está pendente, quando foi enviado e qual resposta a plataforma registrou.
+
+## Como formular um pedido que possa ser auditado?
+
+“O repasse X, relativo à reserva Y, foi liberado em DD/MM. O método bancário aparece como Padrão desde DD/MM e os dados fiscais foram validados em DD/MM. A quantia foi enviada? Qual é o identificador da operação, a restrição ainda ativa ou o documento faltante?”
+
+Se o método ainda estiver pendente, peça a etapa da verificação e não apenas uma data estimada. Se já houver envio, solicite a referência do pagamento e confronte-a com o banco.
+
+## O que reunir?
+
+Guarde reserva e histórico de ganhos, tela do método de recebimento, confirmação da conta padrão, datas das alterações, situação fiscal, mensagens de validação, extrato bancário e protocolos. Não envie senha, código de acesso ou imagem completa de documento sem necessidade e canal apropriado.
+
+Para operações com outra plataforma de hospedagem, veja o guia sobre reservas concluídas e repasse zerado na Booking.com (https://rumosadv.com.br/artigos/booking-repasse-reservas-concluidas-erro-extranet/).
+
+## Fontes para consulta
+
+- Airbnb, como conferir se o método de recebimento funciona (https://www.airbnb.com/help/article/106)
+- Airbnb, prazo de verificação do método de recebimento (https://www.airbnb.com/help/article/1342)
+- Airbnb, informações fiscais de anfitriões no Brasil (https://www.airbnb.com/help/article/3991)
+
+## Guias relacionados
+
+- Booking.com: reservas concluídas e repasse zerado (https://rumosadv.com.br/artigos/booking-repasse-reservas-concluidas-erro-extranet/)
+- Conta PJ encerrada e saldo que não chegou (https://rumosadv.com.br/artigos/conta-pj-encerrada-saldo-nao-chegou/)
+- Reserva após encerramento de conta na Stripe ou PayPal (https://rumosadv.com.br/artigos/stripe-paypal-conta-encerrada-reserva-saldo/)
+
+Conteúdo informativo da Rumos Advocacia. A análise depende do cadastro, do contrato, do fluxo do pagamento e dos documentos de cada operação.
+
+---
+
 URL: https://rumosadv.com.br/artigos/ajuste-peso-frete-loja-inteira-responsavel/
 Atualizado em: 2026-12-17
 Resumo: Distribua a conferência entre quem cadastra os itens e quem paga a fatura.
@@ -18775,6 +18837,65 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/booking-repasse-reservas-concluidas-erro-extranet/
+Atualizado em: 2026-12-18
+Resumo: Veja como separar transferência bancária, cartão virtual, comissão, estorno e falha cadastral quando a Booking.com não repassa reservas concluídas.
+
+Artigos (https://rumosadv.com.br/artigos/) · Marketplaces e hospedagem
+
+# Reservas concluídas e repasse zerado na Booking.com: o que a hospedagem deve conferir?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Comece por uma reserva concluída e reconcilie quatro dados: forma de pagamento, valor bruto, comissões ou ajustes e destino do repasse. “Saldo zerado” pode significar transferência devolvida, cartão virtual ainda não cobrado, compensação ou falha que precisa ser individualizada.
+
+A hospedagem recebeu os hóspedes, registrou o check-out e esperou o repasse. Dias depois, o Financeiro do Extranet continua em zero ou mostra uma mensagem de erro. Antes de reunir todas as reservas em uma reclamação genérica, escolha uma delas e refaça o caminho do dinheiro.
+
+## A reserva seria paga por transferência ou por cartão virtual?
+
+Essa é a primeira bifurcação. Nos pagamentos facilitados, os termos da Booking.com admitem diferentes meios de liquidação. Em uma transferência, é preciso verificar data de emissão, dados bancários, retorno do banco e eventual rejeição. No cartão virtual, a pergunta muda: quando ele foi ativado, por qual valor, qual a validade e se houve tentativa de cobrança.
+
+Não basta o painel indicar “pago”. Peça o identificador da transferência ou os dados de status do cartão virtual e confronte-os com o extrato da hospedagem. Preserve apenas os dados necessários e não compartilhe credenciais ou números completos em canais inseguros.
+
+## Como conferir o valor de cada estadia?
+
+Monte uma linha por reserva com número, check-in, check-out, preço, impostos, comissão, ajustes, moeda, forma de pagamento e valor líquido esperado. Depois acrescente a data e o status do repasse. Essa memória evita confundir uma diferença de comissão com a ausência integral de pagamento.
+
+Os termos públicos também preveem a possibilidade de compensar comissões ou outras quantias devidas. A cláusula, por si só, não explica qualquer diferença. A hospedagem deve conseguir relacionar o desconto a uma fatura ou lançamento determinado.
+
+## A conta bancária mudou recentemente?
+
+Guarde a data da alteração, a confirmação do novo cadastro e qualquer aviso de validação. Compare titularidade, agência, conta, moeda e país. Se o banco devolveu a transferência, solicite a data, o motivo e a referência bancária; se o dinheiro nunca saiu do fluxo da plataforma, a apuração é outra.
+
+## O que pedir ao suporte?
+
+Use uma pergunta verificável: “A reserva X teve check-out em DD/MM, valor bruto Y e pagamento facilitado por Z. Qual foi o valor líquido, quais deduções foram aplicadas, em que data houve a liquidação e qual é o identificador bancário ou o status do cartão virtual?”
+
+Se houver várias reservas, envie a planilha e destaque uma amostra completa. Registre protocolo, prazo informado e resposta. Isso permite saber se o problema é sistêmico ou se cada reserva tem uma causa diferente.
+
+## Quais documentos ajudam na análise?
+
+Separe confirmações das reservas, datas de estadia, extrato e relatórios do Extranet, faturas de comissão, tela do meio de pagamento, extrato bancário, histórico de alterações cadastrais e protocolos. Guarde também a versão contratual aplicável ao período, porque a operação pode variar por país, produto e forma de pagamento.
+
+Se o caixa do negócio foi afetado, registre os vencimentos empresariais correspondentes, sem presumir que isso assegura uma liberação imediata. O guia sobre repasse de evento concluído na Sympla (https://rumosadv.com.br/artigos/sympla-evento-realizado-repasse-retido-produtor/) mostra como o mesmo método de reconciliação pode ser adaptado a outra plataforma.
+
+## Fontes para consulta
+
+- Booking.com, termos para parceiros de hospedagem (https://admin.booking.com/hotelreg/terms-and-conditions.html)
+- Booking.com, condições de pagamentos facilitados (https://admin.booking.com/hotelreg/terms-and-conditions.html?cc1=us&lang=en.)
+
+## Guias relacionados
+
+- Repasse do Airbnb após mudança bancária ou fiscal (https://rumosadv.com.br/artigos/airbnb-repasse-retido-conta-bancaria-dados-fiscais/)
+- Evento concluído e repasse da Sympla (https://rumosadv.com.br/artigos/sympla-evento-realizado-repasse-retido-produtor/)
+- Saldo negativo descontado de vendas seguintes (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende do contrato, do país da operação, dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/busca-apreensao-caminhao-empresa-cinco-dias/
 Atualizado em: 2026-12-15
 Resumo: O prazo judicial para recuperar o veículo começa com a apreensão. Veja o que conferir na ordem, na planilha do banco e na proposta do gerente.
@@ -19520,6 +19641,7 @@ Combine por escrito até quando ele buscará a aprovação, quando começará a 
 - Código Civil, arts. 1.336, IV, e 1.351, sobre destinação e quórum (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 - Lei do Inquilinato, art. 23, X, sobre os deveres do locatário (https://www2.camara.leg.br/legin/fed/lei/1991/lei-8245-18-outubro-1991-322506-normaatualizada-pl.html)
 
+Outra dúvida de destinação é a curta estadia por plataformas em condomínio residencial de Campinas (https://rumosadv.com.br/artigos/condominio-campinas-airbnb-curta-estadia-convencao-residencial/), hoje afetada por discussão repetitiva no STJ.
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
 ---
@@ -23656,6 +23778,7 @@ A aprovação é um registro importante, mas pode haver uso indevido do cartão.
 - PagBank · guia de chargeback e documentação por motivo (https://assets-blog.pagbank.com.br/wp-content/2026/10/Guia-de-CBK-2026-Versao-Setembro_2026.pdf)
 - STJ · Informativo 831, REsp 2.151.735/SP (https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D021098)
 - STJ · dever de cautela do lojista no REsp 2.180.780 (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/28042025-Lojista-e-responsavel-por-contestacao-de-compra-se-realizar-transacoes-sem-cautela.aspx)
+Quando o desconto alcança vendas posteriores, confira também o guia sobre chargeback na SumUp e retenção de recebíveis futuros (https://rumosadv.com.br/artigos/sumup-chargeback-retem-vendas-futuras/).
 
 ## Leitura relacionada
 Quando a plataforma reteve o saldo de várias vendas (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/)
@@ -26060,6 +26183,69 @@ Se chegar uma intimação, conserve a íntegra e a data de recebimento. Organize
 - Código de Processo Civil, prova e cumprimento de obrigações (https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/condominio-campinas-airbnb-curta-estadia-convencao-residencial/
+Atualizado em: 2026-12-18
+Resumo: Veja o que síndico e condômino devem conferir na convenção, no uso concreto e no quórum antes de proibir ou iniciar locações de curta estadia.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito condominial em Campinas
+
+# Condomínio residencial em Campinas pode impedir Airbnb e curta estadia?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Não decida apenas pelo nome da plataforma. Leia a destinação prevista na convenção, descreva como a unidade é usada na prática e confira se existe regra expressa, assembleia e quórum. O STJ tem decisão recente, mas o Tema 1.443 ainda aguarda definição repetitiva.
+
+Um apartamento de Campinas aparece em plataforma de curta estadia. O síndico recebe reclamações sobre circulação de hóspedes; o proprietário responde que a convenção apenas fala em uso residencial. Antes de multar ou anunciar novas datas, ambos precisam organizar os mesmos fatos.
+
+## O que a convenção realmente diz?
+
+Leia a cláusula de destinação do edifício e da unidade, as regras de acesso, segurança e uso das áreas comuns e qualquer previsão específica sobre hospedagem ou locação. Confira se a convenção está registrada e se houve alterações posteriores aprovadas em assembleia.
+
+“Uso residencial” não responde sozinho a todas as situações. É necessário comparar a redação com a operação concreta e com as deliberações válidas do condomínio.
+
+## Como a unidade é oferecida?
+
+Registre duração e frequência das estadias, rotatividade, forma de check-in, entrega de chaves, limpeza, oferta de serviços e quantidade de ocupantes. Uma locação sazonal mais longa e uma sucessão intensa de estadias com estrutura de atendimento podem suscitar análises diferentes.
+
+Também separe problemas concretos — barulho, excesso de pessoas ou violação de regras — da discussão abstrata sobre a modalidade contratual. Cada infração exige prova e enquadramento próprios.
+
+## O que o STJ decidiu em 2026?
+
+Em maio de 2026, no REsp 2.121.055/MG, prevaleceu o entendimento de que a exploração econômica de curta estadia, quando descaracteriza a finalidade residencial, depende da aprovação de dois terços dos condôminos, nos termos do artigo 1.351 do Código Civil. O julgamento foi apertado e houve divergência relevante.
+
+Em dezembro, o próprio STJ informou que a Segunda Seção ainda definirá, no Tema 1.443, se o condomínio residencial pode impedir a curta temporada por plataformas mesmo sem proibição expressa na convenção. O julgamento foi adiado para 2027. Por isso, não é seguro apresentar a decisão de maio como solução final e uniforme para qualquer prédio.
+
+## Quando a assembleia e o quórum importam?
+
+O artigo 1.351 exige dois terços para alterar a convenção e para mudar a destinação do edifício ou da unidade. Antes de uma deliberação, confira convocação, pauta, votos, frações ou critério previsto, ata e registro. Uma regra operacional de acesso não deve ser confundida sem análise com mudança de destinação.
+
+Se já existe multa, examine a regra apontada, a notificação, a oportunidade de defesa, a deliberação e a prova do fato. O condomínio deve evitar punições genéricas; o proprietário, por sua vez, deve preservar anúncio, reservas e comunicações que mostrem o funcionamento real.
+
+## Qual é a decisão prática agora?
+
+Para o síndico: antes de proibir, produzir um parecer que compare convenção, operação, incidentes documentados e quórum. Para o proprietário: antes de iniciar ou ampliar anúncios, verificar se o uso pode contrariar a destinação e quais medidas já foram validamente adotadas. Se houver processo em curso, conferir se a controvérsia foi afetada pela suspensão do Tema 1.443.
+
+## O que reunir para um parecer?
+
+Convenção e registro, regulamento interno, editais e atas, lista de presença e votos, anúncios, duração das estadias, rotina de acesso e serviços, notificações, multas e ocorrências objetivas. Para outra dúvida de destinação, veja o guia sobre consultório em apartamento residencial em Campinas (https://rumosadv.com.br/artigos/campinas-consultorio-apartamento-convencao-condominio/).
+
+## Fontes para consulta
+
+- STJ, discussão sobre curta temporada e Tema 1.443 (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx)
+- Código Civil, artigos 1.336 e 1.351 (https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+
+## Guias relacionados
+
+- Consultório em apartamento residencial em Campinas (https://rumosadv.com.br/artigos/campinas-consultorio-apartamento-convencao-condominio/)
+- Regimento interno pode alterar a convenção? (https://rumosadv.com.br/artigos/condominio-regimento-interno-altera-convencao/)
+- Multa condominial sem defesa (https://rumosadv.com.br/artigos/condominio-multa-sem-defesa-assembleia/)
+
+Conteúdo informativo da Rumos Advocacia. A orientação depende da convenção, do uso concreto, das deliberações e do estado atualizado do Tema 1.443.
 
 ---
 
@@ -80687,6 +80873,66 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/sumup-chargeback-retem-vendas-futuras/
+Atualizado em: 2026-12-18
+Resumo: Reconcilie transação contestada, prova da venda, saldo do chargeback e descontos sobre recebíveis futuros antes de questionar uma retenção da SumUp.
+
+Artigos (https://rumosadv.com.br/artigos/) · Direito bancário empresarial
+
+# Chargeback na SumUp reteve vendas futuras: como conferir se o desconto passou do saldo discutido?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+
+Separe a venda contestada das vendas posteriores. A conferência deve mostrar o valor original do chargeback, cada desconto realizado, o saldo remanescente e a data em que a retenção deveria terminar.
+
+Uma venda foi contestada. Nos dias seguintes, o lojista continua operando e percebe que os novos recebimentos não entram por inteiro. A dúvida útil não é apenas se houve chargeback, mas quanto ainda estava em aberto quando cada venda futura foi descontada.
+
+## Qual transação originou a contestação?
+
+Registre data, valor, meio de pagamento, NSU ou identificador, produto ou serviço e código do motivo informado. Compare o aviso da contestação com o contrato vigente e com o extrato da operação. Se houve mais de um chargeback, não some tudo sem manter a identificação de cada evento.
+
+## Que documentos respondem ao motivo do chargeback?
+
+A prova depende da causa. Entrega física pode exigir nota, rastreio, comprovante e descrição do endereço. Serviço pode exigir contrato, agenda, registro de execução e aceite. Uma resposta extensa, mas desconectada do motivo informado, tende a ser menos útil do que uma pasta curta e indexada.
+
+Guarde o prazo de defesa, a confirmação de envio e a decisão. Se a informação chegou tarde ou o canal falhou, preserve a sequência de notificações e tentativas.
+
+## A SumUp pode usar recebíveis de vendas futuras?
+
+A central de suporte informa que, quando não há saldo suficiente, transações futuras podem ficar retidas até cobrir o valor do chargeback. Os termos públicos também tratam da compensação com recebíveis futuros. Isso torna indispensável a memória do cálculo: cláusula contratual não substitui a demonstração do saldo efetivamente abatido.
+
+O lojista deve comparar o débito inicial, eventuais valores já descontados, boletos ou pagamentos separados, reversões e o que continuou indisponível. Se a soma ultrapassou o saldo discutido, peça a origem de cada diferença.
+
+## O chargeback torna o lojista automaticamente responsável?
+
+Não há resposta automática para todos os contratos. Em abril de 2026, a Quarta Turma do STJ, no AREsp 2.455.757/SP, afastou a imputação automática e destacou a necessidade de examinar as obrigações contratuais e a contribuição decisiva para o dano. O precedente não significa que toda retenção seja indevida nem resolve, sozinho, a prova de cada venda.
+
+## O que pedir à adquirente ou instituição de pagamento?
+
+Peça uma demonstração por lançamento: “Qual é o valor original do chargeback X? Quanto já foi compensado, em quais datas e sobre quais recebíveis? Qual é o saldo remanescente e o evento que encerrará a retenção?” Acrescente a identificação da defesa apresentada e solicite a decisão correspondente.
+
+## O que levar para uma análise?
+
+Separe aviso e motivo do chargeback, contrato e versão dos termos, comprovantes da venda, defesa enviada, extrato da conta, agenda de recebíveis, descontos posteriores, protocolos e comunicação de bloqueio ou encerramento. O guia sobre chargeback de produto comprovadamente entregue (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/) aprofunda a organização da prova da operação original.
+
+## Fontes para consulta
+
+- SumUp, como abrir uma contestação (https://help.sumup.com/pt-BR/articles/62zWRVgtYNe4P8WPapncrI-como-abrir-uma-contestacao)
+- SumUp, chargeback (https://help.sumup.com/pt-BR/articles/75ZGZMv25uGehhBkoB3Ihf-chargeback-na-sumup)
+- STJ, Informativo 885 — AREsp 2.455.757/SP (https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=%270885%27.cod.)
+
+## Guias relacionados
+
+- Chargeback de produto entregue (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+- Saldo negativo descontado de vendas seguintes (https://rumosadv.com.br/artigos/marketplace-saldo-negativo-desconto-vendas-seguintes/)
+- Maquininha bloqueou o saldo da empresa (https://rumosadv.com.br/artigos/maquininha-bloqueou-saldo-empresa/)
+
+Conteúdo informativo da Rumos Advocacia. A conclusão depende do contrato, da prova da venda, da causa do chargeback e da memória dos descontos.
+
+---
+
 URL: https://rumosadv.com.br/artigos/sympla-evento-realizado-repasse-retido-produtor/
 Atualizado em: 2026-12-17
 Resumo: Separe prazo normal, cadastro bancário, comprovação do evento, reembolsos e análise de risco antes de contestar um repasse da Sympla.
@@ -80743,6 +80989,8 @@ Para comparar com outras plataformas, o guia sobre reserva após encerramento de
 
 - Sympla, Termos de Uso Gerais (https://termos-e-politicas.sympla.com.br/hc/pt-br/articles/44293992401300-Termos-de-Uso-Gerais)
 - Sympla, Central de Ajuda para Produtores: como receber as vendas (https://ajuda.produtor.sympla.com.br/hc/pt-br/articles/15444414409741-Como-Receber-Suas-Vendas-na-Conta-Banc%C3%A1ria)
+
+Se o problema estiver em hospedagem, o guia sobre reservas concluídas e repasse na Booking.com (https://rumosadv.com.br/artigos/booking-repasse-reservas-concluidas-erro-extranet/) separa transferência bancária de cartão virtual.
 
 ## Guias relacionados
 
