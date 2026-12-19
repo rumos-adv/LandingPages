@@ -19186,6 +19186,54 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/bradesco-multipag-segunda-autorizacao-pagamento-pendente/
+Atualizado em: 2026-12-19
+Resumo: Onde consultar as autorizações pendentes no Net Empresa e como conferir um boleto do lote antes de pagar o fornecedor por outra conta.
+
+Artigos (https://rumosadv.com.br/artigos/) · Conta bancária da empresa
+
+# Autorizei o pagamento no Multipag do Bradesco. Ainda falta outra assinatura?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Se a empresa assina em conjunto, a primeira autorização pode deixar o pagamento à espera das demais. No Bradesco Net Empresa, peça a quem tem poderes para aprovar aquela operação que consulte Pagamentos → Autorizações Pendentes. Se o boleto não aparecer ali, confira o que aconteceu com ele antes de mandar outro pagamento.
+
+Imagine uma distribuidora que incluiu doze boletos no Multipag. Uma das sócias autorizou o lote pela manhã. O outro sócio perdeu o acesso e o fornecedor de embalagens só libera a carga depois de receber R$ 28 mil. O financeiro tem em mãos o registro do lote. O que falta saber é se aquele boleto foi pago.
+
+## Onde procurar a operação
+
+O passo a passo do Bradesco para o Multipag (https://banco.bradesco/duvidas/multipag/) descreve dois caminhos para o usuário máster ou procurador com os poderes necessários. Confira primeiro se o pagamento foi feito por esse serviço.
+
+- Para localizar pagamentos na etapa inicial, o caminho indicado é Pagamentos → Pag-For/Multipag → Autorizar. A busca usa data e modalidade. Nessa consulta, o intervalo indicado pelo banco é de até sete dias.
+
+- Para a segunda autorização, entre em Pagamentos → Autorizações Pendentes. O guia permite pesquisar pela data de criação ou usar a Busca Detalhada. Se o boleto vence hoje, mas o lote foi criado na sexta-feira passada, inclua a sexta-feira na pesquisa.
+
+A consulta serve para localizar a ordem. Antes de confirmar qualquer operação, confira o beneficiário, o valor, o vencimento e a identificação do boleto. A empresa pode ter dois pagamentos de mesmo valor para o mesmo fornecedor.
+
+## O boleto sumiu da lista. Posso pagar por outro banco?
+
+A ausência na lista, sozinha, não esclarece o destino da ordem. Confira a conta consultada, o período e as permissões do usuário. Depois, procure o comprovante individual e compare com o extrato.
+
+- Ainda falta uma autorização. Confira quem pode concedê-la pela regra vigente da empresa. Se o único aprovador disponível perdeu o acesso, peça ao banco orientação para recuperá-lo. Cada pessoa deve usar sua própria credencial.
+
+- Há comprovante de agendamento. Confira a data prevista e se a ordem ainda pode ser executada. Se a empresa decidir trocar de banco para pagar, peça confirmação do cancelamento da ordem anterior antes de emitir outra.
+
+- Há débito e comprovante de pagamento. Compare os dados com a cobrança e peça ao fornecedor que confira o recebimento pela referência do título. Se houver divergência, peça ao banco o rastreamento.
+
+- Não há resposta conclusiva. Fale com o atendimento empresarial do Bradesco (https://banco.bradesco/html/pessoajuridica/atendimento/fale-conosco/index.shtm) e guarde o protocolo. Uma pergunta útil é “O boleto de R$ 28 mil do lote de sexta ainda pode ser debitado ou já existe um resultado definitivo para ele?”
+
+## A carga precisa sair hoje
+
+Enquanto o banco apura, combine por escrito com o fornecedor até quando ele consegue manter a carga reservada. Guarde a resposta, os horários das tentativas, o registro das autorizações e o retorno individual do boleto. Se houver cobrança de multa ou perda do pedido, essa sequência ajuda a identificar em que momento a operação parou e qual foi o prejuízo.
+
+Se a pessoa que assinava saiu da sociedade, confira quem ainda tem poderes para movimentar a conta (https://rumosadv.com.br/artigos/socio-saiu-conta-pj-poderes-procuracao/). Se a conta inteira foi bloqueada, veja como conferir os pagamentos já agendados (https://rumosadv.com.br/artigos/conta-pj-bloqueada-pagamentos-agendados-fornecedores/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/busca-apreensao-caminhao-empresa-cinco-dias/
 Atualizado em: 2026-12-15
 Resumo: O prazo judicial para recuperar o veículo começa com a apreensão. Veja o que conferir na ordem, na planilha do banco e na proposta do gerente.
@@ -29458,7 +29506,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/conta-pj-bloqueada-pagamentos-agendados-fornecedores/
-Atualizado em: 2026-12-18
+Atualizado em: 2026-12-19
 Resumo: Confira cada boleto antes de pagar em outra conta. Veja onde pedir a situação da remessa no Nu Empresas, Bradesco, Santander e CAIXA.
 
 Artigos (https://rumosadv.com.br/artigos/) · Conta bancária da empresa
@@ -29467,7 +29515,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Conta bancária da empresa
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+Publicado em 18 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Sim, uma ordem já autorizada ainda pode ser executada. O aviso de bloqueio, sozinho, não confirma o cancelamento. Peça ao banco a situação de cada pagamento antes de refazer qualquer um deles.
 
@@ -29487,7 +29535,7 @@ Abra o último comprovante salvo. Se ele só registra a transmissão do arquivo,
 
 ## O que ficou bloqueado?
 
-Se for o acesso de um usuário, outro responsável já habilitado pode verificar a remessa com as próprias credenciais. No Bradesco Net Empresa, por exemplo, a administração dos usuários permite consultar e bloquear ou desbloquear acessos.
+Se for o acesso de um usuário, outro responsável já habilitado pode verificar a remessa com as próprias credenciais. No Bradesco Net Empresa, por exemplo, a administração dos usuários permite consultar e bloquear ou desbloquear acessos. Para pagamentos pelo Multipag, veja como conferir se ainda falta a segunda autorização (https://rumosadv.com.br/artigos/bradesco-multipag-segunda-autorizacao-pagamento-pendente/).
 
 Se a restrição atingir a movimentação da conta, pergunte quais ordens já autorizadas ela alcança. Se houver aviso de encerramento, peça a data de término, a situação de cada compromisso e o destino do saldo. No Nu Empresas, o contrato prevê, entre outras hipóteses, o encerramento por irregularidade do CNPJ.
 
@@ -29504,6 +29552,10 @@ Em cada linha, o primeiro telefone atende capitais e regiões metropolitanas. O 
 - Santander, Central de Atendimento Empresarial — 4004 2125 ou 0800 726 2125.
 
 - Alô CAIXA — 4004 0104 ou 0800 104 0104.
+
+Nu Empresas. Se o celular foi roubado ou perdido, use a ferramenta Me Roubaram, indicada pelo Nubank (https://nubank.com.br/ajuda-e-seguranca/central-de-protecao), para desconectar a conta dos aparelhos. Essa medida protege o acesso. Para saber se o boleto da empresa ainda pode ser debitado, peça ao atendimento que confira a ordem pelo valor, pela data e pelo beneficiário. Guarde o protocolo.
+
+CAIXA. Se o computador do financeiro parou de funcionar, anote em que momento apareceu o erro no Gerenciador CAIXA (https://gerenciador.caixa.gov.br/). Você conseguiu entrar, localizar o pagamento ou chegou a confirmar a operação? Com essa informação, peça ao suporte que verifique o acesso ao equipamento e, separadamente, a situação do boleto. Se for necessário ir à agência, confirme antes qual representante pode resolver a pendência e que documentos levar. Não use a senha de outro funcionário.
 
 Confira os números nos canais oficiais abaixo. Não forneça senha, token ou código recebido por mensagem a um atendente.
 
@@ -67298,7 +67350,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/paguei-fornecedor-protesto-sem-carta-anuencia/
-Atualizado em: 2026-12-14
+Atualizado em: 2026-12-19
 Resumo: Quem deve pedir a baixa de um protesto pago diretamente ao fornecedor, quando a anuência é necessária e o que fazer se o banco aparece no registro.
 
 Artigos (https://rumosadv.com.br/artigos/) · Cobrança empresarial
@@ -67307,7 +67359,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Cobrança empresarial
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 14 de dezembro de 2026.
+Publicado em 14 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Se o protesto era legítimo e a dívida foi quitada depois, em regra cabe ao devedor providenciar o cancelamento, salvo acordo claro em contrário. O título original pode dispensar a carta de anuência. Se não for possível apresentá-lo, confira no registro quem deve autorizar a baixa.
 
@@ -67328,6 +67380,10 @@ Se o banco apenas recebeu poderes de cobrança por endosso-mandato, basta a anu�
 O STJ já afastou a obrigação de envio espontâneo do documento (https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=@CNOT%3D016862). A gráfica pode fazer o pedido por escrito e guardar o comprovante de entrega.
 
 “Quitamos em 8 de maio a parcela 2 de 3 da fatura 481, protestada sob o registro 732 no 1º Tabelionato. Segue o recibo. Solicitamos a anuência para cancelar esse registro. Se já foi encaminhada ao cartório, pedimos o protocolo para acompanhar a baixa.”
+
+### O fornecedor já deu a anuência eletrônica em São Paulo. O que falta?
+
+Para um protesto registrado em São Paulo, confira se a autorização eletrônica corresponde à parcela que você pagou. No exemplo da gráfica, procure o registro 732 e confira o tabelionato. Se a anuência já estiver disponível, siga as orientações da CENPROT-SP (https://protestosp.com.br/Consulta/Orientacoes) para solicitar o cancelamento, conferir os emolumentos e pagar a guia devida. Guarde o protocolo e acompanhe a confirmação pelo cartório. A autorização do fornecedor, por si só, ainda não comprova a baixa.
 
 Se o pedido ficar sem resposta, solicite ao tabelionato a indicação por escrito do documento que falta. Com essa informação, o recibo e as tentativas de contato, é possível avaliar uma medida para obter a anuência. Quando chegar a confirmação da baixa, compare o número do registro com o da consulta inicial. Para a gráfica, o que precisa aparecer como cancelado é o registro 732.
 
