@@ -55572,6 +55572,58 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/keeta-loja-sem-cadastro-compra-intermediada-balcao/
+Atualizado em: 2026-12-19
+Resumo: Entenda a compra intermediada, confira o recebimento no caixa e registre divergências no uso do nome, das fotos ou do cardápio do restaurante.
+
+Artigos (https://rumosadv.com.br/artigos/) · Compras na Keeta
+
+# Minha loja apareceu na Keeta sem cadastro. O que conferir antes de entregar o pedido?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Antes de entregar ou cobrar, confira se já existe uma venda paga no sistema da loja. A Keeta descreve uma modalidade em que um assistente vai ao balcão comprar em nome do cliente, inclusive em estabelecimentos sem parceria direta. Nessa situação, a tela do aplicativo, sozinha, não comprova que o restaurante recebeu.
+
+Imagine que às 19h40 alguém peça dois combos em nome da Keeta. A hamburgueria não reconhece o número exibido no celular. Na cozinha há dois combos prontos, mas eles pertencem a uma encomenda feita por telefone. Como evitar entregar a sacola errada ou cobrar duas vezes?
+
+## É uma retirada ou uma compra no balcão?
+
+Se o pedido já existe na loja, confira a referência, os itens, o pagamento e a autorização de retirada. Se alguém diferente do comprador veio buscar, veja como registrar a entrega a um terceiro (https://rumosadv.com.br/artigos/retirada-terceiros-loja-caixa-autorizacao-recibo/).
+
+Se a pessoa veio comprar em nome do cliente, pergunte qual modalidade aparece no aplicativo. Nos termos de uso da Keeta para o Brasil, seção 6 (https://www.mykeeta.com/contents/user.html?locale=pt-BR&region=BR), o serviço chamado “Intermediada” funciona por mandato. O usuário autoriza a Keeta e seus assistentes a comprar, pagar com os recursos que forneceu e retirar os produtos. A plataforma se apresenta como intermediária nessa modalidade.
+
+Esses termos descrevem o acordo com o usuário do aplicativo. A presença da loja na tela não demonstra que o restaurante aderiu a um contrato de parceria ou que receberá um repasse futuro.
+
+## O preço da tela é diferente. E agora?
+
+O item 6.5 prevê que o valor exibido no aplicativo pode incluir custos de compra e entrega. Compare os itens antes de concluir que houve erro. Um combo anunciado com bebida pode ter o mesmo nome de outro vendido sem ela.
+
+- Informe o preço praticado no balcão, a composição do pedido e o que está disponível.
+
+- Se faltar um item ou houver dúvida sobre a substituição, peça ao assistente que confirme a escolha com o cliente antes do preparo. O item 6.7 prevê a comunicação entre eles.
+
+- Se a venda for concluída ali, confira o recebimento no sistema da loja. Registre os itens, o horário e o documento fiscal correspondente. Vincule a sacola ao pedido certo.
+
+Se a pessoa disser que o restaurante já recebeu, localize a transação antes de fazer outra cobrança. Uma divergência entre o aplicativo e o caixa precisa ser esclarecida antes de atribuir o valor a uma das partes.
+
+## E se o nome, as fotos ou o cardápio aparecerem sem autorização?
+
+Guarde a página como ela aparece ao público, com data, identificação da unidade, preços, fotos, promoções e eventuais indicações de parceria. Evite incluir dados do cliente ou do entregador. Separe também o cardápio da loja daquela data e os arquivos originais das imagens.
+
+O item 6.2 diz que a plataforma usa referências comerciais para identificar estabelecimentos. Para avaliar uma apresentação específica, importa ver o que o consumidor realmente encontrou. A foto é da loja? A promoção foi criada pelo restaurante? Algum texto dá a entender que existe uma parceria?
+
+Ao solicitar esclarecimento ou correção à plataforma por canal oficial, identifique o estabelecimento, a divergência e a providência desejada. A unidade pode fazer um pedido como este.
+
+A página da unidade do Centro mostra um combo que saiu do cardápio em novembro. Pedimos que atualizem a informação e esclareçam a origem da fotografia anexada. Solicitamos confirmação do ajuste e referência para acompanhar o pedido.
+
+Se o problema persistir, compare a versão inicial com a resposta recebida e guarde os registros de reclamações ou prejuízos, com acesso restrito. Esse conjunto ajuda a avaliar um pedido de correção ou retirada e eventual uso indevido da marca, sem presumir que todas as listagens tenham o mesmo efeito.
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/keeta-primeiro-repasse-menor-pedidos-entregues/
 Atualizado em: 2026-12-18
 Resumo: Veja quais pedidos entraram no ciclo, como separar comissão, promoções e vales e onde conferir se houve antecipação.
@@ -65970,6 +66022,62 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/operadora-cancelou-linha-whatsapp-loja-recuperar-numero/
+Atualizado em: 2026-12-19
+Resumo: O WhatsApp funciona pelo Wi-Fi, mas a linha parou. Veja o que pedir à operadora e quando preparar outro canal para atender os clientes.
+
+Artigos (https://rumosadv.com.br/artigos/) · WhatsApp da loja
+
+# A operadora cancelou a linha do WhatsApp da loja. Ainda consigo recuperar o número?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Se a linha estiver só suspensa, pode haver um caminho para restabelecer o serviço com o mesmo número. Se o contrato já terminou, peça à operadora que confirme por escrito se ainda é possível reativá-lo no CNPJ da loja. O WhatsApp continuar funcionando pelo Wi-Fi não esclarece qual dessas situações ocorreu.
+
+Pense numa floricultura que recebe encomendas para sábado. Na segunda-feira, o celular do balcão para de receber ligações e SMS. A atendente ainda consegue responder pelo Wi-Fi. Ao ligar de outro telefone, ouve que “a linha caiu”. Antes de anunciar um número novo, a dona precisa saber o que mudou e em que data.
+
+## O que pedir à operadora agora
+
+Use outro telefone ou o canal empresarial oficial. Tenha a última fatura à mão e confira quem consta como titular. Se o cadastro estiver no nome de um antigo funcionário, avise a operadora dessa divergência e pergunte quem pode formalizar o pedido. Evite desinstalar o WhatsApp para testar a linha. Uma nova verificação pode exigir um código que a loja já não consegue receber.
+
+O representante da empresa pode fazer um pedido como este.
+
+A linha comercial parou de receber chamadas e SMS hoje. Ela continua ativa, está suspensa ou o contrato foi encerrado? Qual foi a data e o motivo da alteração? Se houve solicitação, peço o canal usado, o comprovante disponível e a conferência da autorização. É possível manter o número no mesmo CNPJ? Qual é a próxima providência?
+
+Guarde o protocolo e a resposta. Se a operadora disser que a linha continua ativa, peça que verifique falha de rede e troca de chip ou eSIM. Se houver sinal de troca indevida, proteja de imediato as contas que recebem códigos por SMS.
+
+## O que muda se houver uma fatura em atraso?
+
+Na suspensão por inadimplência, verifique a data do aviso, quando o serviço parou e se o contrato continua vigente. O Regulamento Geral de Direitos do Consumidor da Anatel (https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=22&data=10/11/2023) distingue três momentos nos arts. 72, 73 e 78.
+
+- Durante a suspensão, a operadora de telefonia móvel (https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=284&data=30/04/2025) deve manter o número da linha, nos termos da regulamentação.
+
+- Depois de 60 dias de suspensão, a prestadora pode rescindir o contrato mediante notificação prévia. A contagem parte da suspensão, e o simples transcurso desse tempo não confirma que o contrato terminou.
+
+- Se o consumidor paga o débito integral da linha pós-paga antes da rescisão, o prazo de até um dia para restabelecer o serviço começa quando a prestadora toma ciência do pagamento. Guarde o recibo e a confirmação de recebimento.
+
+Essas regras tratam da relação de consumo. A definição da Anatel (https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=311&data=30/04/2025) inclui a pessoa jurídica nas condições do art. 2º do Código de Defesa do Consumidor (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html). Para a linha da empresa, verifique se ela é destinatária final do serviço e confira a oferta e o contrato. O CNPJ sozinho não resolve o enquadramento.
+
+Se a prestadora tiver até 5 mil acessos em serviço, o art. 90, § 5º, do regulamento (https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=23&data=10/11/2023) limita as regras aplicáveis. Nesse caso, confira os prazos com a operadora antes de contar com a retomada do atendimento.
+
+## E se a linha tiver mudado de operadora?
+
+A consulta da ABR Telecom (https://consultanumero.abrtelecom.com.br/consultanumero/consulta/consultaHistoricoRecenteCtg) ajuda a conferir a prestadora atual e o histórico recente. Se aparecer uma mudança que a equipe desconhece, siga os passos para contestar a portabilidade da linha comercial (https://rumosadv.com.br/artigos/portabilidade-nao-reconhecida-linha-empresa-atendimento/). A consulta não identifica quem autorizou a mudança nem confirma a disponibilidade do número para reativação.
+
+## Quando preparar outro número
+
+Se o contrato terminou, peça a data da rescisão, a prova da solicitação ou do aviso e uma resposta específica sobre a possibilidade de recuperar o número. Mesmo que ele ainda não tenha sido atribuído a outra pessoa, não conte com uma reserva automática para a empresa.
+
+Na floricultura, a prioridade é garantir as entregas de sábado. Enquanto aguarda resposta, publique um contato alternativo em canais que a loja controla e confirme os pedidos em aberto por uma via independente. Se houver dúvida sobre quem controla a linha, avise os clientes para conferir por outro canal qualquer mudança de cobrança. Não divulgue a lista de encomendas.
+
+Se a operadora negar a reativação e o cancelamento for contestado, organize faturas, avisos, protocolos e registros de encomendas afetadas. Essa sequência ajuda a avaliar a regularidade do encerramento e o impacto concreto da interrupção.
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/oposicao-marca-inpi-uso-indevido-google-ads-instagram/
 Atualizado em: 2026-12-13
 Resumo: Recebeu oposição no INPI (prazo de 60 dias), notificação extrajudicial ou descobriu concorrente usando sua marca no Google Ads, Instagram ou marketplace? Veja como agir (Lei 9.279/1996).
@@ -69953,6 +70061,56 @@ A obrigação de cumprir as regras do prédio alcança o locatário. Se fechar a
 - Código Civil, arts. 1.333 e 1.336, II a IV (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/portabilidade-nao-reconhecida-linha-empresa-atendimento/
+Atualizado em: 2026-12-19
+Resumo: Veja a quem pedir o cancelamento enquanto a troca está em andamento e como contestar a mudança já concluída e proteger os clientes.
+
+Artigos (https://rumosadv.com.br/artigos/) · Linha da empresa
+
+# A linha da empresa apareceu em outra operadora sem autorização. Quem pode interromper a portabilidade?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Se a transferência ainda estiver em andamento, peça imediatamente o cancelamento à operadora que vai receber o número. Se a transferência já terminou, conteste a mudança nas duas operadoras e peça a recuperação da linha. Em paralelo, proteja as contas que usam esse número para receber códigos de acesso.
+
+Imagine uma ótica que perdeu o sinal do celular às três da tarde. O WhatsApp continua aberto pelo Wi-Fi. Um funcionário se lembra de uma mensagem sobre troca de operadora que ninguém da loja pediu. A primeira pergunta ao atendimento é se o pedido ainda está em curso ou se o número já foi transferido.
+
+## Quem está com a linha agora?
+
+Ligue de outro aparelho para a operadora da empresa e peça que verifique portabilidade, troca de chip ou eSIM e eventual indisponibilidade técnica. Consulte a prestadora atual e o histórico recente na ABR Telecom (https://consultanumero.abrtelecom.com.br/consultanumero/consulta/consultaHistoricoRecenteCtg). Guarde o resultado com data e hora.
+
+Uma mudança de prestadora é um indício a esclarecer. A consulta não comprova fraude. Se a prestadora continua a mesma, ainda pode ter ocorrido troca indevida de chip (https://www.policiacivil.pr.gov.br/ndrcc). Se o atendimento apontar suspensão ou encerramento, veja como conferir se o número da loja pode ser recuperado (https://rumosadv.com.br/artigos/operadora-cancelou-linha-whatsapp-loja-recuperar-numero/).
+
+## O pedido ainda está em andamento
+
+A operadora que recebe o número é chamada de receptora. O regulamento da Anatel, arts. 96 a 103 (https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=291&data=30/04/2025), prevê que o pedido começa nessa prestadora e que o cancelamento deve ser solicitado a ela enquanto o processo está em curso. Se o pedido de cancelamento chegar fora do prazo, o art. 102, § 2º, prevê que a transferência será concluída.
+
+Procure a receptora por um canal oficial obtido de forma independente. Peça o número de protocolo do Bilhete de Portabilidade, o cancelamento, a confirmação do resultado e o protocolo da contestação. Avise também a operadora original. Se identificar uma irregularidade na portabilidade, comunique o fato à prestadora e à Anatel (https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=290&data=30/04/2025), como prevê o art. 67 do regulamento.
+
+Se chegar um SMS de confirmação, não aprove uma troca desconhecida. A Claro orienta que a resposta negativa ao SMS de confirmação cancela a solicitação (https://www.claro.com.br/faq/portabilidade/o-que-acontece-se-eu-responder-nao-no-sms-de-confirmacao). Verifique com a prestadora se a mensagem é autêntica e qual procedimento vale para a linha empresarial. Não clique em links nem repasse códigos a quem telefonar.
+
+## O número já foi transferido
+
+Peça à receptora que abra uma contestação por possível fraude. Registre o caso também na antiga operadora e peça que as duas preservem os registros do pedido e da autenticação. O responsável pelo contrato pode usar esta mensagem.
+
+A empresa não reconhece a transferência da linha comercial. Perdemos o serviço às 15h. Pedimos a conferência da data e do canal da solicitação, a preservação dos registros de validação, as medidas imediatas de proteção e o procedimento para recuperar o número. Informem o protocolo e o canal de acompanhamento.
+
+Guarde as respostas separadamente. O prazo para cancelar um pedido em andamento não é uma previsão de quando a empresa vai recuperar uma linha já transferida.
+
+## O que proteger enquanto a operadora verifica
+
+Divida as tarefas se houver mais de uma pessoa disponível. Enquanto uma trata da linha, outra pode avisar os bancos pelos canais oficiais, revisar o e-mail de recuperação e verificar acessos aos sistemas de pagamento. Use um aparelho confiável. Se houver sinais de fraude, registre boletim de ocorrência sem esperar a conclusão do atendimento.
+
+Na ótica, um aviso no site e no perfil oficial pode dizer “Nosso telefone comercial está indisponível. Confirme agendamentos e cobranças pelo contato alternativo publicado aqui antes de pagar”. Evite expor dados de clientes.
+
+Se alguém já recebeu uma cobrança suspeita, registre o horário e o canal e confira como documentar o uso indevido do WhatsApp da loja (https://rumosadv.com.br/artigos/whatsapp-invadido-cobranca-falsa-banimento-loja/). Se as operadoras divergirem sobre a autorização, reúna os dois protocolos, o histórico da linha e os registros das perdas para avaliar as próximas medidas.
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -77909,7 +78067,7 @@ Material informativo. A orientação para um caso concreto depende dos documento
 ---
 
 URL: https://rumosadv.com.br/artigos/retirada-terceiros-loja-caixa-autorizacao-recibo/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-19
 Resumo: Defina o que conferir e como registrar a retirada sem guardar dados em excesso.
 
 Artigos (https://rumosadv.com.br/artigos/) · Retirada por outra pessoa (https://rumosadv.com.br/artigos/retirada-loja-terceiro-recibo-contestacao-cartao/)
@@ -77918,7 +78076,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Retirada por outra pessoa (https:/
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 A autorização precisa chegar à loja por um contato que ela consiga ligar à compra. No balcão, a equipe confere se a pessoa indicada é a que está levando a mercadoria e registra a entrega daquele pedido. Faça as duas coisas antes de dar baixa na venda.
 
@@ -77945,6 +78103,7 @@ Confira as condições do seu meio de pagamento antes de oferecer a retirada por
 - Um funcionário da empresa compradora mostrou o código e retirou a mercadoria. O que prova que ela recebeu? (https://rumosadv.com.br/artigos/funcionario-empresa-retirou-mercadoria-codigo-prova/)
 - O marido buscou a compra na loja e o recibo sumiu. Como responder à contestação do cartão? (https://rumosadv.com.br/artigos/marido-retirou-compra-recibo-perdido-cartao/)
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
+- Minha loja apareceu na Keeta sem cadastro. O que conferir antes de entregar o pedido? (https://rumosadv.com.br/artigos/keeta-loja-sem-cadastro-compra-intermediada-balcao/)
 - Guia completo sobre a retirada de compras por terceiros (https://rumosadv.com.br/artigos/retirada-loja-terceiro-recibo-contestacao-cartao/)
 
 ## Fontes para consulta
@@ -90352,7 +90511,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/whatsapp-invadido-cobranca-falsa-banimento-loja/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-19
 Resumo: Confirme o número de origem da cobrança, alerte os clientes em risco e diferencie a recuperação da conta do recurso contra o banimento.
 
 Artigos (https://rumosadv.com.br/artigos/) · WhatsApp da loja (https://rumosadv.com.br/artigos/whatsapp-loja-bloqueado-pedidos-entregas/)
@@ -90361,7 +90520,7 @@ Artigos (https://rumosadv.com.br/artigos/) · WhatsApp da loja (https://rumosadv
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Confirme de qual número partiram as mensagens e registre quando a equipe perdeu o controle da conta. Avise os clientes em risco por outro canal conhecido e procure recuperar o acesso pelos meios oficiais.
 
@@ -90380,6 +90539,8 @@ Se a loja registra todas as cobranças antes do envio e aquela não aparece no s
 ## O que pedir ao suporte
 
 O WhatsApp orienta quem perdeu o acesso a confirmar novamente o número. Se a linha também parou de funcionar, procure a operadora. Guarde o protocolo de recuperação e use o canal de recurso do serviço contratado para pedir a revisão da medida, com as datas dos envios contestados. Não forneça códigos de confirmação a quem oferecer ajuda.
+
+Se a linha passou para outra operadora sem autorização da empresa, veja a quem pedir o cancelamento ou contestar uma portabilidade já concluída (https://rumosadv.com.br/artigos/portabilidade-nao-reconhecida-linha-empresa-atendimento/).
 
 ## Quem precisa ser avisado
 
@@ -90406,7 +90567,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/whatsapp-loja-bloqueado-pedidos-entregas/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-19
 Resumo: Veja como manter as entregas, identificar a falha e reunir provas se a conta foi invadida, voltou a cair ou continua sem receber pedidos após uma decisão judicial.
 
 Artigos (https://rumosadv.com.br/artigos/) · Guia · WhatsApp da loja
@@ -90415,7 +90576,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Guia · WhatsApp da loja
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Confira se a loja consegue entrar na conta, receber uma mensagem e responder. Enquanto uma pessoa registra o aviso e pede a revisão, outra pode localizar as entregas de hoje e combinar com cada comprador um canal de contato seguro.
 
@@ -90434,6 +90595,8 @@ A loja pode perder as conversas enquanto discute o bloqueio do WhatsApp? (https:
 Invadiram o WhatsApp da loja e a conta foi banida. Como contestar os envios? (https://rumosadv.com.br/artigos/whatsapp-invadido-cobranca-falsa-banimento-loja/) Confirme o número de origem da cobrança, alerte os clientes em risco e diferencie a recuperação da conta do recurso contra o banimento.
 
 Troquei de celular e o WhatsApp Business foi bloqueado. Como provar que a loja usa a mesma linha? (https://rumosadv.com.br/artigos/troca-celular-whatsapp-business-prova-linha/) Entenda como explicar o vínculo entre a linha de uma sócia e a empresa que usa o telefone no balcão.
+
+A operadora cancelou a linha do WhatsApp da loja. Ainda consigo recuperar o número? (https://rumosadv.com.br/artigos/operadora-cancelou-linha-whatsapp-loja-recuperar-numero/) Veja o que pedir à operadora antes de trocar o número comercial.
 
 O WhatsApp da empresa foi bloqueado depois que instalamos um CRM. Quem responde? (https://rumosadv.com.br/artigos/whatsapp-empresa-bloqueado-apos-instalacao-crm/) Compare o que o fornecedor prometeu migrar com a lista usada na primeira campanha, inclusive os pedidos para deixar de receber ofertas.
 
