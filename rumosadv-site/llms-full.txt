@@ -5695,6 +5695,8 @@ Vou sair da 99Food. Como conferir o último pagamento? (https://rumosadv.com.br/
 
 Ao contestar a fatura, mostre a conta de um pedido completo, com o valor esperado e o valor recebido. Se a diferença se repetir, junte os outros números de pedido e a soma das diferenças.
 
+Se o restaurante também vende pela Keeta, separe os extratos das duas plataformas. Veja como conferir o primeiro repasse da Keeta (https://rumosadv.com.br/artigos/keeta-primeiro-repasse-menor-pedidos-entregues/).
+
 Se o pagamento passou pela maquininha do restaurante, confira também o destino das vendas em cartão (https://rumosadv.com.br/artigos/vendas-maquininha-retidas-banco/).
 Veja também as orientações da Rumos sobre suspensão de lojas em marketplaces (https://rumosadv.com.br/marketplace/).
 
@@ -32169,6 +32171,8 @@ A 99Food descontou várias reclamações de uma vez. Como contestar os pedidos q
 
 A Rappi descontou várias reclamações de uma vez. Qual regra vale se o contrato mudou no meio do mês? (https://rumosadv.com.br/artigos/rappi-reclamacoes-mudanca-contrato-mes/) Identifique qual regra alcança cada desconto se o contrato mudou no meio do período.
 
+Se as reclamações coincidiram com uma interrupção nas vendas, veja como identificar por que a unidade saiu do ar no iFood (https://rumosadv.com.br/artigos/ifood-loja-fechada-horario-pico-pausa-bloqueio/).
+
 ## Como organizar a resposta
 
 A Rappi descontou R$ 640 por oito reclamações. Como conferir sem a lista dos pedidos? (https://rumosadv.com.br/artigos/rappi-desconto-reclamacoes-sem-lista-pedidos/) Peça os detalhes da cobrança sem deixar passar o prazo para os documentos disponíveis.
@@ -51428,6 +51432,126 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/ifood-loja-fechada-horario-pico-pausa-bloqueio/
+Atualizado em: 2026-12-18
+Resumo: Confira o que o cliente vê, os avisos da unidade e os pedidos em andamento antes de pedir a reabertura ou contestar uma restrição.
+
+Artigos (https://rumosadv.com.br/artigos/) · Operação de restaurantes no iFood
+
+# Minha loja sumiu do iFood no horário de pico. Como descubro o motivo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026.
+
+Teste a unidade com um endereço atendido pelo restaurante e guarde o aviso que apareceu para a equipe. Confira o horário, eventuais pausas e os pedidos em andamento antes de tentar reabrir a loja.
+
+Às 20h15 de uma sexta-feira, uma pizzaria continua recebendo pedidos na filial do bairro. Na unidade do centro, o movimento parou. A cozinha está aberta, mas será que o aplicativo ainda aceita pedidos para aquela loja?
+
+## A loja desapareceu para quem?
+
+No exemplo da pizzaria, a gerente abre o aplicativo, procura a unidade pelo nome e vê que ela está fechada. Só então percebe que usou o endereço de casa, fora da área de entrega. Outra pessoa da equipe repete a consulta com o endereço de uma rua atendida pelo restaurante. A loja continua indisponível. Agora a gerente tem um registro mais útil para levar ao suporte.
+
+Anote o horário da consulta e a unidade. Veja se o cliente consegue abrir o cardápio e avançar até a etapa de fazer o pedido, sem concluir uma compra de teste. Se consegue, investigue a queda do movimento separadamente. Uma posição mais baixa na busca, por si só, diz pouco sobre a possibilidade de vender.
+
+## Confira a unidade antes de mudar qualquer configuração
+
+- Veja se o horário cadastrado cobre aquele turno e se houve uma pausa programada. Confira a área de entrega e se há itens disponíveis no cardápio.
+
+- Procure os avisos recebidos pela equipe. Fotografe ou salve a tela com a mensagem inteira, a hora e a identificação da loja. Se o sistema mostrar um histórico de fechamentos, guarde o registro naquele dia.
+
+- Confira os pedidos que já entraram. Separe os que aguardam confirmação, os que estão em preparo e os que já saíram. Alguém da equipe precisa continuar acompanhando esses pedidos enquanto outra pessoa verifica o acesso.
+
+O próprio iFood informa que o aplicativo para parceiros (https://play.google.com/store/apps/details?id=br.com.ifood.partner&hl=pt_BR&gl=BR) permite gerenciar o horário e o cardápio e acompanhar os pedidos. Se a loja usa outro sistema, peça ao fornecedor que preserve o registro da indisponibilidade e informe qual mensagem recebeu do iFood. Confira se havia uma opção de reabertura ou uma restrição que exigia atendimento.
+
+## É possível reabrir a loja?
+
+Se a equipe fez uma pausa para dar conta da fila e a cozinha já se recuperou, confira se o sistema permite reabrir. Registre a hora da volta e confirme a disponibilidade no aplicativo. Se o problema foi um horário incorreto, guarde a configuração anterior antes de ajustar o cadastro.
+
+Se apareceu uma restrição, procure a notificação da plataforma. Ela identifica o pedido ou a cobrança que motivou a medida? Informa como apresentar uma resposta? Há uma data para regularizar a situação? Se o aviso falar em encerramento, separe o contrato aceito pela unidade e confirme a data de efeito antes de presumir que a parceria acabou naquela noite.
+
+## Como relatar uma divergência
+
+Imagine que o sistema tenha registrado a loja como fechada enquanto o balcão continuava funcionando. Uma comanda retirada naquele intervalo ajuda a mostrar o funcionamento da cozinha. Já o registro da integração ajuda a entender se o restaurante estava disponível no aplicativo. Guarde os dois.
+
+A gerente da pizzaria poderia enviar esta mensagem ao suporte.
+
+“A unidade Centro ficou indisponível para pedidos entre 20h15 e 21h05. O horário cadastrado ia até as 23h. A equipe não identificou uma pausa programada. Podem informar o evento que interrompeu as vendas, se há alguma restrição ativa e o que a loja precisa fazer para regularizar a operação?”
+
+Guarde o protocolo e a resposta. Nas cópias que enviar, oculte os dados de clientes que não ajudam a esclarecer o ocorrido.
+
+Se a interrupção se repetir, registre cada episódio. Compare turnos semelhantes e identifique promoções, feriados e outros fatores que alteraram as vendas. Essa comparação ajuda a estimar o impacto. Para discutir um possível prejuízo, à luz dos arts. 402 e 403 do Código Civil (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html), documente a causa da interrupção, os gastos que ela gerou e o lucro que a loja razoavelmente deixou de obter. A queda do faturamento bruto, sozinha, não mede esse lucro.
+
+## Para continuar
+
+- O restaurante fez a entrega e o iFood registrou o cancelamento. Que prova separar? (https://rumosadv.com.br/artigos/ifood-entrega-propria-pedido-cancelado-sem-contestacao/)
+
+- Como conferir várias reclamações descontadas do restaurante? (https://rumosadv.com.br/artigos/delivery-multa-reclamacoes-atrasos-contestar/)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/ifood-saida-sem-acesso-portal-ultimo-repasse/
+Atualizado em: 2026-12-18
+Resumo: Reconstrua os períodos de venda, confira os depósitos e peça o demonstrativo mesmo depois de encerrar a parceria.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasse do iFood a restaurantes
+
+# Saí do iFood e perdi o acesso ao portal. Como confiro o último repasse?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026.
+
+Identifique quais vendas cada depósito pagou. Compare os pedidos do caixa com os extratos bancários e peça ao iFood o demonstrativo dos períodos que ficaram sem explicação.
+
+O último pedido saiu no domingo. Na sexta seguinte, o dono da lanchonete já não conseguia entrar no Portal do Parceiro. Havia um depósito na conta, mas ele esperava receber por duas semanas de vendas. Faltava a informação que ligava o crédito aos pedidos de cada semana.
+
+## O último dia de vendas pode ser diferente da data de saída
+
+Coloque lado a lado a data do último pedido, a data em que o contrato terminou e a data em que o portal deixou de abrir. Guarde o aviso de encerramento. Veja se ele fixa uma data de efeito diferente do dia em que chegou.
+
+Confira também qual empresa assinou o contrato, qual unidade fez as vendas e qual era a conta de destino. Se a única mudança foi no banco, veja como localizar o repasse depois da troca de conta (https://rumosadv.com.br/artigos/repasse-ifood-troca-conta-bancaria-nao-caiu/). Se houve venda do restaurante, separe o contrato de transferência para saber a quem cabem as vendas anteriores (https://rumosadv.com.br/artigos/vendi-restaurante-repasse-vendas-antigas/).
+
+## O que procurar no extrato bancário
+
+Procure o calendário de repasses que a lanchonete aceitou. Se o plano agrupava as vendas por semana e previa depósitos às quartas-feiras, por exemplo, identifique a qual quarta correspondia cada grupo de pedidos. Verifique se houve mudança de plano ou antecipação. Para saber quando vence o saldo final, confira também o contrato e o aviso de encerramento.
+
+Imagine que, nas duas semanas, o caixa registre R$ 9.000 em pedidos entregues. Desses, R$ 1.500 foram recebidos diretamente na maquininha da lanchonete. Restam R$ 7.500 para conferir com os pagamentos processados pela plataforma. Se os descontos documentados somam R$ 900, o valor esperado no exemplo é R$ 6.600.
+
+Um crédito de R$ 6.100 deixa R$ 500 a explicar, desde que corresponda ao mesmo conjunto de pedidos. Antes de chamar a diferença de retenção, confira se parte das vendas entrou em outro depósito.
+
+## Como reconstruir a conta sem o portal
+
+Comece pelo relatório do caixa, pelos arquivos da integração de pedidos e pelos extratos que a contabilidade já tem. Separe os lançamentos de cada período em quatro grupos.
+
+- pedidos pagos pelo aplicativo e valores recebidos diretamente pela loja,
+
+- taxas e comissões, descontos financiados pelo restaurante e ajustes por cancelamento,
+
+- valor líquido previsto, data e valor de cada depósito localizado,
+
+- o que ainda depende de documento da plataforma.
+
+Se alguém da empresa ainda tiver acesso autorizado, peça que salve os relatórios disponíveis. No iFood para Parceiros (https://apps.apple.com/br/app/ifood-para-parceiros/id1492920987), o Gestor de Pedidos permite filtrar os detalhes de cada pedido. Se o acesso falhou, use a recuperação oficial de conta. Mantenha as senhas e os códigos de verificação com o respectivo titular.
+
+## Para quem escrever depois do encerramento
+
+Procure um atendimento anterior que aceite resposta e confira se o contrato ou o aviso de saída informa um canal para comunicações. Valide a origem antes de enviar dados da empresa. Se o acesso continuar indisponível, registre a tentativa e peça pelo canal confirmado uma alternativa para receber o demonstrativo.
+
+A lanchonete do exemplo poderia escrever assim.
+
+“Encerramos a parceria da unidade Centro em 1º de dezembro e perdemos o acesso ao portal no dia 4. Precisamos conferir as vendas de 16 a 29 de novembro. Podem enviar os demonstrativos de cada período, com os pedidos incluídos, os descontos e a identificação dos depósitos? Localizamos um crédito de R$ 6.100 e precisamos saber a quais vendas ele corresponde.”
+
+Acrescente a identificação da loja no canal oficial. Se a resposta indicar saldo negativo ou reserva, peça a origem do lançamento, o pedido relacionado e a previsão de acerto, quando existir.
+
+Um demonstrativo que fecha com as vendas e os depósitos pode resolver a dúvida. Se a loja receber um termo de quitação para assinar, confira o valor e as dívidas que o documento identifica. O art. 320 do Código Civil (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html) trata desses elementos da quitação. Se o dinheiro foi enviado a uma conta desconhecida, se a diferença permanece sem explicação ou se a empresa não consegue obter os registros, reúna o contrato, o aviso de saída, a conferência por período e as tentativas de atendimento para uma análise individual.
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/imobiliaria-avisou-proprietario-goteira-continuou/
 Atualizado em: 2026-12-17
 Resumo: Identifique as providências que a administradora assumiu e conseguiu executar.
@@ -55391,6 +55515,82 @@ Antes de assinar o acordo, anexe a conta corrigida ou identifique a diferença q
 
 - Lei 10.931/2004, art. 28, § 1º, I, e § 2º, I e II (https://www2.camara.leg.br/legin/fed/lei/2004/lei-10931-2-agosto-2004-533165-normaatualizada-pl.html)
 - Código Civil, arts. 320, 354, 360, I, 361 e 422 (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/keeta-primeiro-repasse-menor-pedidos-entregues/
+Atualizado em: 2026-12-18
+Resumo: Veja quais pedidos entraram no ciclo, como separar comissão, promoções e vales e onde conferir se houve antecipação.
+
+Artigos (https://rumosadv.com.br/artigos/) · Repasses da Keeta
+
+# O primeiro repasse da Keeta veio menor. Como conferir a diferença?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026.
+
+Confira primeiro as datas do ciclo no extrato. Depois, separe os pedidos pagos com vale, os descontos bancados pela loja e as taxas do seu contrato. O dia do depósito, sozinho, não revela se houve cobrança por antecipação.
+
+A lanchonete começou a vender na quinta-feira. Quando o primeiro extrato chegou, a dona somou os pedidos até a quarta seguinte e achou que faltavam três dias de vendas. O ciclo no extrato terminou no domingo. As vendas de segunda a quarta ficaram para o ciclo seguinte.
+
+Com as datas certas, fica mais fácil conferir as taxas. Para isso, abra o formulário de registro do restaurante, as condições comerciais que a loja aceitou e o extrato detalhado. O modelo do Contrato do Comerciante da Keeta (https://s3-ap-hongkong.mykeeta.net/sailorfempcpublic/contract/BZ%20Merchant%20Agreement%20%28GTC%20template%29_20250901%20%28pt%29%20V3.1%20FS%20%28clean%29.pdf), identificado na primeira página como versão de outubro de 2026, ajuda a saber onde procurar. As condições específicas da loja podem mudar o resultado.
+
+## Receber em sete dias significa que paguei antecipação?
+
+A data do depósito, sozinha, não permite essa conclusão. O contrato distingue três situações.
+
+- Calendário padrão. Pelo item 7.7.1, o primeiro ciclo começa na data de vigência do contrato, que pode ser anterior à primeira venda, e vai até o primeiro domingo subsequente. Depois, os ciclos seguem de segunda a domingo, com divisão na virada do mês.
+
+- Outro calendário aceito pelo restaurante. O item 7.8 permite ciclos e datas diferentes. Se a loja optou por uma alternativa, a condição específica prevalece no ponto em que divergir do padrão.
+
+- Saque antecipado. O item 7.4 trata do pedido para retirar o dinheiro antes da data padrão. Procure o registro da solicitação, a taxa no formulário e o lançamento no extrato. Verifique também se havia alguma condição especial para a loja.
+
+No calendário padrão, o item 7.7.2 prevê o envio do extrato em até três dias úteis após cada ciclo. O pagamento fica para a primeira quarta-feira após 30 dias contados do início daquele ciclo. Se a data não for útil, passa para o próximo dia útil. O extrato pode chegar bem antes do dinheiro.
+
+## Quanto deveria sobrar de um pedido?
+
+A modalidade de entrega muda a conta. No modelo Marketplace, a base da comissão inclui a taxa de entrega. No Serviço Completo, o contrato parte dos itens vendidos e prevê cobrança adicional por distância. Em cada caso, considere os descontos bancados pelo restaurante conforme os itens 7.1.1, 7.1.2 e 7.2.
+
+Veja um exemplo fictício de pedido no Marketplace, sem outros ajustes.
+
+- Itens vendidos (R$ 80,00).
+
+- Entrega (R$ 6,00).
+
+- Desconto bancado pela loja (− R$ 10,00).
+
+- Base para calcular a comissão (R$ 76,00).
+
+- Comissão hipotética de 10% (− R$ 7,60).
+
+- Saldo antes das demais cobranças (R$ 68,40).
+
+Os 10% servem apenas para ilustrar a conta. A taxa da sua loja está no formulário. A taxa de pagamento online do item 7.3 incide sobre o valor total da transação online. Confira esse valor antes de aplicar o percentual contratado.
+
+Se a tela da campanha dizia que a plataforma financiaria todo o desconto, guarde a oferta e o registro de adesão. Nesse exemplo, a dúvida começa nos R$ 10 descontados antes mesmo da comissão.
+
+## O pedido foi pago com vale-refeição?
+
+Para os vales em arranjo fechado abrangidos pelo item 7.7.4, o repasse da venda cabe à operadora do benefício. Já a comissão e outros valores devidos à Keeta podem aparecer na agenda de recebíveis da plataforma. Procure o crédito no extrato da operadora antes de somar a venda inteira ao valor que espera da Keeta.
+
+## Um pedido bateu. E o restante?
+
+Refazer a conta de um pedido testa a regra usada naquela venda. Para conferir o depósito inteiro, some os pedidos do ciclo e separe as cobranças do período. Veja se houve mensalidade, reembolso atribuído ao restaurante, compensação de ciclo anterior ou antecipação. O item 7.5 prevê dispensa da mensalidade quando o valor total dos pedidos da loja no mês fica abaixo do limite do formulário. Confira também os ajustes dos itens 7.7.1 e 9.4.
+
+Se o valor líquido estiver correto e o depósito não aparecer, confira a conta de destino e eventuais avisos sobre impedimento de pagamento. Os itens 8.2 a 8.4 também tratam dos dados bancários e de recebíveis negociados.
+
+Para contestar uma diferença, indique o pedido e a linha do extrato. A dona da lanchonete poderia escrever assim.
+
+“No pedido de quinta-feira, o extrato atribuiu R$ 10 de desconto à lanchonete. A tela da campanha que aceitamos mostra o desconto integral por conta da plataforma. Podem identificar a condição aplicada e mostrar como calcularam a comissão desse pedido?”
+
+Guarde a resposta e confira os outros pedidos da mesma campanha. Se a diferença se repetir, a relação das vendas afetadas, o formulário e o aceite da promoção ajudam a calcular quanto está em discussão.
+
+## Outra plataforma no mesmo caixa
+
+Se a loja também vende na 99Food, veja como conferir os descontos no repasse da 99Food (https://rumosadv.com.br/artigos/99food-repasse-descontos-restaurante/) e como identificar quem financiou o frete promocional (https://rumosadv.com.br/artigos/99food-promocao-frete-desconto-repasse/). Use o contrato e o extrato de cada plataforma separadamente.
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -65516,6 +65716,74 @@ Se o anúncio ainda oferecia a luminária por R$ 150 e a compra foi confirmada n
 - Olist, Campanhas promocionais, fases, situações e restrições (https://ajuda.olist.com/pt_BR/precificacao/campanhas-promocionais)
 - CDC, arts. 30 e 35 (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html)
 - Decreto 7.962/2013, arts. 2º, V e VI, e 6º (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/olx-revenda-bloqueada-plano-profissional-anuncios/
+Atualizado em: 2026-12-18
+Resumo: Separe os anúncios afetados, a cobrança do plano e cada destaque pago. Veja como pedir uma explicação e preservar os registros da revenda.
+
+Artigos (https://rumosadv.com.br/artigos/) · Anúncios profissionais na OLX
+
+# A OLX bloqueou a conta da revenda com o plano pago. O que guardar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 18 de dezembro de 2026.
+
+Guarde o aviso de bloqueio e separe os anúncios que saíram do ar, os destaques pagos e a cobrança do plano. Se a revenda quer voltar a anunciar, peça a reativação antes de decidir se vai cancelar o plano.
+
+Na segunda de manhã, a equipe de uma revenda perde o acesso à OLX. O plano está pago até o fim do mês, 40 carros estavam anunciados e seis tinham destaque. O gerente precisa descobrir se os clientes ainda conseguem ver os anúncios e quais serviços pagos foram interrompidos.
+
+## Foi a senha, a conta ou um anúncio?
+
+Confira o texto exato do aviso no e-mail cadastrado e, se ainda for possível entrar, no painel da loja. Registre a data, a hora e o que cada vendedor conseguiu acessar. Um carro que sumiu da busca e uma mensagem de suspensão da conta são situações diferentes.
+
+O atendimento da OLX (https://ajuda.olx.com.br/fale-conosco) apresenta alternativas para quem não consegue entrar, inclusive para bloqueio temporário. Se a mensagem recebida já informa uma decisão após análise, guarde o e-mail e o protocolo. A opção de recuperar uma senha pode não resolver uma restrição aplicada à conta.
+
+Se a justificativa for atraso, confira qual cobrança ficou em aberto. O pagamento do plano mensal e a compra de um destaque podem ter comprovantes diferentes. Procure também o alerta por e-mail previsto no item 6.10 dos termos de uso da OLX (https://ajuda.olx.com.br/public/Termos_e_Condicoes_de_Uso_OLX_27022025_727855f932.pdf).
+
+## Quanto a revenda pagou pelo período sem acesso?
+
+No exemplo dos 40 veículos, o gerente pode reconstruir parte da lista com o sistema de estoque e os e-mails de confirmação. Para não perder a ligação entre uma despesa e o anúncio correspondente, use o número do anúncio e o código interno do veículo.
+
+- Estoque anunciado — Identificação do anúncio, veículo, última data em que estava visível e situação atual.
+
+- Destaque — Anúncio vinculado, data de contratação, início, duração, preço e período interrompido.
+
+- Plano profissional — Proposta aceita, pacote contratado, vigência, fatura, pagamento e próxima renovação.
+
+Veja no plano de veículos da revenda (https://ajuda.olx.com.br/s/article/conheca-os-planos-profissionais) quais recursos estavam incluídos. Se parte dos seis destaques já vinha no pacote, separe os que foram comprados à parte. Contar o mesmo serviço duas vezes distorce o valor do pedido.
+
+## O bloqueio dá direito a reembolso?
+
+É preciso saber o que foi interrompido e por qual motivo. Nos termos gerais com atualização indicada em 27 de fevereiro de 2025 (https://ajuda.olx.com.br/s/article/termos-e-condicoes-de-uso), o item 6.8 trata do cancelamento do plano a pedido do contratante e prevê que o valor pago não será devolvido nessa situação. Isso, por si só, não resolve uma discussão sobre a suspensão imposta pela plataforma.
+
+Para o destaque já iniciado, o item 6.7 prevê uma exceção à regra de não devolução quando a própria OLX remove o anúncio ou cancela a conta. A exceção deixa de valer se a medida decorrer de infração do usuário. O item 6.9 abre uma exceção para estorno em caso de problemas técnicos causados pela OLX. Verifique a versão aceita pela revenda e as condições específicas da proposta comercial.
+
+Por isso, se a revenda quer recuperar o acesso, vale escrever isso expressamente. Pedir o cancelamento do plano é outra decisão. Confira também se há renovação próxima e solicite a situação da cobrança por escrito.
+
+## Quem administrava os anúncios?
+
+Anote quais acessos a empresa autorizou, em quais dispositivos e com quais permissões. Os itens 5.4 e 5.4.1 dos termos tratam do uso pessoal da conta e do risco de exclusão por múltiplos perfis ou por acesso simultâneo à mesma conta em mais de um dispositivo. Confira com a OLX quais recursos de equipe o plano efetivamente oferece. Evite compartilhar senhas ou criar outro cadastro para contornar a restrição.
+
+Para registrar negociações em andamento, comece pelo código do veículo, pela etapa da venda e pela data do último contato. Evite enviar listas de interessados, documentos ou conversas inteiras quando bastar o identificador do anúncio. Esse cuidado segue o princípio da necessidade do art. 6º, III, da LGPD (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html).
+
+## Como pedir uma resposta que permita conferir a cobrança
+
+A revenda do exemplo poderia enviar a seguinte mensagem pelo canal oficial.
+
+“Desde segunda-feira, às 9h, nossa equipe não consegue acessar o cadastro. O plano está pago até o dia 31. Queremos recuperar o acesso e entender o motivo da restrição. Quais anúncios foram afetados? Podem informar a situação dos seis destaques e da próxima cobrança do plano?”
+
+Se a resposta mencionar uma infração, peça a identificação do anúncio, da conduta e da regra aplicada. Se o acesso voltar, confira se o tempo de destaque também foi restabelecido. Caso a loja continue pagando sem conseguir usar os serviços, os protocolos, a proposta e o histórico dos anúncios ajudam a dimensionar a divergência.
+
+## Para continuar
+
+- Como comprovar quem controla uma conta comercial? (https://rumosadv.com.br/artigos/provar-titularidade-conta-comercial-redes-sociais/)
+
+- O WhatsApp foi bloqueado e o anúncio continuou rodando. Como documentar o prejuízo? (https://rumosadv.com.br/artigos/whatsapp-bloqueado-anuncio-ativo-provar-prejuizo/)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -76533,6 +76801,8 @@ Ele abre um chamado e recebe a confirmação de que o cadastro está atualizado.
 
 Na área financeira do Portal do Parceiro, localize o período de vendas. Anote o valor líquido previsto e a data de pagamento do plano de recebimento da loja (https://parceiros.ifood.com.br/restaurante/como-funciona/pagamento). Um repasse pode chegar em mais de um depósito. Se a pizzaria encontrar um crédito de R$ 1.500 e outro de R$ 900, a soma bate. Falta conferir se os dois pertencem ao mesmo período.
 
+Se a parceria terminou e o portal deixou de abrir, veja como conferir o último repasse do iFood depois de perder o acesso (https://rumosadv.com.br/artigos/ifood-saida-sem-acesso-portal-ultimo-repasse/).
+
 Segundo o guia financeiro do iFood para restaurantes, publicado em 2023 (https://blog-parceiros.ifood.com.br/wp-content/uploads/2023/05/faq-financeiro.pdf#page=5), um repasse que já constava como agendado quando a troca foi concluída segue para a conta anterior. Nesse estágio, o banco de destino pode ainda não aparecer na consulta do repasse. Guarde a confirmação da mudança e confira a data em que a plataforma terminou de validar a conta.
 
 ## O portal mostra pagamento ou falha no depósito?
@@ -85422,7 +85692,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/troca-celular-whatsapp-business-prova-linha/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-18
 Resumo: Entenda como explicar o vínculo entre a linha de uma sócia e a empresa que usa o telefone no balcão.
 
 Artigos (https://rumosadv.com.br/artigos/) · WhatsApp da loja (https://rumosadv.com.br/artigos/whatsapp-loja-bloqueado-pedidos-entregas/)
@@ -85431,7 +85701,7 @@ Artigos (https://rumosadv.com.br/artigos/) · WhatsApp da loja (https://rumosadv
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
 
 A nota fiscal do celular novo ajuda a datar a compra. Para demonstrar que o número permaneceu com o mesmo titular, procure documentos da linha de antes e depois da troca.
 
@@ -85440,6 +85710,8 @@ Depois, mostre como aquele telefone passou a ser usado pela empresa e quem tem p
 Pense numa ótica que substituiu o celular do balcão. A sócia contratou a linha no próprio CPF quando abriu a loja e continua pagando a fatura. A empresa comprou o aparelho novo e usa o número nas confirmações de retirada. Ao tentar cadastrar o aplicativo, a atendente encontrou uma mensagem de bloqueio.
 
 Nesse exemplo hipotético, o cartão do CNPJ da ótica não explica por que a fatura está em nome da sócia.
+
+Se a linha da loja está no CPF de uma sócia ou de um funcionário, combine com o titular e com a operadora a transferência para o CNPJ antes da saída dessa pessoa. Se a loja também pretende mudar de operadora, confirme por escrito se a troca de titularidade precisa ser feita primeiro. Na página de portabilidade, a Vivo Empresas (https://vivo.com.br/para-empresas/ajuda/resolva-agora/portabilidade) orienta quem tem uma linha móvel no CPF a consultar o atendimento e preencher um termo de transferência. Guarde o protocolo e confira em nome de quem veio a primeira fatura.
 
 ## Se houve troca do chip
 
@@ -89561,6 +89833,8 @@ Com uma conta autorizada para a verificação, confira o destino do anúncio e r
 Se o aviso diz que a empresa não pode iniciar novas conversas, registre o que ocorre quando o cliente toma a iniciativa. O anúncio pode estar trazendo contatos que a equipe ainda consegue atender. Já uma tela de bloqueio que impede qualquer acesso muda a decisão.
 
 Se o caminho estiver interrompido, avalie pausar os anúncios afetados ou direcioná-los a um canal que a equipe consiga acompanhar. Guarde uma cópia da configuração anterior e anote a hora da mudança. Se uma agência controla a campanha, peça a providência por escrito e guarde a confirmação do horário em que ela foi executada.
+
+Se a revenda também perdeu o acesso à conta que exibe os veículos, veja como documentar o bloqueio de uma revenda na OLX (https://rumosadv.com.br/artigos/olx-revenda-bloqueada-plano-profissional-anuncios/).
 
 ## Como reconstruir as seis horas
 
