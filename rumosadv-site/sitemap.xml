@@ -258,7 +258,7 @@
   <url><loc>https://rumosadv.com.br/artigos/pedido-pago-nota-ausente-duplicada-erp-sp/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/pedido-pago-nfe-sumiu-erp-consulta-sefaz/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/duas-nfe-mesma-venda-cancelamento-sp/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rumosadv.com.br/artigos/shopee-pedido-pago-sem-nota-olist-envio/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rumosadv.com.br/artigos/shopee-pedido-pago-sem-nota-olist-envio/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/olist-multiempresa-filial-sem-nota-matriz/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/filial-sem-nfe-erp-integrador-processamento-duplo/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/yampi-olist-integracao-duplicada-duas-notas/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -280,7 +280,7 @@
   <url><loc>https://rumosadv.com.br/artigos/whatsapp-loja-teste-envio-depois-revisao/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/whatsapp-aviso-antigo-fila-nova-tentativa/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/whatsapp-responde-mas-nao-inicia-conversa-aviso-sumiu/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rumosadv.com.br/artigos/whatsapp-revisao-falha-uma-atendente/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rumosadv.com.br/artigos/whatsapp-revisao-falha-uma-atendente/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/whatsapp-teste-gerente-chamado-loja/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/whatsapp-integracao-aviso-retirada-encomenda/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/venda-whatsapp-contrato-desistencia-estorno/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -540,7 +540,7 @@
   <url><loc>https://rumosadv.com.br/artigos/amazon-devolucao-peca-comissao-minima-kit/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/amazon-reembolso-duas-unidades-tarifa-administrativa/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/amazon-devolveu-parte-comissao-encerrar-reclamacao/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rumosadv.com.br/artigos/tiktok-shop-comissao-apos-reembolso-cliente/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rumosadv.com.br/artigos/tiktok-shop-comissao-apos-reembolso-cliente/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/tiktok-shop-devolucao-parcial-cupom-loja/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/tiktok-shop-comissao-menor-negociada-devolucao/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/kit-devolucao-parcial-faixa-comissao-reduzida/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -1691,6 +1691,9 @@
   <url><loc>https://rumosadv.com.br/artigos/kiwify-reembolso-alerta-chargeback-reserva-saldo/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/kiwify-coproducao-reembolso-7-dias-saldo-insuficiente/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/eduzz-chargeback-desconto-saldo-coprodutor-vendas-futuras/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/shopee-suspensao-pedidos-enviados-devolucoes/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/tiktok-shop-reducao-comissao-afiliado-taxa-antiga/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/whatsapp-loja-computador-equipe-desconectado-celular-funciona/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/operadora-cancelou-linha-whatsapp-loja-recuperar-numero/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/portabilidade-nao-reconhecida-linha-empresa-atendimento/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/keeta-loja-sem-cadastro-compra-intermediada-balcao/</loc><lastmod>2026-12-19</lastmod></url>

@@ -80835,7 +80835,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos do
 ---
 
 URL: https://rumosadv.com.br/artigos/shopee-pedido-pago-sem-nota-olist-envio/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-19
 Resumo: Compare duas vendas e verifique se a autorização ocorreu antes de a Shopee recusar os dados da nota.
 
 Artigos (https://rumosadv.com.br/artigos/) · NF-e e pedidos no ERP (https://rumosadv.com.br/artigos/pedido-pago-nota-ausente-duplicada-erp-sp/)
@@ -80844,7 +80844,7 @@ Artigos (https://rumosadv.com.br/artigos/) · NF-e e pedidos no ERP (https://rum
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 A melhor pista pode estar em um pedido que deu certo. Escolha a última venda com nota visível antes da atualização do ERP e a primeira com o campo vazio depois dela. Prefira pedidos da mesma loja, emitidos pelo mesmo estabelecimento e despachados da mesma forma.
 
@@ -80868,6 +80868,7 @@ Encaminhe ao suporte os dois pedidos, a versão instalada e os horários verific
 
 - O pedido está pago e a nota sumiu do ERP. Devo emitir outra NF-e? (https://rumosadv.com.br/artigos/pedido-pago-nfe-sumiu-erp-consulta-sefaz/)
 - O ERP foi atualizado e o pedido pago ficou sem nota na tela. Como testar a recuperação antes da próxima versão? (https://rumosadv.com.br/artigos/atualizacao-erp-teste-recuperacao-nfe/)
+- A Shopee suspendeu a loja depois da postagem. O que fazer com os pedidos? (https://rumosadv.com.br/artigos/shopee-suspensao-pedidos-enviados-devolucoes/)
 - Guia completo sobre a conferência da NF-e no sistema de vendas (https://rumosadv.com.br/artigos/pedido-pago-nota-ausente-duplicada-erp-sp/)
 
 ## Fontes para consulta
@@ -80877,6 +80878,48 @@ Encaminhe ao suporte os dois pedidos, a versão instalada e os horários verific
 - Olist, Shopee, erro ao enviar dados fiscais, seções O que isso significa e Como corrigir, 12/11/2026 (https://ajuda.olist.com/pt_BR/correcoes-na-criacao-de-anuncios-a-partir-de-produtos-no-erp/shopee-erro-o-status-deste-pedido-no-e-commerce-nao-permite-o-envio-de-dados-fiscais-ao-enviar-os-dados-fiscias-da-nfe)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/shopee-suspensao-pedidos-enviados-devolucoes/
+Atualizado em: 2026-12-19
+Resumo: Confira como separar pacotes ainda no balcão, vendas já postadas e devoluções abertas para pedir uma resposta por pedido.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pedidos na Shopee
+
+# A Shopee suspendeu a loja. O que faço com as encomendas já postadas?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Comece pelos pacotes que ainda podem sair hoje. Confira a situação de cada venda antes de entregar a encomenda à transportadora. Para o que já foi postado, guarde o comprovante de envio e descubra se houve cancelamento ou reembolso enquanto o pacote seguia para o comprador.
+
+Imagine uma loja de calçados que recebeu o aviso de suspensão às 16h. Há uma caixa pronta para coleta, outra a caminho do comprador e um par devolvido que chegou pela manhã. O aviso sobre a loja é o mesmo. A pergunta ao suporte muda para cada caixa.
+
+## A etiqueta foi impressa. Ainda devo despachar?
+
+Veja se o pedido continua ativo, se existe aviso de cancelamento e qual é o prazo de postagem. Uma etiqueta emitida de manhã pode estar desatualizada à tarde. Se o painel estiver inacessível, registre o erro e solicite confirmação pelo canal oficial antes do horário da coleta. Informe o horário limite para postar. Não conte com uma prorrogação automática.
+
+Em uma venda pela internet ao consumidor, o art. 6º do Decreto 7.962/2013 (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html) exige que se cumpram as condições da oferta, inclusive o prazo de entrega. O aviso de suspensão da loja, por si só, não esclarece a situação de cada venda. Ao pedir orientação, envie o número do pedido e pergunte se aquela etiqueta ainda pode ser usada.
+
+## A encomenda foi postada antes da suspensão
+
+Se você deixou a caixa em uma Agência Shopee (https://spx.com.br/br/shopee-agency/seja-uma-agencia-shopee.html), há uma etapa entre a postagem e a coleta. Segundo a SPX, a agência registra o pacote e o guarda até a retirada. Confira se o rastreio já mostra que a caixa saiu de lá.
+
+Coloque lado a lado o horário da postagem, o primeiro registro de transporte e a hora do cancelamento, se houver. Se constar reembolso, peça uma posição sobre o destino da mercadoria e o reflexo no saldo. A loja de calçados poderia perguntar assim.
+
+A encomenda foi aceita pela transportadora às 13h10. O cancelamento apareceu às 16h20 e o rastreio mostra trânsito. Haverá tentativa de entrega ou retorno ao remetente? Qual registro devo acompanhar para conferir o acerto financeiro?
+
+Guarde a resposta e o protocolo junto ao pedido. Os arts. 744 e 750 do Código Civil (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html) distinguem o recebimento da mercadoria pelo transportador da entrega ao destinatário. O comprovante de postagem, sozinho, não mostra se a loja recebeu o dinheiro. Para conferir o repasse, procure a venda no extrato pelo número do pedido e verifique os ajustes.
+
+## A devolução chegou e o painel continua fechado
+
+Registre a data da entrega, a identificação do pacote e o conteúdo recebido. Se faltar uma peça, preserve a embalagem e confira como documentar uma devolução incompleta na Shopee (https://rumosadv.com.br/artigos/shopee-devolucao-kit-uma-peca-prova-envio/). Peça ao suporte um canal para apresentar os documentos e confirme o prazo aplicável ao pedido.
+
+Se o atendimento responder apenas sobre a reativação da loja, retome a pergunta que continua aberta. Para a loja de calçados, pode ser o destino do par enviado, a análise da devolução ou a identificação de um desconto. A contestação da suspensão e a conferência financeira podem avançar separadamente. Veja também como localizar o saldo retido de cada venda (https://rumosadv.com.br/artigos/saldo-retido-mercado-livre-shopee/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -84502,7 +84545,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos do
 ---
 
 URL: https://rumosadv.com.br/artigos/tiktok-shop-comissao-apos-reembolso-cliente/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-19
 Resumo: Separe a devolução ao cliente do acerto financeiro da comissão.
 
 Artigos (https://rumosadv.com.br/artigos/) · Comissão depois da devolução (https://rumosadv.com.br/artigos/marketplace-comissao-devolucao-kit-taxas/)
@@ -84511,7 +84554,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Comissão depois da devolução (h
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Abra a demonstração do pedido e procure os ajustes ligados ao mesmo produto. A comissão da venda pode continuar visível no lançamento original, com uma correção em outra data. Pode também haver valores de serviços diferentes misturados no total de taxas.
 
@@ -84546,6 +84589,7 @@ Se a resposta se limitar a confirmar o pagamento ao consumidor, reúna os arquiv
 - Negociei comissão menor no TikTok Shop. Por que só parte voltou na devolução? (https://rumosadv.com.br/artigos/tiktok-shop-comissao-menor-negociada-devolucao/)
 - O cliente devolveu um item no TikTok Shop. Onde foi parar a parte da loja no cupom? (https://rumosadv.com.br/artigos/tiktok-shop-devolucao-parcial-cupom-loja/)
 - Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse? (https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/)
+- Por que a taxa antiga de afiliado ainda aparece depois da redução? (https://rumosadv.com.br/artigos/tiktok-shop-reducao-comissao-afiliado-taxa-antiga/)
 - Guia completo sobre a comissão em pedidos devolvidos (https://rumosadv.com.br/artigos/marketplace-comissao-devolucao-kit-taxas/)
 
 ## Fontes para consulta
@@ -84703,6 +84747,52 @@ Peça a identificação da instituição beneficiária e da operação registrad
 - Resolução 4.734/2019, arts. 1º a 5º e 7º (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_L.pdf)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/tiktok-shop-reducao-comissao-afiliado-taxa-antiga/
+Atualizado em: 2026-12-19
+Resumo: Compare quando o criador vinculou o produto, a data da redução e o pedido. Veja em que situação a comissão anterior pode continuar valendo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Afiliados no TikTok Shop
+
+# Reduzi a comissão no TikTok Shop. Por que algumas vendas ainda mostram a taxa antiga?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Confira se o criador já promovia o produto antes da redução. Na modalidade de colaboração aberta descrita pelo TikTok Shop, quem já tinha o produto vinculado pode manter a taxa anterior por 30 dias. Um criador que começou depois da mudança pode receber a nova taxa sobre o mesmo produto.
+
+## Duas vendas no mesmo dia, duas comissões
+
+Imagine uma marca que reduziu a comissão de um produto de 20% para 5% em 1º de dezembro. Uma criadora já exibia o produto em novembro. Outra começou a divulgá-lo em 3 de dezembro. As duas geraram pedidos no dia 5.
+
+Se as vendas se enquadrarem na regra descrita nas configurações de comissão para vendedores (https://seller-br.tiktok.com/university/essay?knowledge_id=6583987620562705), a primeira pode manter os 20% e a segunda receber 5%. Para uma base de cálculo de R$ 100 por venda, seriam R$ 20 e R$ 5. Antes de contestar os R$ 15 de diferença, confira qual vínculo gerou cada pedido.
+
+## Onde conferir quais taxas ainda estão ativas
+
+No painel do vendedor, passe o cursor sobre a taxa de comissão do produto e clique em Ver Detalhes para conferir as taxas ainda ativas. Separe duas vendas do mesmo produto e anote estes dados de cada uma.
+
+- A modalidade da colaboração, a taxa antiga e o registro da alteração.
+
+- Quando o criador passou a promover aquele produto, se essa informação estiver disponível.
+
+- A data do pedido, a base usada no cálculo, a comissão lançada e a data de liquidação.
+
+As regras de comissão de afiliados (https://seller-br.tiktok.com/university/essay?knowledge_id=2850789359355649) vinculam o pagamento da comissão à liquidação do pedido. Por isso, o dia em que a comissão aparece no extrato pode ser bem posterior à mudança da taxa.
+
+## E se a campanha acabou?
+
+Encerrar uma campanha e reduzir a taxa de uma colaboração aberta são eventos diferentes. A proteção de 30 dias descrita para a redução não basta para explicar uma venda atribuída a uma campanha encerrada. Confira o regulamento daquela ação e peça ao suporte que indique a regra aplicada ao pedido.
+
+A campanha terminou em 30 de novembro. O pedido é de 5 de dezembro. Qual colaboração gerou a comissão e qual evento determinou a taxa usada? Peço a identificação do produto, da base de cálculo e do período considerado.
+
+Se o suporte informar que houve redução protegida, compare a resposta com a data em que o criador vinculou o produto. Se faltarem dados, mantenha os pedidos separados no fechamento e guarde o histórico da taxa antes de alterá-la outra vez.
+
+Quando houver reembolso, confira como distinguir a comissão de afiliado das outras cobranças (https://rumosadv.com.br/artigos/tiktok-shop-comissao-apos-reembolso-cliente/). Se o problema for a falta de crédito da venda inteira, veja como conferir o repasse por pedido (https://rumosadv.com.br/artigos/tiktok-shop-saldo-retido-repasses-pedidos/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -90631,6 +90721,46 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/whatsapp-loja-computador-equipe-desconectado-celular-funciona/
+Atualizado em: 2026-12-19
+Resumo: Confira o vínculo do computador, compare os avisos nos aparelhos e organize os pedidos antes de reconectar o atendimento da loja.
+
+Artigos (https://rumosadv.com.br/artigos/) · WhatsApp da loja
+
+# O WhatsApp da loja funciona no celular, mas parou no computador. A conta foi restringida?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Só a falha no computador não confirma uma restrição. Se o celular principal continua atendendo, veja se o computador ainda aparece entre os aparelhos conectados e registre a mensagem exibida antes de tentar reconectar.
+
+Imagine uma papelaria que recebe encomendas de material escolar. Na volta das férias, o computador do balcão pede uma nova conexão. No celular da dona, há três conversas sobre entregas para aquela tarde. Uma funcionária teme que a conta tenha sido banida e pensa em apagar o aplicativo para começar de novo.
+
+## O que aparece no computador?
+
+Pede nova vinculação. Confira quando o celular principal foi usado pela última vez. O WhatsApp informa que uma inatividade prolongada do aparelho principal pode desconectar os vinculados (https://blog.whatsapp.com/one-whatsapp-account-now-across-multiple-phones?lang=pt_br). Isso é uma explicação possível. Uma tela de conexão não identifica sozinha o motivo.
+
+Abre as conversas, mas uma ação falha. Compare a mesma tarefa nos dois aparelhos. Ler uma conversa antiga no celular e tentar iniciar outra no computador são testes diferentes. Observe o que ocorreu em atendimentos reais, sem disparar mensagens de teste a clientes. Se houver aviso em apenas uma estação, veja como comparar o que cada atendente conseguiu fazer (https://rumosadv.com.br/artigos/whatsapp-revisao-falha-uma-atendente/).
+
+O atendimento passa por um painel contratado. Confira se o erro aparece no aplicativo, no navegador ou só no painel. Anote se houve mudança de fornecedor, integração ou perfil de acesso naquele dia. Peça ao responsável pelo painel que identifique qual conexão falhou antes de apagar cadastros.
+
+## Antes de reconectar, proteja os pedidos em aberto
+
+Na papelaria, uma pessoa assume temporariamente o atendimento pelo canal que funciona. Outra confere no sistema da loja quais encomendas já foram pagas e quais ainda precisam da confirmação de endereço. Assim, duas pessoas não prometem entregas diferentes para a mesma família.
+
+Anote hora, equipamento e texto do erro. Antes de enviar uma captura de tela ao suporte, oculte nomes, telefones, mensagens dos clientes e códigos de vinculação. Se a equipe reconhecer o equipamento e não houver indício de invasão, siga o fluxo de vinculação do aplicativo oficial. Não escaneie um código QR enviado por alguém que se apresente como suporte.
+
+Se aparecer um aparelho desconhecido ou um cliente receber cobrança que a loja não fez, trate o episódio como possível acesso indevido. Veja o que registrar em caso de invasão e cobrança falsa (https://rumosadv.com.br/artigos/whatsapp-invadido-cobranca-falsa-banimento-loja/).
+
+## O computador voltou. O atendimento também?
+
+Antes de encerrar o chamado, confira se os pedidos do intervalo foram atendidos e se a operação que falhou voltou a funcionar. Se o problema persistir, mande ao suporte o horário, o aviso e a diferença observada entre os aparelhos. Para organizar entregas durante a interrupção, consulte o guia de atendimento da loja com WhatsApp bloqueado (https://rumosadv.com.br/artigos/whatsapp-loja-bloqueado-pedidos-entregas/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/whatsapp-loja-envios-limitados-confirmar-entrega/
 Atualizado em: 2026-12-17
 Resumo: Veja quem pode confirmar um endereço incompleto e o que pedir ao suporte quando o aviso reaparece depois da primeira revisão.
@@ -90870,7 +91000,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/whatsapp-revisao-falha-uma-atendente/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-19
 Resumo: Confira se o problema acompanha a conta, o modelo usado ou o perfil da funcionária.
 
 Artigos (https://rumosadv.com.br/artigos/) · Teste de envio no WhatsApp (https://rumosadv.com.br/artigos/whatsapp-loja-teste-envio-depois-revisao/)
@@ -90879,7 +91009,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Teste de envio no WhatsApp (https:
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Se a atendente continua sem conseguir fazer um envio permitido, registre a nova ocorrência antes de dar o assunto por resolvido.
 
@@ -90904,6 +91034,7 @@ Se a revisão liberou a conta e o defeito ficou restrito à configuração da ce
 - O suporte testou o WhatsApp com o perfil do gerente. Posso encerrar o chamado da loja? (https://rumosadv.com.br/artigos/whatsapp-teste-gerente-chamado-loja/)
 - O aviso do WhatsApp voltou depois da revisão. A loja está vendo uma falha nova ou um envio antigo? (https://rumosadv.com.br/artigos/whatsapp-aviso-antigo-fila-nova-tentativa/)
 - WhatsApp Business via API falhou. A Meta restringiu a conta ou pausou um modelo? (https://rumosadv.com.br/artigos/whatsapp-business-api-modelo-pausado-conta-restrita/)
+- O WhatsApp funciona no celular e parou no computador. O que conferir? (https://rumosadv.com.br/artigos/whatsapp-loja-computador-equipe-desconectado-celular-funciona/)
 - Guia completo sobre o teste do WhatsApp depois da revisão (https://rumosadv.com.br/artigos/whatsapp-loja-teste-envio-depois-revisao/)
 
 ## Fontes para consulta
