@@ -12164,7 +12164,7 @@ Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-mour
 
 Publicado em 8 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-A Lei de Franquias (Lei nº 13.966/2019, art. 2º, § 2º) obriga a franqueadora a entregar a Circular de Oferta de Franquia (COF) com no mínimo 10 dias de antecedência antes de qualquer assinatura ou pagamento de taxa inicial. Esse prazo existe exatamente para que o investidor faça uma auditoria jurídica e financeira completa — conferindo processos judiciais da rede, situação da marca no INPI, exclusividade territorial, royalties, multas rescisórias e a lista obrigatória de ex-franqueados que saíram nos últimos 24 meses.
+Na contratação privada de uma franquia, o candidato deve receber a Circular de Oferta de Franquia (COF) pelo menos 10 dias antes de assinar o contrato ou o pré-contrato ou de pagar qualquer taxa ao franqueador ou a uma pessoa ou empresa ligada a ele (Lei nº 13.966/2019, art. 2º, § 1º). Esse prazo existe exatamente para que o investidor faça uma auditoria jurídica e financeira completa — conferindo processos judiciais da rede, situação da marca no INPI, exclusividade territorial, royalties, multas rescisórias e a lista obrigatória de ex-franqueados que saíram nos últimos 24 meses.
 
 ## 7 pontos críticos para auditar na COF e no contrato
 
@@ -12174,7 +12174,7 @@ Ponto auditadoO que verificar antes da assinatura
 
 1. Situação da marca no INPISe a marca já está registrada e vigente na classe da atividade ou se há oposição/indeferimento pendente (art. 2º, XIV).
 
-2. Pendências judiciais e balançosAções movidas por franqueados contra a rede e balanços dos últimos 2 exercícios (art. 2º, II e III).
+2. Pendências judiciais e balançosBalanços e demonstrações financeiras da franqueadora dos dois últimos exercícios. Confira também as ações relativas à franquia que questionem o sistema ou possam comprometer a operação no Brasil e que envolvam as partes indicadas na lei (art. 2º, III e IV).
 
 3. Relação de franqueados e ex-franqueadosContatos dos franqueados ativos e de quem deixou a rede nos últimos 24 meses (art. 2º, X) — fonte real de validação operacional.
 
@@ -12187,6 +12187,22 @@ Ponto auditadoO que verificar antes da assinatura
 7. Foro, arbitragem e ponto comercialCusto de eventual câmara arbitral (art. 7º, § 1º) e regras caso o ponto comercial seja sublocado pela franqueadora (art. 3º).
 
 Se o mapa da COF prevê preferência na expansão, confira quando a rede precisa oferecer a segunda unidade ao franqueado (https://rumosadv.com.br/artigos/franquia-preferencia-segunda-unidade-cidade/). Na compra de uma unidade em funcionamento, verifique também a autorização para permanecer no ponto (https://rumosadv.com.br/artigos/repasse-franquia-minimercado-condominio-retirada/).
+
+### Posso abrir por conta própria no mesmo bairro depois de sair da franquia?
+
+O bairro, sozinho, não decide. Antes de dar sinal por outro ponto, confira se a restrição de concorrência após a saída alcança o novo endereço e a atividade que você pretende exercer. O mapa de preferência para abrir outra franquia pode delimitar uma área diferente.
+
+Imagine uma loja a duas ruas da antiga. Pelo contrato, a restrição começa no fim da franquia. A minuta do distrato propõe contar o mesmo prazo a partir da assinatura, meses depois. Calcule a data final nas duas versões e compare com o dia da inauguração.
+
+- O que já foi combinado? Reúna a COF, o contrato, os aditivos e os avisos de encerramento. Verifique se o vínculo terminou, como e quando. A falta de distrato assinado, sozinha, não responde a isso.
+
+- O que mudaria com a assinatura? Se houver mapa da restrição, marque o ponto e compare o desenho com a descrição da área no contrato. Se a área estiver indefinida ou houver divergência, peça esclarecimento por escrito. Se a rede aceitar uma exceção, registre endereço, ramo, data e efeito sobre a multa.
+
+- E se o ponto ficar fora da área? Verifique à parte o uso da marca e das informações sigilosas. Retirar a fachada, por si só, não resolve a questão da concorrência.
+
+Se a dúvida persistir, negocie com o proprietário uma reserva sem desembolso. Essa negociação é separada da taxa de franquia. Antes de pagar qualquer sinal, verifique se a cobrança é permitida e combine por escrito quando o valor seria devolvido.
+
+Para conferir, veja o art. 2º da Lei de Franquias (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13966.htm), incisos XI, XV, XVI e XVIII, os arts. 417 a 420, 472 e 473 do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm) e os arts. 20, 42 e 43 da Lei do Inquilinato (https://www.planalto.gov.br/ccivil_03/leis/l8245.htm). Confira a lei aplicável na data de cada instrumento.
 
 ## Sinais de alerta antes de pagar a taxa de franquia
 
@@ -12206,7 +12222,7 @@ Contratos empresariais (https://rumosadv.com.br/contratos-prestacao-servicos-emp
 
 ### A franqueadora pode exigir pagamento de sinal ou assinatura antes de 10 dias da entrega da COF?
 
-Não. Pela Lei de Franquias (Lei nº 13.966/2019, art. 2º, § 2º), a Circular de Oferta de Franquia deve ser entregue ao candidato no mínimo 10 dias antes da assinatura do contrato, do pré-contrato ou do pagamento de qualquer taxa à franqueadora. O descumprimento permite pleitear a anulabilidade do contrato e a devolução dos valores pagos.
+Na contratação privada, não. O art. 2º, § 1º, da Lei nº 13.966/2019 exige pelo menos 10 dias entre a entrega da COF e a assinatura do contrato ou pré-contrato ou o pagamento de qualquer taxa ao franqueador ou a pessoa ou empresa ligada a ele. Se a cobrança for chamada de sinal, confira a finalidade e o destinatário. Se o prazo for desrespeitado, o franqueado pode, conforme o caso, alegar anulabilidade ou nulidade e exigir a devolução, com correção monetária, das quantias pagas ao franqueador ou a terceiros por ele indicados a título de filiação ou royalties (§ 2º).
 
 ### Por que conferir a situação da marca da franquia no INPI antes de assinar?
 
@@ -33932,6 +33948,24 @@ Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
 Documente a desocupação e a oferta de entrega das chaves. Separe o recebimento físico do imóvel da concordância sobre os danos e os valores ainda exigidos.
 
 A vistoria de saída pode descrever uma infiltração antiga e um vidro quebrado. Para decidir quem responde por cada item, compare as vistorias, as mensagens e os serviços realizados.
+
+## O que precisa sair do galpão?
+
+Confira cada instalação antes de contratar a retirada. O e-mail que autorizou a obra pode também dizer o que fica na entrega. Se só aprovou o projeto, leia a cláusula de devolução e confirme com o locador o que ele aceita manter.
+
+Imagine que o contrato exija devolver o salão sem divisórias. Depois, o locador aceitou por escrito as divisórias do escritório. Esse aceite alcança o depósito? Marque na planta o que o documento identifica e confira se quem assinou tinha poderes para decidir.
+
+Faça uma ficha por instalação. Junte a foto de entrada, o projeto autorizado e o registro do que pode ficar. Sem laudo inicial, procure fotos datadas da mudança e projetos anteriores.
+
+- Divisórias. Se as do depósito saírem, quem fecha os furos e refaz o acabamento do piso? Registre a solução, o responsável, o custo combinado e o prazo.
+
+- Painel e cabos. Antes de mexer na rede elétrica, peça a um profissional habilitado que identifique os circuitos do prédio e os das máquinas. Confira nas notas e no contrato quais equipamentos devem voltar ao fornecedor.
+
+- Mezanino. Compare o projeto original com a obra executada. Se a remoção puder afetar a estrutura, peça avaliação técnica antes de decidir. Não faça a desmontagem por conta própria.
+
+A Lei do Inquilinato, art. 23, III e VI (https://www.planalto.gov.br/ccivil_03/leis/l8245.htm), ressalva o desgaste normal na devolução e exige consentimento prévio e escrito para alterar a forma interna ou externa do imóvel. Para avaliar eventual indenização por benfeitorias, confira o tipo de obra, a autorização, o contrato e o art. 35 da mesma lei. Uma construção incorporada ao terreno pode ser uma acessão, conforme o art. 1.248, V, do Código Civil (https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm).
+
+Marque na ficha o que ainda está em discussão. Mantenha as datas de aviso e entrega das chaves. Registre o recebimento das chaves à parte e leia o alcance de qualquer quitação.
 
 ## Entrega e vistoria
 
