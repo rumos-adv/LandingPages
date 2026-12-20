@@ -97,7 +97,7 @@
       "description": "Compare os identificadores dos pedidos com as linhas do relatório para localizar a venda incluída no repasse da Amazon.",
       "inLanguage": "pt-BR",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-20",
       "mainEntityOfPage": "https://rumosadv.com.br/artigos/amazon-pedidos-mesmo-valor-identificar-repasse/",
       "url": "https://rumosadv.com.br/artigos/amazon-pedidos-mesmo-valor-identificar-repasse/",
       "image": "https://rumosadv.com.br/assets/img/og-image.jpg",
@@ -111,7 +111,10 @@
       "isAccessibleForFree": true,
       "citation": [
         "https://sellercentral.amazon.com.br/seller-forums/discussions/t/bc2cc2b4-20d0-403f-9aa5-f99473594241",
-        "https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement"
+        "https://developer-docs.amazon.com/sp-api/docs/report-type-values-settlement",
+        "https://sellercentral.amazon.com.br/help/hub/reference/external/G200141650?locale=pt-BR",
+        "https://sellercentral.amazon.com.br/help/hub/reference/external/G200213130",
+        "https://sellercentral.amazon.com.br/help/hub/reference/external/G200732720?locale=pt-BR"
       ]
     },
     {
@@ -154,7 +157,7 @@
   
 
   <meta property="article:published_time" content="2026-12-17">
-  <meta property="article:modified_time" content="2026-12-17">
+  <meta property="article:modified_time" content="2026-12-20">
   <meta property="article:author" content="Rumos Advocacia">
   <style>    :root {
       --bg: #fbfaf9;
@@ -434,7 +437,7 @@
       <p><small><a href="/artigos/">Artigos</a> · <a href="/artigos/amazon-repasse-nao-caiu-conta/">Repasses da Amazon</a></small></p>
       <h1 id="titulo-artigo">Dois pedidos da Amazon têm o mesmo valor. Qual deles entrou no repasse desta semana?</h1>
       <p><small>Rumos Advocacia · Responsável pelo escritório — <a href="/rodrigo-moura-silva/" rel="internal">Dr. Rodrigo Moura Silva</a> · OAB/SP 188.004<br>
-      Publicado em <time datetime="2026-12-17">17 de dezembro de 2026</time>. Atualizado em <time datetime="2026-12-17">17 de dezembro de 2026</time>.</small></p>
+      Publicado em <time datetime="2026-12-17">17 de dezembro de 2026</time>. Atualizado em <time datetime="2026-12-20">20 de dezembro de 2026</time>.</small></p>
     </header>
     <div class="art-cta" role="note" aria-label="Resposta curta">Abra o relatório de liquidação do repasse e procure o número de cada pedido. Se o crédito vier sem essa identificação, peça à Amazon a origem do lançamento. O extrato bancário pode confirmar o depósito total sem indicar quais vendas entraram na conta.</div>
 <p class="hero__lead">Imagine uma papelaria com dois pedidos de R$ 148 líquidos cada, um de outubro e outro de novembro. Na mesma semana em que chega o aviso de liberação de uma venda antiga, aparece um crédito de R$ 148 no relatório. O programa da loja marca novembro como pago e deixa outubro em aberto. Como conferir essa escolha?</p>
@@ -442,6 +445,13 @@
 <p>Na área de pagamentos do Seller Central, procure o extrato do período e o detalhe das transações. Comece pelo pedido de outubro. Veja se houve um lançamento anterior, quanto ficou pendente e em que data o valor foi liberado. Repita a busca para novembro.</p>
 <p>Se a loja recebe o relatório de liquidação no formato V2 da Amazon, procure a coluna order-id, que identifica o pedido. O campo settlement-id indica o lote em que o lançamento aparece. Os nomes das colunas podem mudar no programa que importa os dados da loja.</p>
 <p>Um pedido pode ocupar várias linhas. Confira a descrição de cada valor e some os lançamentos respeitando os sinais positivos e negativos. Se uma tarifa já aparece como valor negativo, descontá-la outra vez vai criar uma diferença na planilha.</p>
+<h2>A Amazon reverteu um reembolso. Entrou ou saiu dinheiro da conta da loja?</h2>
+<p>Antes de procurar os R$ 148 no extrato da papelaria, leia no aviso o que foi revertido. Um reembolso ao comprador e um ressarcimento de estoque à loja podem movimentar o saldo em sentidos opostos.</p>
+<p><b>Se o aviso é sobre uma venda</b>, abra a <a href="https://sellercentral.amazon.com.br/help/hub/reference/external/G200141650?locale=pt-BR">visualização de transações do Seller Central</a>. Pesquise pelo pedido em um período que inclua o débito e o aviso. Deixe visíveis todos os tipos de transação e clique no valor da coluna <b>Total</b> para consultar os reembolsos e ajustes associados.</p>
+<p>Localize o débito original e procure uma contrapartida. Compare pedido, valor, sinal e data. A devolução de uma tarifa, por exemplo, pode explicar um crédito sem recompor a venda.</p>
+<p><b>Se o aviso é sobre uma perda de inventário no FBA</b>, comece pelo caso de ressarcimento. Pode não haver um pedido de comprador para pesquisar. A <a href="https://sellercentral.amazon.com.br/help/hub/reference/external/G200213130">política brasileira do FBA</a> permite à Amazon reverter um crédito concedido por engano à loja. Nesse caso, a reversão pode retirar um crédito anterior.</p>
+<p>Para conferir o ressarcimento de estoque, use o <a href="https://sellercentral.amazon.com.br/help/hub/reference/external/G200732720?locale=pt-BR">relatório de reembolsos do FBA</a>. Em Pagamentos, filtre as transações por “Outros” e procure “Ajuste de saldo” ou “Reembolso de inventário do programa Enviado pela Amazon”. Compare o número do caso, o identificador do ressarcimento original, se houver, e as <a href="/artigos/amazon-fba-reembolso-valor-menor-nota/">quantidades recompostas em dinheiro ou em estoque</a>.</p>
+<p>Se o lançamento continuar sem explicação, guarde o aviso, os dados do pedido ou do ressarcimento e o extrato dos períodos envolvidos. Peça à Amazon a identificação do ajuste e, se houve movimentação em dinheiro, o lote em que ela entrou. Até localizar a contrapartida, mantenha a diferença em aberto. Uma mudança no saldo reservado ou a coincidência de valores não identifica o crédito.</p>
 <h2>E se nenhum dos pedidos aparecer ao lado dos R$ 148?</h2>
 <p>Confira se a linha traz um número de ajuste no campo adjustment-id. Um crédito daquele valor também pode ser a devolução de uma tarifa cobrada a mais, sem quitar nenhuma das vendas.</p>
 <p>Ao abrir o chamado, informe o lote, a data, o texto que acompanha o crédito e os dois números de pedido. Pergunte a qual operação correspondem os R$ 148 e peça a situação de cada venda separadamente.</p>

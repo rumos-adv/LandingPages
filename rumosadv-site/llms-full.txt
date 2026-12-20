@@ -11261,7 +11261,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/amazon-pedidos-mesmo-valor-identificar-repasse/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-20
 Resumo: Compare os identificadores dos pedidos com as linhas do relatório para localizar a venda incluída no repasse da Amazon.
 
 Artigos (https://rumosadv.com.br/artigos/) · Repasses da Amazon (https://rumosadv.com.br/artigos/amazon-repasse-nao-caiu-conta/)
@@ -11270,7 +11270,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Repasses da Amazon (https://rumosa
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
 
 Abra o relatório de liquidação do repasse e procure o número de cada pedido. Se o crédito vier sem essa identificação, peça à Amazon a origem do lançamento. O extrato bancário pode confirmar o depósito total sem indicar quais vendas entraram na conta.
 
@@ -11283,6 +11283,20 @@ Na área de pagamentos do Seller Central, procure o extrato do período e o deta
 Se a loja recebe o relatório de liquidação no formato V2 da Amazon, procure a coluna order-id, que identifica o pedido. O campo settlement-id indica o lote em que o lançamento aparece. Os nomes das colunas podem mudar no programa que importa os dados da loja.
 
 Um pedido pode ocupar várias linhas. Confira a descrição de cada valor e some os lançamentos respeitando os sinais positivos e negativos. Se uma tarifa já aparece como valor negativo, descontá-la outra vez vai criar uma diferença na planilha.
+
+## A Amazon reverteu um reembolso. Entrou ou saiu dinheiro da conta da loja?
+
+Antes de procurar os R$ 148 no extrato da papelaria, leia no aviso o que foi revertido. Um reembolso ao comprador e um ressarcimento de estoque à loja podem movimentar o saldo em sentidos opostos.
+
+Se o aviso é sobre uma venda, abra a visualização de transações do Seller Central (https://sellercentral.amazon.com.br/help/hub/reference/external/G200141650?locale=pt-BR). Pesquise pelo pedido em um período que inclua o débito e o aviso. Deixe visíveis todos os tipos de transação e clique no valor da coluna Total para consultar os reembolsos e ajustes associados.
+
+Localize o débito original e procure uma contrapartida. Compare pedido, valor, sinal e data. A devolução de uma tarifa, por exemplo, pode explicar um crédito sem recompor a venda.
+
+Se o aviso é sobre uma perda de inventário no FBA, comece pelo caso de ressarcimento. Pode não haver um pedido de comprador para pesquisar. A política brasileira do FBA (https://sellercentral.amazon.com.br/help/hub/reference/external/G200213130) permite à Amazon reverter um crédito concedido por engano à loja. Nesse caso, a reversão pode retirar um crédito anterior.
+
+Para conferir o ressarcimento de estoque, use o relatório de reembolsos do FBA (https://sellercentral.amazon.com.br/help/hub/reference/external/G200732720?locale=pt-BR). Em Pagamentos, filtre as transações por “Outros” e procure “Ajuste de saldo” ou “Reembolso de inventário do programa Enviado pela Amazon”. Compare o número do caso, o identificador do ressarcimento original, se houver, e as quantidades recompostas em dinheiro ou em estoque (https://rumosadv.com.br/artigos/amazon-fba-reembolso-valor-menor-nota/).
+
+Se o lançamento continuar sem explicação, guarde o aviso, os dados do pedido ou do ressarcimento e o extrato dos períodos envolvidos. Peça à Amazon a identificação do ajuste e, se houve movimentação em dinheiro, o lote em que ela entrou. Até localizar a contrapartida, mantenha a diferença em aberto. Uma mudança no saldo reservado ou a coincidência de valores não identifica o crédito.
 
 ## E se nenhum dos pedidos aparecer ao lado dos R$ 148?
 
@@ -24111,6 +24125,7 @@ Se a agência tratava os dados por instrução da loja, registre quais documento
 
 ## Continue a leitura
 
+- Por que o PayPal pode negar a proteção mesmo com comprovante de envio (https://rumosadv.com.br/artigos/paypal-protecao-vendedor-chargeback-comprovante-envio/)
 - Posso cancelar a loja antiga na Nuvemshop com um chargeback em aberto? (https://rumosadv.com.br/artigos/nuvemshop-cancelar-loja-chargeback-aberto/)
 - A agência entregou a planilha sem os anexos. Vale pagar para reabrir a loja antiga? (https://rumosadv.com.br/artigos/planilha-sem-anexos-reativar-loja-artes/)
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
@@ -24183,13 +24198,13 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/
-Atualizado em: 2026-12-16
+Atualizado em: 2026-12-20
 Resumo: O que enviar se o titular do cartão desconhece a compra, o presente foi para outro endereço ou a loja já devolveu o dinheiro.
 
 Comércio eletrônico (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
 # Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 13 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
+Publicado em 13 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
 
 O rastreio mostra que a encomenda chegou. A contestação diz que o titular do cartão não fez a compra. Se a loja responder só com a foto da entrega, continuará faltando a informação que motivou a disputa. Abra o aviso completo e confira o motivo, a transação e o prazo indicado pela plataforma.
 
@@ -24217,6 +24232,18 @@ Se o rastreio nem chegou a mostrar a saída do depósito, comece pelo primeiro r
 Registre a mensagem e verifique a situação no painel. Enquanto a disputa aparecer aberta, observe o prazo e as instruções de resposta do intermediador. Guarde o protocolo de envio e a decisão.
 
 Numa compra de R$ 900 com reembolso de R$ 300, a contestação pode aparecer pelo total. Antes de fazer outra devolução, compare o reembolso, a retenção provisória e o débito efetivo no extrato. Confira se todos se referem à mesma venda.
+
+### A Stripe avisou da contestação quando o reembolso ainda estava em curso
+
+Confira o estado da devolução antes de prometer um novo pagamento. Abra a notificação da Stripe. Um alerta de fraude, um pedido de informação do emissor e uma contestação formal pedem respostas diferentes. Com a contestação formal aberta (https://docs.stripe.com/disputes/how-disputes-work), a Stripe não permite emitir um reembolso separado para o mesmo pagamento.
+
+No exemplo dos R$ 900, localize a compra, o pedido de devolução de R$ 300 e a contestação. Guarde os identificadores, valores, horários e a confirmação que chegou para cada um. Se a loja usa uma integração, peça à equipe técnica que confira o estado atual do reembolso (https://docs.stripe.com/api/refunds/object). O aviso de criação, por si só, não confirma a conclusão.
+
+Os R$ 300 ainda estavam pendentes. Se o reembolso aparecer como failed, verifique o motivo. O evento refund.failed informa a falha. É o campo failure_reason que pode trazer o código charge_for_pending_refund_disputed. Nessa hipótese, a orientação da Stripe (https://docs.stripe.com/refunds) é tratar o valor pela contestação. Avalie se cabe aceitar a reclamação ou apresentar defesa. Se a operação continuar pendente ou o motivo for outro, peça esclarecimento sobre aquele reembolso.
+
+A devolução parcial foi concluída e a disputa veio pelos R$ 900. Se houver possibilidade de resposta, documente os R$ 300 já devolvidos, mesmo que a loja concorde com o restante do pedido do comprador. Inclua o valor, a data e o registro do reembolso parcial (https://docs.stripe.com/disputes/best-practices). Confira a decisão e os lançamentos posteriores antes de dar o caso por encerrado.
+
+Em ambos os casos, confira o motivo e o prazo exato de resposta no painel da Stripe (https://docs.stripe.com/disputes/responding). Uma conversa com o cliente ou um chamado ao suporte pode continuar depois do prazo da disputa. Guarde o protocolo da resposta no painel.
 
 ## Quem assume a perda se a plataforma negar a defesa?
 
@@ -24431,6 +24458,7 @@ Para fechar o caixa da loja, confira o efeito na agenda financeira e no extrato 
 
 ## Continue a leitura
 
+- Como conferir o estorno da Moderninha se a venda ainda aparece no fechamento do PagBank (https://rumosadv.com.br/artigos/pagbank-estorno-moderninha-venda-no-fechamento/)
 - Posso pedir o número do cartão pelo WhatsApp para localizar um estorno? (https://rumosadv.com.br/artigos/localizar-estorno-whatsapp-sem-numero-cartao/)
 
 ## Fontes para consulta
@@ -42347,7 +42375,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/estorno-parcial-pagbank-divisao-pagamento-loja/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-20
 Resumo: Confira quem recebeu o valor original, como a plataforma cancelou a cobrança e por que um segundo estorno pode ser recusado.
 
 Artigos (https://rumosadv.com.br/artigos/) · Guia · Estorno parcial e divisão da venda
@@ -42356,7 +42384,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Guia · Estorno parcial e divisão
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
 
 Localize a cobrança e os valores distribuídos a cada recebedor. Confira o que foi capturado no cartão, o que já voltou ao cliente e como a plataforma distribuiu o cancelamento.
 
@@ -42373,6 +42401,24 @@ O cliente parcelou no marketplace e cancelou só o meu produto. O estorno pode s
 A loja tem saldo e o PagBank recusou o estorno. Pode faltar dinheiro na conta de outro recebedor? (https://rumosadv.com.br/artigos/pagbank-estorno-recusado-saldo-outro-recebedor/) Confira a participação dos demais recebedores se a loja tem saldo suficiente.
 
 O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parcial? (https://rumosadv.com.br/artigos/pagbank-segundo-estorno-parcial-recusado/) Recupere o formato usado no primeiro cancelamento antes de tentar de novo.
+
+## No Pagar.me, o estorno parcial saiu da loja errada?
+
+Peça à plataforma apenas os trechos da instrução de cancelamento e da resposta que identificam a cobrança, a divisão e os valores. Os registros devem vir sem credenciais, dados de cartão ou dados pessoais de terceiros. Imagine que o cliente tenha devolvido uma mochila de R$ 120 e ficado com o livro de outra loja. Se a livraria viu um desconto, confira quem participou da devolução antes de tentar estornar os R$ 120 outra vez.
+
+Na API V5 do Pagar.me, confira se o marketplace usa o split para clientes PSP (https://docs.pagar.me/reference/split-1) e se a cobrança foi capturada com essa divisão. Peça a identificação do recebedor da sua loja, o recipient_id. Compare sua participação na divisão da venda com o valor que lhe foi atribuído no cancelamento. A plataforma pode identificar os outros participantes por códigos internos.
+
+A regra do cancelamento parcial com split (https://docs.pagar.me/reference/cancelar-cobran%C3%A7a-com-split-1) permite distinguir duas situações.
+
+- A plataforma enviou outra divisão. Confira quais recebedores e valores ou percentuais constaram na nova instrução. Regras diferentes substituem as originais para esse cancelamento.
+
+- A plataforma omitiu a divisão. O Pagar.me aplica automaticamente as regras originais da cobrança. Identifique quem participou da venda, inclusive a própria plataforma.
+
+Confira o campo amount que informa o valor total a cancelar na cobrança. Se ele for omitido, a documentação prevê o cancelamento pelo valor integral. Os valores dentro de split indicam como a operação se distribui entre os recebedores.
+
+Para fechar a conta, peça os recebíveis por cobrança e por recebedor (https://docs.pagar.me/reference/retornando-receb%C3%ADveis). Procure o lançamento identificado como refund (https://docs.pagar.me/reference/receb%C3%ADveis), separe as taxas e compare o débito de cada loja com a resposta da integração. Se aparecer um chargeback, confira a regra de responsabilidade pela contestação (https://rumosadv.com.br/artigos/pagarme-split-chargeback-plataforma/).
+
+Se o comprador já recebeu os R$ 120 e o desconto da livraria continua sem explicação, peça à plataforma a memória do lançamento e a revisão do repasse conforme o contrato. Devolver os R$ 120 de novo ao cliente não corrige o acerto entre os vendedores.
 
 ## Antes de fazer outro pagamento
 
@@ -42396,6 +42442,7 @@ Antes de devolver o dinheiro por outro meio, confirme o estado da solicitação 
 - PagBank, divisão do pagamento (https://developer.pagbank.com.br/reference/divisao-de-pagamento)
 - PagBank, cancelamento total e parcial com divisão (https://developer.pagbank.com.br/reference/cancelamento-de-pedido-com-divisao-de-pagamento)
 - PagBank, cancelamento de uma cobrança (https://developer.pagbank.com.br/reference/cancelar-pagamento)
+- Pagar.me, cancelamento de cobrança com split na API V5 (https://docs.pagar.me/reference/cancelar-cobran%C3%A7a-com-split-1)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
 
@@ -53069,6 +53116,50 @@ O STJ distingue o prazo dessa garantia do prazo para pedir indenização. Por is
 - STJ, AgInt no AREsp 2.556.311/RJ, Terceira Turma, publicado em 26 de março de 2026 (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=26%2F03%2F2026&num_registro=202400228091)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/infinitepay-aproximacao-repetida-duas-autorizacoes/
+Atualizado em: 2026-12-20
+Resumo: Compare o NSU, o código de autorização e a situação de cada tentativa na maquininha ou no InfiniteTap antes de cobrar ou devolver o valor.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas por aproximação
+
+# O cliente aproximou o cartão duas vezes na InfinitePay. Como conferir as autorizações?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva · OAB/SP 188.004
+
+Publicado em 20 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
+
+Antes de passar o cartão de novo ou devolver dinheiro, abra Vendas no aplicativo da InfinitePay e confira o resultado de cada tentativa. Separe o NSU e o código de autorização de cada uma, quando disponíveis. Duas mensagens do banco podem corresponder a uma venda concluída e outra desfeita.
+
+Num café, a conta deu R$ 76. A maquininha demorou a responder, o cliente aproximou o cartão outra vez e recebeu dois avisos no celular. Neste exemplo fictício, a primeira pergunta do caixa é o que aconteceu em cada uma das duas leituras.
+
+## A segunda aproximação virou outra venda?
+
+Na maquininha, espere a mensagem de sucesso e confira o aplicativo. A InfinitePay explica que uma operação pode ser desfeita mesmo depois da autorização do banco (https://ajuda.infinitepay.io/pt-BR/articles/3624633-por-que-minha-venda-foi-negada-e-desfeita). Nesse caso, o valor pode continuar visível por algum tempo para o cliente. No aplicativo, “Falhou” indica que a venda foi desfeita. “Negada” significa que o banco não autorizou.
+
+Se o café usou o celular como maquininha, confira qual aplicativo recebeu a venda. No InfiniteTap para Android (https://ajuda.infinitepay.io/pt-BR/articles/8751723-como-vender-com-infinitetap-no-android), a vibração confirma a leitura. A aprovação aparece com a mensagem “Tudo certo”. Essa orientação vale para o pagamento com cartão, inclusive por carteira digital, e não descreve o Pix por aproximação.
+
+## Coloque as duas tentativas lado a lado
+
+- Separe o pedido e os comprovantes. Anote horário, valor, forma de pagamento e equipamento em cada tentativa. Descreva também o que apareceu na tela quando a primeira parou.
+
+- No recibo impresso da máquina, confira o NSU, que identifica a transação, e o código de autorização (https://ajuda.infinitepay.io/pt-BR/articles/6293167-o-que-e-nsu). São campos diferentes. Se o identificador se repete nos dois papéis, confira se um deles é uma segunda via.
+
+- No relatório de vendas pelo navegador (https://ajuda.infinitepay.io/pt-BR/articles/6399448-como-gerar-um-relatorio-de-vendas-pelo-navegador), use o período da compra. Confira se a venda passou na Maquininha ou no InfiniteTap e se foi crédito ou débito. Comece sem restringir a busca às aprovadas. Filtrar por uma situação só pode esconder a tentativa que deu erro.
+
+- No aplicativo, abra os detalhes de cada transação e anote o ID. Compare a data da compra com a do recebimento. Na área de vendas e recebimentos (https://ajuda.infinitepay.io/pt-BR/articles/6545817-como-acompanhar-suas-vendas-pelo-app-infinitepay), verifique os descontos em “Depósitos do dia”. Um crédito líquido diferente de R$ 76 não resolve a dúvida sobre a duplicidade.
+
+## Qual registro explica os dois avisos?
+
+Uma aprovada e uma desfeita. Guarde o resultado das duas consultas. Se o cliente continuar vendo dois débitos, entregue o comprovante da venda concluída e peça à InfinitePay a identificação da tentativa desfeita para a conferência com o banco.
+
+Duas aprovadas para uma única conta. Se a maquininha perdeu a conexão, confira as duas operações novamente quando a rede voltar. Uma aprovação pode mudar para “Falhou”. Se ambas continuarem aprovadas, confirme com a equipe se houve outra compra. Se houve cobrança em dobro, identifique o pagamento excedente e confira se alguém já iniciou a devolução ou recebeu uma contestação. A InfinitePay inclui a ausência de contestação entre as condições para cancelar a venda (https://ajuda.infinitepay.io/pt-BR/articles/6097686-como-funciona-o-cancelamento-de-vendas). Combine a correção pelo canal oficial e guarde o comprovante vinculado à transação certa.
+
+Se uma das tentativas estiver pendente ou faltar no relatório, guarde a tela e peça ao atendimento no aplicativo que localize os dois registros antes de movimentar dinheiro. Se já houver disputa, veja como escolher os documentos conforme o motivo da contestação (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -65794,6 +65885,58 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/olist-estorno-cartao-saldo-futuro-insuficiente/
+Atualizado em: 2026-12-20
+Resumo: Confira os recebíveis de cartão, o canal da venda e a permissão no ERP da Olist. Veja o que pedir ao suporte se o estorno travar dentro dos 180 dias.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# A Olist recusou o estorno por falta de saldo futuro no cartão. Como devolver ao cliente?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva · OAB/SP 188.004
+
+Publicado em 20 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
+
+No ERP da Olist, o valor previsto para receber em cartão de crédito precisa cobrir o estorno. Mesmo dentro do prazo, a loja pode encontrar esse bloqueio. Guarde a mensagem, confira a venda e peça à Olist o cálculo do saldo e a orientação para devolver pelo cartão original. Nenhuma dessas providências garante que o comprador deixará de contestar a cobrança.
+
+Uma loja vendeu um par de botas por R$ 360 com um link de pagamento da Olist. O cliente devolveu a caixa. Neste exemplo fictício, há R$ 900 na conta da empresa, mas só R$ 240 previstos para receber em cartão de crédito. Para a devolução integral faltam R$ 120 no saldo considerado pelo recurso.
+
+## A venda aparece no ERP. Isso basta?
+
+Confira no pedido quem processou o pagamento. A regra da Olist para estornar vendas no crédito (https://ajuda.olist.com/pagamentos/estorno-de-vendas-pagas-no-cartao-de-credito) abrange o gateway da Plataforma de E-commerce Olist, o link de pagamento e a maquininha no celular de Pagamentos Olist. Se o pedido veio de um marketplace, identifique quem cobrou o cartão antes de escolher o canal do estorno.
+
+Em Finanças, abra Transações de vendas e encontre a operação pelo número do pedido. Confira o valor e a identificação da venda. Se a opção de estornar não aparecer, peça ao responsável que confirme a permissão do operador para cancelamentos e estornos.
+
+Para esse recurso do ERP, a Olist informa prazo de 180 dias, sem especificar nessa página quando começa a contagem. Na orientação sobre estorno total de venda por link (https://ajuda.olist.com/pagamentos/link-de-pagamento), a janela anterior à confirmação traz informações sobre o prazo. Se houver dúvida, guarde a tela sem confirmar uma nova operação e peça a data limite daquela venda.
+
+Se a equipe estiver no painel administrativo da loja virtual (https://ajuda.olist.com/pt_BR/configuracoes-gerais-ecom/estorno-de-pedidos-cancelados), confira o canal antes de aplicar o prazo do ERP. Para o cancelamento total de pedido pago com cartão, a ajuda desse painel informa que, passados 90 dias da confirmação do pedido, a loja deve tratar o estorno com a adquirente. Verifique primeiro se já houve devolução por outro canal.
+
+## O que informar ao atendimento se o saldo parece suficiente?
+
+Se a loja do exemplo localizar R$ 500 em recebimentos futuros de cartão e o bloqueio continuar, separe a relação desses recebimentos. Anote o horário da consulta e o da tentativa. Compare se a tela reúne apenas vendas no crédito e guarde a mensagem exata do sistema.
+
+Com o identificador da transação e o valor a devolver, peça uma resposta por escrito.
+
+- Quais contas a receber entraram no cálculo e qual era o total no momento da recusa?
+
+- A tentativa chegou a gerar algum estorno ou ficou pendente?
+
+- Qual procedimento a Olist indica para concluir a devolução no mesmo cartão se o saldo for insuficiente?
+
+Acompanhe o protocolo com o cliente. Evite fazer um Pix por fora ou repetir o pedido enquanto a primeira tentativa estiver sem resposta. Se chegar um aviso de contestação, confira o prazo do aviso e apresente os registros disponíveis.
+
+## O que confirma que o valor voltou?
+
+Nos detalhes da transação, confira o Resumo do estorno, o valor devolvido e a data da última operação. O registro no ERP permite acompanhar o que a loja fez. O cliente confere o crédito na fatura. A Olist informa que ele pode aparecer em até duas faturas, conforme o emissor.
+
+Se o consumidor exerceu o direito de arrependimento do art. 49 do CDC (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html) em uma compra eletrônica, a loja deve devolver de imediato os valores pagos, com atualização monetária. O tempo que o emissor leva para exibir o crédito na fatura não dá à loja um prazo adicional para agir. O art. 5º do Decreto 7.962 (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html) também exige que a loja confirme imediatamente ao consumidor o recebimento da manifestação de arrependimento e comunique de imediato o exercício desse direito à instituição financeira ou à administradora do cartão. Faça essas comunicações mesmo com o chamado em aberto.
+
+Veja como documentar a desistência quando o estorno da compra online trava (https://rumosadv.com.br/artigos/arrependimento-compra-online-estorno-travado/). Se a devolução continuar impedida, o contrato, o motivo do cancelamento e o histórico das tentativas orientam a análise do caso.
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/olist-faturamento-parcial-novo-pedido-nfe/
 Atualizado em: 2026-12-17
 Resumo: Compare quantidades e notas quando o sistema cria outro número de pedido.
@@ -66703,7 +66846,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/pagaleve-devolucao-parcial-pix-parcelas-restantes/
-Atualizado em: 2026-12-18
+Atualizado em: 2026-12-20
 Resumo: Compare o valor devolvido com o saldo em aberto para explicar qual parcela muda, quando há depósito e em qual conta o cliente pode procurar o crédito.
 
 Artigos (https://rumosadv.com.br/artigos/) · Pix parcelado
@@ -66712,7 +66855,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Pix parcelado
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+Publicado em 18 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
 
 A loja informa o cancelamento parcial à Pagaleve. Se o valor for menor que o saldo a pagar, o abatimento começa pela última parcela em aberto. Se for maior, a Pagaleve cancela as parcelas abertas e devolve a diferença ao cliente.
 
@@ -66729,6 +66872,14 @@ Agora imagine que o item devolvido custava R$ 240. Com os mesmos R$ 200 ainda em
 ## Onde o cliente procura o dinheiro?
 
 Segundo a Pagaleve, o valor volta para a conta de onde saiu o pagamento. Quem pagou parcelas em bancos diferentes deve conferir as contas de origem. O estorno aparece em nome de PAGALEVE TECNOLOGIA. Confira também o e-mail de confirmação e a atualização da compra no aplicativo.
+
+## Quem confirma o reembolso se a loja cancelou tudo depois da primeira parcela?
+
+A loja solicita o reembolso total no Painel do Lojista (https://www.pagaleve.com.br/varejistas/ajuda) e guarda o registro com data e valor. A Pagaleve confirma o reembolso ao comprador por e-mail.
+
+Imagine a mesma compra de R$ 400 em quatro parcelas sem encargos, cancelada por inteiro depois do primeiro Pix de R$ 100. Se as outras três parcelas ainda não venceram, o cliente confere o crédito de R$ 100 na conta de origem (https://www.pagaleve.com.br/ajuda) e o cancelamento dos três vencimentos no aplicativo.
+
+Se o pedido apareceu como cancelado logo após o Pix e a loja nem chegou a confirmar a venda, comece pelo e-mail de confirmação do pagamento. Ele pode indicar que o valor foi usado em uma compra anterior. É uma situação diferente do aviso de reembolso. Se o pedido, o e-mail e o extrato divergirem, peça ao suporte que identifique a destinação daquele Pix antes de prometer uma data ou fazer outra transferência.
 
 ## A peça já chegou ao estoque, mas nada mudou no aplicativo
 
@@ -67263,6 +67414,7 @@ Quando o PagBank recusa a defesa mesmo diante de um ajuste escrito, vale examina
 
 ## Continue a leitura
 
+- Como conferir duas autorizações depois de repetir a aproximação na InfinitePay (https://rumosadv.com.br/artigos/infinitepay-aproximacao-repetida-duas-autorizacoes/)
 - A mesma venda se repete no chargeback do PagBank. Quantos arquivos envio? (https://rumosadv.com.br/artigos/pagbank-chargeback-venda-repetida-arquivos-defesa/)
 - O cliente retirou produtos de duas lojas. Por que o chargeback caiu inteiro na minha? (https://rumosadv.com.br/artigos/chargeback-inteiro-compra-retirada-duas-lojas/)
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
@@ -67382,6 +67534,52 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/pagbank-estorno-moderninha-venda-no-fechamento/
+Atualizado em: 2026-12-20
+Resumo: Veja qual comprovante procurar na Moderninha Plus ou Smart e como comparar a venda com o relatório de recebimentos do PagBank antes de repetir o estorno.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas com cartão
+
+# Cancelei a venda na Moderninha e ela aparece no fechamento. Qual comprovante procurar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva · OAB/SP 188.004
+
+Publicado em 20 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
+
+Procure o comprovante do estorno daquela venda. Separe também o recibo original e o fechamento em que ela aparece. Antes de devolver o dinheiro outra vez, confira no PagBank qual operação foi desfeita e se o valor entrou no recebimento da loja.
+
+No fim do sábado, o caixa de uma ótica mostra duas vendas de R$ 240. Uma cliente tinha trocado a armação e o atendente desfez a primeira operação antes de passar o cartão de novo. Neste exemplo fictício, localizar uma venda de R$ 240 no relatório ainda deixa uma dúvida. Qual das duas ficou valendo?
+
+## O papel que saiu da máquina é de qual operação?
+
+Leia o cabeçalho e a mensagem final do comprovante. Veja se o documento se refere à venda, ao pedido de cancelamento ou à confirmação do estorno. Anote data, hora, valor, identificação do estabelecimento e os códigos disponíveis. Se houver duas vendas, monte uma linha para cada uma.
+
+- Moderninha Plus. Para venda por cartão ou aproximação, o PagBank descreve a opção de compartilhar o comprovante do estorno por SMS (https://faq.pagbank.com.br/duvida/como-estornar-uma-venda-na-maquina-d190/513). Pergunte ao caixa se essa opção foi usada. A falta da mensagem, sozinha, não esclarece o resultado.
+
+- Moderninha Smart. Para venda por cartão, aproximação ou Pix, abra o PagVendas. Siga por Gerenciar, Relatórios e Histórico de vendas (https://faq.pagbank.com.br/duvida/como-faco-um-estorno-na-maquina-a930/592). Localize a operação sem mandar cancelá-la de novo. A função de reimpressão do comprovante de venda (https://faq.pagbank.com.br/duvida/como-reimprimir-um-comprovante-na-moderninha/7) pode ajudar a recuperar os dados da compra. Confira qual documento foi reimpresso.
+
+Nos dois modelos, a orientação do PagBank limita o estorno pela máquina ao valor total no mesmo dia da venda. Se a devolução era parcial ou foi feita depois, procure o registro no aplicativo ou no site. Confira o modelo e o meio de pagamento antes de concluir que faltou um comprovante.
+
+## A venda aparece no fechamento. A loja recebeu?
+
+Primeiro identifique qual relatório a equipe fechou. Um resumo do caixa e o extrato financeiro respondem a perguntas diferentes. No site do PagBank, entre em Extratos e Relatórios e abra Vendas e Recebimentos (https://faq.pagbank.com.br/duvida/como-consultar-e-exportar-o-relatorio-de-vendas-e-recebimentos/1406).
+
+- Em “O que vendi”, procure a venda PagBank pelo código da transação, pelo NSU ou pelo código de autorização. Prefira a versão detalhada. Salve a consulta com o período e os filtros.
+
+- Compare as datas de “O que vou receber” e “O que recebi”. Esses dois relatórios agrupam valores. Para conferir o depósito, separe as outras operações que entraram no mesmo total.
+
+- No extrato financeiro (https://faq.pagbank.com.br/duvida/o-que-e-o-extrato-financeiro-do-pagbank/371), confira os comprovantes disponíveis, as taxas e os valores bruto e líquido. Guarde a versão consultada no fechamento e anote quando fez a conferência.
+
+Se o cancelamento foi confirmado para a primeira venda e o recebimento confere com a segunda, anexe os registros à conciliação. Preserve o fechamento original para explicar por que aquele lançamento apareceu.
+
+Se há apenas uma baixa no caixa ou se o recebimento ainda inclui as duas vendas, peça ao PagBank que identifique qual transação teve estorno confirmado, em que valor e onde aparece o ajuste. Guarde o protocolo antes de lançar uma correção manual. Se o cliente já contestou uma das compras, inclua essa informação na consulta.
+
+A linha no fechamento, por si só, não revela o que entrou na fatura do comprador. Se precisar de ajuda para identificar a compra, veja como localizar o estorno sem pedir dados completos do cartão por mensagem (https://rumosadv.com.br/artigos/localizar-estorno-whatsapp-sem-numero-cartao/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/pagbank-estorno-recusado-saldo-outro-recebedor/
 Atualizado em: 2026-12-17
 Resumo: Confira a participação dos demais recebedores se a loja tem saldo suficiente.
@@ -67415,6 +67613,8 @@ Guarde a data, o valor e a resposta do PagBank. Se ela não indicar qual condiç
 Enquanto isso, acompanhe o pedido do consumidor. Se ele exerceu validamente o direito de arrependimento numa compra online com cartão, o fornecedor deve comunicar o arrependimento imediatamente à instituição financeira ou à administradora. Também deve confirmar de imediato ao comprador que recebeu a solicitação e providenciar a restituição sem esperar que os parceiros acertem as contas. A tentativa recusada ainda não é prova de reembolso.
 
 ## Continue a leitura
+
+- Como conferir o saldo futuro de cartão quando o ERP da Olist recusa o estorno (https://rumosadv.com.br/artigos/olist-estorno-cartao-saldo-futuro-insuficiente/)
 
 - Faltou saldo do coprodutor na Kiwify. Quem devolve o dinheiro ao aluno? (https://rumosadv.com.br/artigos/kiwify-coproducao-reembolso-7-dias-saldo-insuficiente/)
 - O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parcial? (https://rumosadv.com.br/artigos/pagbank-segundo-estorno-parcial-recusado/)
@@ -68414,6 +68614,52 @@ Antes de movimentar a conta, confira em qual regime o empreendimento foi contrat
 - Lei 4.591/1964, arts. 31-A, §§ 6º, 7º e 8º, II, 31-D, 55 e 58 (https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4591-16-dezembro-1964-368909-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/paypal-protecao-vendedor-chargeback-comprovante-envio/
+Atualizado em: 2026-12-20
+Resumo: Veja quando o canal da reclamação afeta a Proteção ao Vendedor no PayPal Brasil e como conferir o motivo, a prova de entrega e a negativa.
+
+Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
+
+# Enviei o produto e perdi o chargeback. Por que o PayPal negou a Proteção ao Vendedor?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva · OAB/SP 188.004
+
+Publicado em 20 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
+
+Um recibo de postagem pode ser insuficiente mesmo quando a loja fez o envio correto. Se o comprador pagou com cartão e reclamou de produto não recebido diretamente ao emissor, a Proteção ao Vendedor do PayPal Brasil exclui esse caso. Para entender a negativa, procure no aviso o motivo da contestação e se o comprador procurou o PayPal ou o emissor.
+
+Imagine que uma loja vendeu uma mochila e guardou o recibo da transportadora. A encomenda saiu no mesmo dia. Um mês depois, o valor voltou a ser debitado da loja. Neste exemplo fictício, a equipe tem duas perguntas a fazer antes de procurar outro comprovante.
+
+## Quem decidiu a contestação e quem analisou a proteção?
+
+No chargeback, o emissor do cartão decide a contestação. O PayPal pode reunir os documentos da loja para a defesa. Já a cobertura da venda depende dos requisitos do programa do PayPal. O Contrato do Usuário no Brasil (https://www.paypal.com/br/webapps/mpp/ua/useragreement-full?locale.x=pt_BR) trata dessas duas decisões separadamente.
+
+O comprador disse ao banco que a mochila não chegou. A reclamação de não recebimento feita diretamente ao emissor está entre as exclusões dos termos brasileiros da Proteção ao Vendedor (https://www.paypal.com/br/legalhub/paypal/seller-protection). O histórico de alterações (https://www.paypal.com/br/legalhub/paypal/archive-policies-full?locale.x=pt_BR) indica vigência a partir de 20 de fevereiro de 2024. Uma prova da entrega pode ajudar na defesa perante o emissor, mas não retira essa exclusão.
+
+O comprador reclamou da falta de entrega na própria plataforma. Aqui vale procurar a entrega. A postagem mostra quando o pacote saiu. Para esse tipo de reclamação interna, o programa exige prova de entrega, além dos demais requisitos. Peça o registro da transportadora com rastreamento verificável, data de entrega ou indicação de entregue e destino compatível com o endereço em Detalhes da Transação. O endereço no comprovante deve indicar ao menos cidade e estado, cidade e país ou CEP. Se a encomenda foi redirecionada para outro endereço depois do envio, a operação perde a elegibilidade prevista nesses termos.
+
+## E se o titular disser que não fez a compra?
+
+O motivo mudou. Uma reversão por pagamento não autorizado pode ter cobertura. Para a venda física, confira se a transação aparece como elegível ou parcialmente elegível, como o pagamento foi processado e se há prova válida de envio ou de entrega. A cláusula sobre uso não autorizado da conta do comprador menciona expressamente o ambiente hospedado pelo PayPal. O contrato também prevê a possibilidade de proteção no chargeback por pagamento não autorizado no cartão.
+
+Antes de despachar, leia o aviso do PayPal. Se a plataforma orientou a loja a não liberar a mercadoria, o envio em desacordo com essa instrução exclui a cobertura. A regra de dois dias não autoriza o despacho nessa situação.
+
+Nos termos de 26 de janeiro de 2026, em reclamação de transação não autorizada, a prova deve indicar que o produto foi enviado ou fornecido até dois dias depois de o PayPal notificar a loja sobre a disputa ou reversão. O prazo para responder ao pedido de documentos é o indicado no aviso. Se a queixa foi de produto diferente da descrição, há outra exclusão expressa.
+
+Esse exemplo trata de mercadoria física e conta com endereço principal no Brasil. Para serviço remoto, guarde o registro de execução, envio ou acesso. Os termos trazem indicações divergentes sobre a cobertura de intangíveis. Peça ao PayPal a regra aplicável por escrito antes de contar com a proteção.
+
+## O que pedir se o caso já foi encerrado?
+
+Reúna os detalhes da transação, o aviso com o código do motivo, as datas, os anexos enviados e a decisão. Confira no guia de evidências do PayPal (https://www.paypal.com/br/cshelp/article/evid%C3%AAncia-a-fornecer-para-chargebacks-um-guia-para-vendedores-help1103) quais documentos se relacionam com aquela alegação. Se a defesa ainda estiver aberta, respeite o prazo informado.
+
+Se o extrato só mostrar o débito, peça que o PayPal identifique a operação e esclareça se houve análise da proteção, qual requisito faltou e se ainda existe possibilidade de revisão. Evite fazer outra devolução enquanto confere a baixa. Se a negativa divergir dos registros, uma avaliação individual depende dos termos aplicáveis à data da venda e do histórico completo.
+
+Veja também como organizar a prova de entrega conforme o motivo do chargeback (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -84917,7 +85163,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos do
 ---
 
 URL: https://rumosadv.com.br/artigos/tiktok-shop-comissao-apos-reembolso-cliente/
-Atualizado em: 2026-12-19
+Atualizado em: 2026-12-20
 Resumo: Separe a devolução ao cliente do acerto financeiro da comissão.
 
 Artigos (https://rumosadv.com.br/artigos/) · Comissão depois da devolução (https://rumosadv.com.br/artigos/marketplace-comissao-devolucao-kit-taxas/)
@@ -84926,7 +85172,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Comissão depois da devolução (h
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
 
 Abra a demonstração do pedido e procure os ajustes ligados ao mesmo produto. A comissão da venda pode continuar visível no lançamento original, com uma correção em outra data. Pode também haver valores de serviços diferentes misturados no total de taxas.
 
@@ -84945,6 +85191,18 @@ O guia do TikTok Shop orienta entrar em Finanças, abrir Demonstrações e consu
 No detalhamento, procure a comissão do TikTok Shop, as comissões de afiliados, as taxas de serviço e os ajustes de logística. Anote os identificadores da demonstração e do pagamento. Um pedido pode aparecer em mais de uma demonstração.
 
 A data em que o pacote voltou ao estoque ajuda a provar a devolução física. Para conferir o cálculo da comissão, veja quanto foi efetivamente reembolsado ao cliente, quando o reembolso entrou no relatório e que descontos haviam sido aplicados. Se o valor líquido já desconta o reembolso, não o subtraia outra vez.
+
+## E se o comprador devolveu só uma parte?
+
+Confira o nome da cobrança antes de refazer a conta. Na demonstração da loja, a comissão do TikTok Shop e a comissão paga ao criador afiliado têm linhas próprias. Localize o pedido, o produto e o ajuste que veio depois. Confira se o valor do reembolso já entrou na base usada no relatório.
+
+Para conferir a comissão do criador, considere um exemplo fictício sem bônus nem comissão de anúncios. O comprador pagou R$ 100 pelo produto. Na composição da comissão, a plataforma somou de volta os R$ 10 de desconto que ela própria havia financiado. Com uma taxa de 10%, a estimativa inicial era de R$ 11.
+
+Depois de confirmar o recebimento do produto, o comprador obteve um reembolso parcial de R$ 30 no período pós-venda. Pela regra de cálculo da comissão do criador (https://seller-br.tiktok.com/university/essay?knowledge_id=1517752301717265&lang=pt-BR), a base de R$ 110 cai para R$ 80. A comissão passa a R$ 8. A diferença de R$ 3 explica a mudança na receita do afiliado. Para quem cria conteúdo, o lugar de conferir o valor liquidado é a área Receita da Central de Criadores.
+
+Se a loja quer saber quanto voltou ao seu saldo, consulte o detalhamento por pedido em Finanças e Demonstrações (https://seller-br.tiktok.com/university/essay?knowledge_id=22854025807617&lang=pt-BR). Guarde a linha original da cobrança e o ajuste do mesmo produto. Some os valores com os sinais que constam no arquivo. Se o valor exibido já inclui a devolução, não desconte os R$ 30 outra vez.
+
+Antes de pedir um crédito de R$ 3 para a loja, confira se o desconto foi mesmo da comissão do afiliado. Se for comissão da plataforma ou uma taxa de serviço, peça a base, a regra daquela tarifa e a identificação da demonstração que recebeu o ajuste. Um pagamento pode reunir várias demonstrações (https://seller-br.tiktok.com/university/essay?knowledge_id=28418234664705&lang=pt-BR).
 
 ## Que regra a plataforma aplicou?
 

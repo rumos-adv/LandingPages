@@ -97,7 +97,7 @@
       "description": "Confira quem recebeu o valor original, como a plataforma cancelou a cobrança e por que um segundo estorno pode ser recusado.",
       "inLanguage": "pt-BR",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-20",
       "mainEntityOfPage": "https://rumosadv.com.br/artigos/estorno-parcial-pagbank-divisao-pagamento-loja/",
       "url": "https://rumosadv.com.br/artigos/estorno-parcial-pagbank-divisao-pagamento-loja/",
       "image": "https://rumosadv.com.br/assets/img/og-image.jpg",
@@ -112,7 +112,11 @@
       "citation": [
         "https://developer.pagbank.com.br/reference/divisao-de-pagamento",
         "https://developer.pagbank.com.br/reference/cancelamento-de-pedido-com-divisao-de-pagamento",
-        "https://developer.pagbank.com.br/reference/cancelar-pagamento"
+        "https://developer.pagbank.com.br/reference/cancelar-pagamento",
+        "https://docs.pagar.me/reference/split-1",
+        "https://docs.pagar.me/reference/cancelar-cobran%C3%A7a-com-split-1",
+        "https://docs.pagar.me/reference/retornando-receb%C3%ADveis",
+        "https://docs.pagar.me/reference/receb%C3%ADveis"
       ]
     },
     {
@@ -149,7 +153,7 @@
   
 
   <meta property="article:published_time" content="2026-12-17">
-  <meta property="article:modified_time" content="2026-12-17">
+  <meta property="article:modified_time" content="2026-12-20">
   <meta property="article:author" content="Rumos Advocacia">
   <style>    :root {
       --bg: #fbfaf9;
@@ -429,7 +433,7 @@
       <p><small><a href="/artigos/">Artigos</a> · Guia · Estorno parcial e divisão da venda</small></p>
       <h1 id="titulo-artigo">O cliente cancelou um item. Como conferir a divisão do estorno entre os vendedores?</h1>
       <p><small>Rumos Advocacia · Responsável pelo escritório — <a href="/rodrigo-moura-silva/" rel="internal">Dr. Rodrigo Moura Silva</a> · OAB/SP 188.004<br>
-      Publicado em <time datetime="2026-12-17">17 de dezembro de 2026</time>. Atualizado em <time datetime="2026-12-17">17 de dezembro de 2026</time>.</small></p>
+      Publicado em <time datetime="2026-12-17">17 de dezembro de 2026</time>. Atualizado em <time datetime="2026-12-20">20 de dezembro de 2026</time>.</small></p>
     </header>
     <div class="art-cta" role="note" aria-label="Resposta curta">Localize a cobrança e os valores distribuídos a cada recebedor. Confira o que foi capturado no cartão, o que já voltou ao cliente e como a plataforma distribuiu o cancelamento.</div>
 <p class="hero__lead">O comprador devolveu uma peça de um pedido com dois vendedores. Se a primeira devolução foi aceita, guarde a forma como ela foi solicitada. Esse dado pode explicar por que o sistema recusou a tentativa seguinte.</p>
@@ -439,6 +443,17 @@
 <p><strong><a href="/artigos/cancelamento-produto-multivendedor-estorno-inteiro/">O cliente parcelou no marketplace e cancelou só o meu produto. O estorno pode sair inteiro do meu saldo?</a></strong> Relacione a parte cancelada à quantia que saiu do saldo do vendedor.</p>
 <p><strong><a href="/artigos/pagbank-estorno-recusado-saldo-outro-recebedor/">A loja tem saldo e o PagBank recusou o estorno. Pode faltar dinheiro na conta de outro recebedor?</a></strong> Confira a participação dos demais recebedores se a loja tem saldo suficiente.</p>
 <p><strong><a href="/artigos/pagbank-segundo-estorno-parcial-recusado/">O PagBank aceitou a primeira devolução. Por que recusou o segundo estorno parcial?</a></strong> Recupere o formato usado no primeiro cancelamento antes de tentar de novo.</p>
+<h2>No Pagar.me, o estorno parcial saiu da loja errada?</h2>
+<p>Peça à plataforma apenas os trechos da instrução de cancelamento e da resposta que identificam a cobrança, a divisão e os valores. Os registros devem vir sem credenciais, dados de cartão ou dados pessoais de terceiros. Imagine que o cliente tenha devolvido uma mochila de R$ 120 e ficado com o livro de outra loja. Se a livraria viu um desconto, confira quem participou da devolução antes de tentar estornar os R$ 120 outra vez.</p>
+<p>Na API V5 do Pagar.me, confira se o marketplace usa o <a href="https://docs.pagar.me/reference/split-1">split para clientes PSP</a> e se a cobrança foi capturada com essa divisão. Peça a identificação do recebedor da sua loja, o <code>recipient_id</code>. Compare sua participação na divisão da venda com o valor que lhe foi atribuído no cancelamento. A plataforma pode identificar os outros participantes por códigos internos.</p>
+<p>A <a href="https://docs.pagar.me/reference/cancelar-cobran%C3%A7a-com-split-1">regra do cancelamento parcial com split</a> permite distinguir duas situações.</p>
+<ul>
+<li><b>A plataforma enviou outra divisão.</b> Confira quais recebedores e valores ou percentuais constaram na nova instrução. Regras diferentes substituem as originais para esse cancelamento.</li>
+<li><b>A plataforma omitiu a divisão.</b> O Pagar.me aplica automaticamente as regras originais da cobrança. Identifique quem participou da venda, inclusive a própria plataforma.</li>
+</ul>
+<p>Confira o campo <code>amount</code> que informa o valor total a cancelar na cobrança. Se ele for omitido, a documentação prevê o cancelamento pelo valor integral. Os valores dentro de <code>split</code> indicam como a operação se distribui entre os recebedores.</p>
+<p>Para fechar a conta, peça os <a href="https://docs.pagar.me/reference/retornando-receb%C3%ADveis">recebíveis por cobrança e por recebedor</a>. Procure o lançamento <a href="https://docs.pagar.me/reference/receb%C3%ADveis">identificado como refund</a>, separe as taxas e compare o débito de cada loja com a resposta da integração. Se aparecer um chargeback, confira a <a href="/artigos/pagarme-split-chargeback-plataforma/">regra de responsabilidade pela contestação</a>.</p>
+<p>Se o comprador já recebeu os R$ 120 e o desconto da livraria continua sem explicação, peça à plataforma a memória do lançamento e a revisão do repasse conforme o contrato. Devolver os R$ 120 de novo ao cliente não corrige o acerto entre os vendedores.</p>
 <h2>Antes de fazer outro pagamento</h2>
 
 <p><strong><a href="/artigos/vtex-pedido-cancelado-pos-captura-estorno-falhou-conector/">Cancelei o pedido na VTEX e o estorno falhou. Quem devolve o dinheiro?</a></strong> Na VTEX, a tarefa de estorno manual ajuda a distinguir uma recusa de uma solicitação em andamento.</p><p><strong><a href="/artigos/cielo-venda-desfeita-caixa-confirmar-cancelamento/">Desfiz a venda no caixa. Como saber se a Cielo cancelou a cobrança?</a></strong> Localize a carta de cancelamento da Cielo antes de devolver o dinheiro por outro meio.</p>
@@ -446,7 +461,7 @@
 <p><strong><a href="/artigos/shopify-pedido-enviado-parte-captura-cartao/">Enviei só uma parte do pedido na Shopify. O cartão já foi cobrado?</a></strong> Veja quanto foi efetivamente cobrado quando só parte da encomenda saiu.</p>
 <p>Antes de devolver o dinheiro por outro meio, confirme o estado da solicitação anterior. Registre a solução com o consumidor e guarde o comprovante de cada ajuste entre os recebedores.</p>
 <h2>Leia também</h2><ul><li><a href="/artigos/marketplace-reembolso-integral-venda-parcelada/">O cliente parcelou e o reembolso saiu de uma vez. O que a loja ainda tem a receber?</a></li><li><a href="/artigos/chargeback-compra-duas-lojas-divisao-pagbank/">Uma compra, duas lojas e um chargeback. Como conferir de quem saiu o dinheiro?</a></li><li><a href="/artigos/venda-whatsapp-contrato-desistencia-estorno/">Vendi pelo WhatsApp. Como entregar o contrato e resolver uma desistência?</a></li></ul>
-<h2>Fontes para consulta</h2><ul><li><a href="https://developer.pagbank.com.br/reference/divisao-de-pagamento">PagBank, divisão do pagamento</a></li><li><a href="https://developer.pagbank.com.br/reference/cancelamento-de-pedido-com-divisao-de-pagamento">PagBank, cancelamento total e parcial com divisão</a></li><li><a href="https://developer.pagbank.com.br/reference/cancelar-pagamento">PagBank, cancelamento de uma cobrança</a></li></ul>
+<h2>Fontes para consulta</h2><ul><li><a href="https://developer.pagbank.com.br/reference/divisao-de-pagamento">PagBank, divisão do pagamento</a></li><li><a href="https://developer.pagbank.com.br/reference/cancelamento-de-pedido-com-divisao-de-pagamento">PagBank, cancelamento total e parcial com divisão</a></li><li><a href="https://developer.pagbank.com.br/reference/cancelar-pagamento">PagBank, cancelamento de uma cobrança</a></li><li><a href="https://docs.pagar.me/reference/cancelar-cobran%C3%A7a-com-split-1">Pagar.me, cancelamento de cobrança com split na API V5</a></li></ul>
 <p><em>Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.</em></p>
   </article>
 </main>
