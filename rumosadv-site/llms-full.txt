@@ -14111,6 +14111,7 @@ No primeiro contato com o escritório (https://rumosadv.com.br/contato/), indiqu
 
 ## Guias relacionados
 
+- O que conferir se o contrato mudar a garantia ou a multa da proposta aprovada pela assembleia (https://rumosadv.com.br/artigos/contrato-diferente-proposta-aprovada-assembleia-sindico/)
 - Quando o síndico pode autorizar um conserto urgente do elevador? (https://rumosadv.com.br/artigos/sindico-conserto-urgente-elevador-assembleia-campinas/)
 - Uma loja térrea deve participar do rateio do elevador? (https://rumosadv.com.br/artigos/loja-terrea-entrada-independente-rateio-condominio-elevador/)
 - A reforma do prédio vai fechar uma loja. Como fica o aluguel? (https://rumosadv.com.br/artigos/obra-condominio-fechar-sala-comercial-abatimento-aluguel/)
@@ -16676,6 +16677,8 @@ No exemplo, um pedido que se limitasse a liberar o saldo ainda deixaria a empres
 
 ## Guias relacionados
 
+- Como confirmar quem vai pagar a próxima folha após o aviso de encerramento da conta PJ (https://rumosadv.com.br/artigos/banco-encerrar-conta-pj-folha-conta-salario/)
+
 - A conta PJ foi bloqueada. Os pagamentos agendados aos fornecedores ainda podem sair? (https://rumosadv.com.br/artigos/conta-pj-bloqueada-pagamentos-agendados-fornecedores/)
 
 - Conta da empresa bloqueada pelo SISBAJUD: o que mudou em 2026 e o que fazer nos primeiros 5 dias (https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/)
@@ -16963,6 +16966,62 @@ Entregue a contestação com o lançamento identificado, a averbação e a demon
 - Código Civil, arts. 47 e 49-A (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/banco-encerrar-conta-pj-folha-conta-salario/
+Atualizado em: 2026-12-19
+Resumo: Confira quem vai processar a próxima folha, se a remessa já foi aceita e o que muda para a conta-salário antes de reenviar o arquivo.
+
+Artigos (https://rumosadv.com.br/artigos/) · Conta PJ e folha de pagamento
+
+# O banco avisou que vai encerrar a conta PJ que paga a folha. O que acontece com os salários?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Confirme por escrito qual banco vai processar a próxima folha e até quando ele aceita a remessa e as autorizações. O aviso de encerramento da conta da empresa, sozinho, não informa se o serviço de folha vai terminar nem se houve exclusão de algum beneficiário. Se o arquivo já foi enviado, confira cada pagamento antes de reenviar.
+
+Uma oficina de Campinas com oito funcionários recebe o aviso no dia 2. O pagamento está programado para o quinto dia útil. Neste exemplo fictício, o banco já recebeu o arquivo, mas a segunda assinatura ainda está pendente. O financeiro precisa saber se ainda conseguirá autorizar o lote e em que conta deverá deixar o dinheiro.
+
+## O que perguntar ao banco hoje
+
+Separe o aviso, o contrato da conta de depósitos da empresa e o contrato do serviço de pagamento de salários. Informe o identificador da remessa e faça quatro perguntas.
+
+- O serviço de folha continua ativo? Qual é a última data e o horário para enviar, autorizar e deixar os recursos disponíveis?
+
+- O banco aceitou a remessa ou apenas recebeu o arquivo? Há assinatura pendente ou pagamento rejeitado?
+
+- Qual conta será debitada e quando a empresa terá o arquivo de retorno com o resultado por funcionário?
+
+- Se o serviço terminar, como consultar os comprovantes e os retornos depois do encerramento da conta?
+
+Peça o retorno antes de repetir o envio. Se seis pagamentos foram confirmados e dois recusados, confira o motivo das duas recusas. Reenviar os oito pode duplicar seis salários. Se o banco ainda não informou o resultado, peça uma posição urgente e confirme o cancelamento de qualquer ordem que pretenda substituir. Se o acesso já foi bloqueado, veja como conferir a folha enviada antes do bloqueio (https://rumosadv.com.br/artigos/banco-bloqueou-conta-pj-folha-pagamento-72-horas/).
+
+## O banco pode encerrar a conta-corrente?
+
+No Tema 1.119 (https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=1119&cod_tema_inicial=1119&novaConsulta=true&tipo_pesquisa=T), o STJ decidiu que a vedação do art. 39, IX, do Código de Defesa do Consumidor não se aplica ao encerramento unilateral da conta-corrente por iniciativa da instituição financeira. A ementa do REsp 1.941.347/SP, item 7 (https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=23%2F09%2F2026&num_registro=202100271850) ressalva a notificação prévia e as demais obrigações contratuais. O julgamento não decidiu quem deve processar a próxima folha.
+
+A Resolução CMN 4.753/2019, arts. 5º e 6º (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50847/Res_4753_v6_L.pdf) prevê a comunicação da intenção de encerrar a conta de depósitos. A exigência de informar os motivos no art. 5º, I, está ligada às hipóteses do art. 6º ou a outra previsão legal ou regulamentar.
+
+Os 30 dias corridos são o limite para as providências de encerramento, contado da comunicação. Não há ali garantia de aviso mínimo de 30 dias ou de que a empresa poderá movimentar a conta por todo esse período. Confira quais serviços permanecem ativos, como cumprir compromissos pendentes e a comunicação da data de encerramento ou do impedimento. Indique o destino do saldo que restar.
+
+## E as contas-salário dos trabalhadores?
+
+A conta de depósitos da oficina é da empresa. A conta-salário é individual. A Resolução CMN 5.058/2022, arts. 2º, 6º e 11 (https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5058&tipo=Resolu%C3%A7%C3%A3o+CMN) trata do contrato pelo qual o banco presta o serviço ao empregador. Ele deve prever os procedimentos de pagamento e a responsabilidade de informar eventual exclusão do beneficiário assim que for feito o último pagamento relativo à condição anterior.
+
+A partir dessa comunicação de exclusão, a conta-salário até então usada não pode receber novos créditos. Antes de comunicar uma exclusão, verifique se ela de fato se aplica e se o último pagamento correspondente foi efetuado. A exclusão do cadastro bancário da folha é diferente de uma demissão.
+
+## Se houver mudança de prestador
+
+Combine a data de corte com os dois bancos, identifique a última folha do antigo prestador e a primeira do novo. Confirme os cadastros, a abertura das contas necessárias, os responsáveis pelas assinaturas e o aceite do arquivo com antecedência. Guarde os protocolos e os comprovantes em local de acesso restrito.
+
+A portabilidade salarial é solicitada pelo beneficiário. Ela direciona o crédito para outra conta e não transfere o contrato de folha da empresa. Oriente cada funcionário a conferir o procedimento com o banco que passará a fazer o pagamento.
+
+Se houver outros compromissos vinculados à conta, veja também como conferir as parcelas em débito automático quando a conta PJ é encerrada (https://rumosadv.com.br/artigos/conta-pj-encerrada-parcela-debito-automatico/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -27751,6 +27810,58 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/condomino-pediu-imagens-cameras-outra-pessoa-sindico/
+Atualizado em: 2026-12-19
+Resumo: Veja como preservar a gravação da garagem, separar o acesso do próprio morador da identificação de terceiros e decidir o que mostrar ou entregar.
+
+Artigos (https://rumosadv.com.br/artigos/) · Imagens do condomínio
+
+# Um condômino pediu as imagens de quem danificou o carro dele. O síndico entrega o vídeo?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Peça hoje a preservação do trecho da gravação. Antes de mostrar ou entregar o vídeo, separe duas perguntas. O morador quer ver as próprias imagens ou identificar outra pessoa? O direito de acesso aos dados dele não autoriza, por si só, entregar as imagens de quem passou pela garagem.
+
+Num prédio de Campinas, um morador encontra a porta do carro amassada na terça de manhã. Ele pede o vídeo da noite anterior e diz que vai levar o assunto à assembleia de sábado. Neste exemplo fictício, o gravador apaga as imagens depois de sete dias.
+
+## O que preservar antes de responder
+
+Confirme a identidade de quem fez o pedido e pergunte a hora em que estacionou, quando percebeu o dano e qual era a vaga. Se o horário estiver incerto, confira também a diferença entre o relógio da câmera e o horário real.
+
+Identifique quem decide a finalidade e a forma de uso dessas imagens pelo condomínio. Peça à empresa de monitoramento que confirme por escrito qual câmera e intervalo foram preservados. Restrinja o acesso ao original, registre o motivo da guarda e marque uma data para reavaliar por quanto tempo o trecho ainda será necessário.
+
+## Um pedido pode ter duas respostas
+
+Se o condômino aparece estacionando, há dados dele na gravação. Os arts. 18 e 19 da Lei Geral de Proteção de Dados (LGPD) (https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) tratam do acesso do titular aos próprios dados. Responda a essa parte do pedido mesmo que ainda seja preciso avaliar a divulgação das imagens de terceiros. O prazo da declaração completa ao titular não é um prazo para entregar o vídeo de outra pessoa.
+
+Se o morador quer identificar quem passou perto do carro depois que ele saiu, pergunte para que precisa da imagem e quais informações bastam. A presença de uma pessoa perto da vaga, sozinha, não prova que ela amassou a porta.
+
+Preservar, exibir e fornecer uma cópia são decisões distintas. Para cada uma, registre a finalidade, a base legal, a necessidade e os cuidados adotados. Se a justificativa for o legítimo interesse do condomínio ou de terceiro, avalie as expectativas de quem foi filmado, o impacto sobre essas pessoas e as medidas para reduzir a exposição. Se prevalecerem os direitos e as liberdades que exigem proteção, essa hipótese não serve.
+
+O art. 7º, VI, da LGPD trata do exercício regular de direitos em processo judicial, administrativo ou arbitral. A intenção de descobrir um nome para discutir o assunto na assembleia não basta para invocar essa hipótese.
+
+## Mostrar na administração ou entregar uma cópia?
+
+- Se ainda faltar justificativa para a exibição, informe o que foi preservado e o que falta esclarecer, sem revelar a identidade de terceiros.
+
+- Se a consulta for justificada e suficiente, avalie mostrar apenas o intervalo necessário, em ambiente reservado. Registre quem assistiu e quando.
+
+- Se houver fundamento e necessidade de cópia, avalie cortar o trecho e ocultar rostos, placas e outras informações alheias ao dano. Registre o destinatário e use um canal seguro.
+
+O guia da ANPD sobre legítimo interesse (https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_legitimo_interesse.pdf/@@display-file/file) recomenda controle rigoroso do acesso a vídeos no exemplo de um shopping. O exemplo trata do monitoramento. A entrega ao morador precisa de avaliação própria. Se houver crianças ou adolescentes, considere o melhor interesse deles. Se houver uso de biometria para identificação, examine as hipóteses do art. 11 para dados sensíveis. O legítimo interesse não se aplica a esses dados.
+
+## E a assembleia de sábado?
+
+O síndico pode levar à reunião uma proposta de regras gerais para pedidos de imagens, sem projetar a gravação nem enviá-la ao grupo de mensagens. No exemplo, vale informar ao morador, antes da reunião, quais providências foram tomadas e como receberá a resposta individual.
+
+Se a solicitação vier de quem foi filmado, veja como responder ao pedido de acesso do visitante (https://rumosadv.com.br/artigos/visitante-pediu-imagens-portaria-prazo-resposta/). Se também houver um pedido da seguradora, confira como delimitar as câmeras e os horários pertinentes (https://rumosadv.com.br/artigos/seguradora-dia-inteiro-todas-cameras-condominio/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/confissao-de-divida-b2b-garantias-parcelamento-cliente/
 Atualizado em: 2026-12-07
 Resumo: Cliente PJ pediu para parcelar dívida vencida? Veja como redigir um instrumento de confissão de dívida com força executiva (CPC art. 784), vencimento antecipado e garantias.
@@ -30466,6 +30577,62 @@ Conteúdo informativo. A definição do procedimento depende dos documentos e da
 - STJ sobre quitação integral e adjudicação compulsória (https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/16072025-Teoria-do-adimplemento-substancial-nao-respalda-adjudicacao-compulsoria--decide-Terceira-Turma.aspx), REsp 2.207.433/SP.
 
 - STJ sobre compromisso não registrado e justo título (https://www.stj.jus.br/websecstj/cgi/revista/REJ.cgi/ITA?dt=20210312&formato=HTML&nreg=201402799534&salvar=false&seq=2030013&tipo=0), REsp 1.584.447/MS.
+
+---
+
+URL: https://rumosadv.com.br/artigos/contrato-diferente-proposta-aprovada-assembleia-sindico/
+Atualizado em: 2026-12-19
+Resumo: O preço ficou igual, mas a minuta mudou a garantia, a entrada ou a multa. Compare as versões e confira o que o síndico foi autorizado a negociar.
+
+Artigos (https://rumosadv.com.br/artigos/) · Contratos do condomínio
+
+# O contrato que chegou para assinar não é igual à proposta aprovada na assembleia. O síndico pode assinar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Antes de assinar, compare a minuta com a versão que a assembleia aprovou e confira se a ata e a convenção dão ao síndico margem para negociar as diferenças. Se a mudança ultrapassar essa autorização, peça a correção do contrato ou leve o ponto de volta à assembleia. O preço igual pode esconder uma obrigação nova.
+
+Em um exemplo fictício de Campinas, a assembleia aprovou “a proposta anexa da empresa X para a pintura da fachada, por R$ 140 mil”. O contrato chegou com os mesmos R$ 140 mil. Na véspera da assinatura, o conselho reparou que a minuta exigia uma entrada antes mesmo de a equipe montar o andaime.
+
+## Qual versão foi votada?
+
+Localize a data e o número da proposta, os anexos do edital e a redação da deliberação. Se o fornecedor enviou uma segunda versão depois da reunião, guarde os dois arquivos com as mensagens que mostram quando cada um chegou.
+
+Pelo Código Civil, arts. 1.334, III, e 1.348, II e IV (https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html), o síndico representa o condomínio e deve cumprir a convenção e as deliberações da assembleia. A convenção define a competência, a convocação e o quórum. Leia a frase que foi votada.
+
+- “Aprovar a proposta anexa.” Confira as condições dessa versão, além do valor.
+
+- “Contratar até R$ 140 mil, delegando a negociação ao síndico.” Verifique quais condições ele pode negociar e os limites da convenção.
+
+- “Aprovar a obra.” Veja se houve decisão sobre o fornecedor, o pagamento e as demais condições da contratação.
+
+## O que muda no contrato de R$ 140 mil?
+
+Comparação das condições no exemplo fictício
+Item Votado Minuta Efeito
+Garantia 5 anos 1 ano 4 anos a menos
+Entrada Sem sinal 40% Antecipar R$ 56 mil
+Multa Sem multa 20% Pagar R$ 28 mil
+
+Na proposta, o condomínio pagaria após cada medição. Pela minuta, precisaria adiantar R$ 56 mil e, em caso de desistência, a multa seria de R$ 28 mil. Ambos os percentuais incidem sobre o preço total da obra. A redução da garantia escrita também merece negociação, sem presumir que ela elimine garantias previstas em lei. Confira ainda o escopo, o reajuste, as retenções e as condições de aplicação da multa.
+
+## Alguém já aceitou a proposta em nome do condomínio?
+
+Separe a autorização interna do que foi comunicado ao fornecedor. Confira a validade da proposta, quem enviou o aceite, se houve ressalvas e se alguém autorizou o início do serviço. Os arts. 427 a 431 do Código Civil tratam da formação do contrato. Uma aceitação com modificações, por exemplo, vale como nova proposta.
+
+Se já houve aceite ou execução, apure o que foi assumido antes de recusar a contratação ou pedir que o fornecedor pare. A divergência entre os documentos, por si só, não permite concluir que tudo é nulo.
+
+## Como levar a diferença à assembleia
+
+Se for preciso deliberar de novo, convoque todos os condôminos, identifique as cláusulas que mudaram e, por cautela, distribua a minuta completa e a comparação. Veja como definir a pauta da obra e do custeio (https://rumosadv.com.br/artigos/assembleia-condominio-assuntos-gerais-obra-taxa-extra-campinas/). Na assembleia eletrônica, o art. 1.354-A, § 6º, incluído pela Lei 14.309/2022 (https://www2.camara.leg.br/legin/fed/lei/2022/lei-14309-8-marco-2022-792345-publicacaooriginal-164722-pl.html), permite disponibilizar os documentos da ordem do dia em meio físico ou eletrônico.
+
+Reparos necessários têm regra própria. Se forem urgentes e a despesa for excessiva, determinada a realização do reparo, a assembleia deve ser convocada imediatamente para tomar ciência. Se a despesa for excessiva e não houver urgência, o art. 1.341, §§ 1º a 3º, exige autorização prévia de assembleia especialmente convocada. A urgência de um reparo não autoriza automaticamente as demais cláusulas da contratação.
+
+Guarde edital, anexos, ata, propostas e a versão final que será assinada. Se a dúvida estiver no resultado da votação, confira como verificar a convocação, os votos e a ata (https://rumosadv.com.br/artigos/assembleia-condominio-convocacao-votos-ata/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -48377,6 +48544,7 @@ Se o produto for um limite que continua disponível depois de zerado o saldo, ex
 
 ## Continue a leitura
 
+- Como trocar o banco que recebe as vendas do cartão enquanto o empréstimo está em vigor (https://rumosadv.com.br/artigos/trocar-banco-vendas-cartao-emprestimo-garantia/)
 - Paguei o capital de giro e o banco não manda a quitação. Como provo que as vendas já deveriam estar livres? (https://rumosadv.com.br/artigos/capital-giro-quitado-banco-sem-carta-liberar-vendas/)
 - O banco quer as vendas do Natal em garantia. A loja consegue deixar uma das maquininhas livre? (https://rumosadv.com.br/artigos/garantia-natal-deixar-maquininha-livre/)
 - Já paguei parte do capital de giro. Por que a maquininha ainda mostra a garantia inteira? (https://rumosadv.com.br/artigos/maquininha-garantia-excesso-recebiveis-apos-amortizacao/)
@@ -86585,6 +86753,56 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/trocar-banco-vendas-cartao-emprestimo-garantia/
+Atualizado em: 2026-12-19
+Resumo: Antes de mudar a conta da maquininha, veja quais vendas garantem o empréstimo, como definir a data da troca e onde conferir o primeiro pagamento.
+
+Artigos (https://rumosadv.com.br/artigos/) · Recebíveis de cartão
+
+# Quero trocar o banco onde caem as vendas do cartão, mas elas estão em garantia de um empréstimo. O que conferir antes?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Antes de alterar a conta de recebimento, confira quais vendas garantem o empréstimo, onde elas devem ser pagas e como o dinheiro é liberado. Peça ao credor e à empresa da maquininha que confirmem por escrito quais valores podem mudar de destino, a partir de qual data e se o contrato exige anuência ou aditivo.
+
+Uma loja de Campinas tem um empréstimo de capital de giro com garantia nas vendas do cartão. Faltam dez parcelas e outro banco oferece uma tarifa menor. O dono quer receber tudo na nova conta a partir do dia 1º. Neste exemplo fictício, a primeira dúvida é o que vai acontecer com as vendas de setembro que só serão pagas em outubro.
+
+## Quais vendas estão vinculadas?
+
+Abra o contrato de crédito e separe o número da operação. Para o crédito garantido por recebíveis de cartão abrangido pela Resolução CMN 4.734/2019 (https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50795/Res_4734_v6_P.pdf), procure quatro informações no art. 4º, II, III, IV e VI.
+
+- Quais vendas já realizadas e futuras entram na garantia e qual valor dos recebíveis já constituídos pode ficar permanentemente vinculado durante o empréstimo.
+
+- A autorização solicitada à loja para enviar informações do contrato ao sistema de registro.
+
+- Qual instituição financeira ou de pagamento foi indicada para a liquidação, ou seja, o pagamento dos recebíveis.
+
+- Em que condições o dinheiro que veio das vendas em garantia será liberado.
+
+Quando couber, confira também a divisão entre credenciadoras e subcredenciadoras prevista no art. 4º, § 1º. Os recebíveis são registrados e a instituição fornece as informações contratuais pertinentes. Mudar a conta no painel da maquininha, por si só, não altera a garantia acertada com o credor.
+
+## Como escolher a data da troca
+
+Peça a posição da agenda, que mostra os valores a receber por dia. O art. 7º exige que a instituição financeira autorizada a visualizar os recebíveis informe, para os já constituídos, quanto será liquidado a cada dia, separando valores bloqueados por negociação ou garantia dos livres para negociação.
+
+Um valor livre para negociação ainda pode ter vencimento futuro. Na loja do exemplo, o dono precisa saber se a mudança alcança as vendas feitas a partir de 1º de outubro ou também os pagamentos previstos para outubro de vendas feitas em setembro.
+
+Quero alterar a conta de recebimento no dia 1º. Quais vendas continuam vinculadas ao contrato? Onde será pago o que já consta da agenda? A troca exige aditivo ou concordância do credor? Em que data o novo banco começa a receber os valores livres?
+
+Guarde as respostas e a agenda anterior. Depois da primeira liquidação prevista, compare a data, o valor e a conta de destino com o extrato dos dois bancos. Se houver diferença, indique ao suporte uma venda específica, a previsão da agenda e o lançamento que encontrou.
+
+## E se a loja também trocar de maquininha?
+
+Trocar a conta muda o destino solicitado para o pagamento. Trocar de credenciadora muda quem processa as vendas e exige conferir se as novas transações entram na garantia. Cancelar uma antecipação é outra providência, ligada ao acordo para receber antes do vencimento. Confira os três pedidos em separado.
+
+Se dois credores aparecerem na agenda, veja como identificar qual contrato alcançou cada venda (https://rumosadv.com.br/artigos/dois-bancos-agenda-recebiveis-qual-contrato-recebeu-vendas/). Se estiver renegociando o empréstimo, confira como combinar a liberação dos recebíveis no fim da operação (https://rumosadv.com.br/artigos/garantia-cartao-combinar-liberacao-emprestimo/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/trocar-boletos-apos-antecipacao-conta-vinculada/
 Atualizado em: 2026-12-17
 Resumo: Confirme a titularidade de cada parcela antes de enviar novas instruções.
@@ -89246,6 +89464,7 @@ Respeite a escolha do titular entre meio eletrônico seguro e forma impressa par
 
 ## Continue a leitura
 
+- Como avaliar o pedido de um morador que quer identificar outra pessoa nas câmeras da garagem (https://rumosadv.com.br/artigos/condomino-pediu-imagens-cameras-outra-pessoa-sindico/)
 - A seguradora pediu a gravação integral. O condomínio precisa entregar o dia inteiro de todas as câmeras? (https://rumosadv.com.br/artigos/seguradora-dia-inteiro-todas-cameras-condominio/)
 - A empresa vai levar o gravador alugado. O condomínio pode guardar o vídeo em que aparece um funcionário? (https://rumosadv.com.br/artigos/funcionario-video-devolucao-gravador/)
 - O cliente pediu para apagar tudo da loja. E o CPF na nota fiscal? (https://rumosadv.com.br/artigos/lgpd-excluir-cadastro-cliente-cpf-nota-fiscal/)
