@@ -255,7 +255,7 @@
   <url><loc>https://rumosadv.com.br/artigos/chargeback-comprovante-entrega-perdido-migracao/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/vendas-contestadas-custo-reativacao-loja-agencia/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/nuvemshop-reativar-loja-exportar-vendas-custo/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rumosadv.com.br/artigos/pedido-pago-nota-ausente-duplicada-erp-sp/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rumosadv.com.br/artigos/pedido-pago-nota-ausente-duplicada-erp-sp/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/pedido-pago-nfe-sumiu-erp-consulta-sefaz/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/duas-nfe-mesma-venda-cancelamento-sp/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rumosadv.com.br/artigos/shopee-pedido-pago-sem-nota-olist-envio/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -1652,11 +1652,11 @@
   <url><loc>https://rumosadv.com.br/artigos/airbnb-repasse-retido-conta-bancaria-dados-fiscais/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/mercado-pago-aprovado-reembolso-parcial/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/woocommerce-status-reembolsado-nao-estorna-gateway/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-pedido-cancelado-estorno/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-pedido-cancelado-estorno/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/olist-conta-digital-chargeback-engano-prazo-defesa/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-garantia-chargeback/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/shopify-brasil-chargeback-provedor-terceirizado-defesa/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://rumosadv.com.br/artigos/woocommerce-cliente-pagou-gateway-pedido-cancelado-sozinho/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/woocommerce-cliente-pagou-gateway-pedido-cancelado-sozinho/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/magalu-cancelamentos-acima-5-desbloqueio-recebiveis/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/magalu-repasse-vendas-mesma-data/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/shopee-frete-kits-iguais/</loc><lastmod>2026-12-18</lastmod></url>
@@ -1680,7 +1680,7 @@
   <url><loc>https://rumosadv.com.br/artigos/yampi-pay-estorno-pix-tarifa-nao-revertida/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/wake-commerce-status-6-estornado-quando-falha-adquirente/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/pagarme-estorno-pix-90-dias-cartao-parcial-api-v5/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://rumosadv.com.br/artigos/infinitepay-repasse-retido-analise-contestacao-vendas-futuras/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/infinitepay-repasse-retido-analise-contestacao-vendas-futuras/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/picpay-empresas-debito-preventivo-agenda-chargeback-vs-med/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/google-avaliacoes-falsas-extorsao-empresa/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/avaliacoes-falsas-concorrente-concorrencia-desleal/</loc><lastmod>2026-12-18</lastmod></url>
@@ -1691,6 +1691,10 @@
   <url><loc>https://rumosadv.com.br/artigos/kiwify-reembolso-alerta-chargeback-reserva-saldo/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/kiwify-coproducao-reembolso-7-dias-saldo-insuficiente/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/eduzz-chargeback-desconto-saldo-coprodutor-vendas-futuras/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/loja-integrada-ultima-unidade-vendida-duas-vezes-estoque/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/yampi-pagamento-capturado-pedido-nao-aparece-loja/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/olist-tiny-marketplace-cancelou-pedido-expedicao/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://rumosadv.com.br/artigos/infinitepay-link-pago-depois-cancelamento-pedido/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/condomino-pediu-imagens-cameras-outra-pessoa-sindico/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/contrato-diferente-proposta-aprovada-assembleia-sindico/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://rumosadv.com.br/artigos/trocar-banco-vendas-cartao-emprestimo-garantia/</loc><lastmod>2026-12-19</lastmod></url>

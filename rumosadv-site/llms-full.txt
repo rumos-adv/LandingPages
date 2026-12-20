@@ -53038,8 +53038,50 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 ---
 
+URL: https://rumosadv.com.br/artigos/infinitepay-link-pago-depois-cancelamento-pedido/
+Atualizado em: 2026-12-19
+Resumo: Confira qual link da InfinitePay foi pago, se houve pedido substituto e qual caixa saiu da loja antes de liberar outra entrega ou devolver o valor.
+
+Artigos (https://rumosadv.com.br/artigos/) · Vendas por link
+
+# O cliente pagou o link da InfinitePay depois que a loja cancelou o pedido. O que enviar?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Segure a expedição dos pedidos relacionados até conferir o pagamento. Na InfinitePay, o Link de Pagamento pode continuar ativo depois que a loja cancela o pedido no próprio sistema. Confira se houve uma aprovação, se o cliente fez outra compra e se algum pacote já saiu.
+
+Uma papelaria reservou uma mochila de R$ 180 na segunda-feira. O cliente desistiu e a loja cancelou a reserva. Na terça, ele pediu a mesma mochila em outra cor e recebeu um novo link. À tarde, chegou o aviso de pagamento do primeiro link. Neste exemplo fictício, enviar os dois pedidos ou cancelar o único pagamento certo seriam erros diferentes.
+
+## Qual link foi pago?
+
+Abra o aplicativo e entre em Vender, Link de Pagamento e Histórico. A InfinitePay informa que o link não expira e fica ativo até ser excluído (https://ajuda.infinitepay.io/pt-BR/articles/4616168-como-fazer-uma-venda-com-o-link-de-pagamento). No histórico, confira o pagamento de cada link. Uma tentativa pode aparecer como aprovada, cancelada ou negada.
+
+Coloque os dois pedidos lado a lado. Anote número, produto, cor, valor, descrição do link, se houver, e horário de envio. Confira em Suas vendas (https://ajuda.infinitepay.io/pt-BR/articles/6545817-como-acompanhar-suas-vendas-pelo-app-infinitepay) o identificador da transação aprovada. Se os valores forem iguais, peça ao suporte a confirmação de qual link recebeu o pagamento antes de liberar a mercadoria.
+
+Guarde os registros e confira se aquele link ainda deve receber pagamentos. A orientação da InfinitePay para encerrar a cobrança pelo link (https://ajuda.infinitepay.io/pt-BR/articles/4616150-como-usar-o-link-de-pagamento) é excluí-lo pelo histórico. Antes de fazer isso, verifique se a equipe também o usa para outras cobranças. Excluir o link não serve como comprovante de estorno de uma venda já aprovada.
+
+## A mochila nova também foi paga?
+
+- Só o primeiro pagamento foi aprovado. Confirme com o cliente se ele ainda quer a compra e qual item combinou receber. Se houver acordo para aproveitar o valor na nova venda, registre a decisão, acerte o vínculo com o financeiro e o responsável fiscal e libere apenas a expedição correspondente.
+
+- Os dois pagamentos foram aprovados. Confira se houve uma compra ou duas. Se foi uma compra só, identifique a transação em duplicidade e verifique se já existe pedido de devolução ou contestação antes de devolver o valor.
+
+- Uma caixa já saiu. Guarde o rastreio e o comprovante de coleta. Confirme qual cor foi enviada e combine com o comprador a solução antes de gerar outra etiqueta.
+
+## Se o pagamento precisa ser devolvido
+
+Registre qual pedido foi cancelado e qual transação continua válida. No cartão, confira as condições da InfinitePay para cancelar a venda (https://ajuda.infinitepay.io/pt-BR/articles/6097686-como-funciona-o-cancelamento-de-vendas), inclusive saldo, prazo da bandeira e existência de contestação. Se houver algum impedimento no aplicativo, peça orientação ao provedor e informe ao comprador como a loja fará a devolução devida. Guarde o comprovante e confira o lançamento.
+
+Se o pagamento estiver aprovado, mas faltar dinheiro no repasse, veja como localizar o crédito e distinguir desconto de contestação na InfinitePay (https://rumosadv.com.br/artigos/infinitepay-repasse-retido-analise-contestacao-vendas-futuras/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
 URL: https://rumosadv.com.br/artigos/infinitepay-repasse-retido-analise-contestacao-vendas-futuras/
-Atualizado em: 2026-12-18
+Atualizado em: 2026-12-19
 Resumo: Aprenda a distinguir uma retenção para análise de uma venda contestada na InfinitePay e a reunir as provas da entrega e da montagem.
 
 Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
@@ -53048,11 +53090,19 @@ Artigos (https://rumosadv.com.br/artigos/) · Pagamentos
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+Publicado em 18 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 A aprovação do cartão não identifica o motivo da retenção. Procure a venda em Contestações no aplicativo da InfinitePay. Se não houver disputa identificada, peça a razão da análise, os valores atingidos e o que falta apresentar.
 
 Uma loja de móveis vende um armário planejado por R$ 9.500. O cartão passa, o cliente assina o pedido e a fábrica começa a cortar as peças. Na data prevista para o repasse, o dinheiro não entra. O recibo da maquininha prova a aprovação. Para entender a falta dos R$ 9.500, o financeiro precisa de outro registro.
+
+## O cliente tem o comprovante. Onde foi parar o crédito?
+
+Imagine que o cliente envie a foto do recibo e a equipe procure R$ 9.500 no extrato de hoje. A venda pode estar na lista do dia da compra, com recebimento em outra data e valor líquido diferente. Antes de concluir que houve retenção, compare data, hora, valor e estabelecimento no comprovante (https://ajuda.infinitepay.io/pt-BR/articles/5430997-como-nao-cair-no-golpe-do-comprovante-de-compra-falso).
+
+No aplicativo da InfinitePay (https://ajuda.infinitepay.io/pt-BR/articles/6545817-como-acompanhar-suas-vendas-pelo-app-infinitepay), entre em Vendas. Comece pela data da compra em “Últimas vendas”. Abra a transação, anote o ID e confira a situação e o parcelamento. Se a loja usa várias máquinas, a consulta pelo navegador (https://ajuda.infinitepay.io/pt-BR/articles/6873531-como-acompanhar-suas-vendas-pelo-navegador) permite filtrar pelo número de série e pelo plano de recebimento.
+
+Se a venda não aparecer, confirme em qual conta a maquininha estava cadastrada e peça ao suporte que localize a operação com os dados do recibo. Se aparecer aprovada, confira o plano de recebimento (https://ajuda.infinitepay.io/pt-BR/articles/4242607-quando-os-pagamentos-das-vendas-sao-feitos) aplicado àquela venda. Compare o líquido previsto com “Recebendo hoje” na data esperada e veja em “Depósitos do dia” se houve descontos. Guarde o relatório e o extrato do mesmo período.
 
 ## Há uma contestação vinculada à venda?
 
@@ -53068,6 +53118,7 @@ Em caso de disputa, abra a venda, escolha “Recorrer”, explique os fatos e an
 
 ## Continue a leitura
 
+- Como evitar duas entregas se o cliente pagou o link da InfinitePay depois do cancelamento (https://rumosadv.com.br/artigos/infinitepay-link-pago-depois-cancelamento-pedido/)
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
 
 ## Fontes para consulta
@@ -58691,7 +58742,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos do
 ---
 
 URL: https://rumosadv.com.br/artigos/loja-integrada-pagali-v2-pedido-cancelado-estorno/
-Atualizado em: 2026-12-18
+Atualizado em: 2026-12-19
 Resumo: Veja onde devolver o pagamento no Pagali V2, como conferir uma solicitação pendente e por que a garantia pode recusar um desacordo comercial.
 
 Artigos (https://rumosadv.com.br/artigos/) · Pagamentos e estornos
@@ -58700,11 +58751,21 @@ Artigos (https://rumosadv.com.br/artigos/) · Pagamentos e estornos
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+Publicado em 18 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Marcar “Pedido Cancelado” na Loja Integrada não estorna uma venda aprovada. Localize a transação no Pagali V2 e confira se alguém já pediu a devolução antes de confirmar o valor.
 
 Uma loja cancelou o pedido antes de separar a mercadoria. O cliente ainda vê a parcela na fatura e pergunta pelo comprovante. Se a equipe só mudou a situação do pedido, a tela de vendas explica o que aconteceu com a encomenda, mas falta verificar o dinheiro.
+
+## O cliente diz que pagou o Pix depois que o pedido expirou
+
+Antes de cobrar de novo ou devolver dinheiro, compare três horários. Quando vencia o código Pix, quando o pedido foi cancelado e quando o banco do cliente concluiu o pagamento? A hora em que a mensagem chegou à loja pode ser outra. Peça o comprovante com o identificador da operação e confira o destinatário, o valor e se houve um segundo pedido.
+
+No Pagali V1, a ajuda sobre o Pix (https://ajuda.lojaintegrada.com.br/pt-BR/articles/5606924-pix-do-pagali) informa que o código não aceita pagamento depois de expirado. A loja também pode ter o pedido cancelado por falta de confirmação no prazo. Se o comprovante mostrar uma operação concluída, confira a qual cobrança ela pertence. Nessa versão, o recibo pode trazer o nome do Pagali, da Loja Integrada ou da Pagar.me.
+
+No Pagali V2, abra Pagamentos e Saques e consulte o Extrato Financeiro (https://ajuda.lojaintegrada.com.br/pt-BR/articles/16500373-como-funciona-o-relatorio-de-conciliacao-financeira-no-pagali-v2). Na venda por Pix, a linha TRX mostra o valor bruto e a linha com o mesmo identificador e FEE mostra a taxa. Se aparecer RFD, confira o estorno. O número do estorno é diferente do identificador da transação original.
+
+Se não conseguir ligar o Pix à venda, envie ao suporte os números dos pedidos, o identificador do banco e os horários, por canal reservado. Peça a confirmação da transação no Pagali. Não presuma que o código do banco seja o mesmo do extrato. Se houver crédito para o pedido cancelado, verifique primeiro se houve devolução ou se o cliente recebeu a compra por outra via.
 
 ## Onde conferir a devolução
 
@@ -58733,6 +58794,54 @@ Confira o motivo registrado na aba “Chargeback” e comunique qualquer devolu�
 - Loja Integrada, cancelamento de pedido e retorno ao estoque (https://ajuda.lojaintegrada.com.br/pt-BR/articles/3482968-como-cancelar-um-pedido)
 - Pagali V2, como estornar uma venda (https://ajuda.lojaintegrada.com.br/pt-BR/articles/15452980-como-estornar-uma-venda-no-pagali-v2)
 - Pagali V2, cobertura da garantia de chargeback (https://ajuda.lojaintegrada.com.br/pt-BR/articles/15453093-o-que-e-chargeback-e-como-funciona-no-pagali-v2)
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/loja-integrada-ultima-unidade-vendida-duas-vezes-estoque/
+Atualizado em: 2026-12-19
+Resumo: Confira a variação, a regra para vender sem estoque e a hora em que o marketplace recebeu o novo saldo antes de cancelar um dos pedidos.
+
+Artigos (https://rumosadv.com.br/artigos/) · Estoque e marketplaces
+
+# A loja e o marketplace venderam a última unidade. Qual estoque valeu na Loja Integrada?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Antes de cancelar uma venda, confira se há dois compradores ou se o mesmo pedido entrou duas vezes. Se forem duas compras da última unidade, pause a oferta daquela variação nos canais afetados. Compare o saldo que cada canal recebeu com o que ainda podia vender no momento de cada compra.
+
+Uma loja tem um único par de tênis azul 38. Às 14h02, entra um pedido no site. Às 14h04, outro cliente compra o mesmo modelo num marketplace. Às 14h10, o painel mostra zero. Neste exemplo fictício, o zero que a equipe vê agora não explica o que cada cliente encontrou ao comprar.
+
+## Era mesmo o último par?
+
+Conte as unidades disponíveis para envio. Separe as peças reservadas, com defeito ou já embaladas. Confira o código da variação, também chamado de SKU. O azul 38 da loja e o anúncio do marketplace podem estar ligados a cadastros diferentes.
+
+Na gestão de estoque da Loja Integrada (https://ajuda.lojaintegrada.com.br/pt-BR/articles/5990288-como-gerenciar-o-estoque-dos-seus-produtos), confira o campo “Quando o produto acabar em estoque”. Mesmo com o controle por quantidade, a loja pode estar configurada para continuar vendendo, com disponibilidade imediata ou com dias adicionais. Se o gerenciamento estiver desativado, a quantidade aparece como ilimitada.
+
+Salve a configuração, a oferta e o prazo mostrado em cada pedido. Um prazo extra que a loja configurou no site precisa ser conferido também na oferta que o segundo comprador aceitou.
+
+## O que chegou ao marketplace?
+
+Se você usa o Hub de Canais da Loja Integrada (https://ajuda.lojaintegrada.com.br/pt-BR/articles/11687729-o-que-e-o-hub-de-canais-da-loja-integrada), identifique o marketplace na lista de pedidos e veja se havia estoque mínimo configurado para aquele canal. Esse limite pode fazer diferença mesmo quando resta um par na prateleira.
+
+A Loja Integrada informa que o Hub envia alterações de estoque aos anúncios conectados (https://ajuda.lojaintegrada.com.br/pt-BR/articles/17341241-o-que-e-atualizado-automaticamente-nos-anuncios-do-hub-de-canais). Para descobrir qual saldo estava valendo às 14h04, peça os registros da atualização. Se a loja usa um sistema de gestão ou outro integrador, identifique também quem tinha permissão para enviar quantidades naquele período.
+
+- Para cada compra, anote canal, número original, código da variação e horários do pedido, da reserva e da baixa, se registrados.
+
+- Peça o último saldo enviado antes de cada compra, o horário de envio e a resposta do canal. Confira o fuso dos registros.
+
+- Veja se outro sistema enviou um saldo antigo depois da baixa. Guarde o histórico antes de mandar sincronizar tudo de novo.
+
+Se o marketplace recebeu zero às 14h06, investigue o intervalo entre a baixa e a atualização. Se já tinha aceitado o zero às 14h03, confira quando aplicou a alteração ao anúncio e se era o anúncio correto. Só o horário de chegada dos pedidos ao painel não define qual cliente tem preferência.
+
+## Como tratar as duas compras
+
+Confira se há reposição a tempo de cumprir os prazos oferecidos. Avise o comprador afetado e registre a solução aceita. Numa relação de consumo, se o fornecedor recusar o cumprimento da oferta, o art. 35 do Código de Defesa do Consumidor (https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html) dá ao consumidor a escolha entre exigir o cumprimento, aceitar um equivalente ou rescindir com restituição atualizada do que pagou e eventuais perdas e danos.
+
+Se os dois registros tiverem o mesmo número de origem no mesmo canal, veja como distinguir uma importação duplicada de duas vendas (https://rumosadv.com.br/artigos/yampi-olist-integracao-duplicada-duas-notas/). Se o suporte propuser reprocessar as vendas, confira quais registros da fila guardar antes da nova tentativa (https://rumosadv.com.br/artigos/erp-venda-processada-duas-vezes-preservar-fila/).
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
@@ -65588,6 +65697,7 @@ No chamado financeiro, indique a etapa que diverge e anexe o lançamento da cart
 
 ## Continue a leitura
 
+- Como localizar a caixa se o marketplace cancelou o pedido e a expedição continuou no ERP da Olist (https://rumosadv.com.br/artigos/olist-tiny-marketplace-cancelou-pedido-expedicao/)
 - A Olist cobrou duas vezes R$ 6 pela mesma devolução? (https://rumosadv.com.br/artigos/olist-dois-valores-seis-reais-devolucao/)
 - O marketplace descontou a devolução, mas o pacote não saiu da agência. Que frete a loja pagou? (https://rumosadv.com.br/artigos/frete-devolucao-pacote-parado-agencia/)
 - O Mercado Livre reembolsou o comprador, mas voltou outro produto. Como contestar? (https://rumosadv.com.br/artigos/mercado-livre-devolucao-produto-diferente-reembolso/)
@@ -65992,6 +66102,56 @@ Se o anúncio ainda oferecia a luminária por R$ 150 e a compra foi confirmada n
 - Decreto 7.962/2013, arts. 2º, V e VI, e 6º (https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/olist-tiny-marketplace-cancelou-pedido-expedicao/
+Atualizado em: 2026-12-19
+Resumo: Confira se o cancelamento chegou ao ERP da Olist, localize a caixa no agrupamento e guarde os horários da separação, da etiqueta e da coleta.
+
+Artigos (https://rumosadv.com.br/artigos/) · Integração de pedidos
+
+# O marketplace cancelou o pedido, mas a expedição continuou no ERP da Olist. O que fazer?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Se o canal confirmou o cancelamento, avise a expedição pelo número do pedido e peça que localize a caixa antes da coleta. Enquanto a equipe procura o pacote, confira se a integração recebeu a mudança e qual situação aplicou no ERP. Guarde os registros antes de sincronizar de novo.
+
+Numa loja de acessórios, a etiqueta saiu às 10h05. Às 10h12, o marketplace cancelou a compra. Às 10h20, a caixa continuava entre as que iriam para o caminhão. Neste exemplo fictício, a equipe tem duas tarefas. Uma pessoa procura a venda no sistema e outra confere o que está na doca.
+
+## Quem recebeu o cancelamento?
+
+Localize o código do pedido no marketplace e o número da venda no sistema de gestão. Verifique se o aviso do canal registra um cancelamento confirmado ou apenas uma solicitação do comprador. Guarde a mensagem completa e o horário, com o fuso.
+
+A Olist identifica o Sistema ERP da Olist como a evolução do Tiny ERP (https://olist.com/sistema-erp/). As telas a seguir são as da documentação atual. Se a equipe ainda usa uma versão anterior do Tiny, registre a versão e o conector antes de comparar os menus.
+
+- No canal, procure a mudança de situação e peça a hora em que ficou disponível para a integração.
+
+- No integrador, se houver um intermediário, peça o registro do aviso recebido ou da consulta feita ao canal. Confira qual conta recebeu a resposta, se houve erro e se o envio foi repetido.
+
+- No ERP, abra a venda e guarde a situação atual. Na área de Integrações, escolha o canal e confira em Mapeamentos qual situação do ERP corresponde à que veio do marketplace.
+
+A Olist explica a diferença entre alterar e sincronizar a situação (https://ajuda.olist.com/pt_BR/pedidos/situacoes-dos-pedidos-status-o-que-significam-e-como-alterar). Sincronizar consulta a situação atual no canal e usa a correspondência cadastrada. Alterar manualmente pode disparar uma automação. Se a equipe corrigir a tela antes de guardar o histórico, fica mais difícil saber onde o cancelamento parou.
+
+## Por que a caixa continua na expedição?
+
+Confira quando a venda entrou na separação e na embalagem (https://ajuda.olist.com/pt_BR/separacao-de-produtos/separacao), quando a etiqueta foi impressa e em qual agrupamento ficou o pacote. Compare esses horários com a confirmação do cancelamento.
+
+Na conferência de pedidos da expedição da Olist (https://ajuda.olist.com/pt_BR/expedicao/expedicao-utilizacao), um pedido cancelado pode continuar no agrupamento. Com a conferência ativada, nos agrupamentos finalizados depois da ativação, a linha cancelada fica destacada e a leitura gera um aviso para não despachar. Confira se o recurso já estava ativo quando aquele grupo foi finalizado.
+
+Se a caixa ainda estiver na loja, separe-a dos volumes liberados e registre quem a retirou da fila e a que horas. Se já tiver saído, guarde o comprovante de coleta, o rastreio e o primeiro registro da transportadora. Pergunte pelo canal oficial se ainda é possível interromper a entrega ou pedir o retorno. Guarde o protocolo e a resposta.
+
+## O que mandar ao suporte
+
+No exemplo, a pergunta decisiva é se o cancelamento das 10h12 chegou antes ou depois da conferência daquela caixa. Uma etiqueta das 10h05, sozinha, não prova que houve coleta.
+
+A venda foi cancelada no canal às 10h12. Em que horário a integração consultou ou recebeu essa informação? Qual situação foi enviada ao ERP? A venda já constava no agrupamento? Há registro da leitura do volume?
+
+Inclua os números correspondentes nos dois sistemas. Confira com o financeiro e o responsável fiscal o que aconteceu com o pagamento e com eventual nota emitida. Se for preciso refazer a integração, veja quais registros da fila preservar antes do reprocessamento (https://rumosadv.com.br/artigos/erp-venda-processada-duas-vezes-preservar-fila/). Se a Olist já recolheu o volume e cobrou o retorno, confira como distinguir coleta, despacho e devolução (https://rumosadv.com.br/artigos/olist-devolucao-cancelada-antes-despacho-sem-etiqueta/).
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -68530,7 +68690,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/pedido-pago-nota-ausente-duplicada-erp-sp/
-Atualizado em: 2026-12-17
+Atualizado em: 2026-12-19
 Resumo: Confira autorizações, protocolos e chaves de acesso antes de repetir uma emissão. O guia trata de lojas paulistas que vendem mercadorias com NF-e modelo 55.
 
 Artigos (https://rumosadv.com.br/artigos/) · Guia · NF-e e pedidos no ERP
@@ -68539,7 +68699,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Guia · NF-e e pedidos no ERP
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 17 de dezembro de 2026. Atualizado em 17 de dezembro de 2026.
+Publicado em 17 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Procure o pedido no sistema de gestão e consulte a situação da nota na Fazenda. Confira o estabelecimento, a série e a chave antes de refazer a fila. Se a nota válida já existe, pode faltar apenas associá-la à venda ou informar o marketplace.
 
@@ -68552,6 +68712,14 @@ O pedido está pago e a nota sumiu do ERP. Devo emitir outra NF-e? (https://rumo
 O sistema emitiu duas notas para a mesma venda. Qual NF-e a loja deve cancelar? (https://rumosadv.com.br/artigos/duas-nfe-mesma-venda-cancelamento-sp/) Confira qual chave acompanhou a venda e como funcionam o prazo geral e o recebimento de pedidos fora do prazo em São Paulo.
 
 Depois da atualização, a Shopee não mostra a nota de pedidos pagos. Como descobrir onde parou o envio? (https://rumosadv.com.br/artigos/shopee-pedido-pago-sem-nota-olist-envio/) Compare duas vendas e verifique se a autorização ocorreu antes de a Shopee recusar os dados da nota.
+
+## A NF-e foi autorizada e o pedido voltou à fila do Bling
+
+Retire essa venda da próxima emissão em lote até conferir o documento. No Bling, o “N” vermelho ao lado do pedido (https://ajuda.bling.com.br/hc/pt-br/articles/360037351133-N%C3%A3o-aparece-a-op%C3%A7%C3%A3o-Gerar-Nota-Fiscal-nos-pedidos-de-venda) indica que uma nota foi gerada e salva. Clique nele para abrir a nota ou procure em Vendas, na área de Notas fiscais de saída. Se aparecer “Consultar recibo”, use os três pontos na linha da nota para consultar a situação na Sefaz (https://ajuda.bling.com.br/hc/pt-br/articles/360037531093-Como-consultar-a-situa%C3%A7%C3%A3o-da-nota).
+
+Na emissão normal de NF-e modelo 55 em São Paulo, o art. 6º da Portaria SRE 80/2025 considera a nota emitida quando a Fazenda concede a autorização de uso. Compare CNPJ do estabelecimento, ambiente de produção, série, número, chave, XML e protocolo com a venda. Confira se a nota continua válida e se os itens correspondem àquele pedido.
+
+Se a autorização confere, peça ao suporte que identifique a ligação entre o pedido e a nota antes de retomar a fila. Se o Bling indicar que uma nota gerada foi excluída (https://ajuda.bling.com.br/hc/pt-br/articles/360040636874-Erro-ao-gerar-a-nota-fiscal-a-partir-de-pedido-de-venda-Esta-venda-possui-nota-fiscal-exclu%C3%ADda-Clone-o-pedido-de-venda-e-emita-uma-nova-nota-fiscal-a-partir-dele), guarde o aviso. Clonar o pedido para gerar outra nota pode duplicar a emissão se a primeira continua válida. Em contingência, confirme o procedimento com a equipe fiscal antes de reenviar.
 
 ## O pedido passou por duas contas
 
@@ -91317,7 +91485,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/woocommerce-cliente-pagou-gateway-pedido-cancelado-sozinho/
-Atualizado em: 2026-12-18
+Atualizado em: 2026-12-19
 Resumo: Compare a captura no provedor com a hora do cancelamento e a reserva de estoque antes de despachar o pedido ou devolver o pagamento.
 
 Artigos (https://rumosadv.com.br/artigos/) · Pagamentos e estornos
@@ -91326,7 +91494,7 @@ Artigos (https://rumosadv.com.br/artigos/) · Pagamentos e estornos
 
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 18 de dezembro de 2026. Atualizado em 18 de dezembro de 2026.
+Publicado em 18 de dezembro de 2026. Atualizado em 19 de dezembro de 2026.
 
 Confirme primeiro se o provedor capturou o valor, se ainda há estoque e se o cliente mantém o pedido. O WooCommerce pode ter liberado a unidade enquanto aguardava a confirmação. O cancelamento no site não prova que o dinheiro voltou.
 
@@ -91337,6 +91505,14 @@ Em uma sexta de promoção, o cliente recebe no celular um aviso de compra de R$
 No WooCommerce, consulte em Produtos e Inventário a configuração de reserva de estoque em minutos, chamada “Hold stock”. Se ela estiver ativa, o sistema pode cancelar pedidos elegíveis feitos pelo checkout que continuem com “Pagamento pendente” quando o tempo acabar. Essa regra não vale para o estado “On hold”, em que o pedido aguarda confirmação.
 
 Compare os horários de criação, pagamento e cancelamento nas notas do pedido e no histórico do provedor. Peça à equipe técnica o registro da notificação enviada à loja e a resposta do site. Atraso na comunicação é uma hipótese. Um cancelamento manual ou uma segunda tentativa de pagamento também merecem conferência.
+
+## O Pix caiu e o pedido ainda está pendente. Posso despachar?
+
+Segure a saída até vincular o crédito à compra. Imagine que o cliente mostre o comprovante no balcão enquanto a tela ainda diz “Pagamento pendente”. Abra a conta recebedora ou o painel do provedor, confirme que o Pix foi concluído para a loja e compare valor, horário e identificador da cobrança com o pedido. Dois Pix do mesmo valor podem ser de clientes diferentes.
+
+Confira as notas do pedido no WooCommerce (https://woocommerce.com/document/managing-orders/view-edit-or-add-an-order/). Elas podem registrar o resultado do pagamento e o retorno da integração. Identifique o módulo instalado e sua versão. Se usa o Checkout Personalizado do Mercado Pago com Pix no Brasil (https://br.wordpress.org/plugins/woocommerce-mercadopago/), consulte a operação nesse provedor. Se usa outro módulo, confira a transação no serviço correspondente.
+
+Se o provedor confirmou o recebimento mas a loja ainda aguarda pagamento, peça à equipe técnica que confira a confirmação do provedor e o risco de uma segunda cobrança (https://developer.woocommerce.com/docs/features/payments/payment-gateway-api/) antes de repetir a operação. Com crédito disponível, pedido regularizado, estoque reservado e uma única expedição liberada, prossiga com as conferências usuais de envio. Se o dinheiro estiver bloqueado, veja como avaliar a liberação da mercadoria com o Pix retido (https://rumosadv.com.br/artigos/pix-bloqueado-balcao-liberar-mercadoria/).
 
 ## A mercadoria ainda pode sair?
 
@@ -91506,6 +91682,8 @@ A exclusão de um pedido local, por si só, não cancela a NF-e na Fazenda. A po
 
 ## Continue a leitura
 
+- Como conferir duas vendas da última unidade na Loja Integrada e no marketplace (https://rumosadv.com.br/artigos/loja-integrada-ultima-unidade-vendida-duas-vezes-estoque/)
+
 - Estornei um Pix no Yampi Pay. Por que a tarifa ficou no extrato? (https://rumosadv.com.br/artigos/yampi-pay-estorno-pix-tarifa-nao-revertida/)
 
 - A Yampi aprovou no segundo gateway. Onde estornar ou responder ao chargeback? (https://rumosadv.com.br/artigos/yampi-retentativa-transparente-segundo-gateway-estorno-chargeback/)
@@ -91523,6 +91701,52 @@ A exclusão de um pedido local, por si só, não cancela a NF-e na Fazenda. A po
 - CONFAZ, Ajuste SINIEF 07/05, cláusulas décima segunda e décima terceira (https://www.confaz.fazenda.gov.br/legislacao/ajustes/2005/AJ_007_05)
 
 Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende dos documentos e das circunstâncias.
+
+---
+
+URL: https://rumosadv.com.br/artigos/yampi-pagamento-capturado-pedido-nao-aparece-loja/
+Atualizado em: 2026-12-19
+Resumo: Compare o ID da captura com a transação na Yampi e verifique o envio à Shopify antes de lançar outra venda, cobrar de novo ou despachar.
+
+Artigos (https://rumosadv.com.br/artigos/) · Checkout e pagamentos
+
+# O pagamento foi capturado, mas o pedido não apareceu na loja. O que conferir na Yampi?
+
+Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
+Publicado em 19 de dezembro de 2026.
+
+Não cobre de novo nem crie outro pedido só porque a venda não apareceu na loja. Confirme a captura com o provedor de pagamento, procure o pedido na Yampi e confira se a plataforma que recebe a venda devolveu um número de pedido. Cada uma dessas etapas deixa um registro diferente.
+
+Imagine uma loja que usa o Checkout da Yampi com a Shopify. O cliente pagou R$ 320 no cartão e recebeu a confirmação. O financeiro vê a captura, mas a expedição não encontra o pedido na Shopify. A loja está prestes a enviar um novo link de pagamento. Neste exemplo fictício, o primeiro passo é abrir a transação de R$ 320.
+
+## O que o provedor confirmou?
+
+Confira valor, data, hora e o identificador da transação no provedor. Separe o comprovante da captura de um simples aviso de autorização. Na orientação da Yampi sobre a captura (https://help.yampi.com.br/pt-BR/articles/6067135-como-capturar-ou-cancelar-uma-transacao), o débito no cartão pode depender de uma etapa manual ou automática.
+
+A lista de situações das transações (https://help.yampi.com.br/pt-BR/articles/6067151-quais-sao-os-possiveis-status-de-transacao) distingue pagamento pré-autorizado de aprovado. A aprovação pode ter sido registrada manualmente pelo lojista. Se houver dúvida, peça ao provedor a confirmação da captura e verifique se já ocorreu algum estorno.
+
+## Onde procurar a venda na Yampi
+
+No painel, abra a lista de pedidos (https://help.yampi.com.br/pt-BR/articles/8421829-como-gerenciar-os-pedidos-na-yampi), retire os filtros que possam esconder a compra e procure no período do pagamento. Em cada pedido candidato, abra a aba Pagamento. Compare o ID do provedor com o da captura, mesmo que o nome e o valor pareçam suficientes.
+
+A Yampi explica onde ficam registradas as tentativas (https://help.yampi.com.br/pt-BR/articles/6067053-o-que-sao-transacoes). Uma compra bem-sucedida aparece no pedido. Tentativas sem sucesso podem aparecer em Clientes, na área de carrinhos abandonados, na aba Transações. Encontrar um carrinho antigo do cliente não resolve a divergência com a captura.
+
+- A captura confere com um pedido. Guarde o número da Yampi e procure a resposta da integração para aquela venda. Confira se o destino aceitou a criação e devolveu outro número.
+
+- Não há pedido correspondente. Peça à Yampi e ao provedor que localizem a transação pelo identificador, horário e valor. Evite cadastrar uma venda avulsa enquanto houver risco de o pedido original ainda entrar.
+
+- Há mais de uma tentativa. Compare os identificadores e confira em qual provedor a retentativa da Yampi foi aprovada (https://rumosadv.com.br/artigos/yampi-retentativa-transparente-segundo-gateway-estorno-chargeback/).
+
+## A venda só está faltando na Shopify?
+
+Na integração do Checkout da Yampi com a Shopify (https://help.yampi.com.br/pt-BR/articles/6067119-como-configurar-o-checkout-da-yampi-na-shopify), os pedidos finalizados com sucesso na Yampi são enviados automaticamente para a Shopify. A documentação também explica que o aplicativo precisa de acesso aos dados protegidos dos clientes para enviar os pedidos.
+
+Peça ao responsável pela integração que confira se houve erro de permissão e se existe um número de pedido de destino. Se o suporte sugerir reenviar, pergunte como ele verificará se a primeira tentativa já criou o pedido. Em outra plataforma, confirme o fluxo daquela conexão.
+
+Antes de separar a mercadoria, confirme qual pedido seguirá para a expedição e se já existe nota ou etiqueta. Avise o cliente quando voltará com uma posição. Para o chamado, use o canal oficial e envie só os dados necessários, sem número completo do cartão ou código de segurança.
+
+Conteúdo informativo da Rumos Advocacia. A análise de cada caso depende dos documentos e das circunstâncias.
 
 ---
 
@@ -91598,6 +91822,7 @@ Se a loja já estornou, envie o comprovante vinculado àquela cobrança junto co
 
 ## Continue a leitura
 
+- Como localizar o pedido que sumiu da loja depois da captura no Checkout da Yampi (https://rumosadv.com.br/artigos/yampi-pagamento-capturado-pedido-nao-aparece-loja/)
 - Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback? (https://rumosadv.com.br/artigos/chargeback-produto-entregue-lojista/)
 
 ## Fontes para consulta

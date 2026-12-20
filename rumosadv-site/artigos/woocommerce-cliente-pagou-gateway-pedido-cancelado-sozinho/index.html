@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <script src="/assets/rumos-site-consent.v1.2.js?v=20261218213447" data-measurement="gtm" data-article-service="Pagamentos e estornos"></script>
+  <script src="/assets/rumos-site-consent.v1.2.js?v=20261219222648" data-measurement="gtm" data-article-service="Pagamentos e estornos"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- ========== SEO ========== -->
@@ -97,7 +97,7 @@
       "description": "Compare a captura no provedor com a hora do cancelamento e a reserva de estoque antes de despachar o pedido ou devolver o pagamento.",
       "inLanguage": "pt-BR",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "mainEntityOfPage": "https://rumosadv.com.br/artigos/woocommerce-cliente-pagou-gateway-pedido-cancelado-sozinho/",
       "url": "https://rumosadv.com.br/artigos/woocommerce-cliente-pagou-gateway-pedido-cancelado-sozinho/",
       "image": "https://rumosadv.com.br/assets/img/og-image.jpg",
@@ -113,7 +113,10 @@
         "https://woocommerce.com/document/managing-orders/order-statuses/",
         "https://woocommerce.com/document/configuring-woocommerce-settings/products/",
         "https://woocommerce.com/document/woocommerce-refunds/",
-        "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html"
+        "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html",
+        "https://woocommerce.com/document/managing-orders/view-edit-or-add-an-order/",
+        "https://br.wordpress.org/plugins/woocommerce-mercadopago/",
+        "https://developer.woocommerce.com/docs/features/payments/payment-gateway-api/"
       ]
     },
     {
@@ -150,7 +153,7 @@
   
 
   <meta property="article:published_time" content="2026-12-18">
-  <meta property="article:modified_time" content="2026-12-18">
+  <meta property="article:modified_time" content="2026-12-19">
   <meta property="article:author" content="Rumos Advocacia">
   <style>    :root {
       --bg: #fbfaf9;
@@ -430,13 +433,17 @@
       <p><small><a href="/artigos/">Artigos</a> · Pagamentos e estornos</small></p>
       <h1 id="titulo-artigo">O cliente pagou, mas o WooCommerce cancelou o pedido. Envio ou estorno?</h1>
       <p><small>Rumos Advocacia · Responsável pelo escritório — <a href="/rodrigo-moura-silva/" rel="internal">Dr. Rodrigo Moura Silva</a> · OAB/SP 188.004<br>
-      Publicado em <time datetime="2026-12-18">18 de dezembro de 2026</time>. Atualizado em <time datetime="2026-12-18">18 de dezembro de 2026</time>.</small></p>
+      Publicado em <time datetime="2026-12-18">18 de dezembro de 2026</time>. Atualizado em <time datetime="2026-12-19">19 de dezembro de 2026</time>.</small></p>
     </header>
     <div class="art-cta" role="note" aria-label="Resposta curta">Confirme primeiro se o provedor capturou o valor, se ainda há estoque e se o cliente mantém o pedido. O WooCommerce pode ter liberado a unidade enquanto aguardava a confirmação. O cancelamento no site não prova que o dinheiro voltou.</div>
 <p class="hero__lead">Em uma sexta de promoção, o cliente recebe no celular um aviso de compra de R$ 1.850. A loja de eletrônicos encontra o pedido cancelado no WooCommerce. Ao abrir o painel de pagamentos, o financeiro vê que a transação foi capturada. A última unidade já voltou a aparecer à venda.</p>
 <h2>A reserva de estoque venceu?</h2>
 <p>No WooCommerce, consulte em Produtos e Inventário a configuração de reserva de estoque em minutos, chamada “Hold stock”. Se ela estiver ativa, o sistema pode cancelar pedidos elegíveis feitos pelo checkout que continuem com “Pagamento pendente” quando o tempo acabar. Essa regra não vale para o estado “On hold”, em que o pedido aguarda confirmação.</p>
 <p>Compare os horários de criação, pagamento e cancelamento nas notas do pedido e no histórico do provedor. Peça à equipe técnica o registro da notificação enviada à loja e a resposta do site. Atraso na comunicação é uma hipótese. Um cancelamento manual ou uma segunda tentativa de pagamento também merecem conferência.</p>
+<h2>O Pix caiu e o pedido ainda está pendente. Posso despachar?</h2>
+<p>Segure a saída até vincular o crédito à compra. Imagine que o cliente mostre o comprovante no balcão enquanto a tela ainda diz “Pagamento pendente”. Abra a conta recebedora ou o painel do provedor, confirme que o Pix foi concluído para a loja e compare valor, horário e identificador da cobrança com o pedido. Dois Pix do mesmo valor podem ser de clientes diferentes.</p>
+<p>Confira as <a href="https://woocommerce.com/document/managing-orders/view-edit-or-add-an-order/">notas do pedido no WooCommerce</a>. Elas podem registrar o resultado do pagamento e o retorno da integração. Identifique o módulo instalado e sua versão. Se usa o <a href="https://br.wordpress.org/plugins/woocommerce-mercadopago/">Checkout Personalizado do Mercado Pago com Pix no Brasil</a>, consulte a operação nesse provedor. Se usa outro módulo, confira a transação no serviço correspondente.</p>
+<p>Se o provedor confirmou o recebimento mas a loja ainda aguarda pagamento, peça à equipe técnica que confira <a href="https://developer.woocommerce.com/docs/features/payments/payment-gateway-api/">a confirmação do provedor e o risco de uma segunda cobrança</a> antes de repetir a operação. Com crédito disponível, pedido regularizado, estoque reservado e uma única expedição liberada, prossiga com as conferências usuais de envio. Se o dinheiro estiver bloqueado, veja <a href="/artigos/pix-bloqueado-balcao-liberar-mercadoria/">como avaliar a liberação da mercadoria com o Pix retido</a>.</p>
 <h2>A mercadoria ainda pode sair?</h2>
 <p>Se houve só autorização, confirme com o provedor se a cobrança foi capturada antes de liberar o envio ou pedir novo pagamento. Se houve captura, reserve a unidade disponível e confira se o sistema já gerou nota, etiqueta ou uma segunda ordem de envio.</p>
 <p>Se o comprador mantém a compra e a entrega é possível, confirme por escrito o prazo e regularize o pedido sem cobrar outra vez. Se a última unidade foi vendida, explique o ocorrido. Quando o fornecedor se recusa a cumprir a oferta, o art. 35 do Código de Defesa do Consumidor dá ao consumidor a escolha entre exigir o cumprimento, aceitar um equivalente ou rescindir com restituição do valor antecipado, atualizado, e eventuais perdas e danos.</p>
