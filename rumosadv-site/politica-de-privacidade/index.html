@@ -1,8 +1,282 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <script src="/assets/rumos-site-consent.v1.2.js?v=20261221235117" data-measurement="none"></script>
   <meta charset="UTF-8">
+  <meta name="referrer" content="strict-origin">
+  <script src="/assets/rumos-site-consent.v1.2.9650203fe4c0c1f8f59d19a670b8d8b489c103f7760b13cf597a6697da104fca.js" integrity="sha384-JLM1otnW3UecsHt4x+DTkRIVL6mfU1L1TzyAlSDhK55+mNZuMi6wr6IzTUECnkfA" data-measurement="none" defer referrerpolicy="no-referrer" data-pub03-inicial="restrito" data-collection="off"></script>
+  <script data-pub03-privacidade>
+/* PUB-03. Adaptação local do legado. Nunca concede uma categoria. */
+(function () {
+  'use strict';
+  const atual = document.currentScript, script = atual.previousElementSibling;
+  const root = document.documentElement, inicial = location.pathname+location.search;
+  const query = new URL(location.href).searchParams.getAll('rumos_measurement').includes('off');
+  let recusa=false, montado=false;
+  const pronto = f => document.readyState==='loading' ?
+    document.addEventListener('DOMContentLoaded',f,{once:true}) : f();
+  const legado='rumos_site_privacy_v1';
+  const chaves=[legado,'rumos_journey_privacy_v2','rumos_journey_privacy_v1','rumos_bloqueio_privacy_v3','rumos_privacy_v1'];
+  const escopo="/politica-de-privacidade/";
+  function naRota() {
+    return inicial===location.pathname+location.search && [escopo,escopo+'index.html',escopo.slice(0,-1)].includes(location.pathname) &&
+      /^(www\.)?rumosadv\.com\.br$/.test(location.hostname) && location.protocol==='https:';
+  }
+  function armazenamentoLegivel() {
+    /* Nenhuma permissão é inferida aqui. Se há ambiguidade, apenas o fluxo de recusa fica ativo. */
+    var regras=[
+      ['rumos_site_privacy_v1',1,'public-site-2026-11-01','2026-11-01-site-v1'],
+      ['rumos_journey_privacy_v2',2,'bloqueio-direct-inventario-v2','2026-11-01-jornada-v2'],
+      ['rumos_journey_privacy_v1',1,'bloqueio-direct-v1','2026-11-01-jornada-v1'],
+      ['rumos_bloqueio_privacy_v3',3,'bloqueio','2026-11-01'],
+      ['rumos_privacy_v1',1]
+    ];
+    try {
+      return regras.every(function (r) {
+        var raw=localStorage.getItem(r[0]);
+        if (raw===null) return true;
+        // Preferências históricas têm formato plano. JSON.parse sozinho
+        // permitiria que uma chave repetida apagasse uma recusa.
+        var v=JSON.parse(raw);
+        if (!v || Array.isArray(v) || typeof v!=='object' ||
+            Object.values(v).some(function (x) { return x && typeof x==='object'; }) ||
+            (raw.match(/"(?:[^"\\]|\\.)*"\s*:/g)||[]).length!==Object.keys(v).length) return false;
+        return v && v.version===r[1] && typeof v.analytics==='boolean' && typeof v.marketing==='boolean' &&
+          Number.isFinite(v.at) && v.at>=0 && v.at<=Date.now() &&
+          (r.length===2 || (v.scope===r[2] && v.policy===r[3] &&
+            ['accept','save','reject'].includes(v.action) &&
+            (v.action!=='reject' || (!v.analytics && !v.marketing)) &&
+            (v.action!=='accept' || (v.analytics && v.marketing))));
+      });
+    } catch (_) { return false; }
+  }
+  
+  function perfil() {
+    if (!armazenamentoLegivel() || !naRota()) return null;
+    try {
+      const [principal,...anteriores]=chaves.map(k=>{
+        const p=JSON.parse(localStorage.getItem(k));
+        return p && Date.now()-p.at<180*86400000 ? p : null;
+      });
+      const c=principal || {at:-1,analytics:true,marketing:true};
+      let analytics=c.analytics,marketing=c.marketing,compativel=true;
+      for (const p of anteriores) {
+        if (!p || p.at<c.at) continue;
+        analytics=analytics && p.analytics;
+        marketing=marketing && p.marketing;
+        // O controlador antigo ignora empates e pode ignorar recusas parciais
+        // de outro escopo na ausência de registro principal.
+        if ((p.at===c.at || !principal) && (analytics!==c.analytics || marketing!==c.marketing))
+          compativel=false;
+      }
+      return {analytics,marketing,compativel,at:c.at};
+    } catch (_) { return null; }
+  }
+  function desligado() {
+    return query || recusa || !naRota() || script.dataset.collection==='off' ||
+      !!window.RumosSiteConsent?.collectionOff;
+  }
+  function permitido() {
+    const nulo={analytics:false,marketing:false,at:-1};
+    const r=perfil(), api=window.RumosSiteConsent;
+    if (!r?.compativel || desligado() || !api || api.blocked || api.scope!=='public-site-2026-11-01') return nulo;
+    try {
+      const c=api.getChoice();
+      if (!c) return nulo;
+      return {analytics:r.analytics && c.analytics===true && root.dataset.consentAnalytics==='granted',
+        marketing:r.marketing && c.marketing===true && root.dataset.consentMarketing==='granted',at:r.at};
+    } catch (_) {return nulo;}
+  }
+  function filtro(url) {
+    const off=desligado() || !!url?.searchParams.getAll('rumos_measurement').includes('off');
+    const p=permitido();
+    return {off,publicidade:!off && p.marketing,analise:!off && p.analytics};
+  }
+  function dispensavel(k,regra) {
+    if (/^(?:utm_.*|gclid|gbraid|wbraid|dclid|msclkid|fbclid|ttclid|srsltid|gclsrc|gad_source|gad_campaignid|_gcl_.*)$/i.test(k))
+      return !regra.publicidade;
+    if (/^_ga(?:_.*)?$/i.test(k)) return !regra.analise;
+    return /^_gl$/i.test(k) && !(regra.analise && regra.publicidade);
+  }
+  function filtrar(parametros,regra) {
+    Array.from(parametros.keys()).forEach(function(k) {
+      if (dispensavel(k,regra)) parametros.delete(k);
+    });
+    if (regra.off) parametros.set('rumos_measurement','off');
+  }
+  function proteger(a,off) {
+    try {
+      var raw=a.getAttribute('href');
+      if (!raw || raw.charAt(0)==='#' || (!off && !raw.includes('?'))) return;
+      var u=new URL(raw,location.href);
+      if (u.origin!==location.origin || u.protocol!==location.protocol ||
+          u.username || u.password || !/^https?:$/.test(u.protocol) ||
+          /^\/(?:assets|_pub01|cdn-cgi|api)\//.test(u.pathname) ||
+          /\.[a-zA-Z0-9]+$/.test(u.pathname) && !/\.html$/.test(u.pathname)) return;
+      var regra=off?{off:true,analise:false,publicidade:false}:filtro(u);
+      filtrar(u.searchParams,regra);
+      if (a.href!==u.href) a.href=u.href;
+    } catch (_) {}
+  }
+  function protegerFormulario(form,botao) {
+    try {
+      var usaBotao=botao && botao.hasAttribute('formaction');
+      var url=new URL(usaBotao?botao.formAction:form.action,location.href);
+      var metodo=botao && botao.hasAttribute('formmethod')?botao.formMethod:form.method;
+      if (url.origin!==location.origin || url.username || url.password || url.protocol!==location.protocol ||
+          !/^https?:$/.test(url.protocol) || /^\/(?:assets|_pub01|cdn-cgi|api)\//.test(url.pathname) ||
+          metodo.toLowerCase()!=='get') return;
+      var regra=filtro(url);
+      var anterior=url.href;
+      filtrar(url.searchParams,regra);
+      if (url.href!==anterior) {
+        if (usaBotao) botao.formAction=url.href;
+        else form.action=url.href;
+      }
+      // A navegação GET substitui a consulta. Os controles do leitor e os dados
+      // de contato não são alterados. O sinal só pode desligar, nunca habilitar.
+      var dados=function(e) {
+        var atual=filtro(url);
+        var off=regra.off || atual.off || e.formData.getAll('rumos_measurement').includes('off');
+        filtrar(e.formData,{off:off,publicidade:!off && regra.publicidade && atual.publicidade,
+                             analise:!off && regra.analise && atual.analise});
+      };
+      form.addEventListener('formdata',dados);
+      setTimeout(function(){form.removeEventListener('formdata',dados);},0);
+    } catch (_) {}
+  }
+  document.addEventListener('submit',function(e){
+    if (e.target instanceof HTMLFormElement) protegerFormulario(e.target,e.submitter);
+  },true);
+  document.addEventListener('copy',function(){varrer();},true);
+  new MutationObserver(function(mudancas){
+    var off=desligado();
+    mudancas.forEach(function(m){
+      if (m.type==='attributes' && m.target.matches('a[href]')) proteger(m.target,off);
+      m.addedNodes.forEach(function(n){
+        if (n.nodeType!==1) return;
+        if (n.matches('a[href]')) proteger(n,off);
+        n.querySelectorAll('a[href]').forEach(function(a){proteger(a,off);});
+      });
+    });
+  }).observe(root,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
+  function varrer() {
+    var off=desligado();
+    document.querySelectorAll('a[href]').forEach(function(a){proteger(a,off);});
+  }
+  ['click','auxclick','pointerdown','contextmenu'].forEach(function (tipo) {
+    document.addEventListener(tipo, function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (a) proteger(a,desligado());
+    }, true);
+  });
+  pronto(varrer);
+  // Uma página restaurada deve obter nova vigência e reler as decisões antes do uso.
+  window.addEventListener('pageshow',function (e) {
+    if (e.persisted) location.reload();
+  },true);
+  
+  function montar() {
+    if (montado || document.getElementById('rumos-cookie-settings')) return;
+    montado = true;
+    var css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = '/assets/rumos-consent-discreto.v1.css?v=20261101';
+    document.head.appendChild(css);
+    var pe = document.querySelector('footer') || document.body;
+    var painel = document.createElement('section'), origem;
+    painel.id = 'rumos-consent';
+    painel.hidden = true;
+    painel.setAttribute('aria-labelledby','rumos-consent-title');
+    painel.innerHTML = '<div id="rumos-consent-header"><h2 id="rumos-consent-title" tabindex="-1">Preferências de privacidade</h2>' +
+      '<button type="button" id="rumos-cookie-close">Fechar preferências</button></div>' +
+      '<div><p id="rumos-consent-error" role="status">A medição está desligada. Não foi possível confirmar a versão das ferramentas opcionais ou ler as preferências com segurança. Você pode recusar todos os opcionais aqui. Para autorizar ou escolher categorias, volte quando as verificações estiverem disponíveis.</p>' +
+      '<p><a href="/politica-de-privacidade/#consentimento-site">Política de Privacidade</a></p></div>' +
+      '<div id="rumos-consent-actions"><button type="button" id="rumos-cookie-reject">Recusar opcionais</button></div>';
+    var botao = document.createElement('button');
+    botao.type = 'button';
+    botao.id = 'rumos-cookie-settings';
+    botao.textContent = 'Preferências de privacidade';
+    botao.setAttribute('aria-controls',painel.id);
+    botao.setAttribute('aria-expanded','false');
+    function abrir() {
+      origem = document.activeElement;
+      painel.hidden = false;
+      botao.setAttribute('aria-expanded','true');
+      painel.querySelector('h2').focus();
+      painel.scrollIntoView({block:'start',behavior:'auto'});
+    }
+    function fechar() {
+      painel.hidden = true;
+      botao.setAttribute('aria-expanded','false');
+      (origem && origem.isConnected ? origem : botao).focus();
+    }
+    botao.addEventListener('click',abrir);
+    document.addEventListener('click', function (e) {
+      if (e.target.closest('[data-open-cookie-settings]')) { e.preventDefault(); abrir(); }
+    });
+    painel.querySelector('#rumos-cookie-close').addEventListener('click',fechar);
+    painel.addEventListener('keydown',function (e) {
+      if (e.key === 'Escape') { e.preventDefault(); fechar(); }
+    });
+    painel.querySelector('#rumos-cookie-reject').addEventListener('click',function () {
+      var key = 'rumos_site_privacy_v1';
+      var raw = JSON.stringify({version:1, scope:'public-site-2026-11-01', policy:'2026-11-01-site-v1',
+        action:'reject', at:Date.now(), analytics:false, marketing:false});
+      try {
+        localStorage.setItem(key,raw);
+        if (localStorage.getItem(key) !== raw) throw Error('storage');
+        fechar();
+      } catch (_) {
+        painel.querySelector('#rumos-consent-error').textContent =
+          'Não foi possível guardar sua recusa. A medição continua desligada nesta navegação.';
+        painel.querySelector('h2').focus();
+      }
+    });
+    pe.append(painel,botao);
+    varrer();
+  }
+  
+  const entradaDesligada=(()=>{
+    if (!document.referrer || query) return false;
+    try {
+      const de=new URL(document.referrer);
+      return de.origin===location.origin && de.searchParams.getAll('rumos_measurement').includes('off');
+    } catch (_) { return false; }
+  })();
+  const registro=perfil();
+  // O desligamento técnico inicial é distinto da chave de emergência do invólucro.
+  // Quando a consulta tem off, o controlador mantém off e só sai após escolha explícita.
+  const pode=!entradaDesligada && registro && registro.compativel && script.dataset.measurement==='none' &&
+    script.dataset.pub03Inicial==='restrito' && !atual.hasAttribute('data-collection') &&
+    document.querySelectorAll('script[data-pub03-inicial]').length===1 &&
+    script.hasAttribute('defer') && script.getAttribute('integrity')==="sha384-JLM1otnW3UecsHt4x+DTkRIVL6mfU1L1TzyAlSDhK55+mNZuMi6wr6IzTUECnkfA" &&
+    script.getAttribute('src')==="/assets/rumos-site-consent.v1.2.9650203fe4c0c1f8f59d19a670b8d8b489c103f7760b13cf597a6697da104fca.js" && script.dataset.collection==='off';
+  // O script externo é defer e nasce com os opcionais desligados. A remoção do
+  // interruptor técnico só permite ao controlador ler e aplicar a escolha real.
+  if (pode) script.removeAttribute('data-collection');
+  window.RumosPreferenciasLocais=Object.freeze({permitido:permitido});
+  function falhar() {
+    recusa=true;
+    script.dataset.collection='off';
+    root.dataset.consentAnalytics=root.dataset.consentMarketing='denied';
+    pronto(function(){montar();varrer();});
+  }
+  script.addEventListener('error',falhar,{once:true});
+  pronto(function(){
+    if (!window.RumosSiteConsent || !document.getElementById('rumos-cookie-settings')) return falhar();
+    if (!registro || !registro.compativel) {
+      const aviso=document.getElementById('rumos-consent-error');
+      if (aviso) {
+        aviso.hidden=false;
+        aviso.textContent='Não foi possível confirmar suas escolhas anteriores. A medição está desligada nesta visita. Para rever, salve sua escolha e abra novamente a página.';
+      }
+    }
+    varrer();
+  });
+}());
+
+  </script>
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de Privacidade | Rumos Advocacia</title>
   <meta name="description" content="Política de Privacidade da Rumos Advocacia em conformidade com a LGPD.">
