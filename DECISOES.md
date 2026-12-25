@@ -68,3 +68,24 @@ Decisão de 14/12/2026. Vale para qualquer artigo destinado a aprovação, curad
 5. Registre em controle privado o veículo, a versão, a data, os ajustes e as pendências. Mantenha o texto como rascunho até concluir a revisão editorial. Se mudar o texto, revise a versão que será submetida. Só envie ou submeta com autorização expressa de Rodrigo.
 
 Não coloque inéditos, dados de clientes ou relatórios privados neste repositório público.
+
+## D-005 — Textos revisados em 25/12/2026: não refazer
+
+Decisão de 25/12/2026. Os textos abaixo foram comparados com o original, conferidos em fontes oficiais e aprovados pelo Rod. Não os reescreva, não reverta e não abra nova revisão por iniciativa própria, nem para melhorar SEO, estilo ou cliques.
+
+| Página | O que está aprovado | Commit |
+|---|---|---|
+| `/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/` | H1, abertura, último parágrafo de "O que aconteceu em 2026", trecho sobre 20 de dezembro, perguntas 2 e 4 e os dados estruturados correspondentes. O título HTML e a descrição antigos foram mantidos de propósito | `76532d6` |
+| `/artigos/transacao-pgfn-2026-descontos-parcelas/` | Respostas sobre o desconto máximo e sobre o limite de 65% ou 70%, que distinguem capacidade de pagamento e pequeno valor | `76532d6` |
+| `/artigos/transacao-pgfn-2026-descontos-parcelas/` | Título HTML com o prazo de 29/01/2027. O H1 com redação diferente é intencional | `3c95ded` |
+| `/artigos/` e três artigos sobre PGDAS-D, DAS e Sefaz-SP | Texto do link para o guia do Simples, igual ao H1 atual | `ccfa3ef` |
+| `/artigos/conta-empresa-bloqueada-sisbajud/` | Descrição, repetida nos metadados sociais e nos dados estruturados | `f48849f` |
+
+**Exceção conhecida:** `/artigos/simples-caixa-dezembro-2026-repasse-janeiro-2027/` ainda usa o título antigo no link para o guia do Simples. Não é esquecimento. A troca aguarda liberação do Rod.
+
+**Quando rever:**
+
+- **Título da PGFN:** vence às 19h (Brasília) de 29/01/2027, ou antes, se houver prorrogação. Nessa data, avise o Rod e proponha o texto novo.
+- **Qualquer um deles:** se surgir norma nova, erro jurídico ou link quebrado. Mostre a fonte ao Rod e aguarde a resposta antes de alterar.
+
+Esta decisão protege só os trechos listados. O restante de cada página segue as regras gerais.

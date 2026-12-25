@@ -18,6 +18,9 @@ Resumo das decisões mais sensíveis:
   `.claude/skills/rumos-design-padrao/SKILL.md` antes de criar ou editar HTML/CSS.
   O GitHub Actions confere isso em alterações de páginas na main e em pull requests (`ferramentas/checar_visual.py`).
 - **D-004 (humanização obrigatória)** — antes de submeter qualquer artigo à curadoria externa, siga a revisão de `DECISOES.md`. Aplica-se inclusive a anexos, traduções e editores de plataforma. Sem revisão, mantenha como rascunho.
+- **D-005 (textos já revisados):** antes de editar os guias sobre Simples Nacional, transação PGFN ou SISBAJUD,
+  ou os links para o guia do Simples, confira em `DECISOES.md` os trechos aprovados em 25/12/2026. Não os refaça
+  nem abra nova revisão sem pedido do Rod.
 
 Se você não consegue ler este repositório (por exemplo, trabalha só com instruções coladas
 pelo Rod), avise o Rod e peça o conteúdo dos três arquivos antes de publicar qualquer página.
