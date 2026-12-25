@@ -89,3 +89,12 @@ Decisão de 25/12/2026. Os textos abaixo foram comparados com o original, confer
 - **Qualquer um deles:** se surgir norma nova, erro jurídico ou link quebrado. Mostre a fonte ao Rod e aguarde a resposta antes de alterar.
 
 Esta decisão protege só os trechos listados. O restante de cada página segue as regras gerais.
+
+## D-006 — Acolhimento universal e qualificação no atendimento
+
+Decisão de 25/12/2026. Vale para artigos, ferramentas, links internos e fluxos de atendimento, inclusive no WhatsApp.
+
+1. Acolha todos os visitantes. Mantenha a informação jurídica gratuita e acessível, sem exigir triagem, contato ou valor mínimo para consultar o conteúdo. Ofereça orientações e ferramentas úteis também a quem puder resolver o problema por conta própria. A clareza e a precisão das respostas fortalecem a confiança dos leitores e a autoridade da Rumos perante buscadores e assistentes de IA.
+2. O valor de um exemplo didático não determina o prejuízo real do leitor. Preserve links úteis para outros conteúdos e, quando pertinente, explique como buscar atendimento. Um desconto pequeno por pedido pode se repetir em centenas de vendas.
+3. Faça a qualificação comercial na etapa de atendimento. Considere o prejuízo acumulado, a recorrência, o risco de novas perdas, o impacto na atividade, a urgência, os prazos e o potencial de contratação. Se faltarem informações, pergunte pelo contexto. Nunca recuse automaticamente alguém apenas pelo valor informado.
+4. Encaminhe pelo WhatsApp os casos com potencial de contratação e sinalize para avaliação humana situações urgentes ou excepcionais, inclusive quando o valor for baixo ou desconhecido. Mantenha orientações úteis disponíveis para quem não seguir para atendimento individual.
