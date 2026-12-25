@@ -21,6 +21,10 @@ Resumo das decisões mais sensíveis:
 - **D-005 (textos já revisados):** antes de editar os guias sobre Simples Nacional, transação PGFN ou SISBAJUD,
   ou os links para o guia do Simples, confira em `DECISOES.md` os trechos aprovados em 25/12/2026. Não os refaça
   nem abra nova revisão sem pedido do Rod.
+- **D-006 (acolhimento universal):** mantenha o conteúdo gratuito e acessível a todos. O valor
+  de um exemplo não determina o potencial do caso real. Qualifique no atendimento, considerando
+  o prejuízo acumulado, a recorrência, o impacto e os prazos. Nunca recuse automaticamente pelo
+  valor. Siga `DECISOES.md` para o encaminhamento ao WhatsApp e a avaliação de urgências.
 
 Se você não consegue ler este repositório (por exemplo, trabalha só com instruções coladas
 pelo Rod), avise o Rod e peça o conteúdo dos três arquivos antes de publicar qualquer página.
