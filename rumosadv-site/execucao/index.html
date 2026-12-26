@@ -547,14 +547,32 @@
     </div>
   </section>
 
-  <!-- ========== FORMULÁRIO (Tally) ========== -->
+  <!-- ========== FORMULÁRIO (próprio, grava no painel /contas/admin/) ========== -->
   <section class="form-section" id="consulta">
     <div class="container">
       <div class="form-wrap">
         <h2 class="form-wrap__title">Prefere mandar por escrito?</h2>
         <p class="form-wrap__sub">Informe o número do processo e o que aconteceu (citação, bloqueio ou cobrança ao sócio). Análise em até 48h úteis, com sigilo profissional.</p>
-        <iframe data-tally-src="https://tally.so/embed/OQ1EYK?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1&amp;page=execucao&amp;source=lp" loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" title="Formulário de diagnóstico — Defesa em execução"></iframe>
-        <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w;s.onload=v;s.onerror=v;d.body.appendChild(s);}</script>
+        <form id="contact-form" class="cform" data-rumos-native-form data-rumos-page="execucao" data-rumos-service="Defesa em execução para empresas" novalidate aria-label="Pedir diagnóstico de execução">
+          <div><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required maxlength="120"></div>
+          <div><label for="f-tel">Telefone com DDD</label><input id="f-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"></div>
+          <div><label for="f-proc">Número do processo <small>(se tiver)</small></label><input id="f-proc" name="processo" maxlength="40" placeholder="Ex.: 1000000-00.2026.8.26.0114"></div>
+          <div><label for="f-valor">Valor aproximado <small>(opcional)</small></label><input id="f-valor" name="valor" maxlength="40" placeholder="Ex.: R$ 180 mil"></div>
+          <div class="full"><label for="f-sit">Situação</label><select id="f-sit" name="situacao" required>
+            <option value="">Escolha</option>
+            <option>Empresa recebeu citação em execução</option>
+            <option>Conta da empresa bloqueada pelo SISBAJUD</option>
+            <option>Cobrança chegando ao CPF do sócio ou avalista</option>
+            <option>Outra situação</option>
+          </select></div>
+          <div class="full"><label for="f-relato">Conte em poucas linhas <small>(opcional)</small></label><textarea id="f-relato" name="relato" maxlength="500" placeholder="Ex.: data da citação ou do bloqueio, qual banco ou credor"></textarea></div>
+          <div><label for="f-pref">Como prefere o retorno?</label><select id="f-pref" name="preferencia"><option value="whatsapp_outro">WhatsApp</option><option value="ligacao">Ligação</option><option value="email">E-mail</option></select></div>
+          <div id="email-field" hidden><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="160"></div>
+          <div class="hp" aria-hidden="true"><label for="f-site">Site</label><input id="f-site" name="site" tabindex="-1" autocomplete="off"></div>
+          <div class="full"><button type="submit" class="btn btn--primary">Enviar para análise</button></div>
+          <p class="cform__note full">Não envie senhas nem documentos por aqui. Seus dados são usados só para o retorno, conforme a <a href="/politica-de-privacidade/">política de privacidade</a>.</p>
+        </form>
+        <p id="form-status" role="status" aria-live="polite" tabindex="-1" hidden></p>
         <div class="form-done" id="form-done" role="status" aria-live="polite" tabindex="-1">
           <h3>Recebi suas informações.</h3>
           <ol>
@@ -761,36 +779,8 @@
       });
     });
   });
-
-  if (!window.__tallyListenerInstalled) {
-    window.__tallyListenerInstalled = true;
-    window.addEventListener('message', function(e) {
-      if (!e.data || typeof e.data !== 'string') return;
-      if (e.data.indexOf('Tally.FormSubmitted') === -1) return;
-      try {
-        var p = JSON.parse(e.data);
-        if (p.event === 'Tally.FormSubmitted') {
-          window.dataLayer.push({
-            event: 'lead_submit',
-            page: 'execucao',
-            service: 'Defesa em execução para empresas',
-            form_id: p.payload && p.payload.formId
-          });
-        }
-      } catch (err) {}
-    });
-  }
-
-  window.addEventListener('message', function(e) {
-    if (!e.data || typeof e.data !== 'string' || e.data.indexOf('Tally.FormSubmitted') === -1) return;
-    try {
-      var p = JSON.parse(e.data);
-      if (p.event !== 'Tally.FormSubmitted' || !p.payload || p.payload.formId !== 'OQ1EYK') return;
-      var box = document.getElementById('form-done');
-      if (box) { box.classList.add('is-on'); box.scrollIntoView({behavior: 'smooth', block: 'center'}); box.focus({preventScroll: true}); }
-    } catch (err) {}
-  });
 </script>
+<script src="/assets/rumos-form-nativo.v1.js" defer></script>
 
 </body>
 </html>
