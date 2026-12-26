@@ -29,11 +29,11 @@ descreva o risco ao Rod e aguarde a resposta dele, sem alterar o site.
 
 - **Decidido em:** 26/12/2026. Substitui a versão de 14/12/2026 (home voltada a contas digitais) e a de
   26/11/2026 (home só com execução fiscal, dívida ativa e PGFN).
-- **O que vale:** a home apresenta três frentes: **Empresa**, **Presença digital** e **Patrimônio**.
+- **O que vale:** a home apresenta três frentes, nesta ordem: **Direito digital**, **Direito empresarial** e **Direito patrimonial** (com inventário).
   O título é "Seu caso merece atenção pessoal." Há um atalho para quem tem prazo ou bloqueio em andamento.
-- **Destaque:** execução fiscal e PGFN aparecem em destaque dentro de Empresa. O prazo do edital termina em
-  29/01/2027; depois dessa data, retire o aviso ou proponha outro ao Rod.
-- **Fora da home:** divórcio, pensão e demais assuntos de família continuam no ar e em `/areas/`.
+- **Direito tributário:** fica dentro de empresarial e reúne execução fiscal/PGFN e isenção de IR por doença grave. O prazo do
+  edital termina em 29/01/2027; depois dessa data, retire o aviso ou proponha outro ao Rod.
+- **Fora da home:** divórcio, dissolução de união estável e pensão não aparecem na home. Continuam no ar e nas demais páginas.
 
 ## D-003 — Padrão visual único da Rumos, com três modos
 
