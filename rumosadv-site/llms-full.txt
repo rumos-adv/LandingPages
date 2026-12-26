@@ -408,6 +408,7 @@ Resumo: Sete modelos para organizar a troca de agência, as permissões de acess
 Ativos digitais · Artigos (https://rumosadv.com.br/artigos/)
 # Biblioteca de documentos para gestão de ativos digitais
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Sete modelos para organizar a troca de agência, as permissões de acesso, a saída de gestores e a documentação de incidentes.
@@ -457,8 +458,7 @@ Resumo: Sua conta pessoal foi bloqueada? Análise do processo, dos prazos e da o
 # Sua conta pessoal foi bloqueada?
 Salário, aposentadoria, reserva ou dinheiro do dia a dia: a origem dos valores e a decisão judicial precisam ser analisadas. Conte o que aconteceu para entender os próximos passos.
 Entenda o atendimento
-Dr. Rodrigo Moura Silva · OAB/SP 188.004
-Atendimento online em São Paulo · Campinas/SP
+Dr. Rodrigo Moura SilvaOAB/SP 188.004 · Você fala direto com o advogado
 
 ## Conte o que mudou na sua rotina.
 Você não precisa ter todas as respostas. Informe o que souber e destaque qualquer prazo conhecido.
@@ -522,8 +522,6 @@ Informe seu contexto e qualquer prazo conhecido. Sua mensagem segue para a recep
 URL: https://rumosadv.com.br/bloqueio-judicial/
 Resumo: Conta da empresa bloqueada judicialmente? Análise do processo, dos valores e dos documentos. Atendimento online em SP pela Rumos Advocacia.
 
-RUMOSADVOCACIA
-
 Bloqueio judicial de conta
 
 # A conta da sua empresa foi bloqueada judicialmente?
@@ -537,10 +535,6 @@ Ver o que dá para fazer
 Informe o banco, a data e o valor do bloqueio. Se tiver, separe o aviso do banco e o número do processo.
 
 OAB/SP 188.004
-
-RUMOS
-
-ADVOCACIA
 
 BLOQUEIO JUDICIAL DE CONTA
 
@@ -559,6 +553,16 @@ Informe o banco, a data e o valor do bloqueio. Se tiver, separe o aviso do banco
 Sua situação não está aqui? ou mande pelo formulário.
 
 A empresa recebeu uma citação de execução, mas ainda não houve bloqueio? Veja a página de defesa em execução (https://rumosadv.com.br/execucao/).
+
+### Enquanto aguarda o atendimento, separe já:
+
+- Print do aplicativo do banco com a data, o valor bloqueado e o código ou aviso da ordem judicial.
+
+- Extratos de todas as contas atingidas (caso o SISBAJUD tenha bloqueado em mais de um banco).
+
+- Número do processo ou comprovante da origem dos valores essenciais (folha, recebíveis ou verba impenhorável).
+
+Bloqueio em mais de um banco? Use a ferramenta para organizar os extratos do SISBAJUD → (https://rumosadv.com.br/ferramentas/sisbajud-bloqueio-em-varios-bancos/)
 
 ## Prefere mandar por escrito?
 
@@ -716,6 +720,8 @@ Estratégia jurídica proporcional para empresas recuperarem contratos e notas f
 Atendimento direto · Dr. Rodrigo Moura Silva · OAB/SP 188.004 · Campinas/SP e Brasil
 
 Ver qual medida cabe
+
+Dr. Rodrigo Moura SilvaOAB/SP 188.004 · Você fala direto com o advogado
 
 ## Regra de ouro na cobrança B2B
 
@@ -1267,10 +1273,6 @@ Rodrigo Moura Silva, OAB/SP 188.004, Rumos Advocacia, Campinas/SP.
 URL: https://rumosadv.com.br/divida-ativa/
 Resumo: Empresa com dívida ativa da União ou citada em execução fiscal? Transação com a PGFN (edital aberto até 29/01/2027), defesa e prescrição. Análise das inscrições e plano por escrito. Dr. Rodrigo Moura — OAB/SP 188.004, especialista em Direito Notarial e Registral pelo Ibmec.
 
-RUMOS
-
-ADVOCACIA
-
 Dívida ativa · PGFN · Empresas
 
 # Sua empresa tem dívida ativa ou foi citada em execução fiscal?
@@ -1689,17 +1691,11 @@ Envie os dados básicos do imóvel para avaliarmos o escopo da due diligence ant
 URL: https://rumosadv.com.br/execucao/
 Resumo: Empresa citada em execução ou com conta bloqueada pelo SISBAJUD? A Justiça pode bloquear valores sem aviso prévio da medida. Análise do processo, prazos e defesa ou negociação. Dr. Rodrigo Moura — OAB/SP 188.004, especialista em Direito Notarial e Registral pelo Ibmec.
 
-# Sua empresa foi citada em uma execução ou teve a conta bloqueada? Os prazos de defesa correm desde a citação e o bloqueio. Análise do processo e plano por escrito: defesa, negociação ou parcelamento. Dr. Rodrigo Moura Silva, OAB/SP 188.004. Rumos Advocacia, Campinas.
+Defesa em execução · Empresas
 
-RUMOS
+# Sua empresa foi citada em uma execução ou teve a conta bloqueada?
 
-ADVOCACIA
-
-DEFESA EM EXECUÇÃO · EMPRESAS
-
-Sua empresa foi citada em uma execução ou teve a conta bloqueada?
-
-Os prazos de defesa correm desde a citação e o bloqueio. Análise do processo e plano por escrito.
+Os prazos de defesa correm desde a citação e o bloqueio. Análise do processo e plano por escrito: defesa técnica, negociação ou parcelamento.
 
 AVALIAR MEU CASO
 OAB/SP 188.004
@@ -1836,6 +1832,8 @@ Resumo: Organize documentos de marca, contratos, recebíveis e cobranças. Confi
 Guias práticos · Rumos Advocacia
 
 # Ferramentas para empresas e famílias
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Organize documentos de marca, contratos, recebíveis e cobranças. Confira também inventário, imóveis, bloqueios e acessos digitais.
 
 ## Marcas, crédito e contratos
@@ -1920,8 +1918,14 @@ Sem cadastro. Os dados preenchidos ficam nesta página, sem envio à Rumos. Salv
 URL: https://rumosadv.com.br/imoveis/
 Resumo: Imóvel sem escritura ou registro em Campinas? Entenda documentos, custos e caminhos de regularização. Atendimento com Rodrigo Moura, OAB/SP 188.004.
 
+Imóveis · Escritura e registro
+
 # Regularização de imóveis em Campinas
-Imóvel sem escritura, contrato de gaveta ou pendência na matrícula? O primeiro passo é entender os documentos e verificar qual procedimento atende ao seu caso. A via em cartório depende dos requisitos legais.
+
+Comprou, herdou ou construiu, mas o imóvel não está no seu nome? O primeiro passo é entender os documentos e verificar qual procedimento atende ao seu caso. A via em cartório depende dos requisitos legais.
+
+AVALIAR MEU CASOOAB/SP 188.004
+
 Atendimento direto com o advogado · Sigilo profissional
 
 Qual é a sua situação
@@ -2173,7 +2177,6 @@ Atendendo agora
 URL: https://rumosadv.com.br/inventario/
 Resumo: Inventário em cartório em Campinas: documentos, custos, ITCMD e requisitos, inclusive com menor nos casos admitidos. Rodrigo Moura, OAB/SP 188.004.
 
-RUMOSADVOCACIA
 Inventário extrajudicial · Campinas
 # A cada herdeiro,
 a sua devida parte.
@@ -2706,6 +2709,7 @@ URL: https://rumosadv.com.br/lgpd/
 Resumo: Como exercer seus direitos como titular de dados pessoais junto à Rumos Advocacia.
 
 # LGPD — Direitos do Titular
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
 Lei 13.709/2018 · Última atualização: 03 de maio de 2026.
 
@@ -2880,6 +2884,8 @@ Revisão de contrato antes de investir no ponto, ação renovatória para proteg
 
 Ver frentes de atuação
 
+Dr. Rodrigo Moura SilvaOAB/SP 188.004 · Você fala direto com o advogado
+
 Na locação comercial, um contrato mal revisado ou um prazo perdido pode custar o ponto construído em anos de trabalho — ou gerar uma cobrança pesada de multa e reforma na saída. Atuamos tanto para empresas locatárias (lojas, clínicas, escritórios, restaurantes, galpões e franquias) quanto para proprietários de imóveis comerciais, com foco em segurança contratual, prazos da Lei do Inquilinato e negociação objetiva.
 
 ## Frentes de atuação em locação comercial
@@ -2970,6 +2976,10 @@ Ver todas as áreas (https://rumosadv.com.br/areas/)
 
 URL: https://rumosadv.com.br/marcas/
 Resumo: Assessoria jurídica para pesquisar, estruturar, depositar e acompanhar o registro da sua marca no INPI. Busca de anterioridades, definição de classes e acompanhamento da RPI. Campinas/SP. Dr. Rodrigo Moura — OAB/SP 188.004.
+
+Registro de marcas no INPI
+
+# Seu nome constrói valor. O registro transforma isso em proteção.
 
 Quer registrar a marca do seu negócio? Converse sobre as etapas, os honorários e as taxas do INPI antes de contratar.
 
@@ -3109,10 +3119,6 @@ Você pode começar sem expor agora o nome pretendido. Conte apenas o contexto n
 
 URL: https://rumosadv.com.br/marketplace/
 Resumo: Conta de vendedor suspensa ou saldo retido no Mercado Livre, Shopee ou Amazon? Perfil comercial suspenso no Instagram ou WhatsApp Business? Análise do caso e plano por escrito. Dr. Rodrigo Moura — OAB/SP 188.004, especialista em Direito Notarial e Registral pelo Ibmec.
-
-RUMOS
-
-ADVOCACIA
 
 Marketplace · Instagram · WhatsApp
 
@@ -3263,6 +3269,7 @@ Resumo: Oito acórdãos do TJSP sobre Facebook, Instagram, WhatsApp Business e M
 Ativos digitais · Artigos (https://rumosadv.com.br/artigos/)
 # Observatório Rumos de Ativos Digitais
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Oito acórdãos do TJSP sobre Facebook, Instagram, WhatsApp Business e Mercado Livre. Compare a prova considerada e a questão decidida em cada recurso.
@@ -3335,6 +3342,8 @@ Campinas/SP · Atendimento online em todo o Brasil
 Diagnóstico jurídico e registral sem fórmulas prontas: comparamos no papel holding imobiliária, doação com reserva de usufruto, testamento e acordo societário — considerando ITCMD em SP, ITBI e os efeitos da Reforma Tributária sobre aluguéis a partir de 2027.
 
 Quando compensa (e quando não)
+
+Dr. Rodrigo Moura SilvaOAB/SP 188.004 · Você fala direto com o advogado
 
 Transparência técnica antes de abrir qualquer CNPJ: holding patrimonial não é solução universal. Em muitos casos de patrimônio pequeno ou imóvel único de moradia, o custo de ITBI, registro e contabilidade supera o benefício — e uma doação com reserva de usufruto ou testamento resolve melhor. Por isso, nosso trabalho começa sempre por um estudo de viabilidade documental e tributária em conjunto com a contabilidade da família.
 
@@ -7008,6 +7017,7 @@ Resumo: Recebeu aviso sobre perda de acordo tributário? Identifique a negociaç
 Transação tributária (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # Acordo tributário em risco de rescisão: o que conferir no aviso?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 ## Resposta curta
@@ -7295,6 +7305,7 @@ Resumo: Veja como separar o perfil pessoal do falecido da administração da Pá
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O administrador da Página da empresa faleceu. Como recuperar a gestão?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Comece pela Página da empresa e pelas permissões dos gestores que ficaram. Uma providência relativa ao perfil pessoal do falecido, como a transformação em memorial, tem finalidade diferente da regularização dos ativos comerciais.
@@ -7594,6 +7605,7 @@ Resumo: Como separar falha técnica, disputa de controle e suspensão pela plata
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Quando procurar um advogado para recuperar uma conta empresarial?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026. Atualizado em 14 de dezembro de 2026.
 
 Se o celular que recebia o código quebrou, comece pelo suporte oficial. Se o código continua chegando ao antigo sócio e ele contesta o direito da empresa de administrar a conta, há uma segunda questão. Quem pode decidir sobre aquele ativo e com base em qual documento?
@@ -7737,6 +7749,7 @@ Resumo: Entenda quando a proposta inclui o arquivo aberto, como conferir os dire
 Arquivos de criação (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # O cliente pagou pela campanha. A agência precisa entregar os arquivos editáveis?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A agência entregou doze artes para a campanha de dezembro. Em janeiro, o cliente pede os arquivos abertos para trocar os preços por conta própria. A quitação da fatura, sozinha, não resolve se a agência deve entregar esses arquivos. Uma boa pista está na conversa em que o cliente explicou o que pretendia fazer com as peças.
@@ -7851,6 +7864,7 @@ Resumo: O que pedir à ex-agência para recuperar o acesso à Página e à conta
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # A agência não devolve o acesso ao portfólio da Meta. O que pedir?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026. Atualizado em 14 de dezembro de 2026.
 
 O contrato acabou. A loja continua publicando no Instagram, mas a nova agência não consegue administrar anúncios. Antes de pedir a devolução de “tudo”, descubra qual conta ficou inacessível e em qual portfólio ela está. A resposta muda se a agência era parceira de um ambiente da loja ou usava uma estrutura própria para atender vários clientes.
@@ -8467,6 +8481,7 @@ Resumo: Saiba como agir diante de aluguel em atraso, suspeita de abandono e falt
 Aluguel em atraso (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # O aluguel de janeiro venceu e a casa está fechada. Posso entrar se o inquilino sumiu?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Evite usar a chave reserva para entrar. Uma família em viagem pode deixar a casa fechada por semanas. O atraso do aluguel, a ausência de resposta e a correspondência acumulada merecem atenção, mas ainda deixam em aberto se o inquilino pretende voltar. Você pode começar a documentar a cobrança enquanto esclarece a situação da posse.
@@ -8569,6 +8584,7 @@ Resumo: Quatro contratos podem se referir ao mesmo imóvel. Veja como contar as 
 Imóveis · Artigos (https://rumosadv.com.br/artigos/)
 # Aluguel e reforma tributária: quando o proprietário pessoa física passa a pagar IBS e CBS
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 19 de novembro de 2026 · Atualizado em 15 de dezembro de 2026
 
 Uma casa teve quatro inquilinos no ano. Outra pessoa alugou quatro apartamentos ao mesmo inquilino. Para a pessoa física que só explora locação, contam os imóveis distintos e a receita das operações. No primeiro caso há uma única unidade. No segundo, é preciso comparar o valor recebido com o limite atualizado.
@@ -11984,6 +12000,7 @@ Resumo: Como reconstruir o histórico das operações, identificar relações an
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Amazon desativou a loja por relação com outra conta. E se eu não a reconhecer?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Se o comunicado menciona outra operação, separe três possibilidades. A empresa controla as duas lojas, teve uma relação que terminou ou desconhece a conta indicada. Cada hipótese pede uma explicação diferente. Não atribua a decisão a um prestador ou a um dado cadastral sem evidência.
@@ -12031,6 +12048,7 @@ Resumo: Como ligar o produto anunciado na Amazon à nota de aquisição, explica
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Amazon recusou a nota fiscal na análise de autenticidade. Como conferir o ASIN?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026. Atualizado em 16 de dezembro de 2026.
 
 Antes de reenviar uma nota recusada, tente responder à pergunta que o documento precisa esclarecer. Uma pessoa que nunca viu seu estoque conseguiria identificar, na nota de compra, o produto específico indicado pela Amazon? O ASIN é o identificador do item no catálogo da plataforma.
@@ -13305,6 +13323,7 @@ Resumo: Recebeu denúncia de marca no marketplace? Preserve anúncio, notificaç
 Marketplace e marcas (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
 # Anúncio removido por denúncia de marca: quais provas guardar
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
 
 Uma denúncia de propriedade intelectual exige identificar exatamente o que foi questionado. A discussão pode envolver a origem do produto, o uso de uma marca, fotografias ou a apresentação do vendedor como autorizado.
@@ -13577,6 +13596,7 @@ Resumo: Como conferir o contrato de desenvolvimento, separar licença e titulari
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O desenvolvedor entregou o aplicativo, mas reteve o código-fonte. E agora?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Ter o aplicativo instalado ou disponível na loja prova que uma versão foi distribuída. Para saber se a empresa recebeu o necessário para mantê-lo, compare o objeto contratado com o que uma nova equipe consegue efetivamente abrir, compilar e atualizar.
@@ -13676,6 +13696,7 @@ Resumo: Como identificar o titular da equipe, separar renovação e troca de rep
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O Account Holder saiu da empresa e a assinatura Apple Developer venceu. O que fazer?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Confira primeiro se a inscrição no Apple Developer Program é da organização ou de uma pessoa física. Se a empresa é a inscrita e o titular da equipe saiu, a questão é quem poderá representá-la perante a Apple. Se o aplicativo pertence à equipe de um fornecedor, pode ser necessária a transferência do próprio app.
@@ -16460,6 +16481,7 @@ Resumo: Como diferenciar perda de acesso à conta raiz, falta de permissão e im
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # A conta AWS ficou com o antigo responsável de TI. Como retomar a gestão?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se o sistema ainda funciona, mas ninguém consegue consultar a cobrança ou administrar a conta AWS, identifique a função indisponível. Uma dificuldade de acesso de um colaborador não significa que toda a organização perdeu o controle. Evite mudanças em produção antes de entender quem ainda tem permissão para operar.
@@ -16726,6 +16748,7 @@ Resumo: Cobrança contra avalista: veja quais documentos reunir e como distingui
 Garantias e execução (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # O banco está cobrando o avalista: o que conferir antes de responder
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
 Receber uma cobrança no CPF por uma dívida da empresa exige conferir em que condição você assinou. A palavra “avalista” usada em uma conversa com o gerente não substitui a leitura do título e dos documentos da operação.
@@ -17769,6 +17792,7 @@ Resumo: O STJ examinou se a data da mudança impede a proteção do bem de famí
 Execução e patrimônio · Artigos (https://rumosadv.com.br/artigos/)
 # Passei a morar no imóvel depois da penhora. Ainda posso pedir proteção?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 6 de dezembro de 2026
 
 Sim. Começar a morar no imóvel depois da penhora, por si só, não impede pedir a proteção do bem de família. A penhora é a vinculação do bem ao processo para pagar uma dívida. Em julgamento divulgado em 1º de dezembro de 2026, a Segunda Turma do STJ afastou a exigência de que a família já morasse no imóvel antes dessa medida. Separe contas de consumo de antes e depois da mudança e a cobrança que originou o processo. A proteção depende do uso real da casa, da espécie de dívida e de eventual fraude ou abuso. [1, 2]
@@ -17822,6 +17846,7 @@ Resumo: Descobriu conta, imóvel ou outro bem depois do inventário? Entenda a s
 Inventário e sobrepartilha (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Apareceu um bem depois do inventário: quando avaliar a sobrepartilha
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
 
 O inventário terminou e depois apareceu uma conta, um imóvel ou outro direito que ficou de fora. Em regra, não é preciso refazer toda a partilha: a sobrepartilha é o procedimento complementar para dividir esse patrimônio. A descoberta, por si só, não invalida o que já foi partilhado.
@@ -17885,6 +17910,7 @@ Resumo: Bem seu atingido por dívida de uma empresa? Veja como organizar documen
 Bens de terceiro e execução (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # Meu bem foi penhorado por dívida de uma empresa: o que fazer?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026
 
 ## Resposta curta
@@ -21599,6 +21625,7 @@ Resumo: Como separar dados pessoais de registros empresariais e descrever ao for
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Cancelei o ERP e o backup veio vazio. Como pedir uma exportação utilizável?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026 · Atualizado em 14 de dezembro de 2026
 
 Quando o fornecedor envia um arquivo e a nova equipe não consegue recuperar os cadastros, confirme primeiro se o arquivo veio vazio, se exige uma ferramenta específica ou se inclui apenas parte dos módulos. O nome “backup completo” não permite saber o que pode ser restaurado.
@@ -21748,6 +21775,7 @@ Resumo: Compare a data da venda com a do cancelamento, confira o prazo da creden
 Vendas e recebíveis (https://rumosadv.com.br/dinheiro-retido/) · Artigos (https://rumosadv.com.br/artigos/)
 # Cancelei a antecipação automática da maquininha. Por que as vendas ainda chegam com desconto?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Uma venda feita no dia 12 pode aparecer no extrato do dia 22. Se a antecipação automática terminou no dia 16, procurar apenas os descontos lançados depois do dia 16 mistura compras antigas e novas. A conferência começa pela data da transação.
@@ -22080,6 +22108,7 @@ Resumo: Entenda os dois pedidos, o prazo de 20 de dezembro de 2026 e o que confe
 Contratos empresariais (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # O cliente pediu desconto para 2027. O que muda se eu cancelar a opção pelo IBS e pela CBS?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 “Se você continuar no Simples, vou precisar de desconto em janeiro.” Antes de aceitar a proposta do cliente ou pedir ao contador que cancele uma opção, descubra qual foi o pedido protocolado. Uma empresa pode permanecer no Simples e escolher a apuração regular do IBS e da CBS. Os efeitos de cada escolha são diferentes.
@@ -22312,6 +22341,7 @@ Resumo: Discorda da CAPAG da PGFN? Entenda o que a classificação estima e como
 Capacidade de pagamento (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # CAPAG da PGFN: quais documentos ajudam a avaliar a classificação?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026 Atualizado em 15 de dezembro de 2026
 
 ## Resposta curta
@@ -23420,6 +23450,7 @@ Resumo: Aprenda a comparar o recibo das chaves, os laudos de vistoria e a conta 
 Caução de aluguel (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # O recibo das chaves diz que não há débitos. Ainda podem descontar a pintura da caução?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Procure no recibo a frase que vem logo depois de “nada consta”. Ela pode se referir aos aluguéis pagos até aquele dia ou incluir também o estado do apartamento. Se a pintura apareceu na conta uma semana depois, o alcance dessa declaração é um bom ponto de partida para discutir o desconto.
@@ -23721,6 +23752,7 @@ Resumo: Veja como separar débitos da empresa, pendências de imóvel e exigênc
 Regularidade fiscal (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # Paguei o ISS e a certidão da empresa continua positiva em Campinas. O que falta?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O setor de compras pediu uma certidão municipal para renovar o contrato. Você pagou o ISS, emitiu outra via e o resultado ainda veio positivo. Em Campinas, a Certidão de Qualquer Origem do CNPJ também abrange créditos municipais não tributários. O próximo passo é identificar o lançamento que ficou em aberto.
@@ -24204,6 +24236,7 @@ Resumo: O que enviar se o titular do cartão desconhece a compra, o presente foi
 Comércio eletrônico (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
 # Entreguei o pedido de Natal e o titular contestou a compra. Como responder ao chargeback?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026. Atualizado em 20 de dezembro de 2026.
 
 O rastreio mostra que a encomenda chegou. A contestação diz que o titular do cartão não fez a compra. Se a loja responder só com a foto da entrega, continuará faltando a informação que motivou a disputa. Abra o aviso completo e confira o motivo, a transação e o prazo indicado pela plataforma.
@@ -24751,6 +24784,7 @@ Resumo: Como avisar que o carro está disponível, preservar a cobrança do cons
 Cobrança empresarial (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # O carro está pronto, mas o cliente não paga nem retira. O que a oficina pode fazer?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 14 de dezembro de 2026
 
 A embreagem foi trocada, o teste terminou e o cliente responde que só terá dinheiro no fim do mês. A oficina precisa registrar duas coisas separadas desde já: o automóvel está disponível para retirada e o preço do serviço continua em aberto. Condicionar a entrega da chave ao Pix pode transformar uma cobrança documentada em uma disputa pela posse do carro.
@@ -25119,6 +25153,7 @@ Resumo: Como pedir a transição de DNS sem confundir contato administrativo, ti
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O domínio está no CNPJ da empresa, mas a agência controla a Cloudflare. E agora?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A empresa aparece como titular no Registro.br e, mesmo assim, não consegue mudar o destino do site. Isso pode acontecer quando a zona DNS, que indica para onde vão serviços como o site e o e-mail, está numa conta administrada pela agência.
@@ -25661,6 +25696,7 @@ Resumo: Veja como conferir pagamentos, estimar o custo de concluir os tratamento
 Compra de clínica (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # Comprei uma clínica odontológica. Quem termina os tratamentos já pagos à gestão anterior?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A primeira paciente de segunda-feira traz o recibo de um tratamento quitado. O sistema novo mostra seis consultas pela frente e nenhum valor a receber. Se você comprou as quotas e a mesma clínica assinou o contrato com a paciente, a mudança de sócios, por si só, não desfaz o compromisso assumido pela empresa.
@@ -26449,6 +26485,7 @@ Resumo: Checklist para conferir domínio, redes sociais, mapas, anúncios e perm
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Comprou uma empresa e ficou sem acesso às contas digitais?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 As chaves da loja foram entregues, mas o telefone no Google continua sendo o do vendedor. Comece pelo contrato. Identifique se houve aquisição de participação societária ou compra de ativos específicos e confira quais obrigações de transição foram previstas. Depois teste, serviço por serviço, o que o comprador consegue administrar.
@@ -27973,6 +28010,7 @@ Resumo: Vai assinar uma confissão de dívida bancária? Confira saldo, encargos
 Cobrança e renegociação (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # Confissão de dívida bancária: o que revisar antes de assinar
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Uma parcela menor não mostra todos os efeitos de uma renegociação. A confissão de dívida pode consolidar valores, alterar vencimentos, manter ou acrescentar garantias e facilitar a cobrança judicial. A revisão começa pelo conjunto da operação, antes da assinatura.
@@ -28343,6 +28381,7 @@ Resumo: A construção não aparece na matrícula? Veja como conferir IPTU, Habi
 Regularização de imóveis (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # A construção não aparece na matrícula: o que conferir antes de vender
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 7 de dezembro de 2026
 
 Em resumo: se a casa, ou uma ampliação, não aparece na matrícula, ela ainda não foi averbada. Averbar é anotar a construção na matrícula, no Cartório de Registro de Imóveis. Entre os documentos examinados para isso estão o Habite-se da prefeitura e a certidão da obra emitida pela Receita Federal, que a lei dispensa em alguns casos, como a casa residencial urbana de um pavimento que preenche os requisitos legais. Dá para negociar o imóvel antes, mas a venda tende a ficar mais difícil, principalmente se o comprador for financiar.
@@ -29024,6 +29063,7 @@ Resumo: Em outubro de 2026, o STJ fixou o Tema 1285: até 40 salários mínimos 
 Bloqueio judicial · Artigos (https://rumosadv.com.br/artigos/)
 # Conta bloqueada pela Justiça: quando até 40 salários mínimos (R$ 64.840) ficam protegidos
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 5 de dezembro de 2026
 
 Se a Justiça bloqueou sua conta, parte do dinheiro pode estar protegida. Em outubro de 2026, o Superior Tribunal de Justiça (STJ) fixou uma regra que vale para todos os juízes: até 40 salários mínimos, somando todas as contas (R$ 64.840 em 2026), não podem ser tomados quando estão na poupança, ou na conta corrente e em investimentos guardados como reserva para emergências. O salário do mês também é protegido. Mas a proteção não é automática: é preciso pedir o desbloqueio no processo, em até 5 dias úteis depois de ser avisado do bloqueio.
@@ -29100,6 +29140,7 @@ Resumo: O que conferir no processo cível, quais limites se aplicam ao plantão 
 Execução bancária (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # A conta da empresa foi bloqueada no recesso. Posso pedir o desbloqueio no plantão do TJSP?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se o aplicativo do banco mostra “bloqueio judicial” e a folha vence amanhã, procure o processo hoje. O plantão tem atribuições limitadas. A análise começa por duas informações que raramente aparecem juntas no extrato. Onde está o dinheiro agora e qual providência precisa ser tomada antes do próximo expediente?
@@ -29217,7 +29258,7 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 
 URL: https://rumosadv.com.br/artigos/conta-empresa-bloqueada-sisbajud/
 Atualizado em: 2026-12-13
-Resumo: Bloqueio judicial na conta da empresa? Entenda o acordo do CNJ com os bancos, o prazo de 5 dias para reagir, a "teimosinha" e as alternativas ao dinheiro travado.
+Resumo: Compare os valores bloqueados em cada banco com a ordem judicial e confira a intimação antes de contar o prazo. Veja os documentos que ajudam na defesa.
 
 Defesa em execução (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 
@@ -29525,6 +29566,7 @@ Resumo: O Mercado Livre inabilitou sua conta de vendedor com uma mensagem genér
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Conta do Mercado Livre suspensa ou inabilitada sem explicação: o que fazer
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 5 de dezembro de 2026 · Atualizado em 15 de dezembro de 2026
 
 Quando o Mercado Livre inabilita uma conta de vendedor, a mensagem pode trazer um motivo genérico: violação de políticas, vínculo com outras contas ou denúncias de marca. O primeiro passo é pedir por escrito quais vendas ou anúncios motivaram a suspensão e guardar tudo. Se a plataforma não mostrar a infração concreta, há decisões recentes do Tribunal de Justiça de São Paulo mandando reativar a conta, liberar o saldo retido e, quando o vendedor prova o prejuízo, pagar o lucro das vendas que deixaram de ser feitas.
@@ -30270,6 +30312,7 @@ Resumo: Suspeita de invasão na conta de vendedor? Veja medidas iniciais de cont
 Segurança de contas (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
 # Conta de vendedor invadida: o que proteger e quais provas guardar
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026
 
 Pedidos que você não reconhece, mudança de dados de recebimento ou perda repentina de acesso podem indicar comprometimento da conta. A prioridade é conter o incidente pelos canais oficiais e guardar os registros disponíveis, sem adiar a proteção para produzir uma prova perfeita.
@@ -32632,6 +32675,7 @@ Resumo: Veja como documentar a saída da clínica odontológica, comunicar o afa
 Responsabilidade técnica (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Saí da clínica e ainda sou o responsável técnico no CRO. Como peço a baixa se meu sócio não responde?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A alteração do contrato social já foi registrada e seu nome saiu do quadro de sócios. No cadastro da clínica no Conselho Regional de Odontologia, você continua como responsável técnico. Para pedir a baixa, comunique o afastamento por escrito ao Conselho e comprove que a clínica soube da sua decisão.
@@ -33341,6 +33385,7 @@ Resumo: O convite partiu do cliente. Veja como conferir a cláusula de não alic
 Contratação direta em TI (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # Sou desenvolvedor PJ e o cliente da consultoria me chamou para trabalhar direto. Posso aceitar?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 “Se você puder começar na segunda, a vaga é sua.” Antes de confirmar a data, procure no contrato com a consultoria o verbo que descreve a conduta proibida. Se a cláusula fala em abordar clientes, importa saber quem fez o convite. Se também proíbe prestar serviços diretamente, mesmo um convite espontâneo pode expor sua empresa a uma cobrança de multa.
@@ -34524,6 +34569,7 @@ Resumo: Pela Lei do Distrato, a construtora pode reter até 25% do que você pag
 Imóveis · Artigos (https://rumosadv.com.br/artigos/)
 # Desistir do imóvel na planta: quanto a construtora pode reter e quando devolve
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 5 de dezembro de 2026
 
 Se você assinou o contrato a partir de 28 de dezembro de 2018, quando entrou em vigor a Lei do Distrato, e desistiu da compra, a construtora pode descontar a comissão do corretor e uma multa de até 25% do que você pagou. Exemplo: quem pagou R$ 100 mil pode perder até R$ 25 mil de multa, mais a comissão do corretor, se ela estiver no contrato. Em empreendimentos com patrimônio de afetação, a multa pode chegar a 50%, e a devolução pode esperar o prédio ficar pronto. Por isso, comece descobrindo duas coisas: a data do seu contrato e se o seu empreendimento tem afetação.
@@ -34614,6 +34660,7 @@ Resumo: Compare a oferta no aplicativo com o custo por unidade entregue e confir
 Preço na distribuição (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # Sou distribuidor e meu cliente compra mais barato direto da fábrica. Posso contestar?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Você vai tirar o pedido e o lojista mostra a tela do celular. A fábrica oferece a caixa por menos do que você pagou na última carga. Antes de discutir o desconto com o gerente comercial, confira se a oferta vale para uma reposição inteira e se aquele cliente estava reservado à sua empresa.
@@ -34927,6 +34974,7 @@ Resumo: Dívida da empresa pode atingir o sócio? Entenda o que conferir na cobr
 Responsabilidade dos sócios (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # Dívida da empresa e patrimônio do sócio: quem está sendo cobrado?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Uma cobrança dirigida à empresa não significa, por si só, que todos os sócios devam pagar com seus bens pessoais. A primeira pergunta é documental: a dívida está sendo exigida do CNPJ, do CPF ou de ambos — e com qual fundamento?
@@ -35109,6 +35157,7 @@ Resumo: Aprenda a separar os meses do MEI, conferir a data de saída e localizar
 Dívida ativa · Artigos (https://rumosadv.com.br/artigos/)
 # Deixei de ser MEI. Onde pago as guias que ficaram em aberto?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 6 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Sair do MEI, por si só, não elimina as pendências dos meses anteriores. Confira o período e a composição do débito, inclusive para avaliar a remissão prevista para 2027. Para um mês em que ainda era MEI, comece pelo Portal do Simples Nacional (https://www8.receita.fazenda.gov.br/SimplesNacional/). Entre em “MEI – Serviços”, procure o PGMEI (versão completa) e escolha “Consulta Extrato/Pendências”. Se o débito já foi inscrito na dívida ativa da União, consulte o Regularize (https://www.regularize.pgfn.gov.br/). A data de efeito no comprovante de saída mostra até quando você recolhia como MEI. [1–4]
@@ -35166,6 +35215,7 @@ Resumo: A família precisa pagar as dívidas do falecido? Entenda os limites da 
 Herança e dívidas (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Dívidas deixadas pelo falecido: o que a família precisa separar
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026
 
 O falecimento não apaga automaticamente todas as dívidas, e o parentesco não transforma cada familiar em devedor. É preciso identificar quem contratou, quais bens integram a herança e se alguém já tinha uma obrigação própria, como garantia ou dívida conjunta.
@@ -35229,6 +35279,7 @@ Resumo: É possível divorciar antes de dividir os bens? Entenda o que continua 
 Divórcio e partilha (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
 # Divorciar agora e partilhar os bens depois: o que avaliar
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026
 
 É possível conceder o divórcio antes da partilha dos bens. Encerrar o casamento, porém, não resolve automaticamente propriedade, financiamento, uso do imóvel ou acertos financeiros. Separar essas etapas exige deixar claro o que foi decidido e o que ainda será discutido.
@@ -35292,6 +35343,7 @@ Resumo: Desde agosto de 2024, casais com filhos menores podem se divorciar em ca
 Divórcio · Artigos (https://rumosadv.com.br/artigos/)
 # Divórcio em cartório com filho menor de idade: quando pode e como fazer
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 5 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Pode, desde agosto de 2024, mas há uma condição: o que envolve os filhos (com quem ficam, como é a convivência e quanto é a pensão) precisa ter sido aprovado antes por um juiz. Na prática, são duas etapas. Primeiro, o casal faz um acordo sobre os filhos e o juiz analisa se pode aprová-lo. Depois, o divórcio e a divisão dos bens são feitos por escritura em cartório. Se guarda e pensão já foram decididas em um processo anterior, dá para ir direto ao cartório. O divórcio precisa ser de comum acordo, e basta um advogado para os dois.
@@ -35363,6 +35415,7 @@ Resumo: Entenda como identificar um divórcio consensual simples, localizar a de
 Divórcio no exterior (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
 # Já me divorciei no exterior. Preciso passar pelo STJ antes de casar de novo no Brasil?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026English (https://rumosadv.com.br/en/foreign-divorce-brazil-marriage-record/) · Español (https://rumosadv.com.br/es/registrar-divorcio-extranjero-en-brasil/)
 
 O cartório pediu uma certidão de casamento atualizada e nela ainda consta o casamento anterior. Para saber se você pode levar o divórcio diretamente ao Registro Civil, leia a parte da decisão estrangeira que diz o que foi concedido. Procure também os acordos e anexos que o juiz incorporou à decisão.
@@ -35417,6 +35470,7 @@ Resumo: Divórcio com imóvel financiado: organize regime de bens, matrícula, s
 Divórcio e patrimônio (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
 # Divórcio com imóvel financiado: partilha e dívida com o banco
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
 
 No divórcio, o imóvel financiado envolve duas questões: os direitos de cada pessoa na partilha e a dívida com o banco. O acordo do casal pode definir quem fica com o imóvel e quem paga as prestações, mas não retira, sozinho, um devedor do financiamento. Para isso, é necessária a concordância e a formalização exigidas pelo banco.
@@ -35548,6 +35602,7 @@ Resumo: Veja o que muda na propriedade, as duas opções de pagamento do ITCMD p
 Imóveis e família · Artigos (https://rumosadv.com.br/artigos/)
 # Quero doar minha casa e continuar morando nela. Quando pago o ITCMD em São Paulo?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 6 de dezembro de 2026
 
 Você pode doar a casa e reservar o direito de morar nela pelo prazo previsto na escritura. Em São Paulo, se a doação for tributada, dá para recolher todo o imposto estadual sobre doações (ITCMD) agora ou adiar uma parte até o fim do usufruto. Exemplo: numa doação integral com base de R$ 600 mil e alíquota de 4%, seriam R$ 24 mil agora ou R$ 16 mil agora e o equivalente a R$ 8 mil depois, com atualização. [1]
@@ -36348,6 +36403,7 @@ Resumo: Como diferenciar troca de contato e transferência de titularidade de do
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Paguei pelo site e o domínio ficou no CPF do prestador. Como regularizar?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O primeiro passo é conferir se o CPF do prestador identifica o titular do domínio ou apenas a pessoa que cuida do cadastro. No Registro.br, trocar o contato e mudar o titular são procedimentos distintos. A fatura do site, sozinha, não explica qual deles se aplica.
@@ -38676,6 +38732,7 @@ Resumo: Registre a ordem de parada, separe o saldo da empreitada dos serviços e
 Empreitada interrompida (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # O cliente mandou minha equipe sair da obra. Como cobrar o que fizemos e os serviços extras?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O encarregado liga do portão. O cliente pediu que todos fossem embora e disse que vai chamar outra empresa. Peça ao encarregado que anote quem deu a ordem, a hora e o que a equipe estava fazendo. A primeira mensagem que você enviar ao cliente pode esclarecer se ele quer suspender o serviço, corrigir uma etapa ou encerrar a contratação.
@@ -38740,6 +38797,7 @@ Resumo: Confira o que fazer quando a CND federal da empresa não sai após pagam
 Regularidade fiscal (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # Certidão negativa federal do CNPJ não sai mesmo após o pagamento?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 15 de dezembro de 2026
 
 Você pagou o DARF, o débito sumiu da consulta e o banco continua esperando a certidão. Antes de emitir outra guia, abra o relatório fiscal atualizado e confira se o que bloqueia a emissão é mesmo o valor que acabou de pagar.
@@ -38886,6 +38944,7 @@ Resumo: A baixa da empresa não resolve toda cobrança. Veja como separar dívid
 Responsabilidade após encerramento (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # Fechei a empresa: a dívida pode ser cobrada de mim?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026
 
 ## Resposta curta
@@ -41639,6 +41698,7 @@ Resumo: Veja como a escola pode responder à desistência em Campinas, conferir 
 Devolução da matrícula (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # A família desistiu antes das aulas. A escola pode descontar uma parte da matrícula?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O pedido chegou em dezembro. A criança vai estudar em outra escola e as aulas só começam em fevereiro. A secretaria abre o contrato e encontra uma cláusula de retenção. Antes de aplicar o desconto, vale conferir a orientação do Procon-SP. Para a desistência anterior ao início das aulas, o órgão orienta devolver o valor integral pago pela matrícula.
@@ -41701,6 +41761,7 @@ Resumo: Como a escola pode conferir o parcelamento feito pela plataforma de cobr
 Rematrícula escolar (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # A família está pagando o acordo, mas o sistema bloqueou a rematrícula. A escola pode recusar?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Na tela da secretaria aparece “pendência financeira”. No celular da mãe, a entrada do acordo consta como paga. Se a família renegociou a dívida e está em dia, a orientação do Procon-SP é que a escola não a trate como inadimplente por aquelas parcelas. Antes de recusar a rematrícula, descubra qual lançamento mantém o bloqueio.
@@ -41760,6 +41821,7 @@ Resumo: Contrato de serviços com escopo aberto? Veja como conferir entregas, re
 Contratos e escopo (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Escopo aberto e retrabalho: o que conferir no contrato de serviços
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 “Ajustes até a aprovação” pode parecer uma facilidade na contratação e virar uma discussão sobre trabalho sem limite. Antes de assinar, a empresa precisa entender o que será entregue, como a entrega será avaliada e quando um pedido muda o serviço contratado.
@@ -41876,6 +41938,7 @@ Resumo: Veja como conferir a espera na descarga, a capacidade do veículo e o va
 Estadia de caminhão (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # O caminhão esperou oito horas para descarregar e a portaria anotou quatro. Como cobrar a estadia?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A descarga estava marcada para as oito da manhã. O caminhão chegou na hora, entrou na doca ao meio-dia e saiu às quatro da tarde. O comprovante mostra quatro horas. O motorista conta oito. Antes de discutir o preço da estadia, procure o registro de quem recebeu o aviso de chegada às oito.
@@ -43494,6 +43557,7 @@ Resumo: Descubra se alguém ainda pode conceder acesso e como documentar um pedi
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O único administrador da Página do Facebook saiu da empresa. E agora?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A equipe consegue responder mensagens, mas ninguém consegue adicionar um gestor. Isso pode acontecer quando a pessoa que saiu era a única com controle total da Página. A primeira medida é verificar as permissões das pessoas que ficaram e o vínculo da Página com o portfólio empresarial.
@@ -43784,15 +43848,16 @@ Conteúdo informativo da Rumos Advocacia. A análise de cada situação depende 
 ---
 
 URL: https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/
-Atualizado em: 2026-12-13
+Atualizado em: 2026-12-25
 Resumo: Entenda o que conferir no Termo de Exclusão por débitos, no indeferimento da opção para 2027 e no pedido de retorno ao SIMEI em janeiro.
 
 Simples Nacional · Artigos (https://rumosadv.com.br/artigos/)
-# Sua empresa sai do Simples Nacional em 1º de janeiro de 2027 por dívidas? O que ainda dá para fazer
+# Exclusão do Simples Nacional em 2027 ou opção negada: o que conferir?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
-Publicado em 5 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
-A empresa pagou uma guia e o aviso de exclusão continua na caixa postal. Antes de concluir que vai mudar de regime, abra o termo e o relatório que veio com ele. Qual dívida foi paga? Havia outra cobrança na lista?
+Publicado em 5 de dezembro de 2026 · Atualizado em 25 de dezembro de 2026
+
+A empresa pagou uma guia e o aviso de exclusão continua na caixa postal. Antes de pagar de novo, confira a situação atual do CNPJ e o nome do documento recebido. O Termo de Exclusão trata da saída do regime. O Termo de Indeferimento responde a um pedido de ingresso. Abra também o relatório de pendências. Qual dívida foi paga? Havia outra cobrança na lista?
 
 O termo aponta ISS de Campinas mesmo depois de um parcelamento? Compare as competências e confira onde impugnar a decisão municipal (https://rumosadv.com.br/artigos/simples-indeferido-iss-parcelado-campinas/). Se a dúvida for sobre o cancelamento de uma opção para 2027, identifique qual dos dois pedidos foi feito (https://rumosadv.com.br/artigos/cancelar-opcao-simples-ibs-cbs-2027-contrato/).
 
@@ -43804,7 +43869,7 @@ A Receita disponibilizou os Termos de Exclusão por débitos no Domicílio Tribu
 
 Para essa campanha federal, há dois prazos distintos contados da ciência. A Receita informa 90 dias para regularizar todas as pendências do relatório e 20 dias úteis para contestar a exclusão. Eles não se somam. A regularização integral no prazo torna a exclusão sem efeito automaticamente.
 
-Se a exclusão foi mantida com efeitos em 1º de janeiro de 2027, a empresa continua no Simples até 31 de dezembro de 2026. Confira também se houve contestação ou novo pedido de opção e qual foi o resultado.
+Quando a exclusão é mantida com efeitos em 1º de janeiro de 2027, o último dia da empresa no Simples é 31 de dezembro de 2026. Quem contestou o Termo de Exclusão da Receita permanece no regime até a decisão definitiva, que pode ser desfavorável. Confira também se houve novo pedido de opção e qual foi o resultado.
 
 ## Como conferir se a sua empresa foi excluída
 
@@ -43818,7 +43883,7 @@ Para empresas já em atividade, a janela geral de opção para 2027 foi de 1º d
 
 ### Por que aparece a data de 20 de dezembro?
 
-O calendário prevê o cancelamento da solicitação de opção de 3 de novembro a 20 de dezembro de 2026. É uma desistência irretratável. Quem cancela fica impedido de apresentar novo pedido para o mesmo período. Se a intenção é permanecer no Simples, confira com o contador a operação que aparece na tela antes de confirmar qualquer mudança.
+O cancelamento da solicitação de opção pôde ser feito de 3 de novembro a 20 de dezembro de 2026. Esse prazo terminou. O cancelamento é irretratável e impede novo pedido para o mesmo período. Se houve alguma confirmação nesse intervalo, confira com o contador qual operação foi registrada e guarde o comprovante.
 
 ### Meu pedido foi indeferido. Qual documento preciso conferir?
 
@@ -43848,14 +43913,14 @@ A Rumos confere se a exclusão se baseou em dívida que já estava paga, parcela
 **Fui excluído do Simples. Ainda preciso pagar as dívidas?**
 Sim. A exclusão não apaga as dívidas. Elas continuam cobradas e podem ser negociadas, por exemplo pela transação com a PGFN.
 
-**Se eu pagar tudo agora, volto ao Simples em janeiro de 2027?**
-O pagamento por si só não garante o retorno. Para empresas já em atividade, a janela geral terminou em 15/10/2026. O pedido de opção pelo SIMEI tem regra própria em janeiro de 2027.
+**Pagar a dívida agora devolve a empresa ao Simples em 2027?**
+O pagamento, por si só, não garante o retorno. Se ainda corre o prazo de 90 dias do Termo de Exclusão da Receita, a regularização integral torna a exclusão sem efeito. Fora dessa hipótese, a janela geral de opção para 2027 das empresas já em atividade terminou em 15/10/2026. O pedido de opção pelo SIMEI tem regra própria, com prazo até 29/01/2027.
 
 **O MEI excluído perde o CNPJ?**
 O desenquadramento do SIMEI, por si só, não extingue o CNPJ. Confira com o contador a situação cadastral e o regime tributário aplicável.
 
-**Até quando a empresa continua no Simples?**
-Se a exclusão foi mantida com efeitos em 1º de janeiro de 2027, a empresa continua no regime até 31 de dezembro de 2026. Confira também o resultado de eventual nova opção.
+**Qual é o último dia da empresa no Simples?**
+Quando a exclusão é mantida com efeitos em 1º de janeiro de 2027, o último dia é 31 de dezembro de 2026. Se a empresa contestou o Termo de Exclusão da Receita, permanece no regime até a decisão definitiva. Confira também o resultado de eventual nova opção.
 
 ## Fontes
 
@@ -44191,6 +44256,7 @@ Resumo: A Resolução 547 do CNJ considera o valor no ajuizamento, o andamento d
 Execução fiscal · Artigos (https://rumosadv.com.br/artigos/)
 # Execução fiscal abaixo de R$ 10 mil: quando o juiz deve encerrar o processo?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 5 de dezembro de 2026
 
 Se a cobrança na Justiça era inferior a R$ 10 mil quando começou e passou mais de um ano sem um ato que faça a cobrança avançar, como localizar e bloquear dinheiro, confira duas situações: o devedor ainda não foi chamado oficialmente ao processo (citado) ou, mesmo após a citação, não foram encontrados bens que possam responder pela dívida. Nessas hipóteses, a Resolução 547 do Conselho Nacional de Justiça (CNJ) determina o encerramento do processo. A dívida pode continuar em cobrança.
@@ -44438,6 +44504,7 @@ Resumo: Imóvel em garantia de dívida: entenda a diferença entre hipoteca e al
 Garantias imobiliárias (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # Ofereci um imóvel em garantia: o que muda na cobrança?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026
 
 ## Resposta curta
@@ -45037,6 +45104,7 @@ Resumo: Veja como contestar o Pix, documentar uma reserva falsa e preservar prov
 Locação de temporada (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # Paguei a reserva de temporada por Pix e o anunciante sumiu. O que faço agora?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026Español (https://rumosadv.com.br/es/estafa-alquiler-temporada-brasil-pix/)
 
 Se há indícios de golpe, avise imediatamente o banco ou a instituição que processou o Pix pelo canal oficial. Peça a abertura da contestação por fraude e guarde o protocolo. Se o anunciante exigir um segundo depósito para “liberar” as chaves ou devolver o primeiro, interrompa os pagamentos até verificar a reserva por um canal independente.
@@ -45153,6 +45221,7 @@ Resumo: Confira como provar o arrendamento verbal, verificar o prazo aplicável 
 Arrendamento rural (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # Arrendei o pasto de boca e a fazenda foi vendida. O comprador pode mandar tirar o gado em 30 dias?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O comprador avisa que o caminhão com o gado dele chega no mês que vem. Você tem recibos do pasto, mas nunca assinou um contrato. Se havia um arrendamento rural em vigor, a venda voluntária da fazenda, por si só, não dá ao comprador o direito de encerrar o ajuste em 30 dias.
@@ -45489,6 +45558,7 @@ Resumo: Veja como comparar as mensagens com a decisão sobre convivência, resol
 Férias escolares (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
 # Combinamos as férias do nosso filho pelo WhatsApp e agora o outro genitor mudou de ideia. Qual calendário vale?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Comece pela decisão mais recente ou pelo acordo homologado. A conversa no WhatsApp ajuda a mostrar o que os dois aceitaram para aquelas férias. Se um deles voltou atrás, a troca de mensagens, sozinha, não substitui automaticamente o calendário fixado pela Justiça.
@@ -47664,6 +47734,7 @@ Resumo: Veja quando a rede precisa oferecer a nova unidade, o que conta como avi
 Território de franquia (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # A rede vai abrir outra franquia na minha cidade. Tinha que me oferecer a unidade primeiro?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Você descobre a nova loja pelo anúncio de contratação de vendedores. Na reunião em que entrou na rede, ouviu que teria preferência na expansão. Guarde o anúncio e procure no contrato qual fato obriga a franqueadora a consultar você. A preferência depende do que foi combinado. O prazo para exercê-la pode começar antes mesmo da obra.
@@ -49404,6 +49475,7 @@ Resumo: Como separar a permissão no repositório, os direitos sobre o software 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Meu sócio retirou meu acesso ao GitHub da startup. Quem controla o código?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A assinatura do SaaS ainda funciona, mas a equipe perdeu a capacidade de corrigir uma falha. Antes de discutir quem é dono do código, identifique se o repositório fica numa conta pessoal ou numa organização do GitHub e quem ainda pode administrar o projeto.
@@ -49444,6 +49516,7 @@ Resumo: Registre a falha, peça um canal alternativo e confirme quais guias entr
 Glosa do convênio (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # O convênio glosou o lote da clínica e o portal não aceita o recurso. Como provar que tentei no prazo?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A clínica tem até amanhã para contestar o corte no pagamento. Ao clicar em “enviar”, a tela volta ao início. O suporte responde com um número de chamado. Antes de guardar esse número e dar o assunto por resolvido, confira se a operadora recebeu a contestação das guias ou apenas o aviso de erro.
@@ -49560,6 +49633,7 @@ Resumo: Como preservar o pagamento, verificar a identidade de quem ofereceu ajud
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Paguei para recuperar o Instagram e agora pedem outra taxa. Como agir?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se alguém condiciona a devolução do perfil a outra transferência, interrompa os pagamentos enquanto verifica a situação. Uma captura da sua foto de perfil ou uma mensagem com o logotipo da plataforma não comprova que a pessoa tenha acesso à conta.
@@ -49600,6 +49674,7 @@ Resumo: Como organizar documentos quando o anunciante, o pagador e a empresa que
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Google Ads não verifica a empresa. Como explicar a relação com a agência?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se a tarefa de verificação de operações comerciais voltou com uma pendência, procure a justificativa no e-mail ou na própria conta. Quando a dúvida é sobre a relação entre empresas, reenviar apenas o cartão do CNPJ pode deixar a pergunta principal sem resposta.
@@ -49733,6 +49808,7 @@ Resumo: Como organizar a relação entre estúdio, cliente e prestador, verifica
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Google Play Console encerrado por associação a outra conta. Como contestar?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se o comunicado menciona uma conta relacionada anteriormente encerrada, identifique o alcance da decisão. A remoção de um aplicativo e o encerramento da conta de desenvolvedor têm consequências diferentes. Guarde o comunicado completo e confira a data antes de começar a reunir documentos.
@@ -49779,6 +49855,7 @@ Resumo: Como comparar nome, endereço, perfil de pagamentos e D‑U‑N‑S e di
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Os apps sumiram do Google Play após a verificação da empresa. O que conferir?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se vários aplicativos saíram do ar ao mesmo tempo e o aviso menciona nome ou endereço da organização, comece pelo cadastro empresarial do Play Console. Alterar o código de cada aplicativo dificilmente esclarecerá uma divergência entre os registros da empresa.
@@ -49973,6 +50050,7 @@ Resumo: Como organizar indícios de criptoativos e distinguir uma conta em corre
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Encontrei indícios de Bitcoin de um familiar falecido. O que levar ao inventário?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Um comprovante de compra mostra que houve uma operação naquela data. A pessoa pode ter vendido, transferido ou mantido os ativos depois. O ponto inicial é documentar a última informação disponível e quem, se alguém, mantém a custódia.
@@ -50116,6 +50194,7 @@ Resumo: Um herdeiro não entrega documentos ou não participa do inventário? En
 Inventário e herdeiros (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Herdeiro não participa do inventário: como organizar a situação
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026
 
 Um herdeiro pode requerer o inventário judicial mesmo sem a assinatura dos demais. Todos os interessados precisam participar conforme as regras do procedimento, e ninguém perde a herança só por não responder à família. Para escolher o caminho, separe três situações: documento faltante, herdeiro não localizado e discordância sobre a divisão.
@@ -51911,6 +51990,7 @@ Resumo: Como documentar a tentativa de devolver o imóvel, conferir a cobrança 
 Entrega das chaves (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # A imobiliária só recebe as chaves se eu concordar com a vistoria. O aluguel continua?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Na hora de devolver o apartamento, a imobiliária entrega uma folha para assinar. A primeira linha confirma o recebimento das chaves. A última diz que você aceita pagar a pintura e a troca do piso. Se discorda desses itens, peça um recibo separado. A recusa em receber as chaves pode mudar a conta dos aluguéis.
@@ -52019,6 +52099,7 @@ Resumo: Veja como identificar o tipo de leilão, o que a matrícula precisa most
 Leilão de imóvel · Artigos (https://rumosadv.com.br/artigos/)
 # Arrematei um imóvel ocupado. Quando começam os 60 dias para desocupar?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 6 de dezembro de 2026
 
 Se você comprou em leilão de alienação fiduciária (financiamento em que o imóvel serve de garantia), a referência para os 60 dias é a comunicação da ordem judicial de desocupação ao ocupante, quando ele deve cumpri-la pessoalmente. Confira se a decisão fixou outra data. Para pedir a ordem, separe a matrícula com o registro da passagem do imóvel ao credor e o título da sua compra. Se foi leilão judicial ou há inquilino, o caminho depende do processo ou da locação. [1, 2]
@@ -53788,6 +53869,7 @@ Resumo: O que registrar quando a plataforma informa cumprimento e o usuário rec
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # A decisão mandou reativar o Instagram, mas a conta continua bloqueada. E agora?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Primeiro, compare o texto da ordem vigente com o que acontece na tela. Conseguir entrar no aplicativo, voltar a aparecer nas buscas e ter permissão para anunciar são resultados diferentes. A ordem pode abranger apenas um deles.
@@ -53827,6 +53909,7 @@ Resumo: Sim, quando a Meta desativa a conta sem mostrar qual regra você violou.
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Instagram desativado: posso processar a Meta?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 7 de dezembro de 2026
 
 Sim. Se o Instagram foi desativado e a Meta só fala em violação dos “Padrões da Comunidade”, sem mostrar o que você fez, você pode ir à Justiça pedir a conta de volta. No fim de 2026, o Tribunal de Justiça de São Paulo (TJSP) mandou reativar contas nessa situação: é a Meta que precisa mostrar qual regra foi violada. Indenização em dinheiro só sai se você provar o prejuízo. E não deixe passar meses: um usuário que esperou um ano para processar perdeu até a reativação.
@@ -53914,6 +53997,7 @@ Resumo: Hacker trocou o e-mail e o telefone do seu Instagram e o suporte não re
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Instagram invadido e a Meta não responde: o que fazer
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 5 de dezembro de 2026
 
 Se o invasor trocou o e-mail, o telefone e a senha, comece pelo caminho oficial: o e-mail de segurança do Instagram, a página instagram.com/hacked e a verificação por selfie em vídeo. Se nada disso devolver o acesso e o suporte não responder, a Justiça pode obrigar a Meta a restabelecer a conta. O Tribunal de Justiça de São Paulo tem tratado a invasão como falha de segurança da plataforma: a Meta responde pelo problema mesmo sem ter agido de propósito ou com descuido.
@@ -54002,6 +54086,7 @@ Resumo: Seu Instagram ficou travado porque a Meta restringiu o portfólio empres
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Instagram preso em portfólio empresarial restrito da Meta: o que fazer
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 5 de dezembro de 2026
 
 Quando a Meta restringe o portfólio empresarial, o perfil do Instagram pode continuar visível e a empresa perder acesso a funções como anunciar ou administrar permissões. Confira qual ativo aparece no aviso. Se a Meta não identificar a regra que considera violada, preserve a tela, o histórico dos pedidos de análise e o registro das funções que pararam de funcionar. Esses documentos ajudam a mostrar o que precisa ser esclarecido.
@@ -54157,6 +54242,7 @@ Resumo: O Instagram abre normalmente, mas o vínculo com outro negócio impede a
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Instagram vinculado a um portfólio desconhecido da Meta. Como investigar?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se a empresa consegue entrar no Instagram e o erro aparece ao conectá-lo a outro negócio, guarde a mensagem exata. A senha pode estar correta e o obstáculo ser um vínculo empresarial anterior. Um nome desconhecido é uma pista que precisa ser conferida.
@@ -54986,6 +55072,7 @@ Resumo: Um exemplo com estoque, dívidas e uma venda a prazo mostra como conferi
 Quotas no inventário (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Pediram uma declaração de haveres no inventário. Como conferir o valor das quotas da empresa?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Na última página do contrato social, ao lado do nome da sua mãe, aparecem 30 mil quotas de um real. A declaração que chegou para o inventário repete os mesmos R$ 30 mil. Antes de concordar com o valor, peça a conta que levou a ele. É possível que alguém tenha apenas copiado o capital que ela subscreveu anos atrás.
@@ -55102,6 +55189,7 @@ Resumo: O CNJ alterou a regra da escritura. Entenda o que a Fazenda paulista con
 Inventário em SP (https://rumosadv.com.br/inventario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Dá para assinar o inventário em cartório sem pagar o ITCMD antes, em São Paulo?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A escritura pública de inventário e partilha pode ser lavrada sem a comprovação prévia do ITCMD, segundo a nova redação da Resolução 35 do CNJ. Em São Paulo, a Fazenda estadual mantém a orientação de recolher o imposto antes da escritura. Quem precisa vender a casa da família para pagar as despesas deve considerar as duas regras no orçamento.
@@ -55165,6 +55253,7 @@ Resumo: Como interpretar a certidão do imóvel, conferir as parcelas pendentes 
 Imóveis em Campinas (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # O IPTU está parcelado. Dá para vender a casa de herança em Campinas?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Um parcelamento de IPTU em dia, por si só, não permite concluir que a venda está impedida. Antes de marcar a assinatura, peça a certidão daquele imóvel e compare o resultado com o acordo. Depois confira em que fase está o inventário e quem tem poderes para assinar.
@@ -55227,6 +55316,7 @@ Resumo: Aposentados e pensionistas com uma das doenças da lista legal não paga
 Imposto de renda · Artigos (https://rumosadv.com.br/artigos/)
 # Isenção de imposto de renda por doença grave: quem tem direito e como pedir a restituição
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 18 de novembro de 2026
 
 Quem é aposentado ou pensionista e tem ou teve doença grave (lista da Lei 7.713/1988) não paga imposto de renda. Mesmo o imposto que já foi pago pode ser devolvido, mas só o dos últimos 5 anos: quem teve o diagnóstico há 8 anos recupera 5. A isenção não é automática: são duas etapas, uma com quem paga o benefício e outra com a Receita Federal.
@@ -56718,6 +56808,7 @@ Resumo: Veja quando começam os cinco dias úteis para regularizar a documentaç
 Regularidade fiscal (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # Minha empresa venceu o pregão com restrição fiscal. Qual é o prazo da ME ou EPP?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A sessão terminou e o contador avisa que a certidão federal ainda não saiu. Abra a ata do pregão e localize a declaração de vencedor. É esse registro que você precisa conferir antes de contar os dias.
@@ -56895,6 +56986,7 @@ Resumo: Contrato limita indenização? Confira teto, exclusões, multas, dados e
 Responsabilidade contratual (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Limitação de responsabilidade: o que a cláusula realmente cobre?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026
 
 ## Resposta curta
@@ -57548,6 +57640,7 @@ Resumo: Como distinguir o perfil pessoal do ex-funcionário da administração d
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # A Página da empresa no LinkedIn ficou sem superadministrador. Quem pode pedir acesso?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A Página continua visível e o nome da empresa aparece no currículo da equipe. Mesmo assim, ninguém consegue conceder novas permissões. A providência inicial é localizar a Página exata e identificar se ainda existe algum superadministrador acessível.
@@ -59426,6 +59519,7 @@ Resumo: O elevador atende a garagem da loja ou só a torre residencial? Veja com
 Condomínio misto (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # Minha loja tem entrada pela rua. Preciso pagar o elevador do prédio?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A porta para a rua, sozinha, não dispensa a loja de pagar pelo elevador. Há uma pergunta que vale fazer ao síndico. Quem estaciona na vaga da loja pode usar o elevador para chegar ao térreo? A resposta ajuda a identificar quais áreas do prédio estão à disposição da unidade.
@@ -60692,6 +60786,7 @@ Resumo: Recebeu oposição ao pedido de marca no INPI? Confira a publicação na
 Registro de marcas (https://rumosadv.com.br/marcas/) · Artigos (https://rumosadv.com.br/artigos/)
 # Minha marca recebeu oposição no INPI: o que conferir e quais documentos reunir
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
 Chegou um e-mail dizendo que outra empresa se opôs à sua marca? Procure o número do pedido na Revista da Propriedade Industrial. A publicação que abre o pedido a oposições e a que comunica uma oposição já apresentada são atos diferentes. É a segunda que importa para o prazo de 60 dias da manifestação do depositante.
@@ -62170,6 +62265,7 @@ Resumo: Compare a data do pagamento com a cláusula de repasse e calcule quanto 
 Honorários médicos (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # Sou médico PJ. Tenho que esperar o convênio pagar à clínica para receber meus honorários?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Você atendeu o mês inteiro. No dia do pagamento, o financeiro diz que a operadora ainda está analisando algumas guias. Por que isso atrasaria o pagamento dos turnos de valor fixo? Se o contrato marcou uma data fixa para os turnos, o atraso do convênio, por si só, não muda esse vencimento. Já o adicional por procedimento pode seguir outra regra.
@@ -62409,6 +62505,7 @@ Resumo: Como explicar a relação entre vendedores, mudança de CNPJ e migraçã
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Mercado Livre apontou contas vinculadas após uma migração. Como responder?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se o aviso de suspensão menciona vínculo com outra conta, organize primeiro a história comercial das lojas. A pergunta central é quem operava cada cadastro e em qual período. O registro da migração ajuda a explicar o contexto, mas não permite concluir como a plataforma chegou à decisão.
@@ -62647,6 +62744,7 @@ Resumo: Como cruzar a loja selecionada no Bling, os anúncios e o aviso do Merca
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Mercado Livre suspenso após integrar o Bling. O que verificar?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A proximidade entre a integração e a suspensão é uma pista de tempo. Para investigar uma possível relação, escolha um anúncio concreto e reconstrua o caminho dele, desde o cadastro no sistema de gestão até a conta de vendedor em que apareceu.
@@ -62915,6 +63013,7 @@ Resumo: Recebeu uma denúncia de falsificação no marketplace? Saiba reunir not
 Marketplace e procedência (https://rumosadv.com.br/marketplace/) · Artigos (https://rumosadv.com.br/artigos/)
 # Mercadoria apontada como falsificada: como organizar a prova de origem
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026
 
 Uma denúncia de falsificação pede mais do que anexar qualquer nota fiscal. É necessário ligar a mercadoria anunciada ao produto comprado e ao fornecedor, além de identificar exatamente o motivo informado pela plataforma. A documentação ajuda na análise; não garante a reversão da medida.
@@ -62985,6 +63084,7 @@ Resumo: Cobrança do banco, de uma assessoria ou de outro credor? Veja como comp
 Cobrança e pagamentos (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # A mesma dívida aparece em duas cobranças: como conferir?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 ## Resposta curta
@@ -63180,6 +63280,7 @@ Resumo: Um roteiro para comparar o pedido, a resposta e o acesso que continua in
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O suporte da Meta encerrou o chamado. O que ainda falta demonstrar?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A mensagem de encerramento pode se referir a apenas uma parte do problema. Se a Meta devolveu o perfil pessoal, mas o portfólio comercial continua fora do alcance da empresa, registre os dois fatos separadamente. O ponto pendente é a administração do portfólio.
@@ -63221,6 +63322,7 @@ Resumo: O e-mail ainda funciona, mas ninguém consegue criar usuários, alterar 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O administrador do Microsoft 365 ou Google Workspace saiu. Como recuperar a gestão?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O primeiro sinal costuma aparecer na contratação seguinte. A equipe inteira recebe mensagens, mas ninguém consegue criar o e-mail do novo funcionário. Identifique o ambiente corporativo, quem contratou a assinatura e quais ações administrativas ficaram indisponíveis.
@@ -63812,6 +63914,7 @@ Resumo: Antes de assinar um contrato de serviços, confira multa, aviso prévio,
 Revisão de contratos (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Multa e saída antecipada: o que revisar antes de assinar um contrato de serviços
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
 Sua empresa vai contratar um serviço? O preço mensal não mostra sozinho quanto custará sair do contrato. Prazo mínimo, renovação, aviso prévio e multa podem alterar a conta quando o encerramento ocorre antes do previsto.
@@ -64193,6 +64296,7 @@ Resumo: Notificação por uso de marca exige conferir titular, registro, produto
 Conflitos de marca (https://rumosadv.com.br/marcas/) · Artigos (https://rumosadv.com.br/artigos/)
 # Recebi notificação por uso de marca: preciso trocar o nome?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026
 
 ## Resposta curta
@@ -65224,6 +65328,7 @@ Resumo: Veja quando cabe abatimento do aluguel e como calcular os dias excedente
 Obras em sala comercial (https://rumosadv.com.br/locacao-comercial/) · Artigos (https://rumosadv.com.br/artigos/)
 # O condomínio vai fazer uma obra e preciso fechar a sala por duas semanas. Pago o aluguel inteiro?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A administração avisa que a obra já está paga. Para quem atende com hora marcada, a pergunta que ficou sem resposta é quanto vai custar deixar a sala fechada. Antes de cancelar a agenda, peça o cronograma da sua unidade e a descrição do serviço. O desconto previsto na Lei do Inquilinato para certos reparos urgentes não vale automaticamente para toda obra do condomínio.
@@ -66586,6 +66691,7 @@ Resumo: Como localizar a responsabilidade por projetos, faturamento e continuida
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O responsável pela API da OpenAI saiu da empresa. Quem administra a organização?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A aplicação ainda responde, mas ninguém consegue explicar quem recebe a fatura ou aprova novos integrantes. Comece identificando qual produto está em uso. Uma assinatura do ChatGPT de um colaborador e a organização que atende o sistema pela API podem ter administrações distintas.
@@ -67138,6 +67244,7 @@ Resumo: Contrato de serviço com pagamento após aceite: confira critérios, pra
 Aceite e pagamento (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Meu pagamento depende do aceite do cliente: o que revisar?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 ## Resposta curta
@@ -68601,6 +68708,7 @@ Resumo: Compare o percentual do contrato com os romaneios, os adiantamentos e o 
 Parceria agrícola (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # Recebi soja pela parceria agrícola. Como conferir se as sacas entregues quitam a minha parte?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O armazém confirmou 1.600 sacas no seu nome. O produtor pede um recibo de quitação da safra. Antes de assinar, pegue o extrato desde a primeira entrada de soja. As 1.600 sacas são o total recebido no ano ou só a transferência feita ontem? Uma antecipação pode aparecer duas vezes nessa conta.
@@ -69285,6 +69393,7 @@ Resumo: A maioridade não encerra automaticamente a pensão. Confira a decisão,
 Pensão alimentícia (https://rumosadv.com.br/alimentos/) · Artigos (https://rumosadv.com.br/artigos/)
 # Filho completou 18 anos: o que avaliar antes de alterar a pensão
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 13 de dezembro de 2026
 
 O aniversário de 18 anos, sozinho, não autoriza interromper a pensão fixada judicialmente. Antes de mudar valor, destinatário ou forma de pagamento, examine a sentença, decisão ou acordo homologado que estabeleceu a obrigação e a situação atual de quem paga e de quem recebe.
@@ -69352,6 +69461,7 @@ Resumo: Confira o acordo de alimentos, veja como calcular o reembolso de uma com
 Pensão alimentícia (https://rumosadv.com.br/alimentos/) · Artigos (https://rumosadv.com.br/artigos/)
 # A pensão já saiu do salário e chegou a nota do material escolar. Tenho que pagar metade?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A resposta depende do que ficou definido para as despesas escolares. Procure no acordo homologado ou na decisão as palavras “material”, “uniforme”, “matrícula” e “despesas extraordinárias”. O contracheque mostra quanto a empresa descontou naquele mês. Para saber se existe outro valor a pagar, é preciso conferir a cláusula de rateio.
@@ -69456,6 +69566,7 @@ Resumo: Veja qual parte do DAS pode ser perdoada, o que acontece com ISS e ICMS 
 Dívidas do MEI (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # O perdão das dívidas do MEI em 2027 cancela meu parcelamento inteiro?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Depende do que entrou no parcelamento. Segundo a Receita e a PGFN, se ele contiver apenas a contribuição previdenciária do próprio MEI alcançada pelo perdão, o acordo será encerrado. Se incluir outros débitos, o parcelamento será revisto e poderá continuar com saldo. A baixa automática começa em 1º de janeiro de 2027, com uma ressalva importante para quem discute a dívida na Justiça.
@@ -69518,6 +69629,7 @@ Resumo: Como pedir a propriedade do perfil existente no Google Maps após a comp
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O antigo dono perdeu o acesso ao Perfil da Empresa no Google. E agora?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se a loja continua funcionando e o antigo dono não consegue entrar na conta usada no Google, localize primeiro o perfil verificado que já aparece na Pesquisa ou no Maps. Para um estabelecimento físico ou híbrido, o Google prevê um pedido de propriedade por outra conta autorizada.
@@ -69731,7 +69843,7 @@ Acompanhe também a soma das receitas dentro de cada ano. É essa outra conta qu
 
 - Recebi um aviso da Sefaz-SP sobre vendas no marketplace. Preciso retificar o PGDAS-D? (https://rumosadv.com.br/artigos/sefaz-sp-aviso-marketplace-retificar-pgdas-d/)
 - Saí do Simples e parte do estoque ficou no centro de distribuição. Posso aproveitar o ICMS? (https://rumosadv.com.br/artigos/saida-simples-estoque-deposito-terceiros-credito-icms-sp/)
-- Sua empresa sai do Simples Nacional em 1º de janeiro de 2027 por dívidas? O que ainda dá para fazer (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
+- Exclusão do Simples Nacional em 2027 ou opção negada: o que conferir? (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
 - Guia completo sobre o repasse tardio no Simples Nacional (https://rumosadv.com.br/artigos/simples-nacional-repasse-atrasado-marketplace-pgdas/)
 
 ## Fontes para consulta
@@ -71511,6 +71623,7 @@ Resumo: Como reagir a cobranças desconhecidas, preservar registros de alteraç�
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Portfólio da Meta invadido e administradores removidos. Por onde começar?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Um aviso de remoção de administrador e uma cobrança de anúncio desconhecida pedem duas providências em paralelo. Contenha o acesso indevido pelos canais oficiais e registre a sequência dos acontecimentos. Não espere terminar o levantamento de provas para interromper um prejuízo em curso.
@@ -71549,6 +71662,7 @@ Resumo: Como distinguir permissão de Página, acesso ao portfólio e pedido sem
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Portfólio da Meta sem administrador. Quem aprova o pedido de acesso?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se o pedido aparece como pendente e ninguém o recebe, descubra primeiro em qual ambiente o convite precisa ser aprovado. Alguém pode publicar na Página do Facebook e, ainda assim, não ter como autorizar a entrada de uma pessoa no portfólio empresarial que reúne os ativos.
@@ -72054,6 +72168,7 @@ Resumo: Confira o vencimento da primeira prestação do Edital 6/2026, a diferen
 Transação na PGFN (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # Aderi à transação da PGFN em dezembro. Posso pagar a primeira parcela em janeiro?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se a adesão em dezembro foi à transação por capacidade de pagamento ou de pequeno valor do Edital PGDAU 6/2026, a primeira parcela precisa ser paga até o último dia útil de dezembro. O prazo aberto em janeiro é para aderir. Quem já confirmou o acordo precisa observar também o vencimento da própria guia.
@@ -72369,6 +72484,7 @@ Resumo: Confira os poderes para vender um imóvel específico, receber o sinal e
 Imóvel no Brasil (https://rumosadv.com.br/due-diligence-imobiliaria/) · Artigos (https://rumosadv.com.br/artigos/)
 # Moro fora do Brasil. A procuração que deixei com minha irmã permite vender meu apartamento?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026English (https://rumosadv.com.br/en/sell-property-in-brazil-power-of-attorney/)
 
 Quando você se mudou, deixou uma procuração para sua irmã assinar contratos de aluguel, pagar o condomínio e resolver problemas com o inquilino. Agora apareceu um comprador. Antes de aceitar o sinal, procure na procuração duas coisas. Ela autoriza a venda e identifica o apartamento que está sendo negociado?
@@ -72976,6 +73092,7 @@ Resumo: Veja como comparar duas propostas do banco, medir o custo da carência e
 Crédito empresarial (https://rumosadv.com.br/execucao/) · Artigos (https://rumosadv.com.br/artigos/)
 # A primeira parcela do Pronampe vence em janeiro e o caixa não fecha. Como negociar antes do atraso?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 As vendas de dezembro até foram boas. O problema é que o cartão vai pagar em fevereiro, a folha vence no começo de janeiro e a primeira prestação do Pronampe chega no meio disso. Antes de pedir “mais prazo”, calcule em qual dia falta dinheiro e por quanto tempo. Essa resposta muda a proposta que vale a pena discutir.
@@ -73238,6 +73355,7 @@ Resumo: Descubra como conferir a inscrição, localizar a anuência da PGFN e tr
 Protesto de dívida ativa (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # Parcelei a dívida na PGFN. Por que o protesto continua no cartório?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O banco consultou o CNPJ e encontrou um protesto. O contador abriu o Regularize e mostrou o parcelamento em dia. Os dois registros podem estar corretos. Confira se a inscrição protestada entrou no acordo. Depois, verifique o que chegou ao cartório.
@@ -73393,6 +73511,7 @@ Resumo: Monte um conjunto de provas sobre a origem da conta, o uso da marca e qu
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Como provar que uma conta comercial pertence à empresa?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Uma loja usa a mesma conta há seis anos. A primeira agência fez o cadastro, um sócio pagou os anúncios e a equipe atual atende os clientes. Cada fato explica uma parte da história. Para demonstrar o vínculo com a empresa, organize os documentos conforme a pergunta que cada um responde.
@@ -73617,6 +73736,7 @@ Resumo: Como organizar respostas a um questionário LGPD de cliente: fluxos de d
 LGPD para empresas (https://rumosadv.com.br/lgpd-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # Cliente grande enviou questionário LGPD: como preparar as respostas
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 17 de outubro de 2026 Atualizado em 18 de outubro de 2026
 
 O questionário chegou com prazo e uma lista de exigências: política de privacidade, controle de acesso, fornecedores e incidentes. Antes de marcar “sim”, a empresa precisa saber o que efetivamente faz e quais documentos sustentam a resposta.
@@ -75263,6 +75383,7 @@ Resumo: Descubra quem pode conceder acesso, como documentar a perda de controle 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Como recuperar o acesso de administrador da Página da empresa no Facebook?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Para recuperar o acesso administrativo à Página do Facebook, descubra se alguém autorizado ainda tem controle total e pode gerenciar pessoas. Se ninguém puder fazer o convite, identifique a Página pelo endereço público e verifique quem administra o portfólio empresarial associado. Isso orienta o pedido à antiga agência ou ao suporte da Meta.
@@ -75357,6 +75478,7 @@ Resumo: Identifique o que impede a gestão da conta e escolha o guia para agênc
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # A empresa perdeu o acesso às contas digitais. Qual é o problema?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Conseguir publicar no Instagram e conseguir decidir quem administra a conta são coisas diferentes. Para localizar o problema, anote a última ação que funcionou, a primeira que falhou e o texto exato do aviso. Se há gastos desconhecidos ou troca inesperada de administradores, comece pela contenção do possível incidente.
@@ -76202,6 +76324,7 @@ Resumo: Confira o preço da obra restante, o valor adiantado e o custo de corrig
 Reforma abandonada (https://rumosadv.com.br/imoveis/) · Artigos (https://rumosadv.com.br/artigos/)
 # O empreiteiro sumiu e outra equipe vai cobrar mais para terminar a reforma. Quanto posso pedir de volta?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A nova equipe ofereceu um preço fechado para terminar a reforma. Antes de aceitar, peça que separe o que falta fazer, o que precisa ser corrigido e as melhorias que você resolveu incluir agora. Essa divisão ajuda a calcular quanto a troca de empreiteiro realmente acrescentou ao seu orçamento.
@@ -77094,6 +77217,7 @@ Resumo: Seu contrato renovou automaticamente? Confira vigência, prazo e canal d
 Renovação de contratos (https://rumosadv.com.br/assessoria) · Artigos (https://rumosadv.com.br/artigos/)
 # Renovação automática de contrato: prazo, aviso e custo de saída
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Para saber se a renovação automática criou uma nova obrigação, confira três pontos: por quanto tempo o contrato foi prorrogado, como comunicar a saída e quais valores podem ser cobrados. Reajuste de preço e nova permanência mínima são questões distintas; uma cláusula de renovação não responde sozinha por todas elas.
@@ -77698,6 +77822,7 @@ Resumo: A rede aprovou o repasse. Confira quem autorizou o uso do espaço, o pra
 Repasse de franquia (https://rumosadv.com.br/assessoria-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # Comprei uma franquia de minimercado e o condomínio pediu a retirada. E agora?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O e-mail da franqueadora diz “transferência aprovada”. A carta do síndico pede que você retire as geladeiras. Antes de responder, procure o documento que colocou o mercado dentro do prédio. Quem assinou pelo lado da loja? A autorização da rede, sozinha, não esclarece se a sua empresa pode continuar usando a área do condomínio.
@@ -77914,6 +78039,7 @@ Resumo: Veja como conferir dois pedidos no extrato de comissões e identificar q
 Representação comercial (https://rumosadv.com.br/cobranca-empresarial/) · Artigos (https://rumosadv.com.br/artigos/)
 # A fábrica pode descontar a dívida de um cliente das minhas comissões de outras vendas?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se você é representante comercial autônomo, a fábrica não pode usar a inadimplência de um comprador como motivo suficiente para cobrar de você a dívida dele. Comece pelo extrato do mês. O pedido em aberto ficou sem comissão ou o financeiro tirou dinheiro de vendas que outros clientes já pagaram?
@@ -78399,7 +78525,7 @@ Se a diferença ainda não fechar, compare como as vendas foram classificadas. U
 
 - Vendi em dezembro e o marketplace só paga em janeiro. Em que mês declaro no Simples? (https://rumosadv.com.br/artigos/simples-caixa-dezembro-2026-repasse-janeiro-2027/)
 - Troquei de contador em dezembro. Quem entrega a declaração que vence em janeiro? (https://rumosadv.com.br/artigos/troca-contador-dezembro-declaracao-janeiro/)
-- Sua empresa sai do Simples Nacional em 1º de janeiro de 2027 por dívidas? O que ainda dá para fazer (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
+- Exclusão do Simples Nacional em 2027 ou opção negada: o que conferir? (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
 - Guia completo sobre a transição entre escritórios de contabilidade (https://rumosadv.com.br/artigos/troca-contador-obrigacoes-procuracoes-fgts/)
 
 ## Fontes para consulta
@@ -78772,6 +78898,7 @@ Resumo: Veja como comprovar o recebimento do aviso, distinguir os marcos dos 60 
 Saída de sócio (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Avisei que vou sair da empresa e meu sócio sumiu. Posso registrar a retirada sozinho?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Em uma limitada por prazo indeterminado, o próprio sócio que se retira pode requerer o arquivamento da notificação na Junta Comercial, atendidos os requisitos do registro. Se o único documento que você tem é o recibo de postagem, ainda falta descobrir quem recebeu a comunicação e em qual dia.
@@ -79741,7 +79868,7 @@ Se houve omissão, peça ao contador que apure o ajuste e os efeitos nos meses s
 
 - Corrigi uma venda de 2024. Por que o PGDAS-D pede de novo os meses de 2025? (https://rumosadv.com.br/artigos/pgdas-d-retificar-meses-seguintes-venda-antiga/)
 - Dois pedidos de R$ 240 e um crédito depois do fechamento. Preciso retificar o Simples? (https://rumosadv.com.br/artigos/simples-pedidos-iguais-credito-depois-fechamento/)
-- Sua empresa sai do Simples Nacional em 1º de janeiro de 2027 por dívidas? O que ainda dá para fazer (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
+- Exclusão do Simples Nacional em 2027 ou opção negada: o que conferir? (https://rumosadv.com.br/artigos/excluida-simples-nacional-2027-dividas-o-que-fazer/)
 - Guia completo sobre o repasse tardio no Simples Nacional (https://rumosadv.com.br/artigos/simples-nacional-repasse-atrasado-marketplace-pgdas/)
 
 ## Fontes para consulta
@@ -81257,6 +81384,7 @@ Resumo: Após a separação, quem paga o imóvel? Veja como organizar financiame
 Separação e patrimônio (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
 # Separação de fato: como registrar as despesas do imóvel
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 28 de outubro de 2026
 
 Continuar pagando o imóvel depois da separação não define, sozinho, quem ficará com ele nem quanto deverá ser reembolsado. Para discutir despesas com clareza, é preciso registrar quando a vida em comum terminou, quem usa o bem e o que cada pagamento representa.
@@ -81863,6 +81991,7 @@ Resumo: Como separar análise da loja, acesso ao painel e pagamentos quando há 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # A Shopify tirou a loja do ar com pedidos pendentes. O que conferir primeiro?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Faça três verificações independentes. A vitrine abre para o público? A equipe consegue entrar no painel? O provedor de pagamento confirma as vendas? Uma falha no domínio pode esconder uma vitrine que continua funcionando dentro da plataforma.
@@ -82217,6 +82346,7 @@ Resumo: Como comparar a pendência com o acordo de ISS, identificar quem indefer
 Simples Nacional (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
 # Parcelei o ISS em Campinas e o Simples de 2027 foi indeferido. O que conferir?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Abra o termo de indeferimento ao lado da relação de débitos incluídos no parcelamento. Procure o mês que aparece nos dois documentos. Se o termo aponta o ISS de maio e o acordo termina em abril, o comprovante da primeira parcela ainda deixa uma pergunta em aberto.
@@ -83754,6 +83884,7 @@ Resumo: Como tratar um perfil que mistura imagem pessoal do sócio, marca empres
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O sócio saiu e ficou com o Instagram da empresa. Como organizar a entrega?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O ponto de partida é saber se o perfil nasceu como canal da empresa ou se já pertencia ao sócio antes do negócio. Compare o histórico de uso com os documentos da sociedade e da saída. A resposta pode ser diferente para o perfil, o catálogo e a conta de anúncios.
@@ -83843,6 +83974,7 @@ Resumo: Como conferir as contas de uma limitada, pedir os documentos que faltam 
 Contas da sociedade (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Meu sócio quer que eu aprove o balanço, mas não mostra os extratos. O que posso pedir?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O administrador enviou o balanço para assinatura e disse que o contador já conferiu tudo. Você se lembra de uma venda grande que entrou em dezembro, mas não consegue localizar o dinheiro no relatório. Por onde começar? Escolha essa operação e peça os documentos que mostram o caminho dela até o balanço.
@@ -83950,6 +84082,7 @@ Resumo: Confira como pedir a procuração digital da limitada unipessoal na Rece
 Sucessão na empresa (https://rumosadv.com.br/societario/) · Artigos (https://rumosadv.com.br/artigos/)
 # Meu pai era o único sócio da empresa e faleceu. Como regularizar a assinatura antes da partilha?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 O escritório de contabilidade liga e diz que precisa de uma assinatura para resolver a folha. A família já tem o termo de nomeação do inventariante. Ele basta? Peça ao contador que mostre a tela em que parou. Autorizar o acesso a um serviço da Receita e assinar um contrato pela empresa exigem providências diferentes.
@@ -84007,6 +84140,7 @@ Resumo: Veja como separar o programa original, a melhoria encomendada e as regra
 Software sob encomenda (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # Um cliente pagou por uma função nova no meu software. Posso oferecê-la aos demais?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Sua empresa fornece um sistema de vendas por assinatura. Uma loja pagou à parte para receber um alerta de estoque baixo. A função fez sucesso e agora a equipe quer liberar o alerta para toda a base. Antes de anunciar a novidade, recupere a proposta que a loja aprovou. Quem pagou pelo desenvolvimento pode ter direitos sobre o código novo, mesmo que a plataforma já fosse sua.
@@ -84113,6 +84247,7 @@ Resumo: Um modelo de conciliação para identificar valores contestados, reembol
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Stripe ou PayPal encerrou a conta e reteve o saldo. Como conferir a reserva?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Comece pela diferença entre o valor que a empresa vendeu e o valor que estava disponível para saque. Uma venda pode ter sido paga pelo comprador e ainda depender de liquidação. A conta também pode ter uma reserva para possíveis contestações.
@@ -85570,6 +85705,7 @@ Resumo: Como conferir liquidação, descontos, reembolsos e saques e documentar 
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Saldo retido no TikTok Shop. Quais pedidos ficaram sem repasse?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Para localizar uma diferença no TikTok Shop, siga o dinheiro de cada pedido até o extrato bancário. O total de vendas do painel pode incluir operações em etapas distintas. O valor que falta explicar aparece quando você separa pedidos entregues, deduções e transferências efetivas.
@@ -85667,6 +85803,7 @@ Resumo: Como distinguir suspeita de falsificação, autorização da marca e uso
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # TikTok Shop sinalizou produto original por violação de marca. Que provas reunir?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Comece pela descrição da ocorrência na Central do Vendedor. A procedência do produto, a autorização para representar uma marca e a permissão para usar fotografias são questões diferentes. Identificar qual delas está em discussão evita repetir uma defesa que a plataforma já considerou insuficiente.
@@ -85873,6 +86010,7 @@ Resumo: Confira a data de inscrição, as condições por inscrição e o caminh
 Dívida ativa · Artigos (https://rumosadv.com.br/artigos/)
 # Dívida pequena na PGFN: quem pode negociar até 29 de janeiro de 2027?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 6 de dezembro de 2026 · Atualizado em 13 de dezembro de 2026
 
 Pessoa física, MEI, microempresa e empresa de pequeno porte podem simular a transação de pequeno valor da PGFN se a dívida foi inscrita em dívida ativa da União até 1º de outubro de 2025 e o valor de cada inscrição é de até 60 salários mínimos (R$ 97.260 pelo mínimo de 2026). A adesão termina às 19h de 29 de janeiro de 2027, horário de Brasília. Procure a data de inscrição no Regularize, mesmo que o imposto tenha vencido muito antes. [1]
@@ -85922,7 +86060,7 @@ Conteúdo informativo. A solução adequada depende dos documentos e das circuns
 ---
 
 URL: https://rumosadv.com.br/artigos/transacao-pgfn-2026-descontos-parcelas/
-Atualizado em: 2026-12-15
+Atualizado em: 2026-12-25
 Resumo: Edital PGDAU 6/2026, reaberto até 29/01/2027: quem pode aderir, descontos de até 65% ou 70%, saldo em até 133 parcelas para ME e EPP, o papel da CAPAG e os cuidados antes de aderir.
 
 Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/) · Artigos (https://rumosadv.com.br/artigos/)
@@ -85931,7 +86069,7 @@ Dívida ativa e PGFN (https://rumosadv.com.br/divida-ativa/) · Artigos (https:/
 
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
 
-Publicado em 16 de outubro de 2026 · Atualizado em 15 de dezembro de 2026
+Publicado em 16 de outubro de 2026 · Atualizado em 25 de dezembro de 2026
 
 A adesão ao Edital PGDAU 6/2026 vai até 29 de janeiro de 2027, às 19h de Brasília. Na modalidade por capacidade de pagamento, uma microempresa ou empresa de pequeno porte pode ter entrada de 6% em até 12 parcelas e o saldo em até 133 prestações, conforme a classificação e o tipo de débito. A PGFN dispensa a entrada no pagamento à vista.
 
@@ -86033,7 +86171,7 @@ Pelo Edital PGDAU nº 10/2026, a adesão ao Edital PGDAU nº 6/2026 vai de 1º d
 
 ### Qual é o desconto máximo da transação em 2026?
 
-Até 65% do total para empresas em geral e até 70% para microempresas, empresas de pequeno porte, MEI e pessoas físicas, sempre sobre juros, multas e encargos, conforme a capacidade de pagamento.
+Depende da modalidade. Por capacidade de pagamento, o limite é de 65% do valor de cada inscrição para empresas em geral e de 70% para microempresas, empresas de pequeno porte, MEI e pessoas físicas. Nesse caso, a redução alcança juros, multas e encargos, não o principal. Na transação de pequeno valor, o edital prevê desconto de 30% a 50%, conforme o prazo, sem essa restrição aos acréscimos.
 
 ### Em quantas parcelas posso pagar?
 
@@ -86045,7 +86183,7 @@ Provavelmente porque a capacidade de pagamento atribuída é A ou B, que em regr
 
 ### O desconto de 65% ou 70% é sobre a dívida inteira?
 
-O limite é calculado sobre a dívida total, mas o desconto só pode incidir sobre juros, multas e encargos. Se esses acréscimos somam menos que o limite, o desconto fica menor — o tributo original é sempre pago.
+Esses limites são da transação por capacidade de pagamento e, em certos casos, da transação de débitos irrecuperáveis. O limite é calculado sobre o valor da inscrição, mas o desconto só incide sobre juros, multas e encargos. Se esses acréscimos somam menos que o limite, o desconto fica menor e o principal continua devido. A modalidade de pequeno valor tem regra própria.
 
 Conteúdo informativo. A solução adequada depende dos documentos e das circunstâncias de cada caso.
 
@@ -86168,6 +86306,7 @@ Resumo: O que conferir no App Store Connect, no contrato e na entrega técnica q
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # O aplicativo está na conta da agência. Como transferir para a empresa na App Store?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se o aplicativo foi publicado na equipe da agência, receber o código-fonte não muda a conta responsável pela distribuição. Para planejar a saída, identifique a equipe atual, a organização de destino e a situação do app no App Store Connect.
@@ -86327,6 +86466,7 @@ Resumo: Descubra a qual viagem pertence a cobrança e o que pedir à transportad
 Carga retida (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # A transportadora reteve minha mercadoria por uma dívida que não reconheço. Como pedir a liberação?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 A peça que o cliente precisa para voltar a produzir está no terminal. No rastreamento aparece “pendência financeira”. Sua empresa tem o recibo do frete. A primeira pergunta ao setor de cobrança é a qual viagem pertence o título em aberto. A resposta muda até quem precisa intervir para liberar a peça.
@@ -87762,6 +87902,7 @@ Resumo: Antes de trocar nome ou logotipo, confira marcas anteriores, titularidad
 Nome e identidade visual (https://rumosadv.com.br/marcas/) · Artigos (https://rumosadv.com.br/artigos/)
 # Vou trocar o nome ou o logotipo: o que conferir antes?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 2 de novembro de 2026
 
 ## Resposta curta
@@ -89812,6 +89953,7 @@ Resumo: Confira o que está impresso no passaporte, quais autorizações permite
 Viagem com filhos (https://rumosadv.com.br/divorcio/) · Artigos (https://rumosadv.com.br/artigos/)
 # Meu filho tem passaporte, mas o outro genitor não autoriza a viagem ao exterior. E agora?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Abra o passaporte do seu filho e leia a autorização de viagem, se houver. Ela pode permitir que ele saia do Brasil com apenas um dos pais. Se o documento não trouxer essa permissão, a assinatura dada para emitir o passaporte, sozinha, não resolve o embarque.
@@ -89972,6 +90114,7 @@ Resumo: Confira a licença do vendedor, as permissões da plataforma e os termos
 Imagem em publicidade (https://rumosadv.com.br/contratos-prestacao-servicos-empresas/) · Artigos (https://rumosadv.com.br/artigos/)
 # Gravei um vídeo para o TikTok Shop e a marca usou no Facebook. Minha autorização vale lá?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Uma amiga manda o anúncio que apareceu no Facebook. É você demonstrando o produto, com o preço de uma promoção que nunca mencionou. A marca diz que você liberou o vídeo no TikTok Shop. Se ela se apoia apenas na licença padrão do vendedor, essa permissão não basta para justificar a publicação no Facebook.
@@ -90850,6 +90993,7 @@ Resumo: A mensagem na tela diz se o WhatsApp só restringiu sua conta por um tem
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # WhatsApp banido: é restrição temporária ou banimento? Como saber e o que fazer
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 5 de dezembro de 2026
 
 Leia a mensagem que aparece no aplicativo. "Sua conta está restringida no momento" é uma restrição temporária: algumas funções param, mas tudo volta sozinho quando o prazo acaba. "Esta conta não tem permissão para usar o WhatsApp" é banimento: o número só volta se o pedido de análise for aceito, e o passo a passo está abaixo. Se a análise for negada sem explicação, ainda há o caminho judicial: o Tribunal de Justiça de São Paulo tem mandado reativar contas quando a empresa não prova qual regra foi violada.
@@ -92272,6 +92416,7 @@ Resumo: Como separar a recuperação da Conta do Google da contestação do ence
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # Meu canal do YouTube foi invadido e encerrado após uma live de criptomoedas. E agora?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Se terceiros transmitiram uma live no seu canal e o YouTube o encerrou, acompanhe dois fatos diferentes. Primeiro, recupere e proteja a Conta do Google vinculada. Depois, siga a orientação do YouTube para contestar o encerramento ocorrido durante a invasão.
@@ -92318,6 +92463,7 @@ Resumo: Como mostrar a contribuição original da equipe e separar licença de u
 Contas e plataformas · Artigos (https://rumosadv.com.br/artigos/)
 # YouTube desmonetizado por conteúdo reutilizado, mesmo com licença. Como contestar?
 Rumos Advocacia · Responsável pelo escritório — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado em 13 de dezembro de 2026
 
 Ter permissão para usar imagens de terceiros responde a uma pergunta sobre direitos de uso. Na análise de monetização, o YouTube também avalia o que o canal acrescentou ao material. Por isso, uma contestação baseada apenas em recibos de bancos de vídeo pode deixar sem resposta o motivo indicado no aviso.
@@ -92473,6 +92619,7 @@ Resumo: A guide for overseas founders working with a Brazilian subsidiary or mar
 Brazil · Articles (https://rumosadv.com.br/artigos/)
 # How can a Brazilian company regain control of a Meta business portfolio?
 Rumos Advocacia · Brazilian counsel — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Published on 13 December 2026
 
 Your Brazilian team can still post on Instagram, yet an outside agency controls advertising permissions. Start by identifying the missing permission and the company that contracted the agency. The parent company, the local subsidiary and the brand owner may be three different entities.
@@ -92514,6 +92661,7 @@ Resumo: How foreign teams can prepare a local review of a suspended Brazilian st
 Brazil · Articles (https://rumosadv.com.br/artigos/)
 # A Brazilian marketplace suspended our seller account. What should we document?
 Rumos Advocacia · Brazilian counsel — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Published on 13 December 2026
 
 A distributor in Brazil manages the store, your company owns the brand, and a third company collects the proceeds. Before appealing, identify which entity accepted the seller agreement. A brand owner may have evidence the seller needs without being authorized to act on the seller’s behalf.
@@ -92647,6 +92795,7 @@ Resumo: A practical review of software rights, source delivery and operating acc
 Brazil · Articles (https://rumosadv.com.br/artigos/)
 # A Brazilian developer delivered the app but kept the repository. What did we buy?
 Rumos Advocacia · Brazilian counsel — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Published on 13 December 2026
 
 A working app on a phone proves that a release exists. It does not tell you whether your next contractor can maintain it. Compare the agreed deliverables with what an authorized replacement team can actually build, test and release.
@@ -92687,6 +92836,7 @@ Resumo: Find out when a Brazilian civil registry can record a US divorce directl
 Divorce in Brazil (Portuguese) (https://rumosadv.com.br/divorcio/) · Articles (Portuguese) (https://rumosadv.com.br/artigos/)
 # I got divorced in the US. Why does my Brazilian marriage record still say I’m married?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Published on December 13, 2026Português (https://rumosadv.com.br/artigos/divorcio-estrangeiro-averbacao-cartorio-stj/) · Español (https://rumosadv.com.br/es/registrar-divorcio-extranjero-en-brasil/)
 
 A US court entered your divorce years ago. Now you need a Brazilian marriage certificate for a new marriage or a property sale, and the copy you just ordered shows no divorce. Start by finding the full judgment. Its wording will help you work out whether the registry can update the record directly.
@@ -92898,6 +93048,7 @@ Resumo: How to identify the property, limit what your representative can sign an
 Real estate in Brazil (https://rumosadv.com.br/en/real-estate-lawyer-brazil/) · Articles (Portuguese) (https://rumosadv.com.br/artigos/)
 # Can my sister sell my apartment in Brazil while I’m abroad?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Published on December 13, 2026Português (https://rumosadv.com.br/artigos/procuracao-exterior-vender-imovel-brasil/)
 
 You gave your sister a power of attorney to deal with the tenants. Now a buyer wants to close next month. Before booking a consular appointment, ask the Brazilian notary handling the sale to review the document you already have. Start with the clause that says what your sister can do.
@@ -92954,6 +93105,8 @@ Português (https://rumosadv.com.br/ferramentas/) · English · Español (https:
 Digital assets in Brazil · Rumos Advocacia
 
 # Tools for doing business online in Brazil
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Has your store stopped taking orders? Did your agency leave without handing over the Facebook Page? Pick the task you need help with.
 01   /   Calculator
 
@@ -92983,6 +93136,7 @@ Resumo: Guía para empresas que trabajan con una filial brasileña o una agencia
 Brasil · Artículos (https://rumosadv.com.br/artigos/)
 # ¿Cómo recuperar el control de un portafolio comercial de Meta en Brasil?
 Rumos Advocacia · Abogado responsable — Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado el 13 de diciembre de 2026
 
 La filial puede publicar en Instagram, pero la antigua agencia conserva el control de los anuncios. Primero identifique qué permiso falta y qué empresa firmó el contrato. La matriz extranjera, la filial y la titular de la marca pueden ser personas jurídicas distintas.
@@ -93154,6 +93308,7 @@ Resumo: Cómo reclamar desde Argentina, identificar si hubo un Pix, guardar las 
 Inmuebles en Brasil (https://rumosadv.com.br/es/comprar-casa-en-brasil-siendo-extranjero/) · Artículos (portugués) (https://rumosadv.com.br/artigos/)
 # Pagué una seña por un alquiler de verano en Brasil y el supuesto dueño desapareció. ¿Qué hago?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado el 13 de diciembre de 2026Português (https://rumosadv.com.br/artigos/falso-aluguel-temporada-pix-reserva/)
 
 Reservaste un departamento en Florianópolis para enero. Después de recibir la seña, el supuesto dueño te pide el resto del alquiler para enviarte las llaves. Llamás al edificio y te dicen que nadie conoce a esa persona. Frená el segundo pago y avisá de inmediato al banco o a la billetera que usaste.
@@ -93300,6 +93455,8 @@ Português (https://rumosadv.com.br/ferramentas/) · English (https://rumosadv.c
 Activos digitales en Brasil · Rumos Advocacia
 
 # Herramientas para operar por internet en Brasil
+Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 ¿Tu tienda dejó de recibir pedidos? ¿Se fue la agencia y nadie sabe quién administra la página de Facebook? Elige por dónde empezar.
 01   /   Calculadora
 
@@ -93329,6 +93486,7 @@ Resumo: Qué revisar en la sentencia y en el convenio regulador para saber si pu
 Divorcio en Brasil (portugués) (https://rumosadv.com.br/divorcio/) · Artículos (portugués) (https://rumosadv.com.br/artigos/)
 # Me divorcié en España y en Brasil sigo figurando como casado. ¿Cómo actualizo la inscripción?
 Rumos Advocacia · Dr. Rodrigo Moura Silva (https://rumosadv.com.br/rodrigo-moura-silva/) · OAB/SP 188.004
+
 Publicado el 13 de diciembre de 2026Português (https://rumosadv.com.br/artigos/divorcio-estrangeiro-averbacao-cartorio-stj/) · English (https://rumosadv.com.br/en/foreign-divorce-brazil-marriage-record/)
 
 Imagina que vas a vender un piso en Brasil. La notaría pide una certificación reciente del matrimonio y descubres que el divorcio inscrito en España todavía no figura en Brasil. Antes de encargar traducciones, busca la sentencia completa y el convenio regulador que aprobó el juzgado, si lo hubo.
