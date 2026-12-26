@@ -26,6 +26,7 @@ jobs:
           else
             git diff --name-only HEAD~1 HEAD -- 'rumosadv-site/**/*.html' \
               | grep '/index.html$' \
+              | grep -vE '/(admin|aceite|briefing|contratacao)/' \
               | sed -e 's#^rumosadv-site/##' -e 's#index.html$##' -e 's#^#https://rumosadv.com.br/#' > urls.txt || true
           fi
           # Inclui a lista de artigos e o llms.txt sempre que algo mudar
