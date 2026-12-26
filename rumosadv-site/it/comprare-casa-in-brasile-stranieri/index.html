@@ -147,7 +147,9 @@
     .float-wa { position: fixed; bottom: 1.25rem; right: 1.25rem; z-index: 100; width: 56px; height: 56px; border-radius: 50%; background: var(--whatsapp); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(37,211,102,.45); }
     .float-wa svg { width: 28px; height: 28px; }
     .skip { position: absolute; left: -9999px; }
-  </style>
+  @media (max-width: 600px) { .site-header .nav-cta { font-size: 0; gap: 0; padding: .75rem; } .site-header .nav-cta svg { width: 20px; height: 20px; flex: none; } }
+@media (max-width: 430px) { .site-header .logo__adv { display: none; } }
+</style>
 
   <script type="application/ld+json">
 {
@@ -212,6 +214,7 @@
   ]
 }
   </script>
+<style id="rumos-comum">.site-header{border-bottom:1px solid rgba(255,255,255,.1)}.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,rgba(61,100,32,0),#c9a25e 50%,rgba(61,100,32,0));pointer-events:none}</style>
 </head>
 <body>
 
@@ -340,8 +343,8 @@
     </div>
     <article class="author">
       <picture>
-        <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.webp 2x">
-        <img class="author__photo" src="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg" width="200" height="200" alt="Dr. Rodrigo Moura Silva, avvocato immobiliare in Brasile" loading="lazy">
+        <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.webp 2x">
+        <img class="author__photo" src="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg" width="200" height="200" alt="Dr. Rodrigo Moura Silva, avvocato immobiliare in Brasile" loading="lazy">
       </picture>
       <div>
         <div class="author__name">Dr. Rodrigo Moura Silva</div>

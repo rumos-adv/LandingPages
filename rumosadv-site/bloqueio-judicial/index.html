@@ -297,7 +297,8 @@
     .site-nav { display: flex; align-items: center; gap: 1rem; margin-left: auto; margin-right: .5rem; }
     .site-nav a { color: rgba(255,255,255,.82); font-size: .86rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
     .site-nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-    @media (max-width: 600px) { .site-nav { display: none; } }
+    @media (max-width: 600px) { .site-nav { margin-right: .6rem; } .site-nav a { padding: .7rem .2rem; } .site-nav a[href="/ferramentas/"] { display: none; } .site-header .nav-cta { font-size: 0; gap: 0; padding: .75rem; } .site-header .nav-cta svg { width: 20px; height: 20px; } }
+@media (max-width: 340px) { .site-header .logo__adv { display: none; } }
     .urgent-check { max-width: 760px; margin: 0 auto 1.5rem; background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--secondary); border-radius: var(--radius-lg); padding: 1.25rem 1.4rem; }
     .urgent-check h3 { font-size: 1.15rem; margin: 0 0 .6rem; color: var(--fg); }
     .urgent-check ul { list-style: none; padding: 0; margin: 0 0 .75rem; display: grid; gap: .45rem; }
@@ -395,18 +396,18 @@
     @media (max-width: 719px) {
       .hero--image > .container { display: none; }
       .hero-m { display: block; position: relative; background: #081811; font-family: Archivo, sans-serif; overflow: hidden; }
-      .hero-m__photo { position: relative; aspect-ratio: 3 / 2; overflow: hidden; }
-      .hero-m__photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-      .hero-m__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 55%, #081811 100%), linear-gradient(90deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 70%, #081811 100%); }
+      .hero-m__photo { position: relative; aspect-ratio: 3 / 2; max-height: 240px; overflow: hidden; }
+      .hero-m__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; display: block; }
+      .hero-m__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 80%, #081811 100%), linear-gradient(90deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 70%, #081811 100%); }
       .hero-m__rule { position: absolute; top: 0; left: 0; right: 0; height: 2px; z-index: 2; background: linear-gradient(90deg, #5d4d2b 0%, #ab8f52 28%, #c8a45e 55%, #8d763f 100%); }
       .hero-m__logo { position: absolute; top: 5.5vw; right: 5.5vw; z-index: 2; text-align: center; }
       .hero-m__logo-r { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: clamp(18px, 4.4vw, 24px); letter-spacing: .17em; color: #f4eedd; line-height: 1; padding-right: .17em; }
       .hero-m__logo-line { height: 1px; background: #c8a45e; opacity: .85; margin: 6px 0 5px; }
       .hero-m__logo-a { font-size: clamp(7px, 1.5vw, 8px); font-weight: 500; letter-spacing: .34em; color: #c8a45e; padding-right: .34em; }
-      .hero-m__body { position: relative; z-index: 2; margin-top: -7.8vw; padding: 0 6.3vw 8vw; }
+      .hero-m__body { position: relative; z-index: 2; margin-top: 0; padding: .5rem 6.3vw 8vw; }
       .hero-m__eyebrow { font-size: clamp(10px, 2.1vw, 11px); font-weight: 600; letter-spacing: .26em; color: #c8a45e; }
       .hero-m__t { margin: 16px 0 0; font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: clamp(29px, 6.9vw, 37px); line-height: 1.12; letter-spacing: -.005em; color: #f4eedd; text-wrap: pretty; }
-      .hero-m__lead { margin: 16px 0 0; font-size: 14px; line-height: 1.55; color: #c9cabd; text-wrap: pretty; }
+      .hero-m__lead { margin: 16px 0 0; font-size: 16px; line-height: 1.55; color: #c9cabd; text-wrap: pretty; }
       .hero-m__row { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 24px; }
       .hero-m__cta { display: inline-block; background: #d9b676; color: #12291b; font-size: 13px; font-weight: 600; letter-spacing: .11em; padding: 15px 28px; text-decoration: none; }
       .hero-m__cta:hover { text-decoration: none; color: #12291b; background: #e2c48c; }
@@ -418,7 +419,7 @@
     .hero--bloqueio { --hero-forest: #06180f; --hero-cream: #eeeadd; --hero-gold: #d8b576; --hero-gold-hover: #e2c88e; padding: 0; background: var(--hero-forest); }
     .hero--bloqueio .hero-stage { display: grid; grid-template-columns: 44% 56%; max-width: 1600px; margin: 0 auto; min-height: 650px; }
     .hero--bloqueio .hero-portrait { position: relative; min-width: 0; overflow: hidden; }
-    .hero--bloqueio .hero-portrait img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: 50% 38%; filter: brightness(.84) saturate(.8); }
+    .hero--bloqueio .hero-portrait img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position:50% 0; }
     .hero--bloqueio .hero-portrait::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 60%, var(--hero-forest) 100%), linear-gradient(0deg, var(--hero-forest), transparent 14%); }
     .hero--bloqueio .hero-copy { padding: 48px clamp(30px, 5.5vw, 88px) 64px 24px; display: flex; flex-direction: column; align-items: flex-end; justify-content: space-between; gap: 65px; }
     .hero--bloqueio .hero-brand { font: 500 2.6rem var(--serif); color: var(--hero-cream); letter-spacing: .2em; text-align: center; line-height: 1.15; }
@@ -450,6 +451,7 @@
   <link rel="stylesheet" href="/assets/rumos-bloqueio-pf-pj.v1.1.css">
   <script src="/assets/rumos-bloqueio-pf-pj.v1.4.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://rumosadv.com.br/bloqueio-judicial/#faq", "mainEntity": [{"@type": "Question", "name": "A conta da empresa tem a mesma proteção de uma conta pessoal?", "acceptedAnswer": {"@type": "Answer", "text": "Em geral, não. A proteção de até 40 salários mínimos foi pensada para pessoas físicas, e a jurisprudência tem resistido a estendê-la ao caixa de empresas. Para a empresa, os caminhos de defesa são outros: bloqueio acima do valor cobrado, erro no cálculo, vícios no título, ou a troca do dinheiro bloqueado por seguro garantia ou fiança bancária, que a lei admite em valor não inferior ao débito acrescido de 30% (CPC, arts. 835, §2º, e 848, parágrafo único)."}}, {"@type": "Question", "name": "Qual é o prazo para reagir depois do bloqueio?", "acceptedAnswer": {"@type": "Answer", "text": "Depois que o bloqueio é feito, o devedor é intimado e, em regra, tem 5 dias úteis para mostrar que os valores retidos são impenhoráveis ou que o bloqueio passou do valor cobrado (CPC, arts. 219 e 854, §3º). Esse prazo conta da intimação, não do dia em que o dinheiro sumiu da conta. Pode haver outros caminhos de defesa no mesmo processo, com prazos próprios, e por isso a data exata de cada ato precisa ser conferida logo no primeiro contato."}}, {"@type": "Question", "name": "E se os 5 dias úteis já passaram?", "acceptedAnswer": {"@type": "Answer", "text": "Perder esse prazo não fecha todas as portas. O acesso à Justiça é uma garantia da Constituição (art. 5º, XXXV), e no mesmo processo podem continuar abertos outros caminhos: discutir a própria dívida ou o cálculo, negociar com o credor, ou reagir a um novo bloqueio, que exige nova intimação e abre novo prazo. Algumas discussões ficam mais difíceis com o tempo, por isso vale procurar orientação o quanto antes, mesmo que o prazo já tenha passado."}}, {"@type": "Question", "name": "Não recebi citação. Como descubro de onde veio o bloqueio?", "acceptedAnswer": {"@type": "Answer", "text": "O primeiro sinal pode ser o saldo travado no aplicativo do banco. Peça ao banco o juízo e o número do processo da ordem, e com o CPF ou o CNPJ também é possível localizar o processo nos tribunais. Mande o print do aviso do banco: ele já ajuda a começar."}}, {"@type": "Question", "name": "O bloqueio pode se repetir?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. O juiz pode determinar novas tentativas de bloqueio, conhecidas como \"teimosinha\". Em maio de 2026, o CNJ anunciou acordo com Banco do Brasil, Caixa, Itaú, Nubank e XP para testar alterações do Sisbajud. O manual prevê processamento mais rápido e ordens de bloqueio permanente, com vigência de até um ano ou cancelamento anterior. A implantação depende do cronograma técnico e das instituições participantes. Isso não significa que toda ordem já siga o novo modelo. A análise do processo deve considerar também a possibilidade de novos bloqueios."}}, {"@type": "Question", "name": "Vocês atendem fora de Campinas?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Os processos são eletrônicos e o atendimento é online em todo o Estado de São Paulo. Reuniões presenciais são feitas em Campinas/SP."}}, {"@type": "Question", "name": "Meu salário pode ser bloqueado?", "acceptedAnswer": {"@type": "Answer", "text": "Em regra, salários, aposentadorias e pensões são impenhoráveis (CPC, art. 833, IV). A própria lei abre exceções, como a cobrança de pensão alimentícia e a parte da renda que passa de 50 salários mínimos por mês (art. 833, §2º), e o Superior Tribunal de Justiça tem admitido, em situações excepcionais, a penhora de parte do salário quando fica preservado o necessário para a subsistência. Na prática, o salário é bloqueado com frequência, porque o sistema não sabe de onde veio o dinheiro: cabe ao devedor mostrar isso no processo, com extratos e holerites, dentro do prazo."}}, {"@type": "Question", "name": "E o dinheiro guardado na poupança?", "acceptedAnswer": {"@type": "Answer", "text": "A lei protege até 40 salários mínimos depositados em caderneta de poupança (CPC, art. 833, X). A extensão dessa proteção a valores guardados em outras aplicações ou em conta corrente é discutida nos tribunais e depende do caso. Como no salário, a proteção precisa ser pedida e comprovada no processo."}}]}</script>
+<style id="rumos-comum">.site-header{border-bottom:1px solid rgba(255,255,255,.1)}.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,rgba(61,100,32,0),#c9a25e 50%,rgba(61,100,32,0));pointer-events:none}</style>
 </head>
 <body>
 
@@ -481,7 +483,7 @@
   <section class="hero hero--bloqueio">
     <div class="hero-stage">
       <div class="hero-portrait">
-        <img src="/assets/img/hero-lgpd-rodrigo.webp" width="1000" height="1256" alt="Dr. Rodrigo Moura Silva, advogado da Rumos Advocacia" fetchpriority="high">
+        <img src="/assets/img/hero-rod-paleto-vertical.webp" width="1000" height="1256" alt="Dr. Rodrigo Moura Silva, advogado da Rumos Advocacia" fetchpriority="high">
       </div>
       <div class="hero-copy">
       <div class="hero__head">
@@ -504,7 +506,7 @@
     <div class="hero-m">
       <div class="hero-m__rule" aria-hidden="true"></div>
       <div class="hero-m__photo">
-        <picture><source type="image/webp" srcset="/assets/img/hero-execucao-rod-mobile.webp"><img src="/assets/img/hero-execucao-rod-mobile.jpg" alt="Dr. Rodrigo Moura Silva, advogado da Rumos Advocacia" width="1080" height="720" loading="eager" fetchpriority="high"></picture>
+        <picture><source type="image/webp" srcset="/assets/img/hero-rod-paleto-mobile.webp"><img src="/assets/img/hero-rod-paleto-mobile.jpg" alt="Dr. Rodrigo Moura Silva, advogado da Rumos Advocacia" width="1080" height="720" loading="eager" fetchpriority="high"></picture>
       </div>
       <div class="hero-m__body">
         <div class="hero-m__eyebrow">BLOQUEIO JUDICIAL DE CONTA</div>
@@ -674,10 +676,10 @@
       </div>
       <article class="author">
         <picture>
-          <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.webp 2x">
+          <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.webp 2x">
           <img class="author__photo"
-               src="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg"
-               srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.jpg 2x"
+               src="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg"
+               srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.jpg 2x"
                width="200" height="200"
                alt="Dr. Rodrigo Moura Silva, advogado responsável"
                loading="lazy">

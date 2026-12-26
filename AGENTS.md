@@ -9,7 +9,7 @@ Resumo das decisões mais sensíveis:
 
 - **D-001:** o site **mede por padrão, sem banner de cookies** (opt-out pelo rodapé). Não
   reintroduza consentimento prévio nem bloqueio padrão das tags.
-- **D-002:** a página principal tem como tema a **recuperação de contas digitais**.
+- **D-002:** a página principal é **institucional**, com três frentes: Empresa, Presença digital e Patrimônio.
 - **D-003 (padrão visual):** toda página nova ou alterada segue o padrão visual da Rumos
   (mesmos tokens de cor, tipografia e forma, extraídos de `/marcas/`), em um de três modos
   (urgência, institucional, informativo). `/marcas/` é só o exemplar do modo institucional:

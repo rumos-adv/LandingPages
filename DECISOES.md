@@ -25,15 +25,15 @@ descreva o risco ao Rod e aguarde a resposta dele, sem alterar o site.
   reintroduza banner, consentimento prévio (opt-in), bloqueio padrão de tags nem script de
   consentimento novo.
 
-## D-002 — Página principal voltada à recuperação de contas digitais
+## D-002 — Página principal institucional, com três frentes
 
-- **Decidido em:** 14/12/2026 (a confirmar pelo Rod na redação final).
-- **O que vale:** a home passa a ter como tema a recuperação de contas digitais (Instagram,
-  WhatsApp, marketplaces, contas empresariais). Isso substitui a decisão de 26/11/2026
-  (vitrine só com execução fiscal, dívida ativa e transação com a PGFN).
-- **Sem apagar páginas:** as demais áreas continuam no ar e indexadas; muda só o que a home destaca.
-- **Quem detalha:** a instância que planeja o conteúdo e o site descreve o desenho da home
-  antes de publicar, e o Rod aprova.
+- **Decidido em:** 26/12/2026. Substitui a versão de 14/12/2026 (home voltada a contas digitais) e a de
+  26/11/2026 (home só com execução fiscal, dívida ativa e PGFN).
+- **O que vale:** a home apresenta três frentes: **Empresa**, **Presença digital** e **Patrimônio**.
+  O título é "Seu caso merece atenção pessoal." Há um atalho para quem tem prazo ou bloqueio em andamento.
+- **Destaque:** execução fiscal e PGFN aparecem em destaque dentro de Empresa. O prazo do edital termina em
+  29/01/2027; depois dessa data, retire o aviso ou proponha outro ao Rod.
+- **Fora da home:** divórcio, pensão e demais assuntos de família continuam no ar e em `/areas/`.
 
 ## D-003 — Padrão visual único da Rumos, com três modos
 
@@ -47,6 +47,10 @@ descreva o risco ao Rod e aguarde a resposta dele, sem alterar o site.
   2. **Institucional** — para quem pondera (empresarial, contratos, marcas, societário).
   3. **Informativo** — para artigos: base clara, com alternância para o fundo escuro quando
      fizer sentido; as ferramentas seguem o mesmo CSS com layout utilitário.
+- **Rosto e friso em todas as páginas (Rod, 26/12/2026):** toda página pública mostra o retrato do
+  Dr. Rodrigo (de paletó, com gravata e terno visíveis, aro dourado `#c9a25e`) e o friso dourado em
+  degradê na base do cabeçalho. O código fica em `<style id="rumos-comum">`, copiado em página nova.
+  Sem retrato: 404, painéis internos, contratação, aceite, pagamento e briefing.
 - **Proibido sem aprovação do Rod:** criar folha de estilo, paleta ou família de fonte nova.
   Variar só dentro dos três modos.
 - **A migrar (levantamento de 14/12):** as 26 ferramentas (`/ferramentas/rumos.css`), 7 artigos

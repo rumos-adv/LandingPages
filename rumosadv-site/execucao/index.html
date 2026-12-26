@@ -153,7 +153,8 @@
     .site-nav { display: flex; align-items: center; gap: 1rem; margin-left: auto; margin-right: .5rem; }
     .site-nav a { color: rgba(255,255,255,.82); font-size: .86rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
     .site-nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-    @media (max-width: 600px) { .site-nav { display: none; } }
+    @media (max-width: 600px) { .site-nav { margin-right: .6rem; } .site-nav a { padding: .7rem .2rem; } .site-nav a[href="/ferramentas/"] { display: none; } .site-header .nav-cta { font-size: 0; gap: 0; padding: .75rem; } .site-header .nav-cta svg { width: 20px; height: 20px; } }
+@media (max-width: 340px) { .site-header .logo__adv { display: none; } }
     .logo { font-family: var(--serif); font-weight: 700; font-size: 1.35rem; color: var(--primary); letter-spacing: -.01em; }
     .logo a { color: inherit; }
     .nav-cta { display: inline-flex; align-items: center; gap: .5rem; background: var(--whatsapp); color: #fff; padding: .55rem 1rem; border-radius: 999px; font-weight: 600; font-size: .9rem; transition: background .15s ease; }
@@ -389,7 +390,7 @@
     .hero-x__rule { position: absolute; top: 0; left: 0; right: 0; height: 2px; z-index: 3; background: linear-gradient(90deg, #5d4d2b 0%, #ab8f52 28%, #c8a45e 55%, #8d763f 100%); }
     .hero-x__photo { position: relative; overflow: hidden; }
     .hero-x__photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .hero-x__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 55%, #081811 100%), linear-gradient(90deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 70%, #081811 100%); }
+    .hero-x__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 80%, #081811 100%), linear-gradient(90deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 70%, #081811 100%); }
     .hero-x__body { position: relative; z-index: 2; }
     .hero-x__eyebrow { font-weight: 600; letter-spacing: .26em; color: #c8a45e; text-transform: uppercase; }
     .hero-x h1 { margin: 16px 0 0; font-family: var(--serif); font-weight: 600; line-height: 1.12; letter-spacing: -.005em; color: #f4eedd; text-wrap: pretty; }
@@ -400,16 +401,17 @@
     .hero-x__oab { font-size: 11px; letter-spacing: .11em; color: #8d9188; }
     @media (max-width: 719px) {
       .hero-x__photo { aspect-ratio: 3 / 2; max-height: 240px; }
-      .hero-x__photo img { object-position: 50% 12%; }
-      .hero-x__body { margin-top: -1.5rem; padding: 0 6.3vw 7vw; }
+      .hero-x__photo img { object-position: 50% 0; }
+      .hero-x__body { margin-top: 0; padding: .5rem 6.3vw 7vw; }
       .hero-x__eyebrow { font-size: clamp(10px, 2.1vw, 11px); }
       .hero-x h1 { font-size: clamp(27px, 6.6vw, 35px); }
-      .hero-x__lead { font-size: 14px; }
+      .hero-x__lead { font-size: 16px; }
       .hero-x__row { justify-content: space-between; }
     }
     @media (min-width: 720px) {
       .hero-x { display: grid; grid-template-columns: 46% 1fr; min-height: clamp(460px, 50vw, 600px); }
       .hero-x__photo { grid-column: 1; grid-row: 1; }
+      .hero-x__photo img { object-position: 50% 0; }
       .hero-x__photo::after { background: linear-gradient(90deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 72%, #081811 100%); }
       .hero-x__body { grid-column: 2; grid-row: 1; align-self: center; text-align: right; padding: clamp(64px, 7vw, 100px) clamp(28px, 5.5vw, 90px) clamp(40px, 5vw, 70px) 24px; }
       .hero-x__eyebrow { font-size: clamp(11px, .95vw, 14px); }
@@ -445,6 +447,7 @@
     .rumos-curso .rc-intro {padding:1rem}
   }
 </style>
+<style id="rumos-comum">.hero-x__rule{display:none}.site-header{border-bottom:1px solid rgba(255,255,255,.1)}.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,rgba(61,100,32,0),#c9a25e 50%,rgba(61,100,32,0));pointer-events:none}</style>
 </head>
 <body>
 
@@ -473,10 +476,10 @@
       <div class="hero-x__rule" aria-hidden="true"></div>
       <div class="hero-x__photo">
         <picture>
-          <source media="(max-width: 719px)" type="image/webp" srcset="/assets/img/hero-execucao-rod-mobile.webp">
-          <source media="(max-width: 719px)" srcset="/assets/img/hero-execucao-rod-mobile.jpg">
-          <source type="image/webp" srcset="/assets/img/hero-rod-retrato.webp">
-          <img src="/assets/img/hero-rod-retrato.jpg" alt="Dr. Rodrigo Moura Silva, advogado da Rumos Advocacia" width="1100" height="1178" loading="eager" fetchpriority="high">
+          <source media="(max-width: 719px)" type="image/webp" srcset="/assets/img/hero-rod-paleto-mobile.webp">
+          <source media="(max-width: 719px)" srcset="/assets/img/hero-rod-paleto-mobile.jpg">
+          <source type="image/webp" srcset="/assets/img/hero-rod-paleto-retrato.webp">
+          <img src="/assets/img/hero-rod-paleto-retrato.jpg" alt="Dr. Rodrigo Moura Silva, advogado da Rumos Advocacia" width="1100" height="1178" loading="eager" fetchpriority="high">
         </picture>
       </div>
       <div class="hero-x__body">
@@ -637,10 +640,10 @@
       </div>
       <article class="author">
         <picture>
-          <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.webp 2x">
+          <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.webp 2x">
           <img class="author__photo"
-               src="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg"
-               srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.jpg 2x"
+               src="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg"
+               srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.jpg 2x"
                width="200" height="200"
                alt="Dr. Rodrigo Moura Silva, advogado responsável"
                loading="lazy">
