@@ -330,14 +330,18 @@
     .skip { position: absolute; left: -9999px; }
     .skip:focus { position: static; padding: .5rem 1rem; background: var(--primary); color: #fff; }
     @media (max-width: 640px) { .site-footer { padding-bottom: 5.5rem; } }
-  </style>
+  
+.site-nav{display:flex;align-items:center;gap:1rem;margin-left:auto;margin-right:.5rem}.site-nav a{color:rgba(255,255,255,.82);font-size:.86rem;font-weight:500;text-decoration:none;white-space:nowrap}.site-nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}@media(max-width:600px){.site-nav{display:none}}
+
+@media(max-width:719px){.float-wa{width:46px;height:46px;bottom:.75rem;right:.75rem}.float-wa svg{width:22px;height:22px}.site-footer{padding-bottom:4.5rem}}
+</style>
 </head>
 <body>
 <a href="#main" class="skip">Pular para o conteúdo</a>
 
 <header class="site-header">
   <div class="site-header__inner">
-    <div class="logo"><a href="/" aria-label="Rumos Advocacia"><span class="logo__rumos">RUMOS</span><span class="logo__adv">ADVOCACIA</span></a></div>
+    <div class="logo"><a href="/" aria-label="Rumos Advocacia"><span class="logo__rumos">RUMOS</span><span class="logo__adv">ADVOCACIA</span></a></div><nav class="site-nav" aria-label="Navegação principal"><a href="/areas/">Áreas</a><a href="/ferramentas/">Ferramentas</a></nav>
     <nav class="header-nav" aria-label="Navegação da página">
       <a href="#resposta-direta">Resumo</a>
       <a href="#frentes">Atuação</a>
@@ -594,7 +598,7 @@
     </div>
   </div>
   <div class="site-footer__bottom">
-    <span>© 2026 Rumos Advocacia · OAB/SP 188.004</span>
+    <span>© 2026 Rumos Advocacia · OAB/SP 188.004 · CNPJ 68.258.534/0001-56</span>
     <span>Conteúdo informativo. Provimento 205/2021 OAB.</span>
   </div>
 </footer>
