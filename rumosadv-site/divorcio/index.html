@@ -450,7 +450,12 @@
 
     /* Focus visible */
     *:focus-visible { outline: 2px solid var(--secondary); outline-offset: 3px; border-radius: 4px; }
-  </style>
+  
+.site-nav{display:flex;align-items:center;gap:1rem;margin-left:auto;margin-right:.5rem}.site-nav a{color:rgba(255,255,255,.82);font-size:.86rem;font-weight:500;text-decoration:none;white-space:nowrap}.site-nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}@media (max-width: 600px) { .site-nav { margin-right: .6rem; } .site-nav a { padding: .7rem .2rem; } .site-nav a[href="/ferramentas/"] { display: none; } .site-header .nav-cta { font-size: 0; gap: 0; padding: .75rem; } .site-header .nav-cta svg { width: 20px; height: 20px; } }
+@media (max-width: 340px) { .site-header .logo__adv { display: none; } }
+
+@media(max-width:719px){.float-wa{width:46px;height:46px;bottom:.75rem;right:.75rem}.float-wa svg{width:22px;height:22px}.site-footer{padding-bottom:4.5rem}}
+</style>
 
   <!-- ========== Tema Direção B ========== -->
   <style id="tema-direcao-b">
@@ -515,6 +520,7 @@
     .hero__bullets__detail strong { color: #fff; }
   </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://rumosadv.com.br/divorcio/#faq", "mainEntity": [{"@type": "Question", "name": "Preciso de escritura de união estável para dissolver?", "acceptedAnswer": {"@type": "Answer", "text": "Idealmente sim — a escritura prévia (ou contrato registrado) torna a dissolução mais simples e rápida. Sem ela, o reconhecimento e a dissolução podem ser feitos no mesmo ato, mas isso exige mais documentação probatória (declarações, comprovantes de residência conjunta, fotos, eventualmente testemunhos)."}}, {"@type": "Question", "name": "Como fica a partilha de bens sem casamento civil?", "acceptedAnswer": {"@type": "Answer", "text": "Aplica-se o regime de bens vigente durante a união. Por padrão legal, união estável adota comunhão parcial — bens adquiridos onerosamente durante a união são divididos meio a meio. Outro regime só vale se foi formalizado em contrato escrito antes ou durante a união."}}, {"@type": "Question", "name": "Tem que averbar em algum lugar?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A escritura de dissolução é levada ao Registro Civil onde a união foi registrada (se houve registro). Se a partilha incluiu imóveis, também é averbada nas matrículas junto ao Registro de Imóveis. Cuidamos dessas averbações junto com a escritura."}}, {"@type": "Question", "name": "Filhos menores impedem a via cartorial?", "acceptedAnswer": {"@type": "Answer", "text": "Não, desde a Resolução CNJ 571/2024. Se guarda, alimentos e direito de convivência já foram definidos judicialmente (por sentença, acordo homologado ou termo de audiência), a dissolução pode ser feita em cartório. Se essas questões ainda estão em aberto, é necessário resolvê-las antes — judicialmente ou em mediação."}}, {"@type": "Question", "name": "Quanto tempo demora?", "acceptedAnswer": {"@type": "Answer", "text": "Igual ao divórcio extrajudicial: com documentação completa e minuta alinhada antes, a escritura pode ser assinada em um único comparecimento ao cartório . Casos com bens complexos ou reconhecimento pendente demandam mais tempo na etapa preparatória — sempre com plano por escrito antes."}}, {"@type": "Question", "name": "Quanto tempo leva o divórcio extrajudicial?", "acceptedAnswer": {"@type": "Answer", "text": "Com a documentação completa e a minuta alinhada antes, a escritura pode ser assinada em um único comparecimento ao cartório . O tempo até lá depende de reunir os documentos e acertar a partilha. O valor do nosso trabalho é percebido na etapa preparatória: orientação clara sobre as consequências de cada rumo a ser tomado."}}, {"@type": "Question", "name": "Posso me divorciar em cartório se tenho filhos menores?", "acceptedAnswer": {"@type": "Answer", "text": "Essa possibilidade depende de uma resolução prévia perante a Justiça sobre alimentos e guarda dos filhos, mas existe e é absolutamente viável."}}, {"@type": "Question", "name": "Preciso de dois advogados ou pode ser apenas um?", "acceptedAnswer": {"@type": "Answer", "text": "Em divórcio consensual, é permitido que um único advogado represente ambos os cônjuges, pois não há litígio. Os dois precisam concordar com isso e assinar a procuração."}}, {"@type": "Question", "name": "Qual a diferença entre o divórcio em cartório e o judicial?", "acceptedAnswer": {"@type": "Answer", "text": "O extrajudicial se formaliza por meio de uma escritura pública lavrada em Tabelionato de Notas, sem audiência e sem juiz. Tem o mesmo efeito legal do divórcio judicial, mas é mais rápido e menos dispendioso financeira e emocionalmente."}}, {"@type": "Question", "name": "E se houver bens a partilhar?", "acceptedAnswer": {"@type": "Answer", "text": "A partilha pode ser feita junto com o divórcio na mesma escritura — incluindo imóveis, veículos, contas bancárias e investimentos —, desde que os cônjuges estejam de acordo sobre como dividir. Se o momento não for apropriado para esse acordo patrimonial, a partilha pode ser deixada para um momento posterior."}}, {"@type": "Question", "name": "Quanto custa o divórcio em cartório?", "acceptedAnswer": {"@type": "Answer", "text": "O custo tem dois componentes: emolumentos do cartório (tabela oficial, definida por lei) e honorários advocatícios. Apresentamos o orçamento completo quando for possível entender as peculiaridades do caso. Entregamos alto valor nos serviços: atendimento de qualidade até a entrega final."}}]}</script>
+<style id="rumos-comum">.site-header{border-bottom:1px solid rgba(255,255,255,.1)}.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,rgba(61,100,32,0),#c9a25e 50%,rgba(61,100,32,0));pointer-events:none}</style>
 </head>
 <body>
 
@@ -526,7 +532,7 @@
 <!-- ========== HEADER ========== -->
 <header class="site-header">
   <div class="site-header__inner">
-    <div class="logo"><a href="/" aria-label="Rumos Advocacia"><span class="logo__rumos">RUMOS</span><span class="logo__adv">ADVOCACIA</span></a></div>
+    <div class="logo"><a href="/" aria-label="Rumos Advocacia"><span class="logo__rumos">RUMOS</span><span class="logo__adv">ADVOCACIA</span></a></div><nav class="site-nav" aria-label="Navegação principal"><a href="/areas/">Áreas</a><a href="/ferramentas/">Ferramentas</a></nav>
     <a href="https://wa.me/5519989119770?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20sobre%20div%C3%B3rcio%20em%20cart%C3%B3rio."
        class="nav-cta"
        data-wa-source="header"
@@ -714,10 +720,10 @@
       </div>
       <article class="author">
         <picture>
-          <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.webp 2x">
+          <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.webp 2x">
           <img class="author__photo"
-               src="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg"
-               srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.jpg 2x"
+               src="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg"
+               srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.jpg 2x"
                width="200" height="200"
                alt="Dr. Rodrigo Moura Silva, advogado responsável"
                loading="lazy">
@@ -805,7 +811,8 @@
     <div>
       <h4>Institucional</h4>
       <ul>
-        <li><a href="/">Página inicial</a></li>
+        <li><a href="/areas/">Todas as áreas</a></li>
+        <li><a href="/ferramentas/">Ferramentas</a></li>
         <li><a href="/inventario/">Inventário em cartório</a></li>
         <li><a href="/imoveis/">Regularização de imóveis</a></li>
         <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
@@ -814,7 +821,7 @@
     </div>
   </div>
   <div class="site-footer__bottom">
-    <span>© 2026 Rumos Advocacia · OAB/SP 188.004</span>
+    <span>© 2026 Rumos Advocacia · OAB/SP 188.004 · CNPJ 68.258.534/0001-56</span>
     <span>Conteúdo informativo. Provimento 205/2021 OAB.</span>
   </div>
 </footer>

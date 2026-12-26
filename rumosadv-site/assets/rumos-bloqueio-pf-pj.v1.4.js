@@ -20,7 +20,7 @@
       var value = JSON.parse(sessionStorage.getItem(PROFILE_KEY));
       if (value && value.version === 1 && (value.selected === null || value.selected === 'pf' || value.selected === 'pj') && typeof value.dismissed === 'boolean') return value;
     } catch (e) { /* Navigation still works when storage is unavailable. */ }
-    return { version: 1, selected: null, dismissed: false };
+    return { version: 1, selected: null, dismissed: true };
   }
   function saveProfile() {
     try { sessionStorage.setItem(PROFILE_KEY, JSON.stringify(choice)); } catch (e) { /* Effective for the current page. */ }

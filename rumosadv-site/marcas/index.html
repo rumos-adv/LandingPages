@@ -223,7 +223,12 @@
 
     /* Focus visible */
     *:focus-visible { outline: 2px solid var(--secondary); outline-offset: 3px; border-radius: 4px; }
-  </style>
+  
+.site-nav{display:flex;align-items:center;gap:1rem;margin-left:auto;margin-right:.5rem}.site-nav a{color:rgba(255,255,255,.82);font-size:.86rem;font-weight:500;text-decoration:none;white-space:nowrap}.site-nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}@media (max-width: 600px) { .site-nav { margin-right: .6rem; } .site-nav a { padding: .7rem .2rem; } .site-nav a[href="/ferramentas/"] { display: none; } .site-header .nav-cta { font-size: 0; gap: 0; padding: .75rem; } .site-header .nav-cta svg { width: 20px; height: 20px; } }
+@media (max-width: 340px) { .site-header .logo__adv { display: none; } }
+
+@media(max-width:719px){.float-wa{width:46px;height:46px;bottom:.75rem;right:.75rem}.float-wa svg{width:22px;height:22px}.site-footer{padding-bottom:4.5rem}}
+</style>
 
   <style>
     :root {
@@ -372,6 +377,43 @@
   ]
 }
   </script>
+<style>
+    .hero-x { position: relative; background: #081811; font-family: var(--sans); overflow: hidden; }
+    .hero-x__rule { position: absolute; top: 0; left: 0; right: 0; height: 2px; z-index: 3; background: linear-gradient(90deg, #5d4d2b 0%, #ab8f52 28%, #c8a45e 55%, #8d763f 100%); }
+    .hero-x__photo { position: relative; overflow: hidden; }
+    .hero-x__photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-x__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 80%, #081811 100%), linear-gradient(90deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 70%, #081811 100%); }
+    .hero-x__body { position: relative; z-index: 2; }
+    .hero-x__eyebrow { font-weight: 600; letter-spacing: .26em; color: #c8a45e; text-transform: uppercase; }
+    .hero-x h1 { margin: 16px 0 0; font-family: var(--serif); font-weight: 600; line-height: 1.12; letter-spacing: -.005em; color: #f4eedd; text-wrap: pretty; }
+    .hero-x__lead { margin: 16px 0 0; line-height: 1.55; color: #c9cabd; text-wrap: pretty; }
+    .hero-x__row { display: flex; align-items: center; gap: 16px; margin-top: 24px; flex-wrap: wrap; }
+    .hero-x__cta { display: inline-block; background: #d9b676; color: #12291b; font-size: 13px; font-weight: 600; letter-spacing: .11em; padding: 15px 28px; text-decoration: none; }
+    .hero-x__cta:hover { text-decoration: none; color: #12291b; background: #e2c48c; }
+    .hero-x__oab { font-size: 11px; letter-spacing: .11em; color: #8d9188; }
+    @media (max-width: 719px) {
+      .hero-x__photo { aspect-ratio: 3 / 2; max-height: 240px; }
+      .hero-x__photo img { object-position: 50% 0; }
+      .hero-x__body { margin-top: 0; padding: .5rem 6.3vw 7vw; }
+      .hero-x__eyebrow { font-size: clamp(10px, 2.1vw, 11px); }
+      .hero-x h1 { font-size: clamp(27px, 6.6vw, 35px); }
+      .hero-x__lead { font-size: 16px; }
+      .hero-x__row { justify-content: space-between; }
+    }
+    @media (min-width: 720px) {
+      .hero-x { display: grid; grid-template-columns: 46% 1fr; min-height: clamp(460px, 50vw, 600px); }
+      .hero-x__photo { grid-column: 1; grid-row: 1; }
+      .hero-x__photo img { object-position: 50% 0; }
+      .hero-x__photo::after { background: linear-gradient(90deg, rgba(8,24,17,0) 0%, rgba(8,24,17,0) 72%, #081811 100%); }
+      .hero-x__body { grid-column: 2; grid-row: 1; align-self: center; text-align: right; padding: clamp(64px, 7vw, 100px) clamp(28px, 5.5vw, 90px) clamp(40px, 5vw, 70px) 24px; }
+      .hero-x__eyebrow { font-size: clamp(11px, .95vw, 14px); }
+      .hero-x h1 { font-size: clamp(36px, 4.2vw, 58px); margin-left: auto; max-width: 15em; }
+      .hero-x__lead { font-size: clamp(15px, 1.25vw, 18px); margin-left: auto; max-width: 34em; }
+      .hero-x__row { justify-content: flex-start; flex-direction: row-reverse; gap: 28px; }
+    }
+      .hero-x__alt { color: #f4eedd; font-size: 14px; padding: 12px 0; text-decoration: underline; text-underline-offset: 4px; }
+</style>
+<style id="rumos-comum">.hero-x__rule{display:none}.site-header{border-bottom:1px solid rgba(255,255,255,.1)}.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,rgba(61,100,32,0),#c9a25e 50%,rgba(61,100,32,0));pointer-events:none}</style>
 </head>
 <body>
 
@@ -383,7 +425,7 @@
 
 <header class="site-header">
   <div class="site-header__inner">
-    <div class="logo"><a href="/" aria-label="Rumos Marcas e Negócios"><span class="logo__rumos">RUMOS</span><span class="logo__adv">MARCAS &amp; NEGÓCIOS</span></a></div>
+    <div class="logo"><a href="/" aria-label="Rumos Marcas e Negócios"><span class="logo__rumos">RUMOS</span><span class="logo__adv">MARCAS &amp; NEGÓCIOS</span></a></div><nav class="site-nav" aria-label="Navegação principal"><a href="/areas/">Áreas</a><a href="/ferramentas/">Ferramentas</a></nav>
     <a href="https://wa.me/5519989119770?text=Ol%C3%A1%2C%20gostaria%20de%20avaliar%20o%20registro%20da%20minha%20marca%20no%20INPI." class="nav-cta" data-wa-source="header" rel="noopener" target="_blank">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7 0-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5 0 1.5 1.1 2.9 1.3 3.1.2.2 2.2 3.3 5.3 4.6 1.9.7 2.6.8 3.5.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 .9C5.9.9.9 5.9.9 12c0 2 .5 3.9 1.5 5.6L.7 23.3l5.9-1.5c1.6.9 3.5 1.4 5.4 1.4 6.1 0 11.1-5 11.1-11.1S18.1.9 12 .9z"/></svg>
       WhatsApp
@@ -394,24 +436,19 @@
 <main id="main">
 
 <section class="hero hero--image">
-  <div class="container">
-    <a href="https://wa.me/5519989119770?text=Ol%C3%A1%2C%20gostaria%20de%20avaliar%20o%20registro%20da%20minha%20marca%20no%20INPI." class="hero__visual" data-wa-source="hero" aria-label="Registro de marcas no INPI — conversar pelo WhatsApp" rel="noopener" target="_blank">
-      <h1 class="sr-only">Seu nome constrói valor. O registro transforma isso em proteção. Assessoria jurídica para pesquisar, estruturar, depositar e acompanhar o pedido de registro da sua marca no INPI. Dr. Rodrigo Moura Silva, OAB/SP 188.004. Rumos Marcas &amp; Negócios, Campinas.</h1>
-      <picture>
-        <source type="image/webp" srcset="/assets/img/hero-marcas-rod.webp">
-        <img src="/assets/img/hero-marcas-rod.png" alt="Registro de marcas no INPI — Seu nome constrói valor. O registro transforma isso em proteção. Dr. Rodrigo Moura Silva, OAB/SP 188.004 — Rumos Marcas e Negócios, Campinas." class="hero__image"
-             width="2400" height="1256" loading="eager" fetchpriority="high">
-      </picture>
-    </a>
+  <div class="hero-x">
+    <div class="hero-x__rule" aria-hidden="true"></div>
+    <div class="hero-x__photo"><picture><source media="(max-width: 719px)" type="image/webp" srcset="/assets/img/hero-rod-paleto-mobile.webp"><source media="(max-width: 719px)" srcset="/assets/img/hero-rod-paleto-mobile.jpg"><source type="image/webp" srcset="/assets/img/hero-rod-paleto-retrato.webp"><img src="/assets/img/hero-rod-paleto-retrato.jpg" alt="Dr. Rodrigo Moura Silva, advogado responsável" width="1100" height="1178" loading="eager" fetchpriority="high"></picture></div>
+    <div class="hero-x__body">
+      <div class="hero-x__eyebrow">Registro de marcas no INPI</div>
+      <h1>Seu nome constrói valor. O registro transforma isso em proteção.</h1>
+      <p class="hero-x__lead">Quer registrar a marca do seu negócio? Converse sobre as etapas, os honorários e as taxas do INPI antes de contratar.</p>
+      <div class="hero-x__row"><a href="https://wa.me/5519989119770?text=Ol%C3%A1%2C%20gostaria%20de%20avaliar%20o%20registro%20da%20minha%20marca%20no%20INPI." class="hero-x__cta" data-wa-source="hero" rel="noopener" target="_blank">CONVERSAR NO WHATSAPP</a><a href="#consulta" class="hero-x__alt" data-form-source="hero">Prefiro preencher o formulário</a></div>
+    </div>
   </div>
   <div class="hero__post">
-    <div class="hero__head">
-      <p class="hero__lead">Quer registrar a marca do seu negócio? Converse sobre as etapas, os honorários e as taxas do INPI antes de contratar.</p>
-      <div class="hero__cta-row">
-        <a href="https://wa.me/5519989119770?text=Ol%C3%A1%2C%20gostaria%20de%20avaliar%20o%20registro%20da%20minha%20marca%20no%20INPI." class="btn btn--whatsapp" data-wa-source="hero-conversa" rel="noopener" target="_blank">Conversar sobre o registro no WhatsApp</a>
-        <a href="#consulta" class="btn btn--outline" data-form-source="hero">Prefiro preencher o formulário</a>
-      </div>
-      <p class="hero__lead">O assistente do escritório recebe sua mensagem e adianta a triagem. Depois, o advogado continua o atendimento. A conversa inicial esclarece o serviço; a análise jurídica da marca é uma etapa contratada separadamente.</p>
+    <div class="hero__head" style="margin-bottom:0">
+      <p class="hero__lead" style="margin-top:0">O assistente do escritório recebe sua mensagem e adianta a triagem. Depois, o advogado continua o atendimento. A conversa inicial esclarece o serviço; a análise jurídica da marca é uma etapa contratada separadamente.</p>
     </div>
   </div>
 </section>
@@ -526,9 +563,9 @@
     </div>
     <article class="author">
       <picture>
-        <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.webp 2x">
-        <img class="author__photo" src="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg"
-             srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-800.jpg 2x"
+        <source type="image/webp" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.webp 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.webp 2x">
+        <img class="author__photo" src="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg"
+             srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.jpg 2x"
              width="200" height="200" alt="Dr. Rodrigo Moura Silva, advogado responsável" loading="lazy">
       </picture>
       <div>
@@ -614,7 +651,8 @@
     <div>
       <h4>Institucional</h4>
       <ul>
-        <li><a href="/">Página inicial</a></li>
+        <li><a href="/areas/">Todas as áreas</a></li>
+        <li><a href="/ferramentas/">Ferramentas</a></li>
         <li><a href="/imoveis/">Regularização de imóveis</a></li>
         <li><a href="/inventario/">Inventário em cartório</a></li>
         <li><a href="/divorcio/">Divórcio em cartório</a></li>

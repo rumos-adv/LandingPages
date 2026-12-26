@@ -31,6 +31,11 @@ jobs:
           # Inclui a lista de artigos e o llms.txt sempre que algo mudar
           [ -s urls.txt ] && printf 'https://rumosadv.com.br/artigos/\nhttps://rumosadv.com.br/llms.txt\n' >> urls.txt
           sort -u urls.txt -o urls.txt
+          # Mudança em massa (ex.: só visual) não é avisada; para forçar, rode à mão com "todas" (Rod, 26/12/2026)
+          if [ "${{ github.event_name }}" = "push" ] && [ "$(wc -l < urls.txt)" -gt 500 ]; then
+            echo "::notice::Mais de 500 URLs alteradas: aviso ao IndexNow pausado nesta publicação."
+            : > urls.txt
+          fi
           cat urls.txt
           echo "n=$(wc -l < urls.txt)" >> "$GITHUB_OUTPUT"
       - name: Esperar o deploy do Cloudflare Pages

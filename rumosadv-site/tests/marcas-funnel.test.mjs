@@ -24,7 +24,7 @@ function harness(href) {
 }
 
 test('hero opens office WhatsApp and preserves form as an alternative', () => {
-  assert.match(html, /<a href="https:\/\/wa\.me\/5519989119770\?[^\"]+" class="hero__visual"[^>]+target="_blank"/);
+  assert.match(html, /<a href="https:\/\/wa\.me\/5519989119770\?[^\"]+" class="hero-x__cta"[^>]+target="_blank"/);
   assert.match(html, /href="#consulta"[^>]+data-form-source="hero"/);
 });
 

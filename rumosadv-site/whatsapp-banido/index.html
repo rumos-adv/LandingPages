@@ -242,7 +242,12 @@
 
     /* Focus visible */
     *:focus-visible { outline: 2px solid var(--secondary); outline-offset: 3px; border-radius: 4px; }
-  </style>
+  
+.site-nav{display:flex;align-items:center;gap:1rem;margin-left:auto;margin-right:.5rem}.site-nav a{color:rgba(255,255,255,.82);font-size:.86rem;font-weight:500;text-decoration:none;white-space:nowrap}.site-nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}@media (max-width: 600px) { .site-nav { margin-right: .6rem; } .site-nav a { padding: .7rem .2rem; } .site-nav a[href="/ferramentas/"] { display: none; } .site-header .nav-cta { font-size: 0; gap: 0; padding: .75rem; } .site-header .nav-cta svg { width: 20px; height: 20px; } }
+@media (max-width: 340px) { .site-header .logo__adv { display: none; } }
+
+@media(max-width:719px){.float-wa{width:46px;height:46px;bottom:.75rem;right:.75rem}.float-wa svg{width:22px;height:22px}.site-footer{padding-bottom:4.5rem}}
+</style>
   <style>
     :root {
       --verde-escuro: #22391f;
@@ -459,6 +464,7 @@
     .c-alt__copy { margin-top: .6rem; padding: .6rem 1.1rem; border-radius: 999px; border: 0; background: #fff; color: var(--fg); font: 700 .95rem var(--sans); cursor: pointer; }
   </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://rumosadv.com.br/whatsapp-banido/#faq", "mainEntity": [{"@type": "Question", "name": "Vocês garantem que vou recuperar a conta?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Nenhum advogado pode garantir isso, porque a decisão final é da plataforma ou do juiz. O que fazemos é mostrar, por escrito e antes de você decidir, se há caminho, quais os riscos e quanto custa."}}, {"@type": "Question", "name": "Conversar pelo WhatsApp me obriga a contratar?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A primeira conversa serve para entendermos o caso. Os honorários, quando houver contratação, são informados por escrito antes de qualquer compromisso."}}, {"@type": "Question", "name": "O que mando na primeira mensagem?", "acceptedAnswer": {"@type": "Answer", "text": "Só o básico: qual rede, o que aconteceu e quando. Se tiver, mande o print do aviso e os e-mails da plataforma. O resto a gente vê na conversa."}}, {"@type": "Question", "name": "Quanto tempo leva para resolver?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do caso. Casos simples podem se resolver em dias ou semanas pela via administrativa; se for preciso ir à Justiça, o prazo é maior, porque depende do andamento do processo. Você saberá a estimativa antes de contratar."}}, {"@type": "Question", "name": "Meu banimento é temporário. Preciso de advogado?", "acceptedAnswer": {"@type": "Answer", "text": "Se o aviso mostra um prazo, a restrição é temporária e a conta volta quando ele termina. Se o prazo passar, ou se o banimento virar definitivo, fale com a gente."}}, {"@type": "Question", "name": "Uso o WhatsApp para trabalhar. Muda alguma coisa?", "acceptedAnswer": {"@type": "Answer", "text": "Muda. Quem perde clientes e vendas tem urgência e mais a provar. Veja a página para quem usa o WhatsApp no trabalho ou conte direto na conversa."}}]}</script>
+<style id="rumos-comum">.site-header{border-bottom:1px solid rgba(255,255,255,.1)}.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,rgba(61,100,32,0),#c9a25e 50%,rgba(61,100,32,0));pointer-events:none}</style>
 </head>
 <body>
 <a href="#main" class="skip">Pular para conteúdo</a>
@@ -467,7 +473,7 @@
 
 <header class="site-header">
   <div class="site-header__inner">
-    <div class="logo"><a href="/" aria-label="Rumos Advocacia"><span class="logo__rumos">RUMOS</span><span class="logo__adv">ADVOCACIA</span></a></div>
+    <div class="logo"><a href="/" aria-label="Rumos Advocacia"><span class="logo__rumos">RUMOS</span><span class="logo__adv">ADVOCACIA</span></a></div><nav class="site-nav" aria-label="Navegação principal"><a href="/areas/">Áreas</a><a href="/ferramentas/">Ferramentas</a></nav>
     <a href="https://wa.me/5519989119770?text=Oi%2C%20Dr.%20Rodrigo.%20Meu%20WhatsApp%20foi%20banido%20e%20preciso%20de%20ajuda." class="nav-cta" data-wa-source="header" rel="noopener" target="_blank">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7 0-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5 0 1.5 1.1 2.9 1.3 3.1.2.2 2.2 3.3 5.3 4.6 1.9.7 2.6.8 3.5.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 .9C5.9.9.9 5.9.9 12c0 2 .5 3.9 1.5 5.6L.7 23.3l5.9-1.5c1.6.9 3.5 1.4 5.4 1.4 6.1 0 11.1-5 11.1-11.1S18.1.9 12 .9z"/></svg>
       WhatsApp
@@ -648,7 +654,7 @@
     <div class="c-about">
       <div class="c-about__ph">
         <picture>
-          <img src="https://rumosadv.com.br/assets/img/rodrigo-moura-2026-400.jpg" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-2026-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-2026-800.jpg 2x" width="150" height="150" alt="Dr. Rodrigo Moura Silva, advogado responsável" loading="lazy" onerror="this.style.display='none'">
+          <img src="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg" srcset="https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-400.jpg 1x, https://rumosadv.com.br/assets/img/rodrigo-moura-paleto-800.jpg 2x" width="150" height="150" alt="Dr. Rodrigo Moura Silva, advogado responsável" loading="lazy" onerror="this.style.display='none'">
         </picture>
       </div>
       <div class="c-about__t">
@@ -703,7 +709,8 @@
     <div>
       <h4>Institucional</h4>
       <ul>
-        <li><a href="/">Página inicial</a></li>
+        <li><a href="/areas/">Todas as áreas</a></li>
+        <li><a href="/ferramentas/">Ferramentas</a></li>
         <li><a href="/divorcio">Divórcio em cartório</a></li>
         <li><a href="/inventario">Inventário em cartório</a></li>
         <li><a href="/imoveis">Regularização de imóveis</a></li>
@@ -713,7 +720,7 @@
     </div>
   </div>
   <div class="site-footer__bottom">
-    <span>© 2026 Rumos Advocacia · OAB/SP 188.004</span>
+    <span>© 2026 Rumos Advocacia · OAB/SP 188.004 · CNPJ 68.258.534/0001-56</span>
     <span>Conteúdo informativo. Provimento 205/2021 OAB.</span>
   </div>
 </footer>

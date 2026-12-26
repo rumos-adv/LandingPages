@@ -239,7 +239,6 @@
     p { margin: 0 0 1em; color: var(--fg-soft); }
     .container { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
     .site-header { position: sticky; top: 0; z-index: 50; background: rgba(34,57,31,.96); border-bottom: 1px solid rgba(255,255,255,.10); }
-    .site-header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: linear-gradient(90deg,rgba(61,100,32,0),var(--gold) 50%,rgba(61,100,32,0)); pointer-events: none; }
     .site-header__inner { display: flex; align-items: center; justify-content: space-between; padding: .85rem 1.25rem; max-width: var(--max); margin: 0 auto; gap: 1rem; }
     .logo a { display: inline-flex; align-items: baseline; gap: .55rem; }
     .logo a:hover { text-decoration: none; }
@@ -330,14 +329,20 @@
     .skip { position: absolute; left: -9999px; }
     .skip:focus { position: static; padding: .5rem 1rem; background: var(--primary); color: #fff; }
     @media (max-width: 640px) { .site-footer { padding-bottom: 5.5rem; } }
-  </style>
+  
+.site-nav{display:flex;align-items:center;gap:1rem;margin-left:auto;margin-right:.5rem}.site-nav a{color:rgba(255,255,255,.82);font-size:.86rem;font-weight:500;text-decoration:none;white-space:nowrap}.site-nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}@media (max-width: 600px) { .site-nav { margin-right: .6rem; } .site-nav a { padding: .7rem .2rem; } .site-nav a[href="/ferramentas/"] { display: none; } .site-header .nav-cta { font-size: 0; gap: 0; padding: .75rem; } .site-header .nav-cta svg { width: 20px; height: 20px; } }
+@media (max-width: 340px) { .site-header .logo__adv { display: none; } }
+
+@media(max-width:719px){.float-wa{width:46px;height:46px;bottom:.75rem;right:.75rem}.float-wa svg{width:22px;height:22px}.site-footer{padding-bottom:4.5rem}}
+</style>
+<style id="rumos-comum">.site-header{border-bottom:1px solid rgba(255,255,255,.1)}.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,rgba(61,100,32,0),#c9a25e 50%,rgba(61,100,32,0));pointer-events:none}</style>
 </head>
 <body>
 <a href="#main" class="skip">Pular para o conteúdo</a>
 
 <header class="site-header">
   <div class="site-header__inner">
-    <div class="logo"><a href="/" aria-label="Rumos Advocacia"><span class="logo__rumos">RUMOS</span><span class="logo__adv">ADVOCACIA</span></a></div>
+    <div class="logo"><a href="/" aria-label="Rumos Advocacia"><span class="logo__rumos">RUMOS</span><span class="logo__adv">ADVOCACIA</span></a></div><nav class="site-nav" aria-label="Navegação principal"><a href="/areas/">Áreas</a><a href="/ferramentas/">Ferramentas</a></nav>
     <nav class="header-nav" aria-label="Navegação da página">
       <a href="#resposta-direta">Resumo</a>
       <a href="#frentes">Atuação</a>
@@ -505,8 +510,8 @@
       </div>
       <article class="author">
         <picture>
-          <source type="image/webp" srcset="/assets/img/rodrigo-moura-400.webp 1x, /assets/img/rodrigo-moura-800.webp 2x">
-          <img class="author__photo" src="/assets/img/rodrigo-moura-400.jpg" width="200" height="245" alt="Dr. Rodrigo Moura Silva, advogado da Rumos Advocacia" loading="lazy">
+          <source type="image/webp" srcset="/assets/img/rodrigo-moura-paleto-400.webp 1x, /assets/img/rodrigo-moura-paleto-800.webp 2x">
+          <img class="author__photo" src="/assets/img/rodrigo-moura-paleto-400.jpg" width="200" height="245" alt="Dr. Rodrigo Moura Silva, advogado da Rumos Advocacia" loading="lazy">
         </picture>
         <div>
           <div class="author__name">Dr. Rodrigo Moura Silva</div>
@@ -594,7 +599,7 @@
     </div>
   </div>
   <div class="site-footer__bottom">
-    <span>© 2026 Rumos Advocacia · OAB/SP 188.004</span>
+    <span>© 2026 Rumos Advocacia · OAB/SP 188.004 · CNPJ 68.258.534/0001-56</span>
     <span>Conteúdo informativo. Provimento 205/2021 OAB.</span>
   </div>
 </footer>
