@@ -36,7 +36,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   
   
-  <link rel="preconnect" href="https://tally.so">
 
   <!-- ========== Fonts ========== -->
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Archivo:wght@400;500;600;700&display=swap">
@@ -180,8 +179,8 @@
     /* Hero */
     .hero { padding: 3rem 0 2.5rem; }
     .hero__grid {
-      display: grid; gap: 2.5rem;
-      grid-template-columns: 1fr;
+      display: grid; column-gap: 2.5rem;
+      grid-template-columns: minmax(0, 1fr);
     }
     @media (min-width: 860px) {
       .hero__grid { grid-template-columns: 1.1fr .9fr; align-items: start; }
@@ -222,7 +221,7 @@
     .hero__bullets__detail p { margin: 0 0 .45rem; color: var(--fg-soft); }
     .hero__bullets__detail p:last-child { margin: 0; }
     .hero__bullets__detail strong { color: var(--fg); }
-    .hero__cta-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.8rem; }
+    .hero__cta-row { display: flex; flex-wrap: wrap; margin-top: 16px; }
     .btn {
       display: inline-flex; align-items: center; gap: .5rem;
       padding: .85rem 1.4rem;
@@ -238,22 +237,25 @@
     .btn--outline { background: transparent; color: var(--primary); border: 1.5px solid var(--primary); }
     .btn--outline:hover { background: var(--primary); color: #fff; text-decoration: none; }
 
-    /* Form card */
-    .form-card {
+    /* Contato direto */
+    .contato-card {
       background: #fff;
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 1.5rem;
+      padding: 24px;
       box-shadow: var(--shadow-md);
+      min-width: 0;
+      scroll-margin-top: 96px;
     }
-    .form-card__title { font-family: var(--serif); font-size: 1.35rem; margin-bottom: .25rem; color: var(--fg); }
-    .form-card__sub { font-size: .92rem; color: var(--muted); margin-bottom: 1.2rem; }
-    .tally-frame { position: relative; }
-    .tally-frame iframe { width: 100%; border: 0; min-height: 580px; display: block; }
-    .tally-frame::after {
-      content: ''; position: absolute; bottom: 0; right: 0;
-      width: 150px; height: 42px; background: #fff; pointer-events: none;
-      border-bottom-right-radius: var(--radius-lg);
+    @media (min-width: 860px) { .contato-card { grid-column: 2; grid-row: 1 / span 2; } }
+    @media (max-width: 859px) { .contato-card { margin-top: 24px; } }
+    .contato-card__title { font-family: var(--serif); font-size: 1.5rem; margin-bottom: 8px; color: var(--fg); }
+    .contato-card__sub, .contato-email { font-size: 1rem; color: var(--fg-soft); margin: 0; }
+    .contato-card .btn--whatsapp { color: var(--fg); min-height: 48px; max-width: 100%; justify-content: center; text-align: center; }
+    .contato-email { margin-top: 16px; }
+    .contato-email a {
+      display: flex; align-items: center; min-height: 48px; width: fit-content; max-width: 100%;
+      overflow-wrap: anywhere; color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 4px;
     }
 
     /* Sections */
@@ -554,6 +556,23 @@
           <span class="hero__eyebrow">Divórcio extrajudicial · Campinas</span>
           <h1 class="hero__title">Divórcio em cartório com clareza, sigilo e segurança jurídica.</h1>
           <p class="hero__sub">A participação de advogado é indispensável mesmo no cartório. Já que você vai precisar, vale escolher quem é especializado e conduz com todo o cuidado necessário: humanização e primor técnico combinados.</p>
+        </div>
+
+        <aside id="consulta" class="contato-card" aria-labelledby="consulta-titulo">
+          <h2 class="contato-card__title" id="consulta-titulo">Orientação sobre divórcio</h2>
+          <p class="contato-card__sub">A conversa é sigilosa. Você pode começar só com a sua dúvida, sem enviar documentos. Se houver um prazo, informe a data.</p>
+          <div class="hero__cta-row">
+            <a href="https://wa.me/5519989119770?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20sobre%20div%C3%B3rcio%20em%20cart%C3%B3rio."
+               class="btn btn--whatsapp"
+               data-wa-source="hero"
+               rel="noopener"
+               target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7 0-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5 0 1.5 1.1 2.9 1.3 3.1.2.2 2.2 3.3 5.3 4.6 1.9.7 2.6.8 3.5.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 .9C5.9.9.9 5.9.9 12c0 2 .5 3.9 1.5 5.6L.7 23.3l5.9-1.5c1.6.9 3.5 1.4 5.4 1.4 6.1 0 11.1-5 11.1-11.1S18.1.9 12 .9z"/></svg>
+              Falar pelo WhatsApp
+            </a>
+          </div>
+          <p class="contato-email">Se preferir, escreva para <a href="mailto:rodrigo@rumosadv.com.br">rodrigo@rumosadv.com.br</a></p>
+        </aside>
           <ul class="hero__bullets">
             <li>
               <details>
@@ -568,35 +587,6 @@
             <li>Custos explicados antes: emolumentos do cartório e honorários na proposta por escrito</li>
             <li>Presença de advogado é indispensável — atendimento direto com o responsável pelo seu caso</li>
           </ul>
-          <div class="hero__cta-row">
-            <a href="https://wa.me/5519989119770?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20sobre%20div%C3%B3rcio%20em%20cart%C3%B3rio."
-               class="btn btn--whatsapp"
-               data-wa-source="hero"
-               rel="noopener"
-               target="_blank">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7 0-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5 0 1.5 1.1 2.9 1.3 3.1.2.2 2.2 3.3 5.3 4.6 1.9.7 2.6.8 3.5.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 .9C5.9.9.9 5.9.9 12c0 2 .5 3.9 1.5 5.6L.7 23.3l5.9-1.5c1.6.9 3.5 1.4 5.4 1.4 6.1 0 11.1-5 11.1-11.1S18.1.9 12 .9z"/></svg>
-              Falar agora no WhatsApp
-            </a>
-            <a href="#consulta" class="btn btn--outline">Pedir orientação por formulário</a>
-          </div>
-        </div>
-
-        <!-- Form card -->
-        <aside id="consulta" class="form-card">
-          <h2 class="form-card__title">Receba orientação sobre seu caso</h2>
-          <p class="form-card__sub">Sigilo profissional. Resposta direta com o advogado em até 24h.</p>
-          <div class="tally-frame">
-            <iframe data-tally-src="https://tally.so/embed/7R4J90?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
-                    loading="lazy"
-                    width="100%"
-                    height="580"
-                    frameborder="0"
-                    marginheight="0"
-                    marginwidth="0"
-                    title="Formulário de consulta — Divórcio extrajudicial"></iframe>
-          </div>
-          <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
-        </aside>
       </div>
     </div>
   </section>
@@ -859,27 +849,6 @@
       });
     });
   });
-
-  // Tally form submit tracking — listener idempotente
-  // (GTM Custom HTML também escuta; o flag impede dupla execução se ambos rodarem)
-  if (!window.__tallyListenerInstalled) {
-    window.__tallyListenerInstalled = true;
-    window.addEventListener('message', function(e) {
-      if (!e.data || typeof e.data !== 'string') return;
-      if (e.data.indexOf('Tally.FormSubmitted') === -1) return;
-      try {
-        var p = JSON.parse(e.data);
-        if (p.event === 'Tally.FormSubmitted') {
-          window.dataLayer.push({
-            event: 'lead_submit',
-            page: 'divorcio',
-            service: 'Divórcio em cartório',
-            form_id: p.payload && p.payload.formId
-          });
-        }
-      } catch (err) {}
-    });
-  }
 </script>
 
 </body>
