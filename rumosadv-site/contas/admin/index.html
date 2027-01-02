@@ -149,6 +149,17 @@
     if (F.servico.value !== 'whatsapp_adm') { fd.set('plataforma', F.plataforma_dr.value); } else { fd.delete('rito'); fd.delete('opcao'); }
     (own ? Promise.resolve(null) : contratoPdf()).then(function(blob){ if (blob) fd.set('contrato', blob, 'contrato-etapa-administrativa.pdf'); return api('POST', fd, true); }).then(function(d){ $('out').textContent = 'Contrato enviado para assinatura. O link do cliente está no quadro abaixo.\n\nLink direto de assinatura (uso interno):\n' + (d.linkAssinatura || '—'); showLink(d.linkCliente, nomeNovo); ev.target.reset(); tipoChange(); servicoChange(); list(); })
       .catch(function(e){ $('out').textContent = e.message; }).finally(function(){ btn.disabled = false; }); };
+  // Central (extensão): leitura de publicação com a OpenAI. A extensão pede por mensagem nesta aba; a chave do painel não sai daqui.
+  var lendo = false;
+  window.addEventListener('message', function(ev){ var m = ev.data; if (ev.source !== window || ev.origin !== location.origin || !m || m.tipo !== 'rumos-central-leitura' || typeof m.pedido !== 'string') return;
+    var envia = function(o){ o.pedido = m.pedido; window.postMessage(o, location.origin); }, responde = function(o){ o.tipo = 'rumos-central-leitura-resposta'; envia(o); };
+    envia({ tipo: 'rumos-central-leitura-recebida' });
+    if (!key || $('lista').hidden) return responde({ erro: 'Entre no painel de contratações e tente de novo.' });
+    if (lendo) return responde({ erro: 'Já existe uma leitura em andamento. Aguarde terminar.' });
+    lendo = true;
+    fetch('/api/admin/contas/leitura-ia', { method: 'POST', headers: { authorization: 'Bearer ' + key, 'content-type': 'application/json' }, body: JSON.stringify(m.corpo || {}) })
+      .then(function(r){ return r.json().then(function(d){ responde(r.ok ? { leitura: d.leitura } : { erro: d.error || ('Erro ' + r.status) }); }); })
+      .catch(function(){ responde({ erro: 'O servidor não respondeu. Tente de novo.' }); }).finally(function(){ lendo = false; }); });
   if (key) list();
 })();
 </script>
